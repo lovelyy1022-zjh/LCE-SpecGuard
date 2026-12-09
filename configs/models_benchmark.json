@@ -1,0 +1,153 @@
+{
+  "_comment": "多模型兼容性评测配置。所有密钥一律从环境变量读取，严禁硬编码。protocol 决定适配器：openai=OpenAI 兼容协议（绝大多数厂商）、anthropic=Anthropic 原生、gemini=Google 原生、oracle=确定性基准。",
+  "schemaVersion": 1,
+  "defaults": {
+    "timeoutSec": 180,
+    "maxTokens": 4096,
+    "temperature": 0
+  },
+  "oracle": {
+    "enabled": true,
+    "displayName": "LCE-SpecGuard Oracle",
+    "version": "1.0.0",
+    "description": "确定性规则引擎，不依赖任何大模型，作为评测基准线与 CI 无密钥自检"
+  },
+  "providers": {
+    "deepseek": {
+      "displayName": "DeepSeek",
+      "protocol": "openai",
+      "apiBase": "https://api.deepseek.com",
+      "model": "deepseek-chat",
+      "version": "deepseek-chat",
+      "envKey": "DEEPSEEK_API_KEY",
+      "docs": "https://platform.deepseek.com/api_docs"
+    },
+    "openai": {
+      "displayName": "OpenAI",
+      "protocol": "openai",
+      "apiBase": "https://api.openai.com",
+      "model": "gpt-4o",
+      "version": "gpt-4o",
+      "envKey": "OPENAI_API_KEY",
+      "docs": "https://platform.openai.com/docs"
+    },
+    "anthropic": {
+      "displayName": "Anthropic Claude",
+      "protocol": "anthropic",
+      "apiBase": "https://api.anthropic.com",
+      "model": "claude-sonnet-4-20250514",
+      "version": "claude-sonnet-4",
+      "envKey": "ANTHROPIC_API_KEY",
+      "docs": "https://docs.anthropic.com"
+    },
+    "gemini": {
+      "displayName": "Google Gemini",
+      "protocol": "gemini",
+      "apiBase": "https://generativelanguage.googleapis.com",
+      "model": "gemini-2.0-flash",
+      "version": "gemini-2.0-flash",
+      "envKey": "GEMINI_API_KEY",
+      "docs": "https://ai.google.dev/docs"
+    },
+    "qwen": {
+      "displayName": "阿里云通义千问 Qwen",
+      "protocol": "openai",
+      "apiBase": "https://dashscope.aliyuncs.com/compatible-mode",
+      "model": "qwen-max",
+      "version": "qwen-max",
+      "envKey": "DASHSCOPE_API_KEY",
+      "docs": "https://help.aliyun.com/zh/dashscope/"
+    },
+    "zhipu": {
+      "displayName": "智谱 GLM",
+      "protocol": "openai",
+      "apiBase": "https://open.bigmodel.cn/api/paas/v4",
+      "model": "glm-4-plus",
+      "version": "glm-4-plus",
+      "envKey": "ZHIPU_API_KEY",
+      "docs": "https://open.bigmodel.cn/dev/api"
+    },
+    "moonshot": {
+      "displayName": "月之暗面 Kimi",
+      "protocol": "openai",
+      "apiBase": "https://api.moonshot.cn",
+      "model": "moonshot-v1-8k",
+      "version": "moonshot-v1-8k",
+      "envKey": "MOONSHOT_API_KEY",
+      "docs": "https://platform.moonshot.cn/docs"
+    },
+    "doubao": {
+      "displayName": "字节豆包 Doubao",
+      "protocol": "openai",
+      "apiBase": "https://ark.cn-beijing.volces.com/api/v3",
+      "model": "doubao-pro-32k",
+      "version": "doubao-pro-32k",
+      "envKey": "ARK_API_KEY",
+      "docs": "https://www.volcengine.com/docs/82379"
+    },
+    "minimax": {
+      "displayName": "MiniMax",
+      "protocol": "openai",
+      "apiBase": "https://api.minimax.chat/v1",
+      "model": "abab6.5s-chat",
+      "version": "abab6.5s-chat",
+      "envKey": "MINIMAX_API_KEY",
+      "docs": "https://www.minimaxi.com/document"
+    },
+    "yi": {
+      "displayName": "零一万物 Yi",
+      "protocol": "openai",
+      "apiBase": "https://api.lingyiwanwu.com/v1",
+      "model": "yi-large",
+      "version": "yi-large",
+      "envKey": "YI_API_KEY",
+      "docs": "https://platform.lingyiwanwu.com/docs"
+    },
+    "baichuan": {
+      "displayName": "百川智能 Baichuan",
+      "protocol": "openai",
+      "apiBase": "https://api.baichuan-ai.com/v1",
+      "model": "Baichuan4",
+      "version": "Baichuan4",
+      "envKey": "BAICHUAN_API_KEY",
+      "docs": "https://platform.baichuan-ai.com/docs"
+    },
+    "stepfun": {
+      "displayName": "阶跃星辰 StepFun",
+      "protocol": "openai",
+      "apiBase": "https://api.stepfun.com/v1",
+      "model": "step-1-8k",
+      "version": "step-1-8k",
+      "envKey": "STEPFUN_API_KEY",
+      "docs": "https://platform.stepfun.com/docs"
+    },
+    "siliconflow": {
+      "displayName": "硅基流动 SiliconFlow",
+      "protocol": "openai",
+      "apiBase": "https://api.siliconflow.cn/v1",
+      "model": "Qwen/Qwen2.5-72B-Instruct",
+      "version": "Qwen2.5-72B-Instruct",
+      "envKey": "SILICONFLOW_API_KEY",
+      "docs": "https://docs.siliconflow.cn"
+    },
+    "openrouter": {
+      "displayName": "OpenRouter 聚合",
+      "protocol": "openai",
+      "apiBase": "https://openrouter.ai/api/v1",
+      "model": "anthropic/claude-sonnet-4",
+      "version": "claude-sonnet-4",
+      "envKey": "OPENROUTER_API_KEY",
+      "docs": "https://openrouter.ai/docs"
+    },
+    "ollama": {
+      "displayName": "Ollama 本地部署",
+      "protocol": "openai",
+      "apiBase": "http://127.0.0.1:11434/v1",
+      "model": "qwen2.5:14b",
+      "version": "qwen2.5:14b",
+      "envKey": "OLLAMA_API_KEY",
+      "envKeyOptional": true,
+      "docs": "https://ollama.com"
+    }
+  }
+}
