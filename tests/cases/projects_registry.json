@@ -1,0 +1,55 @@
+{
+  "_comment": "LCE-SpecGuard 测试工程注册表。createProject 的工程名必须唯一，故目录名带时间戳；所有脚本一律经本表定位，不写死路径。",
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-09",
+  "cases": {
+    "case1_clean_mcu": {
+      "role": "基础合规基准板：零误报验证（假阳性率 = 0）",
+      "projectName": "case1_clean_mcu_1796824914",
+      "projectUuid": "3cfece7ebaab95cc4462950034676e146107705e94a9f455e60c6d4647c8b52e",
+      "boards": [
+        "Board1"
+      ],
+      "schematic": "Schematic1",
+      "page": "P1",
+      "expected": {
+        "componentCount": 11,
+        "netCount": 5,
+        "nets": [
+          "3V3",
+          "GND",
+          "I2C_SCL",
+          "I2C_SDA",
+          "VBUS"
+        ],
+        "ercErrorCount": 0,
+        "defectCount": 0
+      }
+    },
+    "case2_injected": {
+      "role": "4 类跨手册电气隐患注入板：检出与自动修复闭环",
+      "projectName": "case2_injected_1796825355",
+      "projectUuid": "07974c840ae150eeeb3d9392dc11b16fa27289427907a08199722586932c4d14",
+      "boards": [
+        "Board1"
+      ],
+      "schematic": "Schematic1",
+      "page": "P1",
+      "expected": {
+        "componentCount": 10,
+        "netCount": 6,
+        "nets": [
+          "3V3",
+          "GND",
+          "I2C_SCL",
+          "I2C_SDA",
+          "OV_5V_OUT",
+          "VBUS"
+        ],
+        "ercErrorCount": 0,
+        "defectCount": 4
+      },
+      "groundTruth": "tests/cases/case2_injected/ground_truth_defects.json"
+    }
+  }
+}

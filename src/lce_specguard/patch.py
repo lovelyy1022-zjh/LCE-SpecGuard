@@ -446,7 +446,18 @@ class PatchExecutor:
         }
 
     def _op_add_decoupling(self, spec: dict) -> dict:
-        """复合操作：在电源引脚附近加一颗去耦电容到地。"""
+        """复合操作：电源引脚外延引线 -> 去耦电容 -> 远端引线 -> 地符号。
+
+        与 add_pullup 共用同一套几何约定（`_place_two_pin_part`），
+        因为两者本质都是「两脚器件串在引脚与电源/地符号之间」。
+
+        几何链（每一步都用上一步的真实坐标，不做推算）：
+            1. 锚点引脚 (x,y,side) 来自 getGeometry()
+            2. 沿 side 方向外延 STUB 得到 stubEnd
+            3. 电容中心放在 stubEnd 再外延半个身位，使**近端引脚精确落在 stubEnd**
+            4. 远端引脚再外延 STUB 得到 farEnd
+            5. 地符号放在 farEnd（不能压在引脚上，否则 OVERLAPPIN）
+        """
         at = spec["at"]
         to_net = spec.get("to", "GND")
         keyword = spec.get("keyword", "0603B104K500NT")   # 100nF 0603
@@ -454,34 +465,49 @@ class PatchExecutor:
         designator = spec.get("designator")
 
         anchor = self.tk.resolve_pin_anchor(at)
-        if not anchor.get("x"):
+        if anchor.get("x") is None:
             raise PatchError(f"引脚 {at} 取不到几何坐标")
 
         side = (anchor.get("side") or "left").lower()
-        dx = {"left": -1, "right": 1}.get(side, 0)
-        dy = {"top": 1, "bottom": -1}.get(side, 0)
-        stub = 40
-        ex, ey = anchor["x"] + dx * stub, anchor["y"] + dy * stub
+        axis = "y" if side in ("top", "bottom") else "x"
+        direction = {"left": -1, "right": 1, "bottom": -1, "top": 1}.get(side, -1)
 
-        wire = self.tk.sch_add_wire([[anchor["x"], anchor["y"]], [ex, ey]],
-                                    anchor.get("net") or "")
-        self.created["wires"].append(wire["primitiveId"])
+        # 2) stubEnd
+        sx = anchor["x"] + (direction * self.STUB if axis == "x" else 0)
+        sy = anchor["y"] + (direction * self.STUB if axis == "y" else 0)
 
-        cap = self.tk.sch_add_component(keyword=keyword, x=ex, y=ey,
-                                        designator=designator,
-                                        properties={"Value": value})
-        self.created["components"].append(cap["primitiveId"])
+        # 1) 引脚 -> stubEnd（显式带锚点网络名，否则导线会独立成 $1Nxx）
+        wire1 = self.tk.sch_add_wire([[anchor["x"], anchor["y"]], [sx, sy]],
+                                     anchor.get("net") or "")
+        self.created["wires"].append(wire1["primitiveId"])
 
-        pins = cap.get("pins") or []
-        far = max(pins, key=lambda p: abs(p["x"] - ex)) if pins else None
-        if far:
-            flag = self.tk.sch_add_net_flag(to_net, far["x"], far["y"], "Ground", 180)
-            self.created["netFlags"].append(flag["primitiveId"])
+        # 3) 电容：近端引脚精确落在 stubEnd
+        cap, near_pin, far_pin = self._place_two_pin_part(
+            keyword, designator, value, (sx, sy), axis, direction)
+
+        # 4) 远端 -> farEnd
+        fx = far_pin["x"] + (direction * self.STUB if axis == "x" else 0)
+        fy = far_pin["y"] + (direction * self.STUB if axis == "y" else 0)
+        wire2 = self.tk.sch_add_wire([[far_pin["x"], far_pin["y"]], [fx, fy]], to_net)
+        self.created["wires"].append(wire2["primitiveId"])
+
+        # 5) 地符号放在 farEnd
+        flag_rot = {"right": 0, "left": 180, "top": 90, "bottom": 270}.get(side, 0)
+        flag = self.tk.sch_add_net_flag(to_net, fx, fy, "Ground", flag_rot)
+        self.created["netFlags"].append(flag["primitiveId"])
 
         return {
-            "at": at, "anchor": anchor, "stubEnd": [ex, ey],
-            "wire": wire["primitiveId"],
-            "capacitor": {"primitiveId": cap["primitiveId"],
-                          "designator": cap.get("designator"), "value": value},
-            "netFlag": to_net,
+            "at": at,
+            "anchor": {"x": anchor["x"], "y": anchor["y"], "side": side, "net": anchor.get("net")},
+            "stubEnd": [sx, sy],
+            "capacitor": {
+                "primitiveId": cap["primitiveId"],
+                "designator": cap.get("designator"),
+                "value": value,
+                "nearPin": {"number": near_pin["pinNumber"], "x": near_pin["x"], "y": near_pin["y"]},
+                "farPin": {"number": far_pin["pinNumber"], "x": far_pin["x"], "y": far_pin["y"]},
+            },
+            "farEnd": [fx, fy],
+            "wires": [wire1["primitiveId"], wire2["primitiveId"]],
+            "netFlag": {"net": to_net, "x": fx, "y": fy, "primitiveId": flag["primitiveId"]},
         }

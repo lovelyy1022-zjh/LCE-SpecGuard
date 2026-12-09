@@ -244,6 +244,7 @@ def build_graph(sch_read: dict, *, include_coords: bool = True) -> ElectricalGra
         prop = c.get("otherProperty") or {}
         for src, dst in _KEEP_PROPS.items():
             val = prop.get(src)
+            # value/lcsc/mpn 已经提升为顶层字段，extra 里只留其余降额相关属性
             if val not in (None, "") and dst not in ("value", "lcsc", "mpn"):
                 extra[dst] = str(val)
 

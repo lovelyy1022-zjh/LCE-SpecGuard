@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "case": "case2_injected",
+  "baseTopology": "case1_clean_mcu",
+  "defectCount": 4,
+  "defects": [
+    {
+      "id": "D1_overvoltage_direct_drive",
+      "type": "跨电压域直连",
+      "severity": "high",
+      "category": "over_voltage_direct_drive",
+      "description": "5V 供电传感器的输出引脚直接连入 3.3V MCU 的非 5V 耐压 GPIO，网表直接连通，无分压电阻也无电平转换器",
+      "injection": "新增 U4（5V 传感器），其输出脚与 U2 的一个 GPIO 直连，网络名 OV_5V_OUT",
+      "expectedNet": "OV_5V_OUT",
+      "expectedFinding": "跨电压域直连",
+      "autoFixable": true,
+      "fixHint": "串联分压电阻或加电平转换器；本底座可先用 set_param 标注，复杂修复需 add_wire 加分压网络"
+    },
+    {
+      "id": "D2_missing_pullup_scl",
+      "type": "开漏总线缺失上拉",
+      "severity": "high",
+      "category": "missing_pullup",
+      "description": "I2C_SCL 上缺失 4.7k 上拉电阻，总线处于悬空开漏状态",
+      "injection": "从 BOM 中移除 R4（SCL 上拉），其余保持不变",
+      "expectedNet": "I2C_SCL",
+      "expectedFinding": "I2C_SCL 无上拉",
+      "autoFixable": true,
+      "fixHint": "add_pullup：I2C_SCL 上拉 4.7k 到 3V3"
+    },
+    {
+      "id": "D3_cap_voltage_derating",
+      "type": "电容耐压裕量不足",
+      "severity": "medium",
+      "category": "insufficient_voltage_derating",
+      "description": "VBUS（5V）电源轨上的滤波电容 C1 耐压仅 6.3V，低于 5V 轨至少 1.5x~2x 的降额安全规范（需 ≥ 7.5V~10V）",
+      "injection": "C1 的 Voltage Rating 属性设为 6.3V",
+      "expectedNet": "VBUS",
+      "expectedFinding": "C1 耐压 6.3V 不足（5V 轨需 ≥ 7.5V）",
+      "autoFixable": true,
+      "fixHint": "set_param：C1 换为 16V 耐压型号"
+    },
+    {
+      "id": "D4_missing_decoupling",
+      "type": "关键芯片电源脚缺去耦",
+      "severity": "medium",
+      "category": "missing_decoupling",
+      "description": "MCU 的 VDD 引脚旁缺失 100nF 去耦电容",
+      "injection": "从 BOM 中移除 C3（MCU 去耦），其余保持不变",
+      "expectedNet": "3V3",
+      "expectedFinding": "U2 电源脚无 100nF 去耦",
+      "autoFixable": true,
+      "fixHint": "add_decoupling：U2 的 VDD 脚加 100nF 到 GND"
+    }
+  ]
+}

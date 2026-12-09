@@ -1,0 +1,707 @@
+{
+  "case": "case2_injected",
+  "project": {
+    "name": "case2_injected",
+    "uuid": "07974c840ae150eeeb3d9392dc11b16fa27289427907a08199722586932c4d14"
+  },
+  "identity": {
+    "schematicName": "Schematic1",
+    "pageName": "P1"
+  },
+  "summary": {
+    "componentCount": 10,
+    "netCount": 6,
+    "pinCount": 94,
+    "danglingPinCount": 73
+  },
+  "components": [
+    {
+      "designator": "J1",
+      "name": "TYPE-C-31-M-12",
+      "footprint": "USB-C_SMD-TYPE-C-31-M-12_1",
+      "pins": [
+        {
+          "pinNumber": "A1B12",
+          "pinName": "GND",
+          "net": null
+        },
+        {
+          "pinNumber": "A4B9",
+          "pinName": "VBUS",
+          "net": "VBUS"
+        },
+        {
+          "pinNumber": "B8",
+          "pinName": "SBU2",
+          "net": null
+        },
+        {
+          "pinNumber": "A5",
+          "pinName": "CC1",
+          "net": null
+        },
+        {
+          "pinNumber": "B7",
+          "pinName": "DN2",
+          "net": null
+        },
+        {
+          "pinNumber": "A6",
+          "pinName": "DP1",
+          "net": null
+        },
+        {
+          "pinNumber": "A7",
+          "pinName": "DN1",
+          "net": null
+        },
+        {
+          "pinNumber": "B6",
+          "pinName": "DP2",
+          "net": null
+        },
+        {
+          "pinNumber": "A8",
+          "pinName": "SBU1",
+          "net": null
+        },
+        {
+          "pinNumber": "B5",
+          "pinName": "CC2",
+          "net": null
+        },
+        {
+          "pinNumber": "B4A9",
+          "pinName": "VBUS",
+          "net": null
+        },
+        {
+          "pinNumber": "B1A12",
+          "pinName": "GND",
+          "net": null
+        },
+        {
+          "pinNumber": "4",
+          "pinName": "EH",
+          "net": null
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "EH",
+          "net": null
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "EH",
+          "net": null
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "EH",
+          "net": null
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "SMD",
+        "voltageRating": "20V"
+      }
+    },
+    {
+      "designator": "R1",
+      "name": "0603WAF5101T5E",
+      "value": "5.1k",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": null
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "voltageRating": "50V",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "R2",
+      "name": "0603WAF5101T5E",
+      "value": "5.1k",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": null
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "voltageRating": "50V",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "C1",
+      "name": "CL10A106KP8NNNC",
+      "value": "10uF",
+      "footprint": "C0603",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "VBUS"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±10%",
+        "voltageRating": "6.3V"
+      }
+    },
+    {
+      "designator": "U1",
+      "name": "AMS1117-3.3",
+      "footprint": "SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "ADJ(GND)",
+          "net": null
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "VOUT",
+          "net": "3V3"
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "VIN",
+          "net": "VBUS"
+        },
+        {
+          "pinNumber": "4",
+          "pinName": "VOUT",
+          "net": null
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "SOT-223"
+      }
+    },
+    {
+      "designator": "C2",
+      "name": "0603X106K100NT",
+      "value": "10uF",
+      "footprint": "C0603",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "3V3"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±10%",
+        "voltageRating": "10V"
+      }
+    },
+    {
+      "designator": "U2",
+      "name": "STM32F103C8T6",
+      "footprint": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "VBAT",
+          "net": "I2C_SDA"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "PC13-TAMPER-RTC",
+          "net": "I2C_SCL"
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "PC14-OSC32_IN",
+          "net": "OV_5V_OUT"
+        },
+        {
+          "pinNumber": "4",
+          "pinName": "PC15-OSC32_OUT",
+          "net": null
+        },
+        {
+          "pinNumber": "5",
+          "pinName": "PD0-OSC_IN",
+          "net": null
+        },
+        {
+          "pinNumber": "6",
+          "pinName": "PD1-OSC_OUT",
+          "net": null
+        },
+        {
+          "pinNumber": "7",
+          "pinName": "NRST",
+          "net": null
+        },
+        {
+          "pinNumber": "8",
+          "pinName": "VSSA",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "9",
+          "pinName": "VDDA",
+          "net": "3V3"
+        },
+        {
+          "pinNumber": "10",
+          "pinName": "PA0-WKUP",
+          "net": null
+        },
+        {
+          "pinNumber": "11",
+          "pinName": "PA1",
+          "net": "3V3"
+        },
+        {
+          "pinNumber": "12",
+          "pinName": "PA2",
+          "net": null
+        },
+        {
+          "pinNumber": "13",
+          "pinName": "PA3",
+          "net": null
+        },
+        {
+          "pinNumber": "14",
+          "pinName": "PA4",
+          "net": null
+        },
+        {
+          "pinNumber": "15",
+          "pinName": "PA5",
+          "net": null
+        },
+        {
+          "pinNumber": "16",
+          "pinName": "PA6",
+          "net": null
+        },
+        {
+          "pinNumber": "17",
+          "pinName": "PA7",
+          "net": null
+        },
+        {
+          "pinNumber": "18",
+          "pinName": "PB0",
+          "net": null
+        },
+        {
+          "pinNumber": "19",
+          "pinName": "PB1",
+          "net": null
+        },
+        {
+          "pinNumber": "20",
+          "pinName": "PB2",
+          "net": null
+        },
+        {
+          "pinNumber": "21",
+          "pinName": "PB10",
+          "net": null
+        },
+        {
+          "pinNumber": "22",
+          "pinName": "PB11",
+          "net": null
+        },
+        {
+          "pinNumber": "23",
+          "pinName": "VSS_1",
+          "net": null
+        },
+        {
+          "pinNumber": "24",
+          "pinName": "VDD_1",
+          "net": null
+        },
+        {
+          "pinNumber": "25",
+          "pinName": "PB12",
+          "net": null
+        },
+        {
+          "pinNumber": "26",
+          "pinName": "PB13",
+          "net": null
+        },
+        {
+          "pinNumber": "27",
+          "pinName": "PB14",
+          "net": null
+        },
+        {
+          "pinNumber": "28",
+          "pinName": "PB15",
+          "net": null
+        },
+        {
+          "pinNumber": "29",
+          "pinName": "PA8",
+          "net": null
+        },
+        {
+          "pinNumber": "30",
+          "pinName": "PA9",
+          "net": null
+        },
+        {
+          "pinNumber": "31",
+          "pinName": "PA10",
+          "net": null
+        },
+        {
+          "pinNumber": "32",
+          "pinName": "PA11",
+          "net": null
+        },
+        {
+          "pinNumber": "33",
+          "pinName": "PA12",
+          "net": null
+        },
+        {
+          "pinNumber": "34",
+          "pinName": "PA13",
+          "net": null
+        },
+        {
+          "pinNumber": "35",
+          "pinName": "VSS_2",
+          "net": null
+        },
+        {
+          "pinNumber": "36",
+          "pinName": "VDD_2",
+          "net": null
+        },
+        {
+          "pinNumber": "37",
+          "pinName": "PA14",
+          "net": null
+        },
+        {
+          "pinNumber": "38",
+          "pinName": "PA15",
+          "net": null
+        },
+        {
+          "pinNumber": "39",
+          "pinName": "PB3",
+          "net": null
+        },
+        {
+          "pinNumber": "40",
+          "pinName": "PB4",
+          "net": null
+        },
+        {
+          "pinNumber": "41",
+          "pinName": "PB5",
+          "net": null
+        },
+        {
+          "pinNumber": "42",
+          "pinName": "PB6",
+          "net": null
+        },
+        {
+          "pinNumber": "43",
+          "pinName": "PB7",
+          "net": null
+        },
+        {
+          "pinNumber": "44",
+          "pinName": "BOOT0",
+          "net": null
+        },
+        {
+          "pinNumber": "45",
+          "pinName": "PB8",
+          "net": null
+        },
+        {
+          "pinNumber": "46",
+          "pinName": "PB9",
+          "net": null
+        },
+        {
+          "pinNumber": "47",
+          "pinName": "VSS_3",
+          "net": null
+        },
+        {
+          "pinNumber": "48",
+          "pinName": "VDD_3",
+          "net": null
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "LQFP-48(7x7)"
+      }
+    },
+    {
+      "designator": "U3",
+      "name": "BME280",
+      "footprint": "LGA-8_BME280_BL",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "GND",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "CSB",
+          "net": "I2C_SCL"
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "SDI",
+          "net": null
+        },
+        {
+          "pinNumber": "4",
+          "pinName": "SCK",
+          "net": null
+        },
+        {
+          "pinNumber": "5",
+          "pinName": "SDO",
+          "net": null
+        },
+        {
+          "pinNumber": "6",
+          "pinName": "VDDIO",
+          "net": null
+        },
+        {
+          "pinNumber": "7",
+          "pinName": "GND",
+          "net": null
+        },
+        {
+          "pinNumber": "8",
+          "pinName": "VDD",
+          "net": "3V3"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "LGA-8(2.5x2.5)"
+      }
+    },
+    {
+      "designator": "R3",
+      "name": "0603WAF4701T5E",
+      "value": "4.7k",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "I2C_SDA"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "3V3"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "voltageRating": "50V",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "U4",
+      "name": "BME280",
+      "footprint": "LGA-8_BME280_BL",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "GND",
+          "net": "OV_5V_OUT"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "CSB",
+          "net": null
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "SDI",
+          "net": null
+        },
+        {
+          "pinNumber": "4",
+          "pinName": "SCK",
+          "net": null
+        },
+        {
+          "pinNumber": "5",
+          "pinName": "SDO",
+          "net": null
+        },
+        {
+          "pinNumber": "6",
+          "pinName": "VDDIO",
+          "net": null
+        },
+        {
+          "pinNumber": "7",
+          "pinName": "GND",
+          "net": null
+        },
+        {
+          "pinNumber": "8",
+          "pinName": "VDD",
+          "net": null
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "LGA-8(2.5x2.5)"
+      }
+    }
+  ],
+  "nets": [
+    {
+      "net": "3V3",
+      "pinCount": 6,
+      "pins": [
+        "U1.2",
+        "C2.1",
+        "U2.9",
+        "U2.11",
+        "U3.8",
+        "R3.1"
+      ],
+      "designators": [
+        "U1",
+        "C2",
+        "U2",
+        "U3",
+        "R3"
+      ]
+    },
+    {
+      "net": "GND",
+      "pinCount": 6,
+      "pins": [
+        "R1.2",
+        "R2.2",
+        "C1.2",
+        "C2.2",
+        "U2.8",
+        "U3.1"
+      ],
+      "designators": [
+        "R1",
+        "R2",
+        "C1",
+        "C2",
+        "U2",
+        "U3"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "pinCount": 3,
+      "pins": [
+        "J1.A4B9",
+        "C1.1",
+        "U1.3"
+      ],
+      "designators": [
+        "J1",
+        "C1",
+        "U1"
+      ]
+    },
+    {
+      "net": "I2C_SCL",
+      "pinCount": 2,
+      "pins": [
+        "U2.2",
+        "U3.2"
+      ],
+      "designators": [
+        "U2",
+        "U3"
+      ]
+    },
+    {
+      "net": "I2C_SDA",
+      "pinCount": 2,
+      "pins": [
+        "U2.1",
+        "R3.2"
+      ],
+      "designators": [
+        "U2",
+        "R3"
+      ]
+    },
+    {
+      "net": "OV_5V_OUT",
+      "pinCount": 2,
+      "pins": [
+        "U2.3",
+        "U4.1"
+      ],
+      "designators": [
+        "U2",
+        "U4"
+      ]
+    }
+  ],
+  "erc": {
+    "passed": true,
+    "errorCount": 0,
+    "warningCount": 18
+  }
+}

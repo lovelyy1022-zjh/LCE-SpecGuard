@@ -96,16 +96,74 @@ class AgentToolkit:
         }
 
     # ------------------------------------------------------------ 状态感知
-    def boot(self) -> dict:
-        """轮询工程就绪并定位原理图 / 图页 / PCB，写入本对象的身份字段。"""
+    def boot(self, schematic_name: str | None = None,
+             page_name: str | None = None) -> dict:
+        """轮询工程就绪并定位原理图 / 图页 / PCB，写入本对象的身份字段。
+
+        为什么不能盲取第一个原理图
+            一个工程可能有多个 Board（`createBoard()` 每次都新增一对），
+            实测 Case 1 里 `Schematic1` 是空壳、器件全在 `Schematic2`。
+            盲取 `schematics[0]` 会读到空板，后续所有读写都落空。
+
+        选择策略（按优先级）
+            1. 显式传 `schematic_name` / `page_name`
+            2. 自动探测：逐个 Board 统计器件数，取最多的那个
+            3. 都为空则退回第一个
+        """
         data = self._call("01_boot", js_ops.op(js_ops.BOOT))
         self.project_id = data["project"]["uuid"]
-        sch = data["schematics"][0]
-        self.schematic_name = sch["name"]
-        self.page_name = sch["pages"][0]["name"]
-        self.page_uuid = sch["pages"][0]["uuid"]
-        self.pcb_uuid = data["pcbs"][0]["uuid"]
+
+        if schematic_name:
+            chosen = next((s for s in data["schematics"] if s["name"] == schematic_name), None)
+            if chosen is None:
+                raise ValueError(f"找不到原理图: {schematic_name}")
+        else:
+            chosen = self._pick_richest_schematic(data)
+
+        page = next((p for p in chosen["pages"] if p["name"] == (page_name or p["name"])), None)
+        if page is None:
+            raise ValueError(f"原理图 {chosen['name']} 下找不到图页: {page_name}")
+
+        self.schematic_name = chosen["name"]
+        self.page_name = page["name"]
+        self.page_uuid = page["uuid"]
+        # PCB 与原理图同属一个 Board，按 parentBoardName 对应
+        self.pcb_uuid = self._pick_pcb_for(data, chosen)
+        data["selected"] = {"schematic": chosen["name"], "page": page["name"],
+                            "pageUuid": page["uuid"], "pcbUuid": self.pcb_uuid}
         return data
+
+    def _pick_richest_schematic(self, data: dict) -> dict:
+        """挑器件最多的原理图（多 Board 工程里最稳的选择）。"""
+        schematics = data.get("schematics") or []
+        if not schematics:
+            raise ValueError("工程内没有任何原理图")
+        if len(schematics) == 1:
+            return schematics[0]
+        try:
+            counts = self._call("01b_count_parts", js_ops.op(js_ops.COUNT_PARTS_PER_PAGE),
+                                {"schematics": [
+                                    {"name": s["name"],
+                                     "pages": [{"name": p["name"], "uuid": p["uuid"]}
+                                               for p in s["pages"]]}
+                                    for s in schematics]})
+        except Exception:  # noqa: BLE001 - 探测失败就退回第一个
+            return schematics[0]
+        best = max(schematics, key=lambda s: counts.get(s["name"], 0))
+        if counts.get(best["name"], 0) == 0:
+            return schematics[0]
+        return best
+
+    def _pick_pcb_for(self, data: dict, schematic: dict) -> str:
+        """按 parentBoardName 把原理图与 PCB 对应起来。"""
+        pcbs = data.get("pcbs") or []
+        if not pcbs:
+            return ""
+        board = schematic.get("parentBoardName")
+        for p in pcbs:
+            if p.get("parentBoardName") == board:
+                return p["uuid"]
+        return pcbs[0]["uuid"]
 
     def barriers(self) -> dict:
         """显式执行双等待屏障（落盘 + 拓扑刷新）。"""
@@ -144,7 +202,10 @@ class AgentToolkit:
         return self._call("13_lib_search", js_ops.op(js_ops.LIB_SEARCH_DEVICE),
                           {"keyword": keyword, "itemsOfPage": items_of_page}) or []
 
-    def cleanup_probe_artifacts(self, designator_prefix: str = "R9",
+    #: 探测专用位号号段（R9xx / C9xx / U9xx），与真实器件号段隔离
+    PROBE_PREFIXES = ("R9", "C9", "U9", "L9", "D9")
+
+    def cleanup_probe_artifacts(self, designator_prefix: str | None = None,
                                  net_prefix: str = "AGENT_") -> dict:
         """清理上一次探测遗留的图元，保证工程可反复干净复现。
 
@@ -155,9 +216,11 @@ class AgentToolkit:
         Returns:
             `{components: [...], wires: n, netLabels: n, netFlags: n}`
         """
+        prefixes = ([designator_prefix] if designator_prefix
+                    else list(self.PROBE_PREFIXES))
         return self._call("03_cleanup", js_ops.op(js_ops.CLEANUP_PROBE), {
             **self._identity(), "pageUuid": self.page_uuid,
-            "designatorPrefix": designator_prefix, "netPrefix": net_prefix,
+            "designatorPrefixes": prefixes, "netPrefix": net_prefix,
         })
 
     # ------------------------------------------------------------ 电气上下文

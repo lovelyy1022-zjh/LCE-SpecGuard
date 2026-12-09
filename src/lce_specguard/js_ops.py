@@ -107,7 +107,15 @@ return { barriers: await barriers(A.projectId) };
 # ---------------------------------------------------------------- 原理图读取
 
 SCH_READ = r"""
-await openDoc(A.pageUuid);
+// 图页 uuid 在多 Board 工程里可能失效（切页后重建）。
+// 这里按 schematicName + pageName 重新解析出权威 uuid，再打开文档。
+const schs = (await eda.dmt_Schematic.getAllSchematicsInfo()) || [];
+const sch = schs.find(s => s.name === A.schematicName);
+if (!sch) throw new Error('找不到原理图: ' + A.schematicName + '；可用=' + schs.map(s=>s.name).join(','));
+const pg = (sch.page || []).find(p => p.name === A.pageName);
+if (!pg) throw new Error('原理图 ' + A.schematicName + ' 下找不到图页: ' + A.pageName
+  + '；可用=' + (sch.page||[]).map(p=>p.name).join(','));
+await openDoc(pg.uuid);
 // 读之前先等屏障：否则读到的是上一次写入前的旧快照，会误判成「补丁没生效」
 const preBarriers = await barriers(A.projectId);
 const identity = { projectId: A.projectId, schematicName: A.schematicName, pageName: A.pageName };
@@ -139,6 +147,8 @@ for (const p of parts) {
     lcsc: prop['Supplier Part'] || null,
     manufacturerPart: prop['Manufacturer Part'] || null,
     supplierFootprint: prop['Supplier Footprint'] || null,
+    // 完整属性表：Voltage Rating / Tolerance / Power 等降额审查必需的字段都在这里
+    otherProperty: prop,
     uniqueId: p.uniqueId || null,
     pinCount: pins.length,
     pins,
@@ -615,13 +625,16 @@ return hit.map(p => ({
 # ---------------------------------------------------------------- 预清理
 
 CLEANUP_PROBE = r"""
-// 清理上一次探测遗留的图元。两条判据：位号前缀 + 网络名前缀。
+// 清理上一次探测遗留的图元。两条判据：位号前缀（可多个）+ 网络名前缀。
 // 删除顺序严格为：网络标签 -> 网络符号 -> 导线 -> 器件。
 await openDoc(A.pageUuid);
 const identity = { projectId: A.projectId, schematicName: A.schematicName, pageName: A.pageName };
 const out = { components: [], wires: 0, netLabels: 0, netFlags: 0 };
-const dp = A.designatorPrefix || 'R9';
+// 支持单前缀或多前缀：探测位号统一用 R9xx / C9xx / U9xx 号段
+const prefixes = Array.isArray(A.designatorPrefixes) ? A.designatorPrefixes
+  : [A.designatorPrefix || 'R9'];
 const np = A.netPrefix || 'AGENT_';
+const matchDesignator = (d) => prefixes.some(p => String(d || '').startsWith(p));
 
 const attrs = (await eda.sch_PrimitiveAttribute.getAll()) || [];
 const badLabels = attrs.filter(a => (a.key === 'Net' || a.key === 'NET')
@@ -646,7 +659,7 @@ for (const w of badWires) {
 }
 
 const parts = (await eda.sch_PrimitiveComponent.getAll('part')) || [];
-const badParts = parts.filter(p => String(p.designator || '').startsWith(dp));
+const badParts = parts.filter(p => matchDesignator(p.designator));
 for (const p of badParts) {
   const r = await eda.sch_SourcePrimitiveComponent.remove({
     ...identity, primitiveId: p.primitiveId, withWires: true });
@@ -654,5 +667,29 @@ for (const p of badParts) {
 }
 
 out.barriers = await barriers(A.projectId);
+return out;
+"""
+
+# ---------------------------------------------------------------- 多 Board 探测
+
+COUNT_PARTS_PER_PAGE = r"""
+// 多 Board 工程里，逐个图页统计器件数，供 boot 选「器件最多的那个」。
+// 必须等 waitForDocumentReady：否则切页后 getAll('part') 读到的还是上一个文档。
+const out = {};
+for (const s of A.schematics || []) {
+  let total = 0;
+  for (const p of s.pages || []) {
+    try {
+      const tab = await eda.dmt_EditorControl.openDocument(p.uuid);
+      if (tab) {
+        await eda.dmt_EditorControl.waitForDocumentReady(tab, 30000);
+      }
+      await eda.sch_Document.waitForAllDocsConsistent({ timeoutMs: 30000 });
+      const parts = await eda.sch_PrimitiveComponent.getAll('part');
+      total += Array.isArray(parts) ? parts.length : 0;
+    } catch (e) { /* 单页失败不影响整体统计 */ }
+  }
+  out[s.name] = total;
+}
 return out;
 """
