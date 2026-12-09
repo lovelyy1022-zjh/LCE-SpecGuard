@@ -1,223 +1,265 @@
-# LCE-FabVerify
+# LCE-SpecGuard
 
-> 面向嘉立创EDA专业版的**制造几何反向提取与生产包全等价核验引擎**
+> 面向嘉立创EDA专业版的**跨器件手册语义与电气安全裕量审查及自动修复 Agent**
 >
-> `#嘉立创EDA AI生态热身赛` · `#LCE-FabVerify` · `#嘉立创EDA专业版` · `#MCP`
+> `#嘉立创EDA AI生态热身赛` · `#LCE-SpecGuard` · `#嘉立创EDA专业版` · `#MCP` · `#AIAgent`
+>
+> **赛道**：AI Agent 赛道 · 方向 9
 
 ---
 
-## 1. 项目定义
+## 1. 项目定位
 
-**LCE-FabVerify** 是一个把「源工程真值」与「生产包（Gerber / 钻孔 / 坐标 / BOM）」做**逐几何、逐网络等价核验**的引擎。
+**LCE-SpecGuard 是一个会「读手册、懂规格、能动手」的硬件审查 Agent。**
 
-它不做设计，只做**打样前的最后一道闸门**：从嘉立创EDA专业版运行中的编辑器里，经 CLI `invoke` 提取
-PCB 的焊盘、走线、过孔、覆铜、器件旋转角与完整网表（Ground Truth），
-再把同一工程导出的生产包**反向解析回几何与网表**，两边逐项比对，
-把"人眼看不出、打样后才炸"的问题在投产前定位到**具体焊盘 / 器件 / 坐标**。
+它不满足于「连线通不通」，而是追问**「这样连，器件受得了吗」**：
+把原理图读成一张**带器件参数的电气拓扑图**，让大模型在其中做跨芯片的规格推理，
+发现问题后**直接下发原子化补丁把原理图改对**，再用 ERC/DRC 做闭环复验。
 
-一句话：**源工程说的 ≠ 生产包印的，就是它要抓的东西。**
+一句话：**ERC 查的是「有没有接上」，SpecGuard 查的是「接上去会不会烧」。**
 
----
+### 1.1 为什么现有工具不够
 
-## 2. 目标用户与痛点
-
-### 2.1 目标用户
-
-| 角色 | 典型场景 | 现在怎么干 |
+| 现有能力 | 能做什么 | 做不到什么 |
 | --- | --- | --- |
-| **硬件工程师** | 打样前自查，改版后复检 | 打开 Gerber 浏览器逐层目检，凭经验扫一遍 |
-| **NPI / 工艺工程师** | 量产前首件确认、供应商来料核对 | 人工比对坐标文件与 BOM，抽检几个位号 |
-| **外包 / 兼职 PCB 设计者** | 交付前的自证 | 无标准流程，靠"应该没问题" |
+| **EDA 自带 ERC** | 查悬空引脚、短路、重复网络名 | **完全不看器件参数**。5V 传感器直连 3.3V 非耐压 MCU IO，ERC 判「通过」——因为电气上是通的 |
+| **DRC** | 查线宽、间距、钻孔 | 只管 PCB 几何，**看不见电气语义**。电容耐压不足，DRC 一个字都不会说 |
+| **人工评审** | 什么都懂 | 慢、不可复现、随人波动。一块 30 器件的板子逐项核对手册要 20–40 分钟 |
+| **通用 LLM 对话** | 懂手册、懂规格 | **拿不到工程真值**，只能靠用户截图描述；更不会改图，改完也没法验证 |
 
-### 2.2 痛点（按发生频率排序）
+### 1.2 四类典型「ERC 查不出、但会炸」的隐患
 
-**① 人工核对 Gerber / 坐标文件 / BOM 与源工程的一致性，耗时且必漏。**
-一块 30 器件的小板，逐项核对也要 20–40 分钟；上百器件的板子基本只能抽检。
-漏检的代价是**一版打样费 + 一周工期**，高压/医疗/车规场景还要加上安全责任。
+| # | 隐患 | 为什么 ERC 放过 | 真实后果 |
+| --- | --- | --- | --- |
+| 1 | **跨电压域直连** | 5V 外设输出 → 3.3V MCU IO，电气连通，ERC 无异议 | IO 口被钳位二极管长期倒灌，数月后失效 |
+| 2 | **开漏总线缺失上拉** | I2C 的 SDA/SCL 悬空时 ERC 只报「未连接引脚」warning | 总线完全不通，或随温漂间歇性通信失败 |
+| 3 | **电容耐压裕量不足** | 5V 轨上放 6.3V 电容，参数合法 | 长期偏压 + 浪涌击穿，批量返修 |
+| 4 | **关键芯片缺去耦** | 电源引脚确实接上了 VCC | 高速瞬态供不上电，随机复位、EMI 超标 |
 
-**② 贴片旋转角偏移（0° / 90° / 180° / 270° 混淆）——最典型、最隐蔽、最贵。**
-坐标文件里的 `Rotation` 与封装库的 `0° 定义一旦错位，贴片机就会把器件转 90° 贴上去。
-**这个错误在 Gerber 里完全看不出来**（焊盘还是那些焊盘），只有把坐标文件与源工程旋转角并排比才暴露；
-而人眼对"这个 0603 到底是横着还是竖着"极不敏感。
+这四类问题的共同点：**答案在器件手册里，不在网表里。**
 
-**③ 高压隔离的爬电 / 电气间隙违例，肉眼几乎无法排查。**
-爬电距离取决于**沿绝缘表面的最短路径**，不是直线距离；一条看似"离得挺远"的走线，
-绕过阻焊开窗拐个弯就可能不满足。DRC 能报一类错误，但**不给到"哪两个焊盘之间、差多少 mil"**的定位，
-工程师仍然要自己在图上找。
+### 1.3 解决方案
 
-**④ 阻焊开窗缺失 / 连锡风险 / 丝印压焊盘。**
-这类问题在 CAM 预览里是"能看见但看不出来"的——需要把阻焊层与焊盘层做布尔运算才知道开窗够不够，
-需要把丝印层与焊盘层做相交测试才知道有没有压上去。人工做这两件事基本不可能。
+```text
+┌──────────────────────────────────────────────────────────────────────┐
+│                        LCE-SpecGuard Agent                           │
+│                                                                      │
+│   ① Read        ② Reason              ③ Act            ④ Verify     │
+│  ┌────────┐   ┌──────────────┐   ┌──────────────┐   ┌────────────┐  │
+│  │ 电气上下文 │──►│ 跨器件规格推理 │──►│ 原子化补丁    │──►│ ERC / DRC  │  │
+│  │ 器件画像   │   │ 电压域 / 耐压 │   │ add_pullup   │   │ 闭环复验    │  │
+│  │ 网络拓扑   │   │ 上拉 / 去耦   │   │ set_param    │   │ 明细解析    │  │
+│  └────────┘   └──────────────┘   └──────────────┘   └────────────┘  │
+│       ▲                                                     │        │
+│       │              失败自动回滚（Snapshot & Rollback）      │        │
+│       └─────────────────────────────────────────────────────┘        │
+└───────────────────────────────┬──────────────────────────────────────┘
+                                │ lceda-pro invoke（唯一入口）
+                                ▼
+┌──────────────────────────────────────────────────────────────────────┐
+│              嘉立创EDA专业版（运行中，CLI 无头会话）                     │
+│   SCH_Source* / SCH_Primitive* / SCH_Drc / PCB_Primitive* / PCB_Drc   │
+└──────────────────────────────────────────────────────────────────────┘
+```
 
-### 2.3 为什么现有工具不够
+**三个关键设计原则**
 
-- **Gerber 查看器**：只能看，不能"反向理解"，不知道哪个焊盘属于哪个网络。
-- **EDA 自带 DRC**：规则驱动，报类别与计数，**不给跨文件的等价性结论**，也不覆盖"坐标文件与源工程是否一致"。
-- **CAM 软件（CAM350 等）**：能做网表比对，但重、贵、需要人工导两层文件，无法嵌进自动化流水线。
+1. **引擎给事实，模型给解释。** 确定性内核只负责「取真值、算几何、下补丁、跑复验」，
+   规格冲突的**判定权交给模型**（因为答案在手册里，不在规则里）。
+   但**修改的执行权收归内核**——模型只能声明「在 U1.SDA 上拉 4.7k 到 VCC」，
+   具体搜库、算坐标、画线、放符号由内核确定性完成。
 
-**LCE-FabVerify 的差异化**：真值直接来自运行中的编辑器（不解析 `.eprj3` 磁盘文件，不做二次解释），
-生产包反向解析回同一套几何模型，**同源、同单位、同坐标系**地比对，结论可定位到单个焊盘。
+2. **改动必须可回滚。** 任何补丁失败，自动删除本次新建的全部图元，
+   原理图要么全改，要么完全没动。绝不留半成品。
+
+3. **上下文要省。** 原始 `sch_read` 输出 63 KB，压缩成电气上下文后 11.7 KB（**-81.5%**），
+   同样的窗口能装下更多器件手册片段。
 
 ---
 
-## 3. 目标验收表（3 个梯度测试 Case）
+## 2. 目标验收表（3 个梯度测试 Case）
 
-验收采用**梯度递进**设计：Case 1 证明"没有问题时不会误报"，Case 2 证明"有问题时一定抓到并定位"，
-Case 3 证明"复杂拓扑下仍然成立且性能可接受"。三者缺一不可——
-只做 Case 2 的引擎可能是"什么都报"，只做 Case 1 的引擎可能"什么都放过"。
+验收采用**梯度递进**：Case 1 证明「没问题时不误报」，Case 2 证明「有问题时抓得住还能修」，
+Case 3 证明「复杂真实工程上依然成立且换模型也可复现」。
 
-### Case 1 —— 基础正向基准板（零差异等价）
-
-| 项 | 内容 |
-| --- | --- |
-| **板卡定义** | 双层板；含常见阻容（0402/0603）、SOP 与 QFN 芯片、通孔与过孔、丝印、板框；单板器件数 30±10 |
-| **目的** | 建立**零差异基线**：证明引擎在无缺陷工程上不产生假阳性 |
-| **输入** | ① 源工程（经 CLI 提取的真值）② 同工程导出的生产包（Gerber 包 + 坐标文件 + BOM） |
-| **判定链路** | 源工程真值提取 → 生产包导出 → 几何反向网表重建 → 双向等价比对 |
-| **通过条件（全部满足）** | ① 网表等价：`Σ 反向重建的 (位号, 焊盘号) → 网络` 与源工程网表**逐条相等**，差异数 = 0<br>② 焊盘几何等价：焊盘数、形状、尺寸、中心坐标（容差 ≤ 1 mil）、所属层**全等**<br>③ 器件等价：位号、封装名、层属性、中心坐标、**旋转角**全等<br>④ 生产包完整性：Gerber 包层文件齐全（信号层 / 阻焊 / 丝印 / 钢网 / 板框 / PTH+NPTH 钻孔），坐标文件行数 = BOM 中 SMD 器件数<br>⑤ 假阳性率 = 0 |
-| **已知可用 API** | `pcb_Net.getNetlist()`、`pcb_PrimitivePad.getAll()`、`pcb_PrimitiveComponent.getAll()`、`pcb_ManufactureData.getGerberFile()` / `getPickAndPlaceFile()` / `getBomFile()` |
-| **当前状态** | 真值提取链路与导出链路**已实测打通**（见 `docs/api_probe_notes.md`）；反向解析器与比对器待实现 |
-
-### Case 2 —— 高频工艺缺陷注入板（精准检出 + 定位）
+### Case 1 —— 基础合规基准板 · 零误报验证
 
 | 项 | 内容 |
 | --- | --- |
-| **板卡定义** | 以 Case 1 为基线，**人为注入 3 类典型制造隐患**（每类至少 1 处，且位置已知作为标注真值） |
-| **目的** | 证明引擎能 100% 检出且**定位到具体焊盘 / 器件坐标**，且不误伤未注入项 |
-| **缺陷 ①** | **坐标文件器件旋转角偏移 90°**：在导出的 CPL 中把指定器件的 `Rotation` 改 90（源工程不变） |
-| **缺陷 ②** | **阻焊开窗缺失 / 连锡风险 + 丝印上焊盘**：某焊盘 `SolderMaskExpansion` 置 0（开窗缺失）；某丝印图形 bbox 与焊盘 bbox 相交 |
-| **缺陷 ③** | **高压网络与低压网络间爬电 / 电气间隙不足**：两网络焊盘/走线间距小于设定阈值 |
-| **通过条件（全部满足）** | ① **检出率 = 100%**：3 类共 N 处注入全部报出，无漏报<br>② **定位精度**：每条告警必须带 `(位号, 焊盘号)` 或 `(x, y) mil` 坐标，且与标注真值偏差 ≤ 1 mil<br>③ **假阳性率 = 0**：未注入的器件/焊盘不得报出<br>④ 旋转角判定：源工程 `getState_Rotation` 与 CPL `Rotation` 列**同值**，偏移即不一致（已实测确认两者同值）<br>⑤ 爬电判定：优先读网络规则 `Creepage Distance`；未配置时由引擎按几何自算，DRC `Creepage Error` 仅作交叉验证 |
-| **已知可用 API** | `pcb_PrimitivePad.getState_SolderMaskAndPasteMaskExpansion`、`pcb_Primitive.findPrimitives({layers:[3,4]})`、`pcb_Primitive.getPrimitivesBBox()`、`pcb_Drc.getNetRules()`、`pcb_Drc.checkDetailed()` |
-| **当前状态** | 判定所需的字段与 API **已全部实测确认存在**；注入器与判定器待实现 |
+| **板卡定义** | 标准 3.3V MCU 最小系统（去耦齐全、上拉齐全）+ 标准 USB-C 供电板（CC1/CC2 各 5.1k 下拉、VBUS 耐压足够） |
+| **目的** | 建立**零误报基线**：证明 Agent 在完全合规的工程上不会凭空造出问题 |
+| **输入** | 源工程（经 CLI 提取的电气上下文） |
+| **判定链路** | `extract_electrical_context` → 模型逐条比对器件手册规格 → 输出违例清单 |
+| **通过条件（全部满足）** | ① **违例数 = 0**：4 类隐患逐项判定为「合规」<br>② **假阳性率 = 0**：不得把合法的 5V 容差 IO、已带上拉的 I2C 报成问题<br>③ 电气上下文完整：器件数 / 网络数 / 引脚数与源工程网表逐条相等<br>④ 上下文体积 ≤ 原始 `sch_read` 的 25% |
+| **已知可用 API** | `sch_PrimitiveComponent.getAll` / `sch_SourcePin.getGeometry` / `sch_Netlist.getNetlist` |
+| **当前状态** | 底座已打通（实测压缩率 **81.5%**，31 器件 / 109 引脚 / 25 网络全部无损保留）；基准板待建 |
 
-### Case 3 —— 多层高密度复杂板（拓扑正确性 + 性能边界）
+### Case 2 —— 典型电气隐患注入板 · 检出与自动修复闭环
 
 | 项 | 内容 |
 | --- | --- |
-| **板卡定义** | **4 层板**：含内电层（负片铺铜）、盲埋孔或密集 BGA / 排针、多网络交叉；器件数 ≥ 100，走线 ≥ 800 段 |
-| **目的** | 证明复杂拓扑下反向连通性重建仍准确，并给出**性能边界**（耗时 / 内存 / 图元规模上限） |
-| **通过条件（全部满足）** | ① **连通性重建准确率 ≥ 99.5%**：以源工程网表为真值，反向重建的连通分量与之一致<br>② **内层与盲埋孔正确归层**：每个焊盘/过孔必须落到正确层，盲埋孔跨层范围正确<br>③ **覆铜不误连**：内电层负片填充不得把不同网络短接<br>④ **性能**：单板全流程（真值提取 + 导出 + 反向 + 比对）≤ 10 min，峰值内存 ≤ 4 GB<br>⑤ Case 1 / Case 2 全部回归通过 |
-| **已知可用 API** | `pcb_Layer.getStackup()`（叠层/铜厚/介质）、`pcb_PrimitivePoured.getState_PourFills()`（真实填充几何）、`pcb_PrimitiveVia.getState_ViaType` + `DesignRuleBlindViaName` |
-| **已知风险** | ① `IPCB_PrimitiveVia` **没有 `StartLayer/EndLayer` 字段**，盲埋孔跨层只能靠 `DesignRuleBlindViaName` 反查规则<br>② 内电层负片在 `Poured` 中的表示方式**尚无样本验证**<br>③ `getGerberFile` 的 `layers` 参数在 2 层板已证伪失效，4 层板需复测<br>④ `findPrimitives` 万级图元的分页性能未测 |
-| **当前状态** | 依赖的 API 已确认存在，但**盲埋孔跨层与内电层负片两项尚无实测样本**，需 Case 3 建板后复测 |
+| **板卡定义** | 以 Case 1 为基线，人为注入 **4 类跨手册电气隐患**（每类至少 1 处，位置已知作为标注真值） |
+| **注入 ①** | **跨电压域直连**：5V 传感器/外设引脚直接连入 3.3V 非耐压 MCU IO |
+| **注入 ②** | **开漏总线缺失上拉**：I2C (`SDA`/`SCL`) 或 USB-C `CC1`/`CC2` 悬空未接上拉/下拉电阻 |
+| **注入 ③** | **电容耐压裕量不足**：5V/12V 电源轨上选用耐压仅 6.3V 或参数超限的滤波电容 |
+| **注入 ④** | **关键芯片电源引脚缺失去耦电容** |
+| **目的** | 证明 Agent **100% 检出并定位到具体引脚**，且能**自动补全上拉 / 替换器件参数**，复跑 ERC/网表核验通过 |
+| **通过条件（全部满足）** | ① **检出率 = 100%**：4 类 N 处注入全部报出，无漏报<br>② **定位精度**：每条告警必须带 `(位号, 引脚号)` 或 `(x, y) mil`，与标注真值偏差 ≤ 1 mil<br>③ **假阳性率 = 0**<br>④ **自动修复成功率 = 100%**：`apply_schematic_patch` 执行后 ERC `errorCount == 0`，网表连通性符合预期<br>⑤ **原子性**：任一步失败必须完整回滚，回滚后工程与修复前**逐图元相等** |
+| **已知可用 API** | `apply_schematic_patch`（`add_pullup` / `set_param` / `add_decoupling`）/ `erc_errors` / `pcb_import_changes` |
+| **当前状态** | **`add_pullup` 已在 `sandbox_demo` 实测跑通**（见 §5），含自动回滚与网表级连通性验证 |
+
+### Case 3 —— 复杂真实多模块工程 · 泛化与多模型横向评测
+
+| 项 | 内容 |
+| --- | --- |
+| **板卡定义** | 以本地真实工程 `555呼吸灯板` 为主测试集（**31 器件 / 109 引脚 / 25 网络**，含 Type-C 充电管理、锂电保护、双 555 振荡电路），并扩展更复杂板卡 |
+| **目的** | 证明真实拓扑下审查仍然准确，且**换模型结论可复现** |
+| **通过条件（全部满足）** | ① 复杂拓扑下违例判定与人工标注一致率 ≥ 90%<br>② 修复成功率 ≥ 90%，且每次修复后 ERC `errorCount == 0`<br>③ 单板全流程（读取 + 推理 + 修复 + 复验）≤ 5 min<br>④ 同一 Case 在不同模型上的判定差异有据可查（不得出现「同一工程两个模型结论矛盾且都无法解释」） |
+| **已知可用 API** | 全套底座；`555呼吸灯板` 读取实测 31/109/25 与网表逐条吻合 |
+| **已知风险** | ① 部分器件手册信息不在 `otherProperty` 里，需模型外部知识兜底<br>② 多子部件符号（如 `EH` 引脚重复命名）需按 `pinNumber` 而非 `pinName` 索引 |
 
 ### 验收矩阵总览
 
 | 维度 | Case 1 | Case 2 | Case 3 |
 | --- | --- | --- | --- |
-| 层数 | 2 | 2 | 4（含内电层） |
-| 缺陷注入 | 无 | 3 类 | 无（复杂拓扑本身是考验） |
-| 核心指标 | 假阳性 = 0 | 检出率 = 100% + 定位 ≤ 1 mil | 准确率 ≥ 99.5% + 性能上限 |
-| 证明什么 | 不误报 | 不漏报 | 规模可用 |
+| 工程复杂度 | 低（最小系统） | 中（注入 4 类） | 高（真实多模块） |
+| 核心指标 | 假阳性 = 0 | 检出 100% + 修复成功 + 定位 ≤ 1 mil | 准确率 ≥ 90% + 跨模型可复现 |
+| 证明什么 | 不误报 | 不漏报、还能修 | 泛化且可复现 |
 
 ---
 
-## 4. CLI + MCP 双模架构
+## 3. 多模型兼容性评测矩阵（占位表）
 
-LCE-FabVerify 同时提供两种形态，**共用同一套核验内核**，区别只在"谁来驱动、谁来解读"。
+> 同一版本、同一组 Case、同一套工具定义，横向评测各模型。
+> 评测脚本与结果将在 Case 1/2 基准板就绪后回填。
 
-### 4.1 模式 A：独立确定性 CLI 引擎
+| 厂商 | 模型 | 版本 | Case 1 假阳性率 | Case 2 检出率 | Case 2 修复成功率 | Case 3 准确率 | 平均耗时 | 备注 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| OpenAI | — | — | 待测 | 待测 | 待测 | 待测 | 待测 | |
+| Anthropic | — | — | 待测 | 待测 | 待测 | 待测 | 待测 | |
+| Google | — | — | 待测 | 待测 | 待测 | 待测 | 待测 | |
+| DeepSeek | — | — | 待测 | 待测 | 待测 | 待测 | 待测 | |
+| 阿里云 Qwen | — | — | 待测 | 待测 | 待测 | 待测 | 待测 | |
+| 智谱 GLM | — | — | 待测 | 待测 | 待测 | 待测 | 待测 | |
+| 月之暗面 Kimi | — | — | 待测 | 待测 | 待测 | 待测 | 待测 | |
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  fabverify CLI（确定性，无 LLM 参与）                          │
-│                                                              │
-│  fabverify extract   → 源工程真值 (JSON)                      │
-│  fabverify export    → 生产包 (Gerber/CPL/BOM/网表)            │
-│  fabverify reverse   → 生产包反向几何 + 网表                    │
-│  fabverify verify    → 等价核验报告 (JSON + HTML)              │
-│  fabverify gate      → CI 门禁：差异数 > 0 则 exit 1           │
-└──────────────────────────────────────────────────────────────┘
-        │  lceda-pro invoke（唯一入口）
-        ▼
-┌──────────────────────────────────────────────────────────────┐
-│  嘉立创EDA专业版（运行中，CLI 无头会话）                         │
-│  PCB_Primitive* / PCB_Net / PCB_Layer / PCB_ManufactureData   │
-└──────────────────────────────────────────────────────────────┘
+**评测口径（所有模型一致）**
+
+1. 只给模型 `lceda_extract_electrical_context` 的输出 + 器件手册片段，不给工程文件
+2. 模型只能通过 `lceda_apply_schematic_patch` 修改，不允许直接操作编辑器
+3. 判定真值由确定性内核给出（ERC 明细 + 网表比对），不由模型自评
+4. 每模型每 Case 跑 3 次取中位数，记录完整 Prompt 与响应以便复核
+
+---
+
+## 4. 核心能力：两个高层工具
+
+### 4.1 `extract_electrical_context()` —— 上下文压缩
+
+把 `sch_read()` 的原始输出压成可直接塞进 Prompt 的电气画像。
+
+**实测（`555呼吸灯板`）**：原始 **63,462 B** → 压缩 **11,718 B**（**-81.5%**），
+31 器件 / 25 网络 / 109 引脚**全部保留**，丢弃的只是 `bodyBBox`/`direction`/`length` 等渲染噪声。
+
+```json
+{
+  "summary": { "componentCount": 31, "netCount": 25, "pinCount": 109, "danglingPinCount": 11 },
+  "components": [
+    { "designator": "R1", "name": "0603WAF5101T5E", "value": "5.1kΩ", "footprint": "R0603",
+      "pins": [ { "pinNumber": "1", "pinName": "1", "net": "CC1" },
+                { "pinNumber": "2", "pinName": "2", "net": "GND" } ] }
+  ],
+  "nets": [
+    { "net": "GND", "pinCount": 22,
+      "pins": ["J1.A1B12", "J1.B1A12", "R1.2", "U1.1", "C1.2", "..."],
+      "designators": ["J1", "R1", "R2", "U4", "..."] }
+  ]
+}
 ```
 
-**特点**：结果可复现、可比对、可进 CI。同一输入永远得到同一份报告，适合做**打样前的硬门禁**。
+### 4.2 `apply_schematic_patch(operations)` —— 原子化修复
 
-### 4.2 模式 B：MCP 服务器（自然语言核验报告解读与修复建议）
-
-```text
-┌────────────┐   MCP (stdio / http)   ┌────────────────────────┐
-│ 大模型客户端 │ ◄────────────────────► │ fabverify-mcp server   │
-│ Claude /    │   tools + resources    │  （包同一套核验内核）    │
-│ GPT / 本地  │                        └────────────────────────┘
-└────────────┘
+```python
+ops = [
+    # 在 U1.SDA 上外延引线并补 4.7k 上拉到 VCC
+    {"op": "add_pullup", "at": "U1.SDA", "to": "VCC", "value": "4.7k"},
+    # 把耐压不足的电容换成 16V 版本
+    {"op": "set_param", "designator": "C5",
+     "properties": {"Value": "100nF", "Voltage Rating": "16V"}},
+    # 给芯片电源脚补去耦电容到地
+    {"op": "add_decoupling", "at": "U1.VDD", "to": "GND", "value": "100nF"},
+]
+result = tk.apply_schematic_patch(ops)
 ```
 
-**暴露的 MCP 工具（规划）**：
+**内置保障**
 
-| 工具 | 作用 |
+| 机制 | 说明 |
 | --- | --- |
-| `fabverify_extract_truth` | 提取源工程真值，返回结构化摘要 |
-| `fabverify_export_package` | 导出生产包到指定目录 |
-| `fabverify_verify` | 执行核验，返回差异列表 |
-| `fabverify_explain` | 把差异列表翻译成人话 + 修复建议（**由大模型完成，引擎只提供事实**） |
-| `fabverify_diff_pad` | 查询单个焊盘的源工程值 vs 生产包值 |
+| `dry_run=True` | 只做前置解析（搜库、取引脚坐标），不写任何图元 |
+| `rollback_after_verify=True` | 执行 → 复验 → 自动回滚 → 再复验，用于取证与演示 |
+| 自动回滚 | 任一操作失败，删除本次新建的**全部**图元（标签→符号→导线→器件） |
+| 双等待屏障 | 每个写操作内部都走 `waitForPersistReady` + `waitForAllDocsConsistent` |
+| 网表级验证 | 回滚**之前**先抓网表，确保能证明补丁真的接上了 |
+| ERC 明细解析 | 过滤 `fatalError`/`error`，不信 `strict=true` 的布尔门禁 |
 
-**关键设计原则：引擎给事实，模型给解释。**
-MCP 层**不允许**模型修改核验结论，只允许它把事实组织成工程师能读的报告、
-并给出"改哪个封装库的 `0°` 定义 / 调哪条网络规则的 `Creepage Distance`"这类建议。
-核验的**判定权永远在确定性内核**，避免 LLM 幻觉污染门禁结果。
+---
 
-### 4.3 两种模式的关系
+## 5. 实测证据：`add_pullup` 闭环
+
+在 `tests/sandbox_demo` 上执行「引脚外延 → 上拉电阻 → 接 VCC → 复验 → 回滚」全链路：
 
 ```text
-                  ┌──────────────────────┐
-                  │  核验内核 (Python)    │
-                  │  extract/export/     │
-                  │  reverse/verify      │
-                  └──────────┬───────────┘
-                    ┌────────┴────────┐
-                    ▼                 ▼
-              CLI 子命令         MCP tool handlers
-              （确定性门禁）      （自然语言交互）
+[OK] 14_pin_geometry     锚点 R901.1 -> (580,400) side=left net=AGENT_SDA   ← 只信 getGeometry
+[OK] 23_sch_add_wire     引线 (580,400) -> (540,400)
+[OK] 22_sch_add_component 电阻 R902 近端 pin2(540,400) 远端 pin1(500,400)   ← 近端精确落点
+[OK] 23_sch_add_wire     引线 (500,400) -> (460,400)
+[OK] 25_sch_add_net_flag 电源符号 VCC @ (460,400)
+[OK] 02_barriers         persist=[] consistent=True                        ← 双等待屏障
+[OK] 40_erc_check        error=0 warn=3
+[OK] 38_pcb_import_changes ok=true
+
+补丁后网络：AGENT_SDA = ["R901.1", "R902.2"]    ← 上拉电阻真的接上了
+            VCC       = ["R902.1"]
+
+回滚：{"netFlags": 1, "components": 1}          ← 自动回滚，工程回到干净基线
 ```
 
----
+**三次踩坑与修正（已固化为实现约束）**
 
-## 5. 环境基线
-
-| 项 | 值 |
-| --- | --- |
-| 客户端 | 嘉立创EDA专业版 `D:\lceda-pro\lceda-pro.exe` |
-| CLI 版本 | `JLCEDA Pro 4.1.126.e878aa07` |
-| 编辑器运行时 | `4.1.126`（`isClient=true`） |
-| Bridge 版本 | `4.1.126.e878aa07`（`versionMatch: true`） |
-| 运行模式 | `HALF_OFFLINE`（半离线，本地 `.eprj3` 落盘可用） |
-| 工程根 | `%USERPROFILE%\Documents\LCEDA-Pro\projects\` |
-| Skill | `easyeda-cli`，源 `github.com/easyeda/easyeda-cli-skill` |
-| 工具链 | Python 3.12.4 / Git 2.56.1 / Windows 11 |
+| 现象 | 根因 | 修正 |
+| --- | --- | --- |
+| 电阻放上去但网表不通 | `sch_add_component` 的 x/y 是**锚点（中心）**不是引脚连接点，直接放会偏出半个身位 | 按引脚半间距 `PIN_HALF_SPAN=20` 反算中心，保证近端引脚精确落在引线端点 |
+| 引线独立成 `$1Nxx` 网络 | Source 写入是**字面量**的，导线 `net` 留空不会自动继承 | 显式传锚点引脚已有的网络名 |
+| 回读看到的是回滚后状态 | 回滚发生在补丁内部，早于外部回读 | 补丁在回滚**之前**先抓一份网表随结果返回 |
 
 ---
 
-## 6. 四条工程红线
+## 6. MCP Server
 
-本项目所有操作严格遵守以下红线，任何提交都不得违反：
+标准 MCP 协议（stdio），**20 个工具**，Claude Code / Codex / DSH / 自研 Agent 均可直接挂载。
 
-1. **严禁直接读写 `.eprj3` 内部文件。**
-   `.eprj3` 是双向同步的文件夹工程：编辑器保存立刻写盘，磁盘改动会被自动重载。
-   并发读写会导致**工程损坏**；更重要的是，**解析磁盘文件得到的不是编辑器认可的真值**。
-   一切工程真值（网表、焊盘坐标、封装旋转角、层叠结构）**必须经 `lceda-pro invoke` 调编辑器 API 提取**。
+```json
+{
+  "mcpServers": {
+    "lce-specguard": {
+      "command": "python",
+      "args": ["-m", "lce_specguard.mcp_server"],
+      "env": { "PYTHONPATH": "D:/AI/PCB/src" }
+    }
+  }
+}
+```
 
-2. **严禁盲信 `doc api` 签名。**
-   PCB 侧大量接口标记为 `@alpha` / `beta`，`doc api` 查不到不代表不存在，查得到也不代表能调。
-   每个方法必须**在运行中的客户端内反射 + 实调**确认，结论记录进 `docs/api_probe_notes.md`。
-   （实例：`dmt_Board.getAllBoards` 在 help 里有、运行时**不存在**。）
+```powershell
+python scripts/mcp_selfcheck.py            # 协议层自检（不拉起编辑器）
+python scripts/mcp_selfcheck.py --live     # 额外跑一次真实工具调用
+```
 
-3. **严禁用固定 `sleep` 替代等待屏障。**
-   打开/切换文档后必须走 `DMT_EditorControl.waitForDocumentReady` → `SCH_Document.waitForAllDocsConsistent`；
-   落盘前必须走 `SCH_SourceDocument.waitForPersistReady`。三者是独立链路，按后续操作依赖择一或先后调用。
-   工程刚 `open` 完还必须轮询 `DMT_Project.getReadyState()`（`waitForReady(undefined)` 在无头会话里会提前返回）。
-
-4. **引脚坐标必须用 API 读取，严禁自行推算。**
-   原理图侧用 `SCH_SourcePin.getGeometry()`（返回已应用旋转与镜像的 `side/length/direction/bodyBBox`）；
-   PCB 侧焊盘坐标直接用 `getState_X/Y`，**已是应用旋转后的绝对坐标**，
-   再用器件坐标 + 封装相对坐标自己转一遍会**重复旋转**。
+> **版本适配提醒**：本机 MCP SDK 是 **2.x**，`mcp.server.fastmcp.FastMCP` 已更名为
+> `mcp.server.mcpserver.MCPServer`。网上多数教程仍是 v1 写法，照抄会 `ModuleNotFoundError`。
+> 本实现直接用 lowlevel `Server` 注册 `tools/list` / `tools/call`，
+> **原样下发手写 schema**，避免高层封装把工具契约包成 `{"arguments": {...}}`。
 
 ---
 
@@ -225,21 +267,26 @@ MCP 层**不允许**模型修改核验结论，只允许它把事实组织成工
 
 ```text
 .
-├── README.md                          本文件
-├── .gitignore                         忽略规则（排除缓存与密钥，保留工程结构）
-├── docs/
-│   ├── api_probe_notes.md             PCB / 导出 API 实测笔记（可用清单 + 受限边界）
-│   ├── agent_cli_capabilities.md      Agent 驱动 API 能力手册（读 → 改 → 验 闭环）
-│   └── mcp_tools.generated.json       MCP Tool 定义（15 个工具，由脚本导出）
+├── src/lce_specguard/              核心底座（任何模型都调这一层）
+│   ├── __init__.py                 包导出
+│   ├── cli_bridge.py               LcedaCli：CLI 桥接（doctor/open/invoke/close）
+│   ├── js_ops.py                   在编辑器内执行的 JS 片段（可审计）
+│   ├── toolkit.py                  AgentToolkit：全部读写/复验/回滚工具
+│   ├── graph.py                    Electrical Graph Builder：电气上下文压缩
+│   ├── patch.py                    PatchExecutor：原子补丁 + Snapshot/Rollback
+│   ├── schemas.py                  20 个 MCP 工具定义
+│   └── mcp_server.py               标准 MCP Server（stdio）
 ├── scripts/
-│   ├── smoke_test.py                  CLI + Source API 冒烟测试（任务书 #001）
-│   ├── probe_pcb_and_export.py        PCB 真值提取 + 生产包导出探测
-│   └── probe_agent_loop.py            Agent 闭环能力探测 + 标准工具函数层
-├── tests/
-│   └── sandbox_demo/                  空白测试工程结构副本（只读存档，非活工程）
-├── 方案_555呼吸灯板.md                 前序设计：555 呼吸灯板方案
-├── 设计说明_555呼吸灯板.md             前序设计：设计说明
-└── 输出/                              前序设计：产出文件
+│   ├── probe_agent_loop.py         闭环探测器（薄封装，复用 src 底座）
+│   ├── verify_patch_loop.py        add_pullup 闭环实测取证
+│   ├── mcp_selfcheck.py            MCP 协议自检
+│   ├── probe_pcb_and_export.py     PCB 真值提取 + 生产包导出探测
+│   └── smoke_test.py               CLI + Source API 冒烟测试
+├── docs/
+│   ├── agent_cli_capabilities.md   Agent 驱动 API 能力手册
+│   ├── api_probe_notes.md          PCB / 导出 API 实测笔记
+│   └── mcp_tools.generated.json    MCP 工具定义（脚本导出）
+└── tests/sandbox_demo/             空白测试工程（结构副本）
 ```
 
 ---
@@ -247,85 +294,109 @@ MCP 层**不允许**模型修改核验结论，只允许它把事实组织成工
 ## 8. 快速开始
 
 ```powershell
-# 1. 确认客户端已在运行（必须人工启动，Agent 不得自行拉起）
+# 0. 确认客户端在运行（必须人工启动，Agent 不得自行拉起）
 & 'D:\lceda-pro\lceda-pro.exe' doctor
 
-# 2. CLI + Source API 冒烟测试
-python scripts/smoke_test.py
-
-# 3. PCB 真值提取 + 生产包导出全量探测
-python scripts/probe_pcb_and_export.py
-python scripts/probe_pcb_and_export.py --project "555呼吸灯板"
-
-# 4. Agent 闭环能力探测（读 -> 改 -> 验 -> 回滚）
+# 1. 闭环探测（读 -> 改 -> 验 -> 回滚）
 python scripts/probe_agent_loop.py
+
+# 2. 只读探测真实工程
 python scripts/probe_agent_loop.py --project "555呼吸灯板" --read-only
+
+# 3. 补丁闭环取证
+python scripts\verify_patch_loop.py --rollback
+
+# 4. MCP 自检
+python scripts/mcp_selfcheck.py --live
+
+# 5. 导出 MCP 工具定义
 python scripts/probe_agent_loop.py --emit-mcp-schema
 ```
 
-探测脚本会依次完成：`doctor` 桥接连通 → 无头会话 `open` → 轮询工程就绪 →
-命名空间反射 → 三道等待屏障 → 图元/网表/叠层真值提取 →
-生产包导出落盘 → 参数变体与负向验证 → DRC/DFM 探活 → **磁盘校验**。
+---
 
-产物：`logs/probe/<时间戳>/`（全部生产文件 + `probe_report.json`）、`logs/probe/last_run.log`、`tmp/probe/*.js`（可审计的 JS 源码）。
+## 9. 四条工程红线
+
+所有实现严格遵守，且由 `src/lce_specguard` 统一强制（不依赖调用方自觉）：
+
+1. **严禁直接读写磁盘 `.eprj3`。** 一切工程数据经 `lceda-pro invoke` 从编辑器 API 取得。
+   磁盘文件是双向同步的，并发读写会损坏工程，且解析结果不是编辑器认可的真值。
+
+2. **open 后必须让出宏任务轮询。** 禁止无 `sleep` 的 `while` 死循环——
+   实测紧循环会把工程加载任务**饿死**，90 秒后 `getCurrentProjectInfo()` 仍是 `undefined`；
+   每轮 `await sleep(400)` 后 3.6–4.9 秒即可就绪。
+
+3. **写入后必须双等待屏障。** `waitForPersistReady`（落盘）+ `waitForAllDocsConsistent`（拓扑刷新）。
+   两者独立，按后续依赖择一或先后调用。**读取前**也要等屏障，否则读到旧快照会误判写入失败。
+
+4. **引脚坐标只信 `SCH_SourcePin.getGeometry()`。** 绝不自行推算。
+   另：网络符号字段名是 `type`（不是 `netFlagType`）；删除顺序严格为「标签/符号 → 导线 → 器件」。
+
+5. **ERC 判定必须解析明细。** `strict=true` 下 warning 也会让布尔门禁为 `false`——
+   实测 `555呼吸灯板` 基线就是「门禁 false 但 0 个 error」。
+   Agent 必须看 `errorCount`，不能看 `gatePassed`。
 
 ---
 
-## 9. 已验证能力速查
+## 10. 底层工程底座与已验证 CLI 能力边界
 
-> 完整清单见 `docs/api_probe_notes.md`。以下为结论级摘要。
+> 本项目的技术底座是前序阶段对嘉立创EDA专业版 CLI 的完整探测成果。
+> 这些能力现在直接支撑 SpecGuard 的「读取 → 修复 → 复验」链路。
 
-| 能力 | 结论 |
-| --- | --- |
-| Gerber（信号/阻焊/丝印/钢网/板框/钻孔） | ✅ 一键导出 ZIP，15 个文件 |
-| Excellon 钻孔（PTH / NPTH / Via） | ✅ 含在 Gerber 包内 |
-| 坐标文件 CPL（CSV / XLSX，mm / mil） | ✅ 可用，UTF-16LE + TAB，无扩展名 |
-| BOM（CSV / XLSX） | ✅ 可用 |
-| 网表（JLCEDA / Protel2 / DISA / DSNET / Allegro / PADS） | ✅ 六种可用；`EasyEDA` ❌ |
-| IPC-D-356A 测试点文件 | ✅ 可用（可作焊盘坐标第二真值源） |
-| 焊盘 / 走线 / 圆弧 / 过孔 / 覆铜 / 器件 / 网表 / 叠层读取 | ✅ 全部可用 |
-| 自定义 Gerber 层列表 | ❌ `layers` 非空即返回 `undefined`（静默失败） |
-| 一键制造包 `getManufactureData` | ❌ 仅私有化部署 |
-| DFM 检查 | ❌ 仅私有化部署（`NOT_PRIVATE`） |
-| PCB 侧 Source API | ❌ 除 `pcb_SourcePrimitiveComponent.addFromLibraryFile` 外全部不存在 |
-| 区域查询 `getPrimitivesInRegion` | ⚠️ 区域内确有图元时可用（实测命中 Component）；区域内无图元时返回 `[]` |
-
-### 9.1 Agent 闭环能力（任务书 #002）
-
-> 完整清单与调用模板见 `docs/agent_cli_capabilities.md`；工具定义见 `docs/mcp_tools.generated.json`。
+### 10.1 已验证可用的 CLI / API 能力
 
 | 能力 | 结论 |
 | --- | --- |
-| 原理图读取（器件 / 引脚真实坐标 / 完整网表） | ✅ `sch_PrimitiveComponent.getAll` + `sch_SourcePin.getGeometry` + `sch_Netlist.getNetlist` |
-| PCB 读取（器件 / 焊盘 / 走线 / 过孔 / 板框） | ✅ `pcb_Primitive*` + `findPrimitives({layers:[11]})` |
-| 原理图修改（改参数 / 放器件 / 加导线 / 网络标签 / 网络符号） | ✅ Source API，异步写入 |
-| PCB 修改（放器件 / 移器件 / 移丝印 / 建走线 / 改线宽） | ✅ 画布 API（beta） |
-| 原理图 ERC | ✅ `sch_Drc.check(strict, ui, verbose)`，返回结构化违规 |
+| 原理图读取（器件 / 引脚几何 / 网表） | ✅ `sch_PrimitiveComponent.getAll` + `sch_SourcePin.getGeometry` + `sch_Netlist.getNetlist` |
+| 原理图写入（改参数 / 放器件 / 导线 / 网络标签 / 网络符号） | ✅ Source API，异步写入 + 双屏障 |
+| PCB 读取（器件 / 焊盘 / 走线 / 过孔 / 板框 / 网络） | ✅ `pcb_Primitive*` + `findPrimitives({layers:[11]})` |
+| PCB 写入（放器件 / 移器件 / 移丝印 / 建走线 / 改线宽） | ✅ 画布 API（beta） |
+| 原理图 ERC | ✅ `sch_Drc.check(strict, ui, verbose)`，返回结构化明细 |
 | PCB DRC | ✅ `pcb_Drc.check` + `checkDetailed`，含分组与坐标定位 |
-| **闭环复验（改 → DRC 变红 → 回滚 → 变绿）** | ✅ **已实测打通** |
-| 原理图 Source 层 ERC `sch_SourceDrc.check` | ❌ 运行时「尚未实现」 |
-| `sch_SourceNet.getConnections` / `sch_SourceNetlist.getNetlistInRegion` | ❌ 「尚未实现」 |
+| 区域查询 | ✅ `getPrimitivesInRegion`（区域内确有图元时命中） |
+| Gerber / 钻孔 / 板框 / 阻焊 / 丝印 / 钢网 | ✅ 一键导出 ZIP，15 个文件 |
+| 坐标文件 CPL（CSV / XLSX，mm / mil） | ✅ UTF-16LE + TAB，无扩展名 |
+| BOM（CSV / XLSX） | ✅ 可用 |
+| 网表导出（JLCEDA / Protel2 / DISA / DSNET / Allegro / PADS） | ✅ 六种可用 |
+| IPC-D-356A 测试点文件 | ✅ 可作焊盘坐标第二真值源 |
+
+### 10.2 已证伪 / 受限的 API
+
+| 能力 | 现象 | 应对 |
+| --- | --- | --- |
+| `sch_SourceDrc.check` | 运行时「尚未实现」 | 用画布 `sch_Drc.check` |
+| `sch_SourceNet.getConnections` | 「尚未实现」 | 用 `sch_Netlist.getNetlist` |
+| `sch_SourceNetlist.getNetlistInRegion` | 「尚未实现」 | 取全量后本地过滤 |
+| `sch_Net.getAllNets` 系列 | 恒返回 `[]`（alpha 空实现） | 从网表 `pinInfoMap` 自聚网络 |
+| PCB 侧 Source API | 运行时全部 `undefined` | 只能走画布 API + 文档屏障 |
+| `PCB_PrimitiveLine.create` | `doc api` 写对象，运行时是 **8 个位置参数** | 一律位置参数 |
+| `sch_SourcePrimitiveComponent.addNetFlag` | 传 `netFlagType` 报错 | 字段名是 `type` |
+| `pcb_Primitive.findPrimitives` | 裸调用报 `INVALID_PARAM` | 传 `locked:false` 当万能条件 |
+| `lib_Footprint.getGeometry` | 传工程 UUID 抛错 | 必须传 `'project'` 或系统库 UUID |
+| `getGerberFile` 的 `layers` | 非空即静默返回 `undefined` | 只能整包导出后筛层 |
+| `getManufactureData` / DFM | 仅私有化部署 | 逐 API 取 `File` 再落盘 |
+
+完整清单见 [`docs/agent_cli_capabilities.md`](docs/agent_cli_capabilities.md) 与 [`docs/api_probe_notes.md`](docs/api_probe_notes.md)。
 
 ---
 
-## 10. 路线图
+## 11. 路线图
 
 | 阶段 | 内容 | 状态 |
 | --- | --- | --- |
 | M0 | CLI 环境 + Source API 连通性 + 等待屏障 | ✅ 完成 |
-| M1 | PCB 真值提取 API + 生产包导出能力探测 | ✅ 完成（本次） |
-| M2 | 生产包反向解析器（Gerber / CPL / BOM → 几何模型） | ⬜ 待做 |
-| M3 | 等价核验内核 + Case 1 基准板 | ⬜ 待做 |
-| M4 | 缺陷注入器 + Case 2 检出与定位 | ⬜ 待做 |
-| M5 | 多层板支持 + Case 3 性能边界 | ⬜ 待做 |
-| M6 | CLI 门禁 + MCP 服务器 | ⬜ 待做 |
-| M-A1 | Agent 闭环能力探测（读 → 改 → 验）+ 工具函数层 + MCP Tool 定义 | ✅ 完成（本次） |
-| M-A2 | Agent Skill / Workflow 编排（多模型跑同一套用例） | ⬜ 待做 |
+| M1 | PCB 真值提取 + 生产包导出能力探测 | ✅ 完成 |
+| M2 | Agent 闭环探测（读 → 改 → 验）+ 工具函数层 | ✅ 完成 |
+| M3 | **核心底座 `src/lce_specguard/` + 电气图构建器 + MCP Server** | ✅ **完成（本次）** |
+| M4 | Case 1 基准板（零误报验证） | ⬜ 待做 |
+| M5 | Case 2 缺陷注入器 + 4 类隐患检出与自动修复 | ⬜ 待做 |
+| M6 | Case 3 真实工程泛化 + 多模型横向评测 | ⬜ 待做 |
 
 ---
 
-## 11. 参考
+## 12. 参考
 
 - 官方 Skill 仓库：<https://github.com/easyeda/easyeda-cli-skill>
 - 嘉立创EDA专业版：<https://lceda.cn>
-- 实测笔记：`docs/api_probe_notes.md`
+- 能力手册：[`docs/agent_cli_capabilities.md`](docs/agent_cli_capabilities.md)
+- API 实测笔记：[`docs/api_probe_notes.md`](docs/api_probe_notes.md)
