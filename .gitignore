@@ -1,0 +1,61 @@
+# ============================================================
+# 嘉立创EDA AI生态热身赛 - 忽略规则
+# 原则: 排除临时缓存与敏感密钥, 但保留测试工程结构与源码
+# ============================================================
+
+# ---- 临时调试缓存 (前序任务留下的 200+ 调试脚本) ----
+/tmp/
+/tmp/*
+!tmp/.gitkeep
+
+# ---- 运行日志 ----
+/logs/
+*.log
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# ---- Node ----
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ---- 密钥与本地配置 (严禁提交) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+*.token
+config.local.json
+
+# ---- 外来仓库副本: 不嵌入他人 Git 仓库 ----
+/easyeda-cli-skill/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- 嘉立创EDA 客户端运行时产物 ----
+# 注意: 不忽略 .eprj3 / .esch2 / .epcb2 / .epan2 / .ecfg
+#      这些是测试工程的真实结构与源码, 必须纳入版本管理
+*.eprj3.lock
+*.autosave
+*.bak
+*.tmp
+~$*

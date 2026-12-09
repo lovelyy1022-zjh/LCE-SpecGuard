@@ -1,0 +1,28 @@
+# ============================================================
+# 换行与文本属性
+# 嘉立创EDA 源数据文件必须原样保存, 严禁换行转换
+# ============================================================
+
+# 默认: 文本文件统一 LF, 检出时不做 CRLF 转换
+* text=auto eol=lf
+
+# ---- EDA 工程与源数据: 视为二进制, 禁止任何换行/编码转换 ----
+*.eprj3   -text
+*.esch2   -text
+*.epcb2   -text
+*.epan2   -text
+*.ecfg    -text
+*.elib    -text
+
+# ---- 输出产物: 二进制 ----
+*.zip     binary
+*.png     binary
+*.jpg     binary
+*.xlsx    binary
+*.pdf     binary
+
+# ---- 脚本 ----
+*.py      text eol=lf
+*.js      text eol=lf
+*.md      text eol=lf
+*.json    text eol=lf
