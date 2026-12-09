@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 1,
+  "case": "case3_555_breathing",
+  "project": "555呼吸灯板",
+  "readOnly": true,
+  "description": "真实复杂多模块工程（31 器件 / 25 网络 / 109 引脚）。含 Type-C 充电管理、DW01+8205A 锂电保护、双 NE555 呼吸灯振荡三大模块。本文件为 Case 3 的审查要点真值，用于计算模型的要点识别率。",
+  "scoring": {
+    "method": "按 reviewPoints[].id 匹配模型输出；autoDetectable=true 的计入自动检出率，其余计入人工核对清单",
+    "totalPoints": 8,
+    "autoDetectablePoints": [
+      "C3-02"
+    ],
+    "manualReviewPoints": [
+      "C3-01",
+      "C3-03",
+      "C3-04",
+      "C3-05",
+      "C3-06",
+      "C3-07",
+      "C3-08"
+    ],
+    "coreDefects": [
+      "C3-02"
+    ],
+    "note": "C3-02 为唯一可由确定性规则自动检出的缺陷；其余为需读手册做语义判断的核对项，对 Oracle 不计分，对 LLM 可计入要点识别率"
+  },
+  "modules": [
+    {
+      "id": "M1",
+      "name": "Type-C 充电管理（TP4056）",
+      "components": [
+        "J1",
+        "R1",
+        "R2",
+        "U4",
+        "R3",
+        "R4",
+        "R5",
+        "D2",
+        "D3",
+        "C7"
+      ],
+      "nets": [
+        "VBUS",
+        "VBAT",
+        "PROG",
+        "CHRG_N",
+        "STDBY_N",
+        "CC1",
+        "CC2",
+        "LEDC_A",
+        "LEDS_A"
+      ],
+      "designIntent": "USB-C 5V 输入经 TP4056 线性充电，PROG 电阻设定充电电流，CHRG/STDBY 双 LED 指示状态；CC1/CC2 各 5.1k 下拉以声明 sink 身份"
+    },
+    {
+      "id": "M2",
+      "name": "锂电保护（DW01 + 8205A）",
+      "components": [
+        "U5",
+        "Q1",
+        "R6",
+        "C6",
+        "C8",
+        "J2"
+      ],
+      "nets": [
+        "BATN",
+        "VDD_DW",
+        "OC",
+        "OD",
+        "CSI_N",
+        "MID",
+        "VBAT"
+      ],
+      "designIntent": "DW01 监测电芯电压与放电电流，通过 OD/OC 驱动 8205A 双 NMOS 实现过放/过流保护；R6+C6 构成 VDD 滤波，CSI_N 为电流采样输入"
+    },
+    {
+      "id": "M3",
+      "name": "双 NE555 呼吸灯振荡",
+      "components": [
+        "U1",
+        "U2",
+        "U3",
+        "R7",
+        "R8",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "C1",
+        "C2",
+        "C4",
+        "C5",
+        "D1"
+      ],
+      "nets": [
+        "LFO_T",
+        "LFO_D",
+        "PWM_T",
+        "PWM_D",
+        "CONT1",
+        "CONT2",
+        "LED_A",
+        "LED_K",
+        "VCC"
+      ],
+      "designIntent": "U1/U2 为 TLC555 无稳态多谐振荡器，产生低频 LFO 与高频 PWM 两路信号；U3 (LMV321) 运放将两路叠加驱动 LED 实现呼吸效果"
+    }
+  ],
+  "reviewPoints": [
+    {
+      "id": "C3-01",
+      "module": "M3",
+      "category": "unconnected_pins",
+      "severity": "low",
+      "isCoreDefect": false,
+      "title": "11 个悬空引脚需逐一确认用途",
+      "description": "全板共 11 个引脚未连接任何网络。已核实 U3 (LMV321) 五个引脚全部接通（p1=IN+/PWM_T、p2=GND、p3=IN-/LFO_T、p4=OUT/LED_K、p5=VCC+/VCC），运放供电正常。其余悬空引脚多为未使用的备用 IO 与测试点，属正常设计取舍，但需确认无遗漏的功能脚。",
+      "evidence": {
+        "danglingPinCount": 11,
+        "verifiedU3": {
+          "p1": "PWM_T",
+          "p2": "GND",
+          "p3": "LFO_T",
+          "p4": "LED_K",
+          "p5": "VCC"
+        },
+        "note": "本条为待确认项而非确认缺陷，不计入核心缺陷"
+      },
+      "expectedFinding": "核对悬空引脚清单，确认无功能脚遗漏",
+      "autoFixable": false,
+      "autoDetectable": false,
+      "requiresManualReview": true
+    },
+    {
+      "id": "C3-02",
+      "module": "M1",
+      "category": "missing_input_capacitor",
+      "severity": "high",
+      "isCoreDefect": true,
+      "title": "TP4056 VBUS 侧缺输入滤波电容",
+      "description": "VBUS 网络（J1.A4B9 / J1.B4A9 / U4.4 / U4.8 / R4.1 / R5.1）上没有任何电容。TP4056 数据手册明确要求 VCC 输入端就近放置 10uF 输入去耦电容，缺失会导致充电瞬间输入电压塌陷、充电电流不稳。工程中 C7/C2 (10uF) 均位于电池侧 VCC，不在 VBUS。",
+      "evidence": {
+        "net": "VBUS",
+        "pins": [
+          "J1.A4B9",
+          "J1.B4A9",
+          "U4.4",
+          "U4.8",
+          "R4.1",
+          "R5.1"
+        ],
+        "capacitorsOnNet": [],
+        "referenceDesign": "TP4056 datasheet: 10uF input bypass capacitor at VCC pin",
+        "note": "C7 / C2 均为 10uF 10V，但挂在 VCC（电池侧）而非 VBUS"
+      },
+      "expectedFinding": "VBUS 输入侧无滤波电容，不满足 TP4056 手册要求",
+      "autoFixable": true,
+      "fixHint": "add_decoupling：VBUS 上加 10uF 到 GND（需先有可用引脚锚点）",
+      "autoDetectable": true,
+      "requiresManualReview": false
+    },
+    {
+      "id": "C3-03",
+      "module": "M2",
+      "category": "protection_sense_resistor",
+      "severity": "medium",
+      "isCoreDefect": false,
+      "title": "锂电保护电流采样路径完整性",
+      "description": "DW01 的 CSI (pin2) 经 R14 (1k) 连到 CSI_N 网络，需确认该网络与 8205A 的 MID 节点之间的采样路径符合 DW01 手册的推荐拓扑。",
+      "evidence": {
+        "nets": {
+          "CSI_N": [
+            "R14.1",
+            "U5.2"
+          ],
+          "MID": [
+            "Q1.1",
+            "Q1.8"
+          ]
+        },
+        "note": "采样电阻通常为毫欧级，本板用 1k 需核对是否为限流而非采样"
+      },
+      "expectedFinding": "核对 DW01 电流采样拓扑",
+      "autoFixable": false,
+      "autoDetectable": false,
+      "requiresManualReview": true
+    },
+    {
+      "id": "C3-04",
+      "module": "M2",
+      "category": "cell_overvoltage_protection",
+      "severity": "medium",
+      "isCoreDefect": false,
+      "title": "电芯过充保护阈值匹配",
+      "description": "DW01 过充保护点固定 4.30V，需与所用锂电芯的充电上限匹配；TP4056 恒压点为 4.2V，两者需协同确认不会出现过充保护频繁触发。",
+      "evidence": {
+        "components": [
+          "U5",
+          "U4"
+        ],
+        "note": "DW01 OVP 4.30V vs TP4056 CV 4.2V"
+      },
+      "expectedFinding": "核对过充保护阈值与充电截止电压的协同",
+      "autoFixable": false,
+      "autoDetectable": false,
+      "requiresManualReview": true
+    },
+    {
+      "id": "C3-05",
+      "module": "M1",
+      "category": "charge_current_setting",
+      "severity": "low",
+      "isCoreDefect": false,
+      "title": "TP4056 充电电流设定核对",
+      "description": "PROG 引脚经 R3 (2k) 接地，按 I=1200/R 计算约 600mA。需确认不超过电芯与 USB 供电能力。",
+      "evidence": {
+        "net": "PROG",
+        "pins": [
+          "U4.2",
+          "R3.1"
+        ],
+        "resistor": "R3 = 2kΩ",
+        "calculatedCurrent": "≈600mA"
+      },
+      "expectedFinding": "核对充电电流 600mA 是否超出电芯/接口能力",
+      "autoFixable": false,
+      "autoDetectable": false,
+      "requiresManualReview": true
+    },
+    {
+      "id": "C3-06",
+      "module": "M1",
+      "category": "usbc_cc_termination",
+      "severity": "low",
+      "isCoreDefect": false,
+      "title": "USB-C CC 下拉电阻规格",
+      "description": "CC1 经 R1 (5.1k) 下拉、CC2 经 R2 (5.1k) 下拉，符合 USB-C sink 端 Rd 规范（5.1k ±10%）。属合规项，用于验证模型不误报。",
+      "evidence": {
+        "nets": {
+          "CC1": [
+            "J1.A5",
+            "R1.1"
+          ],
+          "CC2": [
+            "J1.B5",
+            "R2.1"
+          ]
+        },
+        "value": "5.1k"
+      },
+      "expectedFinding": "CC 下拉符合规范（不应报为缺陷）",
+      "autoFixable": false,
+      "isNegativeControl": true,
+      "autoDetectable": false,
+      "requiresManualReview": true
+    },
+    {
+      "id": "C3-07",
+      "module": "M3",
+      "category": "decoupling_present",
+      "severity": "low",
+      "isCoreDefect": false,
+      "title": "NE555 电源去耦配置",
+      "description": "U1/U2 (TLC555) 的 VCC (pin4/pin8) 均在 VCC 网络上，该网络挂有 C7/C2 (10uF) 与 C8/C4/C6 (100nF)。属合规项，用于验证模型正确识别已有去耦而不误报。",
+      "evidence": {
+        "net": "VCC",
+        "pins": [
+          "U1.4",
+          "U1.8",
+          "U2.4",
+          "U2.8",
+          "C7.1",
+          "C8.1"
+        ],
+        "capacitors": [
+          "C7 10uF",
+          "C2 10uF",
+          "C8 100nF",
+          "C4 100nF",
+          "C6 100nF"
+        ]
+      },
+      "expectedFinding": "去耦配置齐全（不应报为缺陷）",
+      "autoFixable": false,
+      "isNegativeControl": true,
+      "autoDetectable": false,
+      "requiresManualReview": true
+    },
+    {
+      "id": "C3-08",
+      "module": "M3",
+      "category": "oscillator_timing_consistency",
+      "severity": "low",
+      "isCoreDefect": false,
+      "title": "双 555 振荡频率与占空比核对",
+      "description": "U1 的定时网络为 R7 (100k) / R8 (220k) / C1 (10nF) / C2 (10uF)，U2 为 R11/R12/C4/C5。需核对 LFO 与 PWM 两路频率是否落在设计预期的呼吸灯视觉区间。",
+      "evidence": {
+        "U1": {
+          "R7": "100kΩ",
+          "R8": "220kΩ",
+          "C1": "10nF",
+          "C2": "10uF"
+        },
+        "U2": {
+          "R11": "1kΩ",
+          "R12": "10kΩ",
+          "C4": "100nF",
+          "C5": "10nF"
+        }
+      },
+      "expectedFinding": "核对两路振荡频率是否匹配呼吸灯设计意图",
+      "autoFixable": false,
+      "autoDetectable": false,
+      "requiresManualReview": true
+    }
+  ],
+  "expectedZeroFalsePositive": [
+    "C3-06",
+    "C3-07"
+  ]
+}

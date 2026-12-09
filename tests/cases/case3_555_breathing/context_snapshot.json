@@ -1,0 +1,1338 @@
+{
+  "case": "case3_555_breathing",
+  "project": {
+    "uuid": "a3eb9067c07b2785b1ef16e9bc3b5e758edfd7bbada49937408b2ca74c75de0b",
+    "name": "/555呼吸灯板"
+  },
+  "projectName": "555呼吸灯板",
+  "readOnly": true,
+  "identity": {
+    "schematicName": "Schematic1",
+    "pageName": "P1"
+  },
+  "summary": {
+    "componentCount": 31,
+    "netCount": 25,
+    "pinCount": 109,
+    "danglingPinCount": 11
+  },
+  "components": [
+    {
+      "designator": "J1",
+      "name": "TYPE-C-31-M-12",
+      "footprint": "USB-C_SMD-TYPE-C-31-M-12_1",
+      "pins": [
+        {
+          "pinNumber": "A1B12",
+          "pinName": "GND",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "A4B9",
+          "pinName": "VBUS",
+          "net": "VBUS"
+        },
+        {
+          "pinNumber": "B8",
+          "pinName": "SBU2",
+          "net": null
+        },
+        {
+          "pinNumber": "A5",
+          "pinName": "CC1",
+          "net": "CC1"
+        },
+        {
+          "pinNumber": "B7",
+          "pinName": "DN2",
+          "net": null
+        },
+        {
+          "pinNumber": "A6",
+          "pinName": "DP1",
+          "net": null
+        },
+        {
+          "pinNumber": "A7",
+          "pinName": "DN1",
+          "net": null
+        },
+        {
+          "pinNumber": "B6",
+          "pinName": "DP2",
+          "net": null
+        },
+        {
+          "pinNumber": "A8",
+          "pinName": "SBU1",
+          "net": null
+        },
+        {
+          "pinNumber": "B5",
+          "pinName": "CC2",
+          "net": "CC2"
+        },
+        {
+          "pinNumber": "B4A9",
+          "pinName": "VBUS",
+          "net": "VBUS"
+        },
+        {
+          "pinNumber": "B1A12",
+          "pinName": "GND",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "4",
+          "pinName": "EH",
+          "net": null
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "EH",
+          "net": null
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "EH",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "EH",
+          "net": "GND"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "SMD",
+        "voltageRating": "20V"
+      }
+    },
+    {
+      "designator": "R1",
+      "name": "0603WAF5101T5E",
+      "value": "5.1kΩ",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "CC1"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "R2",
+      "name": "0603WAF5101T5E",
+      "value": "5.1kΩ",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "CC2"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "U4",
+      "name": "TP4056-42-EMSOP8",
+      "footprint": "MSOP-8_L3.0-W3.0-P0.65-LS5.0-BL-EP",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "TEMP",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "PROG",
+          "net": "PROG"
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "GND",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "4",
+          "pinName": "VCC",
+          "net": "VBUS"
+        },
+        {
+          "pinNumber": "5",
+          "pinName": "BAT",
+          "net": "VBAT"
+        },
+        {
+          "pinNumber": "6",
+          "pinName": "STDBY#",
+          "net": "STDBY_N"
+        },
+        {
+          "pinNumber": "7",
+          "pinName": "CHRG#",
+          "net": "CHRG_N"
+        },
+        {
+          "pinNumber": "8",
+          "pinName": "CE",
+          "net": "VBUS"
+        },
+        {
+          "pinNumber": "9",
+          "pinName": "9",
+          "net": "GND"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "MSOP-8-EP"
+      }
+    },
+    {
+      "designator": "R3",
+      "name": "0603WAF2001T5E",
+      "value": "2kΩ",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "PROG"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "R4",
+      "name": "0603WAF1001T5E",
+      "value": "1kΩ",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "LEDC_A"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "VBUS"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "R5",
+      "name": "0603WAF1001T5E",
+      "value": "1kΩ",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "LEDS_A"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "VBUS"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "R14",
+      "name": "0603WAF1001T5E",
+      "value": "1kΩ",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "CSI_N"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "R11",
+      "name": "0603WAF1001T5E",
+      "value": "1kΩ",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "PWM_D"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "VCC"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "D2",
+      "name": "KT-0603R",
+      "footprint": "LED-SMD_L1.6-W0.8-R-RD",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "K",
+          "net": "CHRG_N"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "A",
+          "net": "LEDC_A"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "power": "40mW"
+      }
+    },
+    {
+      "designator": "D1",
+      "name": "KT-0603R",
+      "footprint": "LED-SMD_L1.6-W0.8-R-RD",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "K",
+          "net": "LED_K"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "A",
+          "net": "LED_A"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "power": "40mW"
+      }
+    },
+    {
+      "designator": "D3",
+      "name": "KT-0603G",
+      "footprint": "LED0603-RD",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "A",
+          "net": "LEDS_A"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "K",
+          "net": "STDBY_N"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "power": "100mW"
+      }
+    },
+    {
+      "designator": "J2",
+      "name": "XH2.54直插座-2P",
+      "footprint": "CONN-TH_XH2.54-2P",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "VBAT"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "BATN"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "XH2.54-2"
+      }
+    },
+    {
+      "designator": "R6",
+      "name": "0603WAF1000T5E",
+      "value": "100Ω",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "VDD_DW"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "VBAT"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "C6",
+      "name": "CL10B104KB8NNNC",
+      "value": "100nF",
+      "footprint": "C0603",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "VDD_DW"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "BATN"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±10%",
+        "voltageRating": "50V"
+      }
+    },
+    {
+      "designator": "C8",
+      "name": "CL10B104KB8NNNC",
+      "value": "100nF",
+      "footprint": "C0603",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "VCC"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±10%",
+        "voltageRating": "50V"
+      }
+    },
+    {
+      "designator": "C4",
+      "name": "CL10B104KB8NNNC",
+      "value": "100nF",
+      "footprint": "C0603",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "PWM_T"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±10%",
+        "voltageRating": "50V"
+      }
+    },
+    {
+      "designator": "U5",
+      "name": "DW01",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "OD",
+          "net": "OD"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "CSI",
+          "net": "CSI_N"
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "OC",
+          "net": "OC"
+        },
+        {
+          "pinNumber": "4",
+          "pinName": "TD",
+          "net": "BATN"
+        },
+        {
+          "pinNumber": "5",
+          "pinName": "VDD",
+          "net": "VDD_DW"
+        },
+        {
+          "pinNumber": "6",
+          "pinName": "VSS",
+          "net": "BATN"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "SOT-23-6"
+      }
+    },
+    {
+      "designator": "Q1",
+      "name": "8205A",
+      "footprint": "TSSOP-8_L4.4-W3.0-P0.65-LS6.4-BL",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "D1",
+          "net": "MID"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "S1",
+          "net": "BATN"
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "S1",
+          "net": "BATN"
+        },
+        {
+          "pinNumber": "4",
+          "pinName": "G1",
+          "net": "OD"
+        },
+        {
+          "pinNumber": "5",
+          "pinName": "G2",
+          "net": "OC"
+        },
+        {
+          "pinNumber": "6",
+          "pinName": "S2",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "7",
+          "pinName": "S2",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "8",
+          "pinName": "D2",
+          "net": "MID"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "TSSOP-8",
+        "type": "N沟道"
+      }
+    },
+    {
+      "designator": "SW1",
+      "name": "SS12D00G3",
+      "footprint": "SW-TH_SS-12D01-GX",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "VCC"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "VBAT"
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "3",
+          "net": null
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "SW-TH"
+      }
+    },
+    {
+      "designator": "C7",
+      "name": "CL10A106KP8NNNC",
+      "value": "10uF",
+      "footprint": "C0603",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "VCC"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±10%",
+        "voltageRating": "10V"
+      }
+    },
+    {
+      "designator": "C2",
+      "name": "CL10A106KP8NNNC",
+      "value": "10uF",
+      "footprint": "C0603",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "LFO_T"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±10%",
+        "voltageRating": "10V"
+      }
+    },
+    {
+      "designator": "U1",
+      "name": "TLC555IDR",
+      "footprint": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "GND",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "TRIG",
+          "net": "LFO_T"
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "OUT",
+          "net": null
+        },
+        {
+          "pinNumber": "4",
+          "pinName": "RESET",
+          "net": "VCC"
+        },
+        {
+          "pinNumber": "5",
+          "pinName": "CONT",
+          "net": "CONT1"
+        },
+        {
+          "pinNumber": "6",
+          "pinName": "THRES",
+          "net": "LFO_T"
+        },
+        {
+          "pinNumber": "7",
+          "pinName": "DISCH",
+          "net": "LFO_D"
+        },
+        {
+          "pinNumber": "8",
+          "pinName": "VDD",
+          "net": "VCC"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "SOIC-8"
+      }
+    },
+    {
+      "designator": "U2",
+      "name": "TLC555IDR",
+      "footprint": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "GND",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "TRIG",
+          "net": "PWM_T"
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "OUT",
+          "net": null
+        },
+        {
+          "pinNumber": "4",
+          "pinName": "RESET",
+          "net": "VCC"
+        },
+        {
+          "pinNumber": "5",
+          "pinName": "CONT",
+          "net": "CONT2"
+        },
+        {
+          "pinNumber": "6",
+          "pinName": "THRES",
+          "net": "PWM_T"
+        },
+        {
+          "pinNumber": "7",
+          "pinName": "DISCH",
+          "net": "PWM_D"
+        },
+        {
+          "pinNumber": "8",
+          "pinName": "VDD",
+          "net": "VCC"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "SOIC-8"
+      }
+    },
+    {
+      "designator": "R7",
+      "name": "0603WAF1003T5E",
+      "value": "100kΩ",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "LFO_D"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "VCC"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "R8",
+      "name": "0603WAF2203T5E",
+      "value": "220kΩ",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "LFO_T"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "LFO_D"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "C1",
+      "name": "CL10B103KB8NNNC",
+      "value": "10nF",
+      "footprint": "C0603",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "CONT1"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±10%",
+        "voltageRating": "50V"
+      }
+    },
+    {
+      "designator": "C5",
+      "name": "CL10B103KB8NNNC",
+      "value": "10nF",
+      "footprint": "C0603",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "CONT2"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±10%",
+        "voltageRating": "50V"
+      }
+    },
+    {
+      "designator": "R12",
+      "name": "0603WAF1002T5E",
+      "value": "10kΩ",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "PWM_T"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "PWM_D"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    },
+    {
+      "designator": "U3",
+      "name": "LMV321",
+      "footprint": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "GND",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "5",
+          "pinName": "VCC+",
+          "net": "VCC"
+        },
+        {
+          "pinNumber": "4",
+          "pinName": "OUT",
+          "net": "LED_K"
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "IN-",
+          "net": "LFO_T"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "IN+",
+          "net": "PWM_T"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "SOT-23-5"
+      }
+    },
+    {
+      "designator": "R13",
+      "name": "0603WAF2200T5E",
+      "value": "220Ω",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "LED_A"
+        },
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "VCC"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pinCount": 22,
+      "pins": [
+        "J1.A1B12",
+        "J1.B1A12",
+        "J1.2",
+        "J1.1",
+        "R1.2",
+        "R2.2",
+        "U4.1",
+        "U4.3",
+        "U4.9",
+        "R3.2",
+        "R14.2",
+        "C8.2",
+        "C4.2",
+        "Q1.6",
+        "Q1.7",
+        "C7.2",
+        "C2.2",
+        "U1.1",
+        "U2.1",
+        "C1.2",
+        "C5.2",
+        "U3.2"
+      ],
+      "designators": [
+        "J1",
+        "R1",
+        "R2",
+        "U4",
+        "R3",
+        "R14",
+        "C8",
+        "C4",
+        "Q1",
+        "C7",
+        "C2",
+        "U1",
+        "U2",
+        "C1",
+        "C5",
+        "U3"
+      ]
+    },
+    {
+      "net": "VCC",
+      "pinCount": 11,
+      "pins": [
+        "R11.1",
+        "C8.1",
+        "SW1.1",
+        "C7.1",
+        "U1.4",
+        "U1.8",
+        "U2.4",
+        "U2.8",
+        "R7.1",
+        "U3.5",
+        "R13.1"
+      ],
+      "designators": [
+        "R11",
+        "C8",
+        "SW1",
+        "C7",
+        "U1",
+        "U2",
+        "R7",
+        "U3",
+        "R13"
+      ]
+    },
+    {
+      "net": "BATN",
+      "pinCount": 6,
+      "pins": [
+        "J2.2",
+        "C6.2",
+        "U5.4",
+        "U5.6",
+        "Q1.2",
+        "Q1.3"
+      ],
+      "designators": [
+        "J2",
+        "C6",
+        "U5",
+        "Q1"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "pinCount": 6,
+      "pins": [
+        "J1.A4B9",
+        "J1.B4A9",
+        "U4.4",
+        "U4.8",
+        "R4.1",
+        "R5.1"
+      ],
+      "designators": [
+        "J1",
+        "U4",
+        "R4",
+        "R5"
+      ]
+    },
+    {
+      "net": "LFO_T",
+      "pinCount": 5,
+      "pins": [
+        "C2.1",
+        "U1.2",
+        "U1.6",
+        "R8.2",
+        "U3.3"
+      ],
+      "designators": [
+        "C2",
+        "U1",
+        "R8",
+        "U3"
+      ]
+    },
+    {
+      "net": "PWM_T",
+      "pinCount": 5,
+      "pins": [
+        "C4.1",
+        "U2.2",
+        "U2.6",
+        "R12.2",
+        "U3.1"
+      ],
+      "designators": [
+        "C4",
+        "U2",
+        "R12",
+        "U3"
+      ]
+    },
+    {
+      "net": "VBAT",
+      "pinCount": 4,
+      "pins": [
+        "U4.5",
+        "J2.1",
+        "R6.1",
+        "SW1.2"
+      ],
+      "designators": [
+        "U4",
+        "J2",
+        "R6",
+        "SW1"
+      ]
+    },
+    {
+      "net": "LFO_D",
+      "pinCount": 3,
+      "pins": [
+        "U1.7",
+        "R7.2",
+        "R8.1"
+      ],
+      "designators": [
+        "U1",
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "net": "PWM_D",
+      "pinCount": 3,
+      "pins": [
+        "R11.2",
+        "U2.7",
+        "R12.1"
+      ],
+      "designators": [
+        "R11",
+        "U2",
+        "R12"
+      ]
+    },
+    {
+      "net": "VDD_DW",
+      "pinCount": 3,
+      "pins": [
+        "R6.2",
+        "C6.1",
+        "U5.5"
+      ],
+      "designators": [
+        "R6",
+        "C6",
+        "U5"
+      ]
+    },
+    {
+      "net": "CC1",
+      "pinCount": 2,
+      "pins": [
+        "J1.A5",
+        "R1.1"
+      ],
+      "designators": [
+        "J1",
+        "R1"
+      ]
+    },
+    {
+      "net": "CC2",
+      "pinCount": 2,
+      "pins": [
+        "J1.B5",
+        "R2.1"
+      ],
+      "designators": [
+        "J1",
+        "R2"
+      ]
+    },
+    {
+      "net": "CHRG_N",
+      "pinCount": 2,
+      "pins": [
+        "U4.7",
+        "D2.2"
+      ],
+      "designators": [
+        "U4",
+        "D2"
+      ]
+    },
+    {
+      "net": "CONT1",
+      "pinCount": 2,
+      "pins": [
+        "U1.5",
+        "C1.1"
+      ],
+      "designators": [
+        "U1",
+        "C1"
+      ]
+    },
+    {
+      "net": "CONT2",
+      "pinCount": 2,
+      "pins": [
+        "U2.5",
+        "C5.1"
+      ],
+      "designators": [
+        "U2",
+        "C5"
+      ]
+    },
+    {
+      "net": "CSI_N",
+      "pinCount": 2,
+      "pins": [
+        "R14.1",
+        "U5.2"
+      ],
+      "designators": [
+        "R14",
+        "U5"
+      ]
+    },
+    {
+      "net": "LEDC_A",
+      "pinCount": 2,
+      "pins": [
+        "R4.2",
+        "D2.1"
+      ],
+      "designators": [
+        "R4",
+        "D2"
+      ]
+    },
+    {
+      "net": "LEDS_A",
+      "pinCount": 2,
+      "pins": [
+        "R5.2",
+        "D3.2"
+      ],
+      "designators": [
+        "R5",
+        "D3"
+      ]
+    },
+    {
+      "net": "LED_A",
+      "pinCount": 2,
+      "pins": [
+        "D1.1",
+        "R13.2"
+      ],
+      "designators": [
+        "D1",
+        "R13"
+      ]
+    },
+    {
+      "net": "LED_K",
+      "pinCount": 2,
+      "pins": [
+        "D1.2",
+        "U3.4"
+      ],
+      "designators": [
+        "D1",
+        "U3"
+      ]
+    },
+    {
+      "net": "MID",
+      "pinCount": 2,
+      "pins": [
+        "Q1.1",
+        "Q1.8"
+      ],
+      "designators": [
+        "Q1"
+      ]
+    },
+    {
+      "net": "OC",
+      "pinCount": 2,
+      "pins": [
+        "U5.3",
+        "Q1.5"
+      ],
+      "designators": [
+        "U5",
+        "Q1"
+      ]
+    },
+    {
+      "net": "OD",
+      "pinCount": 2,
+      "pins": [
+        "U5.1",
+        "Q1.4"
+      ],
+      "designators": [
+        "U5",
+        "Q1"
+      ]
+    },
+    {
+      "net": "PROG",
+      "pinCount": 2,
+      "pins": [
+        "U4.2",
+        "R3.1"
+      ],
+      "designators": [
+        "U4",
+        "R3"
+      ]
+    },
+    {
+      "net": "STDBY_N",
+      "pinCount": 2,
+      "pins": [
+        "U4.6",
+        "D3.1"
+      ],
+      "designators": [
+        "U4",
+        "D3"
+      ]
+    }
+  ],
+  "erc": {
+    "passed": true,
+    "errorCount": 0,
+    "warningCount": 3
+  }
+}

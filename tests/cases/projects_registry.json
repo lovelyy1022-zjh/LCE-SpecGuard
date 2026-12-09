@@ -28,8 +28,8 @@
     },
     "case2_injected": {
       "role": "4 类跨手册电气隐患注入板：检出与自动修复闭环",
-      "projectName": "case2_injected_1796825355",
-      "projectUuid": "07974c840ae150eeeb3d9392dc11b16fa27289427907a08199722586932c4d14",
+      "projectName": "case2_injected_1796829004",
+      "projectUuid": "4c070b4b40b545eeec3c57f126c074933fab891299e8c989cc8874b1dc6c84a2",
       "boards": [
         "Board1"
       ],
@@ -50,6 +50,56 @@
         "defectCount": 4
       },
       "groundTruth": "tests/cases/case2_injected/ground_truth_defects.json"
+    },
+    "case3_555_breathing": {
+      "role": "真实复杂多模块工程泛化验证（只读）",
+      "projectName": "555呼吸灯板",
+      "projectUuid": "a3eb9067c07b2785b1ef16e9bc3b5e758edfd7bbada49937408b2ca74c75de0b",
+      "readOnly": true,
+      "rollbackRequired": true,
+      "boards": [
+        "Board1"
+      ],
+      "schematic": "Schematic1",
+      "page": "P1",
+      "modules": [
+        "Type-C 充电管理（TP4056）",
+        "锂电保护（DW01+8205A）",
+        "双 NE555 振荡"
+      ],
+      "expected": {
+        "componentCount": 31,
+        "netCount": 25,
+        "nets": [
+          "BATN",
+          "CC1",
+          "CC2",
+          "CHRG_N",
+          "CONT1",
+          "CONT2",
+          "CSI_N",
+          "GND",
+          "LEDC_A",
+          "LEDS_A",
+          "LED_A",
+          "LED_K",
+          "LFO_D",
+          "LFO_T",
+          "MID",
+          "OC",
+          "OD",
+          "PROG",
+          "PWM_D",
+          "PWM_T",
+          "STDBY_N",
+          "VBAT",
+          "VBUS",
+          "VCC",
+          "VDD_DW"
+        ],
+        "ercErrorCount": 0
+      },
+      "groundTruth": "tests/cases/case3_555_breathing/expected_review_points.json"
     }
   }
 }

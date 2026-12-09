@@ -260,12 +260,80 @@ class Analyzer:
                 })
         return findings
 
+    def check_power_rail(self) -> list[dict]:
+        """IC 电源引脚悬空：多脚 IC 里电源脚一个网络都没接。
+
+        判据：封装是 SOT-23-5 / SOIC / QFN 等 IC 封装，引脚数 >= 5，
+        且有 >= 2 个引脚完全没网络 —— 典型是 V+/V- 未接。
+        ERC 只会报「未连接引脚」，不会说「这颗运放没供电」。
+        """
+        findings = []
+        for des, comp in self.components.items():
+            pins = comp.get("pins") or []
+            if len(pins) < 5:
+                continue
+            fp = (comp.get("footprint") or "").upper()
+            if not any(k in fp for k in ("SOT-23-5", "SOIC", "QFN", "QFP", "LGA", "MSOP")):
+                continue
+            dangling = [p for p in pins if not p.get("net")]
+            # 电源脚悬空的特征：悬空引脚占比高，且没有接任何电源网络
+            power_nets = {p["net"] for p in pins
+                          if p.get("net") and p["net"].upper() in
+                          ("VCC", "VDD", "3V3", "5V", "VBUS", "VBAT")}
+            if len(dangling) >= 2 and not power_nets:
+                findings.append({
+                    "category": "missing_power_rail",
+                    "severity": "high",
+                    "designator": des,
+                    "net": None,
+                    "danglingPins": [p["pinNumber"] for p in dangling],
+                    "message": f"{des} 有 {len(dangling)} 个引脚悬空且无电源网络接入，疑似电源脚未接",
+                })
+        return findings
+
+    def check_input_capacitor(self) -> list[dict]:
+        """电源输入网络缺滤波电容。
+
+        判据：VBUS / VIN 这类输入网络上有 IC 电源脚（>=5 脚器件），
+        但该网络上没有任何电容。手册通常要求 10uF 级输入去耦。
+        """
+        findings = []
+        for net_name, nv in self.nets.items():
+            upper = net_name.upper()
+            # 只查外部电源输入（VBUS/VIN）。VBAT 是电池端，其滤波通常由
+            # 电池侧大电容承担，且不同芯片手册要求差异大，不适合做统一规则。
+            if not any(k in upper for k in ("VBUS", "VIN")):
+                continue
+            has_cap = False
+            has_ic = False
+            for ref in nv["pins"]:
+                des = ref.split(".")[0]
+                comp = self.components.get(des)
+                if not comp:
+                    continue
+                fp = (comp.get("footprint") or "").upper()
+                if "C0" in fp or "C1" in fp:
+                    has_cap = True
+                if len(comp.get("pins") or []) >= 5:
+                    has_ic = True
+            if has_ic and not has_cap:
+                findings.append({
+                    "category": "missing_input_capacitor",
+                    "severity": "high",
+                    "net": net_name,
+                    "pins": nv["pins"],
+                    "message": f"{net_name} 输入侧无滤波电容，不满足芯片手册的输入去耦要求",
+                })
+        return findings
+
     def run(self) -> list[dict]:
         out = []
         out += self.check_overvoltage()
         out += self.check_pullup()
         out += self.check_cap_derating()
         out += self.check_decoupling()
+        out += self.check_power_rail()
+        out += self.check_input_capacitor()
         return out
 
 

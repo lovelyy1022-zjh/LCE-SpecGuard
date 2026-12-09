@@ -67,7 +67,7 @@ BOOT = r"""
 // 工程 open 后不能立刻读。这里的 sleep 只是**轮询间隔**，退出条件由就绪状态决定。
 // 紧循环会饿死工程加载任务：实测无让出的 while 跑 90s 仍拿不到 project。
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
-const deadline = Date.now() + 90000;
+const deadline = Date.now() + 240000;
 const timeline = [];
 let project = null, pcbs = [], boards = [], schematics = [];
 while (Date.now() < deadline) {
@@ -84,6 +84,14 @@ while (Date.now() < deadline) {
 }
 if (!project) {
   throw new Error('工程未就绪：getCurrentProjectInfo 始终为 undefined；时间线=' + JSON.stringify(timeline));
+}
+// 文档列表可能比 project 更晚就绪（实测 project 3s 出现，boards/schematics 还要再等）。
+// 绝不能带着空文档列表返回，否则上层会读到 0 器件 0 网络的假数据。
+if (!schematics.length) {
+  throw new Error('工程文档未就绪：schematics 为空；时间线=' + JSON.stringify(timeline));
+}
+if (!pcbs.length) {
+  throw new Error('工程文档未就绪：pcbs 为空；时间线=' + JSON.stringify(timeline));
 }
 return {
   editorVersion: eda.sys_Environment.getEditorCurrentVersion(),

@@ -97,7 +97,8 @@ class AgentToolkit:
 
     # ------------------------------------------------------------ 状态感知
     def boot(self, schematic_name: str | None = None,
-             page_name: str | None = None) -> dict:
+             page_name: str | None = None,
+             boot_timeout_ms: int = 180_000) -> dict:
         """轮询工程就绪并定位原理图 / 图页 / PCB，写入本对象的身份字段。
 
         为什么不能盲取第一个原理图
@@ -110,7 +111,8 @@ class AgentToolkit:
             2. 自动探测：逐个 Board 统计器件数，取最多的那个
             3. 都为空则退回第一个
         """
-        data = self._call("01_boot", js_ops.op(js_ops.BOOT))
+        data = self._call("01_boot", js_ops.op(js_ops.BOOT),
+                          timeout_ms=boot_timeout_ms)
         self.project_id = data["project"]["uuid"]
 
         if schematic_name:
