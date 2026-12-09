@@ -1,6 +1,8 @@
-# 嘉立创EDA AI生态热身赛
+# LCE-FabVerify
 
-> \`#嘉立创EDA AI生态热身赛\` · 嘉立创EDA专业版 (lceda-pro) CLI + Source API 工程化实践
+> 嘉立创EDA 制造几何反向提取与生产包全等价核验引擎
+>
+> `#嘉立创EDA AI生态热身赛` · `#LCE-FabVerify` · 嘉立创EDA专业版 (lceda-pro) CLI + Source API 工程化实践
 
 本仓库记录以 AI Agent 驱动**嘉立创EDA专业版**完成电路设计全流程的工程化实践：CLI 环境配置、
 Source API 连通性实测、异步等待屏障验证，以及后续的电路设计产出。
