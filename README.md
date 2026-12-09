@@ -228,10 +228,13 @@ MCP 层**不允许**模型修改核验结论，只允许它把事实组织成工
 ├── README.md                          本文件
 ├── .gitignore                         忽略规则（排除缓存与密钥，保留工程结构）
 ├── docs/
-│   └── api_probe_notes.md             PCB / 导出 API 实测笔记（可用清单 + 受限边界）
+│   ├── api_probe_notes.md             PCB / 导出 API 实测笔记（可用清单 + 受限边界）
+│   ├── agent_cli_capabilities.md      Agent 驱动 API 能力手册（读 → 改 → 验 闭环）
+│   └── mcp_tools.generated.json       MCP Tool 定义（15 个工具，由脚本导出）
 ├── scripts/
 │   ├── smoke_test.py                  CLI + Source API 冒烟测试（任务书 #001）
-│   └── probe_pcb_and_export.py        PCB 真值提取 + 生产包导出探测（任务书 #002）
+│   ├── probe_pcb_and_export.py        PCB 真值提取 + 生产包导出探测
+│   └── probe_agent_loop.py            Agent 闭环能力探测 + 标准工具函数层
 ├── tests/
 │   └── sandbox_demo/                  空白测试工程结构副本（只读存档，非活工程）
 ├── 方案_555呼吸灯板.md                 前序设计：555 呼吸灯板方案
@@ -253,6 +256,11 @@ python scripts/smoke_test.py
 # 3. PCB 真值提取 + 生产包导出全量探测
 python scripts/probe_pcb_and_export.py
 python scripts/probe_pcb_and_export.py --project "555呼吸灯板"
+
+# 4. Agent 闭环能力探测（读 -> 改 -> 验 -> 回滚）
+python scripts/probe_agent_loop.py
+python scripts/probe_agent_loop.py --project "555呼吸灯板" --read-only
+python scripts/probe_agent_loop.py --emit-mcp-schema
 ```
 
 探测脚本会依次完成：`doctor` 桥接连通 → 无头会话 `open` → 轮询工程就绪 →
@@ -280,7 +288,23 @@ python scripts/probe_pcb_and_export.py --project "555呼吸灯板"
 | 一键制造包 `getManufactureData` | ❌ 仅私有化部署 |
 | DFM 检查 | ❌ 仅私有化部署（`NOT_PRIVATE`） |
 | PCB 侧 Source API | ❌ 除 `pcb_SourcePrimitiveComponent.addFromLibraryFile` 外全部不存在 |
-| 区域查询 `getPrimitivesInRegion` | ❌ 抛 `单多边形验证不通过`，改用 `findPrimitives({bbox})` |
+| 区域查询 `getPrimitivesInRegion` | ⚠️ 区域内确有图元时可用（实测命中 Component）；区域内无图元时返回 `[]` |
+
+### 9.1 Agent 闭环能力（任务书 #002）
+
+> 完整清单与调用模板见 `docs/agent_cli_capabilities.md`；工具定义见 `docs/mcp_tools.generated.json`。
+
+| 能力 | 结论 |
+| --- | --- |
+| 原理图读取（器件 / 引脚真实坐标 / 完整网表） | ✅ `sch_PrimitiveComponent.getAll` + `sch_SourcePin.getGeometry` + `sch_Netlist.getNetlist` |
+| PCB 读取（器件 / 焊盘 / 走线 / 过孔 / 板框） | ✅ `pcb_Primitive*` + `findPrimitives({layers:[11]})` |
+| 原理图修改（改参数 / 放器件 / 加导线 / 网络标签 / 网络符号） | ✅ Source API，异步写入 |
+| PCB 修改（放器件 / 移器件 / 移丝印 / 建走线 / 改线宽） | ✅ 画布 API（beta） |
+| 原理图 ERC | ✅ `sch_Drc.check(strict, ui, verbose)`，返回结构化违规 |
+| PCB DRC | ✅ `pcb_Drc.check` + `checkDetailed`，含分组与坐标定位 |
+| **闭环复验（改 → DRC 变红 → 回滚 → 变绿）** | ✅ **已实测打通** |
+| 原理图 Source 层 ERC `sch_SourceDrc.check` | ❌ 运行时「尚未实现」 |
+| `sch_SourceNet.getConnections` / `sch_SourceNetlist.getNetlistInRegion` | ❌ 「尚未实现」 |
 
 ---
 
@@ -295,6 +319,8 @@ python scripts/probe_pcb_and_export.py --project "555呼吸灯板"
 | M4 | 缺陷注入器 + Case 2 检出与定位 | ⬜ 待做 |
 | M5 | 多层板支持 + Case 3 性能边界 | ⬜ 待做 |
 | M6 | CLI 门禁 + MCP 服务器 | ⬜ 待做 |
+| M-A1 | Agent 闭环能力探测（读 → 改 → 验）+ 工具函数层 + MCP Tool 定义 | ✅ 完成（本次） |
+| M-A2 | Agent Skill / Workflow 编排（多模型跑同一套用例） | ⬜ 待做 |
 
 ---
 

@@ -1,0 +1,546 @@
+{
+  "schemaVersion": "1.0",
+  "generatedBy": "scripts/probe_agent_loop.py",
+  "target": {
+    "product": "嘉立创EDA专业版 / JLCEDA Pro",
+    "cli": "D:\\lceda-pro\\lceda-pro.exe",
+    "transport": "lceda-pro invoke --session <id> --code-file <js>"
+  },
+  "tools": [
+    {
+      "name": "lceda_sch_read",
+      "description": "读取原理图全部器件（位号/器件名/型号/LCSC）、每个器件的引脚真实坐标（SCH_SourcePin.getGeometry）、全部导线与网络标签，以及完整网表（components[].pinInfoMap -> net）。写操作后调用前会自动经过 waitForPersistReady + waitForAllDocsConsistent。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "工程 UUID（dmt_Project.getCurrentProjectInfo().uuid）"
+          },
+          "schematicName": {
+            "type": "string",
+            "description": "原理图名称，工程内唯一"
+          },
+          "pageName": {
+            "type": "string",
+            "description": "图页名称，其原理图内唯一"
+          }
+        },
+        "required": [
+          "projectId",
+          "schematicName",
+          "pageName"
+        ]
+      }
+    },
+    {
+      "name": "lceda_pcb_read",
+      "description": "读取 PCB 全部器件（位号/封装/坐标/层/旋转角）、焊盘（编号/网络/坐标/形状/孔）、走线、过孔与板框（层 11 的 Polyline 与包围盒），以及网络清单。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "pcbUuid": {
+            "type": "string",
+            "description": "PCB 文档 UUID（dmt_Pcb.getAllPcbsInfo()）"
+          }
+        },
+        "required": [
+          "projectId",
+          "pcbUuid"
+        ]
+      }
+    },
+    {
+      "name": "lceda_sch_update_component",
+      "description": "修改原理图器件参数（如阻值 Value、容值），写入后等待落盘与拓扑刷新，返回修改前后的属性。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "schematicName": {
+            "type": "string"
+          },
+          "pageName": {
+            "type": "string"
+          },
+          "primitiveId": {
+            "type": "string",
+            "description": "器件图元 ID"
+          },
+          "properties": {
+            "type": "object",
+            "description": "要写入的属性键值对，如 {\"Value\":\"9.9k\"}"
+          }
+        },
+        "required": [
+          "projectId",
+          "schematicName",
+          "pageName",
+          "primitiveId",
+          "properties"
+        ]
+      }
+    },
+    {
+      "name": "lceda_sch_add_wire",
+      "description": "新增原理图导线。端点必须与引脚连接点坐标完全一致才会连通（接口不吸附）；仅接受水平/垂直段。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "schematicName": {
+            "type": "string"
+          },
+          "pageName": {
+            "type": "string"
+          },
+          "line": {
+            "type": "array",
+            "description": "折线顶点数组，如 [[580,400],[560,400]]"
+          },
+          "net": {
+            "type": "string",
+            "description": "网络名，可空"
+          }
+        },
+        "required": [
+          "projectId",
+          "schematicName",
+          "pageName",
+          "line"
+        ]
+      }
+    },
+    {
+      "name": "lceda_sch_add_net_label",
+      "description": "在指定坐标放置网络标签（Net Label），用于给导线命名网络。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "schematicName": {
+            "type": "string"
+          },
+          "pageName": {
+            "type": "string"
+          },
+          "net": {
+            "type": "string"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "rotation": {
+            "type": "number",
+            "default": 0
+          }
+        },
+        "required": [
+          "projectId",
+          "schematicName",
+          "pageName",
+          "net",
+          "x",
+          "y"
+        ]
+      }
+    },
+    {
+      "name": "lceda_sch_add_net_flag",
+      "description": "放置网络符号（电源/地）。注意字段名是 type，取值为 Power / Ground / AnalogGround / ProtectGround。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "schematicName": {
+            "type": "string"
+          },
+          "pageName": {
+            "type": "string"
+          },
+          "net": {
+            "type": "string"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "Power",
+              "Ground",
+              "AnalogGround",
+              "ProtectGround"
+            ]
+          },
+          "rotation": {
+            "type": "number",
+            "default": 0
+          }
+        },
+        "required": [
+          "projectId",
+          "schematicName",
+          "pageName",
+          "net",
+          "x",
+          "y"
+        ]
+      }
+    },
+    {
+      "name": "lceda_sch_remove",
+      "description": "删除原理图器件 / 导线 / 网络标签 / 网络符号，用于回滚探测写入。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "schematicName": {
+            "type": "string"
+          },
+          "pageName": {
+            "type": "string"
+          },
+          "componentId": {
+            "type": "string"
+          },
+          "wireIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "netLabelIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "netFlagIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "projectId",
+          "schematicName",
+          "pageName"
+        ]
+      }
+    },
+    {
+      "name": "lceda_pcb_add_component",
+      "description": "在 PCB 上从系统库放置器件（画布 API，beta）。位号由编辑器自动分配（R1/R2/...），需要固定位号时用 designator 参数在放置后立即改写。返回新器件的全部焊盘真实坐标。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "pcbUuid": {
+            "type": "string"
+          },
+          "keyword": {
+            "type": "string",
+            "description": "库搜索关键字（器件名或型号，如 0603WAF5101T5E）"
+          },
+          "layer": {
+            "type": "number",
+            "description": "1=顶层 2=底层"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "rotation": {
+            "type": "number",
+            "default": 0
+          },
+          "designator": {
+            "type": "string",
+            "description": "可选：放置后改写的位号"
+          }
+        },
+        "required": [
+          "projectId",
+          "pcbUuid",
+          "keyword",
+          "layer",
+          "x",
+          "y"
+        ]
+      }
+    },
+    {
+      "name": "lceda_pcb_delete_component",
+      "description": "删除 PCB 器件（回滚用）。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "pcbUuid": {
+            "type": "string"
+          },
+          "primitiveId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId",
+          "pcbUuid",
+          "primitiveId"
+        ]
+      }
+    },
+    {
+      "name": "lceda_pcb_move_component",
+      "description": "移动/旋转 PCB 器件（画布 API，beta）。焊盘坐标会随之更新，返回移动前后的坐标。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "pcbUuid": {
+            "type": "string"
+          },
+          "primitiveId": {
+            "type": "string"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "rotation": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "projectId",
+          "pcbUuid",
+          "primitiveId",
+          "x",
+          "y"
+        ]
+      }
+    },
+    {
+      "name": "lceda_pcb_move_silk",
+      "description": "移动器件丝印（位号 Attribute 图元）坐标。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "pcbUuid": {
+            "type": "string"
+          },
+          "attributeId": {
+            "type": "string"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "projectId",
+          "pcbUuid",
+          "attributeId",
+          "x",
+          "y"
+        ]
+      }
+    },
+    {
+      "name": "lceda_pcb_create_track",
+      "description": "在 PCB 上创建走线。注意必须使用位置参数（net, layer, startX, startY, endX, endY, lineWidth），传对象参数会被判为「坐标必须是有限数值」。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "pcbUuid": {
+            "type": "string"
+          },
+          "net": {
+            "type": "string"
+          },
+          "layer": {
+            "type": "number",
+            "description": "1=顶层 2=底层"
+          },
+          "startX": {
+            "type": "number"
+          },
+          "startY": {
+            "type": "number"
+          },
+          "endX": {
+            "type": "number"
+          },
+          "endY": {
+            "type": "number"
+          },
+          "lineWidth": {
+            "type": "number",
+            "description": "mil；<=0 会抛 INVALID_PARAM"
+          }
+        },
+        "required": [
+          "projectId",
+          "pcbUuid",
+          "net",
+          "layer",
+          "startX",
+          "startY",
+          "endX",
+          "endY"
+        ]
+      }
+    },
+    {
+      "name": "lceda_pcb_modify_track",
+      "description": "修改走线属性（lineWidth / net / layer / 端点 / primitiveLock）。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "pcbUuid": {
+            "type": "string"
+          },
+          "primitiveId": {
+            "type": "string"
+          },
+          "property": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "projectId",
+          "pcbUuid",
+          "primitiveId",
+          "property"
+        ]
+      }
+    },
+    {
+      "name": "lceda_pcb_delete_tracks",
+      "description": "删除走线：按图元 ID 列表，或按网络名整网清理（用于回滚探测写入）。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "pcbUuid": {
+            "type": "string"
+          },
+          "primitiveIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "cleanupNet": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId",
+          "pcbUuid"
+        ]
+      }
+    },
+    {
+      "name": "lceda_pcb_import_changes",
+      "description": "把原理图变更导入 PCB（force=true，跳过弹窗并等待导入完成），用于消除 Netlist Error。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "pcbUuid": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId",
+          "pcbUuid"
+        ]
+      }
+    },
+    {
+      "name": "lceda_erc_check",
+      "description": "触发原理图 ERC：返回布尔门禁 + 结构化违规列表（type=fatalError/error/warn，rule，primitives 含 designator/name）。注意 strict=true 时 warning 也会让门禁为 false。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "pageUuid": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId",
+          "pageUuid"
+        ]
+      }
+    },
+    {
+      "name": "lceda_drc_check",
+      "description": "触发 PCB DRC：返回布尔门禁 + 结构化明细（分组计数 + 每条违规的规则名/错误类型/坐标/涉及图元）。",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "projectId": {
+            "type": "string"
+          },
+          "pcbUuid": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "projectId",
+          "pcbUuid"
+        ]
+      }
+    }
+  ]
+}
