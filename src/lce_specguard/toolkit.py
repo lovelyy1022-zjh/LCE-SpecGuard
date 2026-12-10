@@ -303,10 +303,16 @@ class AgentToolkit:
     def sch_add_component(self, keyword: str, x: float, y: float,
                           designator: str | None = None,
                           properties: dict | None = None) -> dict:
-        """从系统库放置器件，返回其真实引脚坐标。"""
-        return self._call("22_sch_add_component", js_ops.op(js_ops.SCH_ADD_COMPONENT),
-                          {**self._identity(), "keyword": keyword, "x": x, "y": y,
-                           "designator": designator, "properties": properties})
+        """从系统库放置器件，返回其真实引脚坐标。
+
+        designator 允许为空（由编辑器自动编号）：模型输出经常省略该字段，
+        传 null 会被编辑器判 PARAM_INVALID，故统一转成字符串或不传。
+        """
+        args: dict = {**self._identity(), "keyword": keyword, "x": x, "y": y,
+                      "properties": properties}
+        if designator:
+            args["designator"] = str(designator)
+        return self._call("22_sch_add_component", js_ops.op(js_ops.SCH_ADD_COMPONENT), args)
 
     def sch_add_wire(self, line: list, net: str = "") -> dict:
         """新增导线。端点必须与引脚连接点完全一致才会连通（接口不吸附）。"""

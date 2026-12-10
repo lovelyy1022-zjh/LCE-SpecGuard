@@ -300,7 +300,7 @@ if (!Array.isArray(found) || !found.length) throw new Error('库搜索无结果:
 const dev = found[0];
 const res = must(await eda.sch_SourcePrimitiveComponent.add({
   ...identity, libraryUuid: dev.libraryUuid, name: dev.name,
-  x: A.x, y: A.y, designator: A.designator, properties: A.properties || undefined,
+  x: A.x, y: A.y, designator: A.designator || undefined, properties: A.properties || undefined,
 }), 'add');
 const geom = must(await eda.sch_SourcePin.getGeometry({ ...identity, primitiveId: res.primitiveId }), 'getGeometry');
 return {

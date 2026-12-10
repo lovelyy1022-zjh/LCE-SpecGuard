@@ -562,6 +562,8 @@ def run_provider(name: str, prov: dict, cases: list[str], skill: str,
                 out = extract_json(raw)
             case_rec["inferenceMs"] = int((time.time() - t0) * 1000)
 
+            case_rec["findings"] = out.get("findings") or []
+            case_rec["patches"] = out.get("patches") or []
             case_rec["score"] = score_case(
                 case_name, out, ctx, info,
                 engine_kind="oracle" if is_oracle else "llm")
