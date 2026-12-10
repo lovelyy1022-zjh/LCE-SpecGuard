@@ -73,7 +73,7 @@ class Snapshot:
 
     components: dict[str, str] = field(default_factory=dict)   # id -> designator
     net_flags: dict[str, str] = field(default_factory=dict)
-    wires: dict[str, str] = field(default_factory=dict)
+    wires: dict[str, dict] = field(default_factory=dict)   # id -> {net, line}
     attributes: dict[str, str] = field(default_factory=dict)
 
     @classmethod
@@ -81,7 +81,8 @@ class Snapshot:
         return cls(
             components={c["id"]: c.get("designator", "") for c in raw.get("components", [])},
             net_flags={f["id"]: f.get("name", "") for f in raw.get("netFlags", [])},
-            wires={w["id"]: w.get("net", "") for w in raw.get("wires", [])},
+            wires={w["id"]: {"net": w.get("net", ""), "line": w.get("line") or []}
+                   for w in raw.get("wires", [])},
             # 只把**网络标签**算进回滚目标。器件自带的 Designator/Value/Symbol 等属性
             # 虽然也是 Attribute 图元，但绝不能当网络标签删——删了会把器件属性掏空。
             attributes={a["id"]: a.get("value", "")
@@ -129,6 +130,8 @@ class PatchExecutor:
         self.created: dict[str, list[str]] = {
             "components": [], "wires": [], "netLabels": [], "netFlags": [],
         }
+        # set_param 改的是既有器件的属性，删图元式回滚还原不了它，必须单独记原值。
+        self._modified_props: dict[str, dict] = {}
 
     # -- 公共入口 --------------------------------------------------
     def apply(self, operations: list[dict], *, dry_run: bool = False,
@@ -268,24 +271,34 @@ class PatchExecutor:
 
     # -- 回滚 ------------------------------------------------------
     def _rollback(self, snapshot: Snapshot) -> dict:
-        """删除本次新建的全部图元，保证「要么全改，要么完全没动」。
+        """回滚到补丁执行前状态，保证「要么全改，要么完全没动」。
 
-        顺序很关键，且分两轮：
-            第一轮：删新器件（withWires=true 会连带删掉它自己的引线与属性）
-            第二轮：重新快照，删掉仍然新增的标签/符号/导线
-        如果一轮里既删器件又删属性，会把器件自带的属性当成网络标签重复删除。
+        三步，顺序不可交换：
+            0) 还原被 set_param 改过的既有器件属性（删图元式回滚覆盖不到参数）；
+            1) 删新建器件（withWires=False，避免级联误删与新器件相连的原始导线）；
+            2) 删仍然新增的标签/符号/导线；
+            3) 重建消失的原始导线：补丁导线触到已有引脚时，编辑器会把同网原始
+               导线合并成新 ID，按快照差分会被误当新增而删掉，必须用执行前记录的
+               几何（line+net）重建，否则原连通关系被回滚切断（实测踩过）。
         """
-        rolled = {"netLabels": 0, "netFlags": 0, "wires": 0, "components": 0}
+        rolled = {"netLabels": 0, "netFlags": 0, "wires": 0, "components": 0,
+                  "propsRestored": 0, "wiresRecreated": 0, "wiresRecreateFailed": 0}
 
         try:
-            # --- 第一轮：器件 ---
+            # --- 0) 还原被改参数 ---
+            for des, props in list(self._modified_props.items()):
+                if props:
+                    self.tk.sch_update_component(des, props)
+                    rolled["propsRestored"] += 1
+
+            # --- 1) 删新建器件（不级联删线）---
             after1 = self.tk.sch_snapshot()
             fresh1 = snapshot.new_ids(after1)
             if fresh1["components"]:
-                self.tk.sch_remove(component_ids=fresh1["components"], with_wires=True)
+                self.tk.sch_remove(component_ids=fresh1["components"], with_wires=False)
                 rolled["components"] = len(fresh1["components"])
 
-            # --- 第二轮：器件删完后重新对比，处理独立的标签/符号/导线 ---
+            # --- 2) 删仍然新增的标签/符号/导线 ---
             after2 = self.tk.sch_snapshot()
             fresh2 = snapshot.new_ids(after2)
             if fresh2["attributes"]:
@@ -297,15 +310,48 @@ class PatchExecutor:
             if fresh2["wires"]:
                 self.tk.sch_remove(wire_ids=fresh2["wires"])
                 rolled["wires"] = len(fresh2["wires"])
+
+            # --- 3) 重建被合并/删除的原始导线 ---
+            after3 = self.tk.sch_snapshot()
+            present = {w["id"] for w in after3.get("wires", [])}
+            for wid, meta in snapshot.wires.items():
+                if wid in present or not isinstance(meta, dict):
+                    continue
+                line = meta.get("line") or []
+                if not line:
+                    continue
+                # getAll 返回平坦数组 [x1,y1,x2,y2,...]，addWire 需要点对列表
+                if not isinstance(line[0], (list, tuple)):
+                    line = [[line[i], line[i + 1]]
+                            for i in range(0, len(line) - 1, 2)]
+                # 编辑器合并导线时可能产生斜段，addWire 只接受水平/垂直段，
+                # 先正交化（斜段拆成横+竖两段），单根失败不中断整体回滚。
+                pts = [line[0]]
+                for (x1, y1), (x2, y2) in zip(line, line[1:]):
+                    if x1 != x2 and y1 != y2:
+                        pts.append([x2, y1])
+                    if [x2, y2] != pts[-1]:
+                        pts.append([x2, y2])
+                try:
+                    self.tk.sch_add_wire(pts, meta.get("net") or "")
+                    rolled["wiresRecreated"] += 1
+                except Exception:  # noqa: BLE001 - 单根重建失败不拖垮整个回滚
+                    rolled["wiresRecreateFailed"] += 1
         except Exception as exc:  # noqa: BLE001
             rolled["error"] = str(exc)
 
         self.created = {"components": [], "wires": [], "netLabels": [], "netFlags": []}
+        self._modified_props = {}
         return rolled
 
     # -- 单条操作 --------------------------------------------------
     def _op_set_param(self, spec: dict) -> dict:
         res = self.tk.sch_update_component(spec["designator"], spec["properties"])
+        before = res.get("before") or {}
+        slot = self._modified_props.setdefault(spec["designator"], {})
+        for k in (spec.get("properties") or {}):
+            if k in before:
+                slot.setdefault(k, before[k])
         return {"designator": spec["designator"],
                 "before": res.get("before"), "after": res.get("after")}
 

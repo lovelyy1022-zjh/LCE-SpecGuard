@@ -28,8 +28,8 @@
     },
     "case2_injected": {
       "role": "4 类跨手册电气隐患注入板：检出与自动修复闭环",
-      "projectName": "case2_injected_1796829004",
-      "projectUuid": "4c070b4b40b545eeec3c57f126c074933fab891299e8c989cc8874b1dc6c84a2",
+      "projectName": "case2_injected_1796892441",
+      "projectUuid": "ca684c31d757e81391a2b227844ca130e7a3c621ec179f4f767cd94eec53bd81",
       "boards": [
         "Board1"
       ],

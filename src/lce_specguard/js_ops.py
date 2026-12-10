@@ -566,7 +566,7 @@ return {
   takenAt: Date.now(),
   components: parts.map(p => ({ id: p.primitiveId, designator: p.designator })),
   netFlags: flags.map(f => ({ id: f.primitiveId, name: f.name })),
-  wires: wires.map(w => ({ id: w.primitiveId, net: w.net })),
+  wires: wires.map(w => ({ id: w.primitiveId, net: w.net, line: w.line })),
   attributes: attrs.map(a => ({ id: a.primitiveId, key: a.key, value: a.value })),
 };
 """

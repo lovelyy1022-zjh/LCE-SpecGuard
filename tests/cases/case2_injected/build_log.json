@@ -1,21 +1,21 @@
 {
   "project": "case2_injected",
-  "uuid": "4c070b4b40b545eeec3c57f126c074933fab891299e8c989cc8874b1dc6c84a2",
+  "uuid": "ca684c31d757e81391a2b227844ca130e7a3c621ec179f4f767cd94eec53bd81",
   "board": {
     "boardName": "Board1",
     "schematic": {
       "name": "Schematic1",
-      "uuid": "c6bb1f450c34278a",
+      "uuid": "f748edbd953e600e",
       "pages": [
         {
           "name": "P1",
-          "uuid": "a06b9801118b9cca"
+          "uuid": "a9674a3a59fe7cbe"
         }
       ]
     },
     "pcb": {
       "name": "PCB1",
-      "uuid": "c1a626dc21f49991"
+      "uuid": "107f5dd3d0753653"
     },
     "partCount": 0,
     "reused": true,
@@ -29,7 +29,7 @@
       "step": "R1.2 -> GND",
       "detail": {
         "wire": {
-          "primitiveId": "796ea008744ea67d",
+          "primitiveId": "efd0888d22ec9408",
           "net": "GND",
           "line": [
             [
@@ -43,30 +43,30 @@
           ],
           "barriers": {
             "persist": {
-              "waitedMs": 422,
+              "waitedMs": 389,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829056439,
-              "endTime": 1796829056553
+              "startTime": 1796892496411,
+              "endTime": 1796892496488
             }
           }
         },
         "label": {
-          "primitiveId": "1b89ef5c01ae2ba7",
+          "primitiveId": "df9549d15220bd9e",
           "net": "GND",
           "barriers": {
             "persist": {
-              "waitedMs": 425,
+              "waitedMs": 438,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829058574,
-              "endTime": 1796829058676
+              "startTime": 1796892498186,
+              "endTime": 1796892498250
             }
           }
         },
@@ -81,7 +81,7 @@
       "step": "R2.2 -> GND",
       "detail": {
         "wire": {
-          "primitiveId": "d82038719c586f36",
+          "primitiveId": "8669a4ae6db41f45",
           "net": "GND",
           "line": [
             [
@@ -95,30 +95,30 @@
           ],
           "barriers": {
             "persist": {
-              "waitedMs": 374,
+              "waitedMs": 425,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829063665,
-              "endTime": 1796829063737
+              "startTime": 1796892505221,
+              "endTime": 1796892505339
             }
           }
         },
         "label": {
-          "primitiveId": "8d28dc89db78f587",
+          "primitiveId": "f3b54c563539099b",
           "net": "GND",
           "barriers": {
             "persist": {
-              "waitedMs": 375,
+              "waitedMs": 417,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829065432,
-              "endTime": 1796829065497
+              "startTime": 1796892507569,
+              "endTime": 1796892507662
             }
           }
         },
@@ -132,18 +132,18 @@
       "net": "VBUS",
       "step": "J1.A4B9 label",
       "detail": {
-        "primitiveId": "7218bf07cdd16a08",
+        "primitiveId": "8395631a74a41d82",
         "net": "VBUS",
         "barriers": {
           "persist": {
-            "waitedMs": 435,
+            "waitedMs": 434,
             "pendingDocs": []
           },
           "consistent": {
             "ok": true,
             "timeout": false,
-            "startTime": 1796829070175,
-            "endTime": 1796829070252
+            "startTime": 1796892512934,
+            "endTime": 1796892513025
           }
         }
       }
@@ -153,7 +153,7 @@
       "step": "C1.1 -> VBUS",
       "detail": {
         "wire": {
-          "primitiveId": "cf9af6858789cbd9",
+          "primitiveId": "7af30034a272ad9f",
           "net": "VBUS",
           "line": [
             [
@@ -167,30 +167,30 @@
           ],
           "barriers": {
             "persist": {
+              "waitedMs": 443,
+              "pendingDocs": []
+            },
+            "consistent": {
+              "ok": true,
+              "timeout": false,
+              "startTime": 1796892518269,
+              "endTime": 1796892518347
+            }
+          }
+        },
+        "label": {
+          "primitiveId": "6be5c7a2d5cbf6bf",
+          "net": "VBUS",
+          "barriers": {
+            "persist": {
               "waitedMs": 419,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829075300,
-              "endTime": 1796829075357
-            }
-          }
-        },
-        "label": {
-          "primitiveId": "cc1a9795a4a3296e",
-          "net": "VBUS",
-          "barriers": {
-            "persist": {
-              "waitedMs": 378,
-              "pendingDocs": []
-            },
-            "consistent": {
-              "ok": true,
-              "timeout": false,
-              "startTime": 1796829077063,
-              "endTime": 1796829077124
+              "startTime": 1796892520129,
+              "endTime": 1796892520222
             }
           }
         },
@@ -205,7 +205,7 @@
       "step": "U1.3 -> VBUS",
       "detail": {
         "wire": {
-          "primitiveId": "2954319c4315c037",
+          "primitiveId": "2b9e9eb872949c17",
           "net": "VBUS",
           "line": [
             [
@@ -219,30 +219,30 @@
           ],
           "barriers": {
             "persist": {
-              "waitedMs": 431,
+              "waitedMs": 427,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829081856,
-              "endTime": 1796829081925
+              "startTime": 1796892525435,
+              "endTime": 1796892525505
             }
           }
         },
         "label": {
-          "primitiveId": "22de0ea42dc11a67",
+          "primitiveId": "fa1677e236c94842",
           "net": "VBUS",
           "barriers": {
             "persist": {
-              "waitedMs": 382,
+              "waitedMs": 437,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829083526,
-              "endTime": 1796829083586
+              "startTime": 1796892527284,
+              "endTime": 1796892527350
             }
           }
         },
@@ -257,7 +257,7 @@
       "step": "U1.2 label",
       "detail": {
         "wire": {
-          "primitiveId": "a3dffa2c002f5a57",
+          "primitiveId": "77f278a01becc67e",
           "net": "3V3",
           "line": [
             [
@@ -271,30 +271,30 @@
           ],
           "barriers": {
             "persist": {
-              "waitedMs": 423,
+              "waitedMs": 429,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829088417,
-              "endTime": 1796829088483
+              "startTime": 1796892532352,
+              "endTime": 1796892532473
             }
           }
         },
         "label": {
-          "primitiveId": "46fbe55694abcb1c",
+          "primitiveId": "bdf46cc30e06dd04",
           "net": "3V3",
           "barriers": {
             "persist": {
-              "waitedMs": 385,
+              "waitedMs": 429,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829090137,
-              "endTime": 1796829090229
+              "startTime": 1796892534108,
+              "endTime": 1796892534189
             }
           }
         },
@@ -309,7 +309,7 @@
       "step": "C2 label",
       "detail": {
         "wire": {
-          "primitiveId": "4429d5b837b959e9",
+          "primitiveId": "f5a451ebd77033c9",
           "net": "3V3",
           "line": [
             [
@@ -323,30 +323,30 @@
           ],
           "barriers": {
             "persist": {
-              "waitedMs": 421,
+              "waitedMs": 432,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829095126,
-              "endTime": 1796829095186
+              "startTime": 1796892538884,
+              "endTime": 1796892538984
             }
           }
         },
         "label": {
-          "primitiveId": "355081010e204ef5",
+          "primitiveId": "c0f48764083ffc57",
           "net": "3V3",
           "barriers": {
             "persist": {
-              "waitedMs": 441,
+              "waitedMs": 437,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829096851,
-              "endTime": 1796829096911
+              "startTime": 1796892540950,
+              "endTime": 1796892541048
             }
           }
         },
@@ -361,7 +361,7 @@
       "step": "U2.9(VDDA) -> 3V3 (首点挂标签)",
       "detail": {
         "wire": {
-          "primitiveId": "b41521b667da0ac6",
+          "primitiveId": "9f72e30dd5b6b815",
           "net": "3V3",
           "line": [
             [
@@ -375,30 +375,30 @@
           ],
           "barriers": {
             "persist": {
-              "waitedMs": 423,
+              "waitedMs": 429,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829104840,
-              "endTime": 1796829104909
+              "startTime": 1796892551651,
+              "endTime": 1796892551746
             }
           }
         },
         "label": {
-          "primitiveId": "19280070a86e2b4d",
+          "primitiveId": "f8797d8e5e2595f4",
           "net": "3V3",
           "barriers": {
             "persist": {
-              "waitedMs": 416,
+              "waitedMs": 490,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829106585,
-              "endTime": 1796829106652
+              "startTime": 1796892554032,
+              "endTime": 1796892554180
             }
           }
         },
@@ -412,7 +412,7 @@
       "net": "3V3",
       "step": "U3.8(VDD) -> 3V3 (导线汇入)",
       "detail": {
-        "primitiveId": "3c9688f358c7ab75",
+        "primitiveId": "0a3187e756114545",
         "net": "3V3",
         "line": [
           [
@@ -430,14 +430,14 @@
         ],
         "barriers": {
           "persist": {
-            "waitedMs": 427,
+            "waitedMs": 434,
             "pendingDocs": []
           },
           "consistent": {
             "ok": true,
             "timeout": false,
-            "startTime": 1796829111310,
-            "endTime": 1796829111376
+            "startTime": 1796892560674,
+            "endTime": 1796892560780
           }
         }
       }
@@ -447,7 +447,7 @@
       "step": "C1.2 -> GND (首点挂标签)",
       "detail": {
         "wire": {
-          "primitiveId": "0bc96fd1a4986655",
+          "primitiveId": "982340fb2b621309",
           "net": "GND",
           "line": [
             [
@@ -461,30 +461,30 @@
           ],
           "barriers": {
             "persist": {
-              "waitedMs": 378,
+              "waitedMs": 441,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829119474,
-              "endTime": 1796829119561
+              "startTime": 1796892571427,
+              "endTime": 1796892571556
             }
           }
         },
         "label": {
-          "primitiveId": "8b287336a4492eef",
+          "primitiveId": "c6042088893b0aa3",
           "net": "GND",
           "barriers": {
             "persist": {
-              "waitedMs": 436,
+              "waitedMs": 432,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829121328,
-              "endTime": 1796829121451
+              "startTime": 1796892573861,
+              "endTime": 1796892573983
             }
           }
         },
@@ -498,7 +498,7 @@
       "net": "GND",
       "step": "C2.2 -> GND (导线汇入)",
       "detail": {
-        "primitiveId": "ba1398d5c9b55c23",
+        "primitiveId": "97d4f33780b0a242",
         "net": "GND",
         "line": [
           [
@@ -516,14 +516,14 @@
         ],
         "barriers": {
           "persist": {
-            "waitedMs": 478,
+            "waitedMs": 430,
             "pendingDocs": []
           },
           "consistent": {
             "ok": true,
             "timeout": false,
-            "startTime": 1796829129240,
-            "endTime": 1796829129400
+            "startTime": 1796892579934,
+            "endTime": 1796892580055
           }
         }
       }
@@ -532,7 +532,7 @@
       "net": "GND",
       "step": "U2.8 -> GND (导线汇入)",
       "detail": {
-        "primitiveId": "9c537ccbed335e1f",
+        "primitiveId": "0a35bbae378a263f",
         "net": "GND",
         "line": [
           [
@@ -550,14 +550,14 @@
         ],
         "barriers": {
           "persist": {
-            "waitedMs": 421,
+            "waitedMs": 429,
             "pendingDocs": []
           },
           "consistent": {
             "ok": true,
             "timeout": false,
-            "startTime": 1796829136775,
-            "endTime": 1796829136838
+            "startTime": 1796892585878,
+            "endTime": 1796892585960
           }
         }
       }
@@ -566,7 +566,7 @@
       "net": "GND",
       "step": "U3.1 -> GND (导线汇入)",
       "detail": {
-        "primitiveId": "ff07e4ed27e12fe8",
+        "primitiveId": "f63aadc709a3bd04",
         "net": "GND",
         "line": [
           [
@@ -584,14 +584,14 @@
         ],
         "barriers": {
           "persist": {
-            "waitedMs": 424,
+            "waitedMs": 413,
             "pendingDocs": []
           },
           "consistent": {
             "ok": true,
             "timeout": false,
-            "startTime": 1796829142775,
-            "endTime": 1796829142859
+            "startTime": 1796892591655,
+            "endTime": 1796892591757
           }
         }
       }
@@ -600,7 +600,7 @@
       "net": "I2C_SDA",
       "step": "U2.SDA -> U3.SDA",
       "detail": {
-        "primitiveId": "5e21e0270403b6f5",
+        "primitiveId": "2a313ba270a503fc",
         "net": "I2C_SDA",
         "line": [
           [
@@ -618,14 +618,14 @@
         ],
         "barriers": {
           "persist": {
-            "waitedMs": 429,
+            "waitedMs": 411,
             "pendingDocs": []
           },
           "consistent": {
             "ok": true,
             "timeout": false,
-            "startTime": 1796829150230,
-            "endTime": 1796829150349
+            "startTime": 1796892600037,
+            "endTime": 1796892600102
           }
         }
       }
@@ -634,7 +634,7 @@
       "net": "I2C_SCL",
       "step": "U2.SCL -> U3.SCL",
       "detail": {
-        "primitiveId": "c2c33d2aae7c7b4b",
+        "primitiveId": "15fd76e90c3d1441",
         "net": "I2C_SCL",
         "line": [
           [
@@ -652,14 +652,14 @@
         ],
         "barriers": {
           "persist": {
-            "waitedMs": 474,
+            "waitedMs": 421,
             "pendingDocs": []
           },
           "consistent": {
             "ok": true,
             "timeout": false,
-            "startTime": 1796829158885,
-            "endTime": 1796829159005
+            "startTime": 1796892608031,
+            "endTime": 1796892608109
           }
         }
       }
@@ -669,7 +669,7 @@
       "step": "R3.1 -> 3V3",
       "detail": {
         "wire": {
-          "primitiveId": "35a841100eedb9b0",
+          "primitiveId": "6972603329603711",
           "net": "3V3",
           "line": [
             [
@@ -683,30 +683,30 @@
           ],
           "barriers": {
             "persist": {
-              "waitedMs": 425,
+              "waitedMs": 427,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829163954,
-              "endTime": 1796829164063
+              "startTime": 1796892613115,
+              "endTime": 1796892613198
             }
           }
         },
         "label": {
-          "primitiveId": "049a3fecf96d527a",
+          "primitiveId": "e1460aec641b0d64",
           "net": "3V3",
           "barriers": {
             "persist": {
-              "waitedMs": 431,
+              "waitedMs": 430,
               "pendingDocs": []
             },
             "consistent": {
               "ok": true,
               "timeout": false,
-              "startTime": 1796829166157,
-              "endTime": 1796829166294
+              "startTime": 1796892615126,
+              "endTime": 1796892615192
             }
           }
         },
@@ -720,7 +720,7 @@
       "net": "I2C_SDA",
       "step": "R3.2 -> U2.SDA",
       "detail": {
-        "primitiveId": "5ae4e443575d2083",
+        "primitiveId": "7c31e9962b5e1333",
         "net": "I2C_SDA",
         "line": [
           [
@@ -738,14 +738,14 @@
         ],
         "barriers": {
           "persist": {
-            "waitedMs": 427,
+            "waitedMs": 428,
             "pendingDocs": []
           },
           "consistent": {
             "ok": true,
             "timeout": false,
-            "startTime": 1796829173822,
-            "endTime": 1796829173881
+            "startTime": 1796892623111,
+            "endTime": 1796892623176
           }
         }
       }
@@ -759,7 +759,7 @@
       "net": "OV_5V_OUT",
       "step": "U4.1 -> U2.3（注入①跨电压域）",
       "detail": {
-        "primitiveId": "46156f41962df9da",
+        "primitiveId": "cc92f6065f922cce",
         "net": "OV_5V_OUT",
         "line": [
           [
@@ -777,14 +777,14 @@
         ],
         "barriers": {
           "persist": {
-            "waitedMs": 425,
+            "waitedMs": 375,
             "pendingDocs": []
           },
           "consistent": {
             "ok": true,
             "timeout": false,
-            "startTime": 1796829180964,
-            "endTime": 1796829181020
+            "startTime": 1796892631146,
+            "endTime": 1796892631268
           }
         }
       }

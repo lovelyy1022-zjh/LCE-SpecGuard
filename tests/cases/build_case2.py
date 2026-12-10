@@ -100,6 +100,7 @@ GROUND_TRUTH = {
 def main() -> int:
     import argparse
     import json
+    import os
     import time
 
     ap = argparse.ArgumentParser()
@@ -155,26 +156,30 @@ def main() -> int:
         nets = sorted(n["net"] for n in v["context"]["nets"])
         print("nets:", nets)
 
-        out = WS / "tests" / "cases" / "case2_injected"
-        out.mkdir(parents=True, exist_ok=True)
-        (out / "ground_truth_defects.json").write_text(
-            json.dumps(GROUND_TRUTH, ensure_ascii=False, indent=2), encoding="utf-8")
-        (out / "context_snapshot.json").write_text(
-            json.dumps({
-                "case": "case2_injected",
-                "project": {"name": args.name, "uuid": b.project_uuid},
-                "identity": {"schematicName": tk.schematic_name, "pageName": tk.page_name},
-                "summary": v["context"]["summary"],
-                "components": v["context"]["components"],
-                "nets": v["context"]["nets"],
-                "erc": {"passed": v["erc"]["passed"], "errorCount": v["erc"]["errorCount"],
-                        "warningCount": v["erc"]["warningCount"]},
-            }, ensure_ascii=False, indent=2), encoding="utf-8")
-        (out / "build_log.json").write_text(
-            json.dumps({"project": args.name, "uuid": b.project_uuid, "board": b.board,
-                        "connections": log, "removed": ["R4", "C3"], "added": ["U4"]},
-                       ensure_ascii=False, indent=2, default=str), encoding="utf-8")
-        print(f"\n已写入: {out}")
+        # 评测副本重建时跳过仓库写入，避免规范工程的快照被执行副本覆盖
+        if os.environ.get("SPECGUARD_SKIP_REPO_WRITE") != "1":
+            out = WS / "tests" / "cases" / "case2_injected"
+            out.mkdir(parents=True, exist_ok=True)
+            (out / "ground_truth_defects.json").write_text(
+                json.dumps(GROUND_TRUTH, ensure_ascii=False, indent=2), encoding="utf-8")
+            (out / "context_snapshot.json").write_text(
+                json.dumps({
+                    "case": "case2_injected",
+                    "project": {"name": args.name, "uuid": b.project_uuid},
+                    "identity": {"schematicName": tk.schematic_name, "pageName": tk.page_name},
+                    "summary": v["context"]["summary"],
+                    "components": v["context"]["components"],
+                    "nets": v["context"]["nets"],
+                    "erc": {"passed": v["erc"]["passed"], "errorCount": v["erc"]["errorCount"],
+                            "warningCount": v["erc"]["warningCount"]},
+                }, ensure_ascii=False, indent=2), encoding="utf-8")
+            (out / "build_log.json").write_text(
+                json.dumps({"project": args.name, "uuid": b.project_uuid, "board": b.board,
+                            "connections": log, "removed": ["R4", "C3"], "added": ["U4"]},
+                           ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+            print(f"\n已写入: {out}")
+        else:
+            print("\n[副本模式] 已跳过仓库写入")
         print(f"  projectUuid={b.project_uuid}")
     finally:
         if not args.keep_session:

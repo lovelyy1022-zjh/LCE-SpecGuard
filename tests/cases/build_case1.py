@@ -201,6 +201,7 @@ def build_netlist(b: CaseBuilder, tk) -> list[dict]:
 def main() -> int:
     import argparse
     import json
+    import os
     import time
 
     ap = argparse.ArgumentParser()
@@ -234,16 +235,20 @@ def main() -> int:
         print("context:", json.dumps(v["context"]["summary"], ensure_ascii=False))
         print("nets:", sorted(n["net"] for n in v["context"]["nets"]))
 
-        out = WORKSPACE / "tests" / "cases" / "case1_clean_mcu"
-        out.mkdir(parents=True, exist_ok=True)
-        (out / "context.json").write_text(
-            json.dumps(v["context"], ensure_ascii=False, indent=2), encoding="utf-8")
-        (out / "build_log.json").write_text(
-            json.dumps({"project": args.name, "uuid": b.project_uuid,
-                        "board": b.board, "connections": log,
-                        "erc": {k: v["erc"][k] for k in ("passed","errorCount","warningCount")}},
-                       ensure_ascii=False, indent=2, default=str), encoding="utf-8")
-        print(f"\n已写入: {out}")
+        # 评测副本重建时跳过仓库写入，避免规范工程的快照被执行副本覆盖
+        if os.environ.get("SPECGUARD_SKIP_REPO_WRITE") != "1":
+            out = WORKSPACE / "tests" / "cases" / "case1_clean_mcu"
+            out.mkdir(parents=True, exist_ok=True)
+            (out / "context.json").write_text(
+                json.dumps(v["context"], ensure_ascii=False, indent=2), encoding="utf-8")
+            (out / "build_log.json").write_text(
+                json.dumps({"project": args.name, "uuid": b.project_uuid,
+                            "board": b.board, "connections": log,
+                            "erc": {k: v["erc"][k] for k in ("passed","errorCount","warningCount")}},
+                           ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+            print(f"\n已写入: {out}")
+        else:
+            print("\n[副本模式] 已跳过仓库写入")
     finally:
         if not args.keep_session:
             cli.close(sess)
