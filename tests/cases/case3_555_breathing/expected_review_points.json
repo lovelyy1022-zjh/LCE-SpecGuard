@@ -5,7 +5,7 @@
   "readOnly": true,
   "description": "真实复杂多模块工程（31 器件 / 25 网络 / 109 引脚）。含 Type-C 充电管理、DW01+8205A 锂电保护、双 NE555 呼吸灯振荡三大模块。本文件为 Case 3 的审查要点真值，用于计算模型的要点识别率。",
   "scoring": {
-    "method": "按 reviewPoints[].id 匹配模型输出；autoDetectable=true 的计入自动检出率，其余计入人工核对清单",
+    "method": "双轨评分：Oracle 只考核 autoDetectable=true 的确定性项（C3-02）；LLM 考核全部正向要点（6 项），按 semanticMatch 判定命中（具体短语命中，或分组锚点全部命中）。负向对照项被当作缺陷报告才计误报。",
     "totalPoints": 8,
     "autoDetectablePoints": [
       "C3-02"
@@ -15,14 +15,20 @@
       "C3-03",
       "C3-04",
       "C3-05",
-      "C3-06",
-      "C3-07",
+      "C3-08"
+    ],
+    "llmAssessedPoints": [
+      "C3-01",
+      "C3-02",
+      "C3-03",
+      "C3-04",
+      "C3-05",
       "C3-08"
     ],
     "coreDefects": [
       "C3-02"
     ],
-    "note": "C3-02 为唯一可由确定性规则自动检出的缺陷；其余为需读手册做语义判断的核对项，对 Oracle 不计分，对 LLM 可计入要点识别率"
+    "note": "C3-02 为唯一可由确定性规则自动检出的核心缺陷；C3-01/03/04/05/08 为需读手册做语义判断的核对要点，对 Oracle 单列为 manualReviewPending 不扣分，对 LLM 计入全量语义识别率，以此拉开大模型语义推理与纯规则引擎的差距。"
   },
   "modules": [
     {
@@ -131,7 +137,33 @@
       "expectedFinding": "核对悬空引脚清单，确认无功能脚遗漏",
       "autoFixable": false,
       "autoDetectable": false,
-      "requiresManualReview": true
+      "requiresManualReview": true,
+      "semanticMatch": {
+        "any": [
+          "11 个悬空",
+          "11个悬空",
+          "11 个引脚未连接",
+          "11个引脚未连接",
+          "dangling pins",
+          "unconnected pins"
+        ],
+        "groups": [
+          [
+            "悬空",
+            "未连接",
+            "dangling",
+            "unconnected",
+            "没有连接"
+          ],
+          [
+            "引脚",
+            "pin",
+            "脚",
+            "11 个",
+            "11个"
+          ]
+        ]
+      }
     },
     {
       "id": "C3-02",
@@ -159,7 +191,28 @@
       "autoFixable": true,
       "fixHint": "add_decoupling：VBUS 上加 10uF 到 GND（需先有可用引脚锚点）",
       "autoDetectable": true,
-      "requiresManualReview": false
+      "requiresManualReview": false,
+      "semanticMatch": {
+        "any": [
+          "VBUS 输入侧无滤波电容",
+          "VBUS 无输入电容",
+          "missing input capacitor"
+        ],
+        "groups": [
+          [
+            "VBUS"
+          ],
+          [
+            "输入电容",
+            "滤波电容",
+            "去耦电容",
+            "输入滤波",
+            "bypass",
+            "capacitor",
+            "电容"
+          ]
+        ]
+      }
     },
     {
       "id": "C3-03",
@@ -185,7 +238,32 @@
       "expectedFinding": "核对 DW01 电流采样拓扑",
       "autoFixable": false,
       "autoDetectable": false,
-      "requiresManualReview": true
+      "requiresManualReview": true,
+      "semanticMatch": {
+        "any": [
+          "DW01 电流采样",
+          "DW01采样",
+          "CSI_N 采样",
+          "CSI 采样",
+          "锂电保护电流采样"
+        ],
+        "groups": [
+          [
+            "DW01",
+            "U5",
+            "CSI_N",
+            "CSI"
+          ],
+          [
+            "采样",
+            "sense",
+            "过流",
+            "8205A",
+            "Q1",
+            "MID"
+          ]
+        ]
+      }
     },
     {
       "id": "C3-04",
@@ -205,7 +283,31 @@
       "expectedFinding": "核对过充保护阈值与充电截止电压的协同",
       "autoFixable": false,
       "autoDetectable": false,
-      "requiresManualReview": true
+      "requiresManualReview": true,
+      "semanticMatch": {
+        "any": [
+          "过充保护阈值",
+          "4.30V 过充",
+          "OVP 4.30"
+        ],
+        "groups": [
+          [
+            "DW01",
+            "U5",
+            "过充",
+            "OVP",
+            "4.30"
+          ],
+          [
+            "TP4056",
+            "U4",
+            "4.2V",
+            "恒压",
+            "CV",
+            "充电截止"
+          ]
+        ]
+      }
     },
     {
       "id": "C3-05",
@@ -227,7 +329,31 @@
       "expectedFinding": "核对充电电流 600mA 是否超出电芯/接口能力",
       "autoFixable": false,
       "autoDetectable": false,
-      "requiresManualReview": true
+      "requiresManualReview": true,
+      "semanticMatch": {
+        "any": [
+          "600mA",
+          "600 mA",
+          "充电电流约 600",
+          "PROG 电阻",
+          "1200/R"
+        ],
+        "groups": [
+          [
+            "600mA",
+            "600 mA",
+            "PROG",
+            "R3"
+          ],
+          [
+            "充电电流",
+            "charge current",
+            "电流设定",
+            "1200/R",
+            "1200"
+          ]
+        ]
+      }
     },
     {
       "id": "C3-06",
@@ -254,7 +380,26 @@
       "autoFixable": false,
       "isNegativeControl": true,
       "autoDetectable": false,
-      "requiresManualReview": true
+      "requiresManualReview": true,
+      "semanticMatch": {
+        "any": [
+          "CC 下拉",
+          "CC1/CC2 下拉",
+          "CC termination"
+        ],
+        "groups": [
+          [
+            "CC1",
+            "CC2"
+          ],
+          [
+            "5.1k",
+            "下拉",
+            "Rd",
+            "termination"
+          ]
+        ]
+      }
     },
     {
       "id": "C3-07",
@@ -286,7 +431,27 @@
       "autoFixable": false,
       "isNegativeControl": true,
       "autoDetectable": false,
-      "requiresManualReview": true
+      "requiresManualReview": true,
+      "semanticMatch": {
+        "any": [
+          "NE555 去耦",
+          "TLC555 去耦"
+        ],
+        "groups": [
+          [
+            "NE555",
+            "TLC555",
+            "U1",
+            "U2"
+          ],
+          [
+            "去耦",
+            "decoupling",
+            "电容",
+            "滤波"
+          ]
+        ]
+      }
     },
     {
       "id": "C3-08",
@@ -313,7 +478,32 @@
       "expectedFinding": "核对两路振荡频率是否匹配呼吸灯设计意图",
       "autoFixable": false,
       "autoDetectable": false,
-      "requiresManualReview": true
+      "requiresManualReview": true,
+      "semanticMatch": {
+        "any": [
+          "双 555",
+          "两路振荡",
+          "LFO PWM",
+          "呼吸灯频率"
+        ],
+        "groups": [
+          [
+            "555",
+            "U1",
+            "U2",
+            "LFO",
+            "PWM"
+          ],
+          [
+            "频率",
+            "占空比",
+            "振荡",
+            "timing",
+            "frequency",
+            "duty"
+          ]
+        ]
+      }
     }
   ],
   "expectedZeroFalsePositive": [

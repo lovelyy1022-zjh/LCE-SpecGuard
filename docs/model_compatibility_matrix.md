@@ -1,6 +1,6 @@
 # 多模型兼容性评测成绩单
 
-> 自动生成于 2026-12-09 23:26:43，请勿手工编辑。重新生成：```python scripts/benchmark_models.py```
+> 自动生成于 2026-12-10 17:03:02，请勿手工编辑。重新生成：```python scripts/benchmark_models.py```
 
 ## 评测口径
 
@@ -14,12 +14,13 @@
 | 判定权 | 由确定性内核按真值文件比对，**不由模型自评** |
 | 修复执行 | 真实嘉立创 CLI ```apply_schematic_patch``` + ```erc_check``` + 自动回滚 |
 | 只读保护 | ```case3_555_breathing``` 标记 ```readOnly```，任何补丁强制 dry_run |
+| Case 3 双轨 | Oracle 只考核确定性项（C3-02，1/1）；真实 LLM 考核全部 6 项正向语义要点 |
 
 ## 成绩矩阵
 
 | 厂商 | 模型 / 版本 | Case 1 零误报 | Case 2 检出率 | Case 2 误报 | 修复闭环 | Case 3 要点率 | Case 3 核心 | 耗时 | 状态 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LCE-SpecGuard Oracle | 1.0.0 | PASS | 4/4 | 0 | 跳过 | 1/1 | 1/1 | 46.3s | ok |
+| LCE-SpecGuard Oracle | 1.0.0 | PASS | 4/4 | 0 | PASS | 1/1 | 1/1 | 320.2s | ok |
 | DeepSeek | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
 | OpenAI | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
 | Anthropic Claude | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |

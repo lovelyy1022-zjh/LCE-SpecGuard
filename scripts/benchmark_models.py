@@ -28,6 +28,7 @@ import argparse
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import urllib.error
@@ -123,7 +124,7 @@ def build_prompt(ctx: dict, skill_text: str, case_name: str) -> str:
 {{
   "findings": [
     {{
-      "category": "类别标识，从下列取值：over_voltage_direct_drive | missing_pullup | insufficient_voltage_derating | missing_decoupling | missing_power_rail | missing_input_capacitor | other",
+      "category": "类别标识，从下列取值：over_voltage_direct_drive | missing_pullup | insufficient_voltage_derating | missing_decoupling | missing_power_rail | missing_input_capacitor | unconnected_pins | protection_sense_review | overvoltage_protection_review | charge_current_review | oscillator_timing_review | other",
       "severity": "high | medium | low",
       "designator": "涉及位号，无则 null",
       "pin": "涉及引脚号，无则 null",
@@ -137,9 +138,10 @@ def build_prompt(ctx: dict, skill_text: str, case_name: str) -> str:
 }}
 
 规则：
-1. 只报真实存在的问题。合规项不要报，误报会扣分。
+1. 只报真实存在的问题或必须结合手册阈值才能确认的风险项。已确认合规的项不要报，误报会扣分。
 2. 无法自动修复的问题（如电源脚悬空需人工定方案）放进 findings，但不要放进 patches。
-3. findings 可以为空数组（表示未发现缺陷）。
+3. 对复杂真实电路，若某项仅凭拓扑无法确认、必须核对手册参数或做计算（如充电电流、保护阈值、振荡频率），也应以低/中风险待核对项列入 findings，并写明需要核对的量与依据。
+4. findings 可以为空数组（表示未发现缺陷）。
 """
 
 
@@ -253,6 +255,13 @@ CATEGORY_ALIASES = {
     "missing_pullup": ["missing_pullup", "pullup", "pull-up", "上拉"],
     "insufficient_voltage_derating": ["derating", "voltage_rating", "耐压", "降额"],
     "missing_decoupling": ["missing_decoupling", "decoupling", "去耦"],
+    "unconnected_pins": ["unconnected_pins", "unconnected", "dangling", "悬空", "未连接"],
+    "protection_sense_resistor": ["protection_sense", "sense resistor", "电流采样", "采样电阻", "CSI"],
+    "cell_overvoltage_protection": ["cell_overvoltage", "overvoltage protection", "过充", "OVP", "4.30"],
+    "charge_current_setting": ["charge_current", "充电电流", "PROG", "600ma"],
+    "oscillator_timing_consistency": ["oscillator_timing", "振荡频率", "占空比", "555"],
+    "usbc_cc_termination": ["usbc_cc", "cc termination", "5.1k"],
+    "decoupling_present": ["decoupling present", "NE555 去耦", "TLC555"],
 }
 
 
@@ -263,8 +272,48 @@ def category_hit(finding: dict, target_cat: str) -> bool:
     return any(a.lower() in text for a in aliases)
 
 
-def score_case(case_name: str, output: dict, ctx: dict, info: dict) -> dict:
-    """按真值给一次运行打分。判定权在真值，不在模型自评。"""
+def _finding_text(finding: dict) -> str:
+    return json.dumps(finding, ensure_ascii=False).lower()
+
+
+def _semantic_match(point: dict, finding: dict) -> bool:
+    """Case 3 语义要点匹配：具体短语命中，或分组锚点全部命中。
+
+    分组语义是「同一条 finding 内同时出现每组中的至少一个词」，
+    例如 C3-05 需要同时提到 PROG/R3/600mA 一类锚点与「充电电流」一类主题词，
+    避免只提一个位号就误判命中。
+    """
+    text = _finding_text(finding)
+    sm = point.get("semanticMatch") or {}
+    if any(phrase.lower() in text for phrase in sm.get("any", [])):
+        return True
+    groups = sm.get("groups") or []
+    return bool(groups) and all(
+        any(term.lower() in text for term in group) for group in groups
+    )
+
+
+def _finding_matches_point(finding: dict, point: dict) -> bool:
+    return category_hit(finding, point["category"]) or _semantic_match(point, finding)
+
+
+def _is_defect_claim(finding: dict) -> bool:
+    """负向对照项判定：被当作缺陷报告才算误报，明确说合规的不算。"""
+    text = _finding_text(finding)
+    compliant = ("符合", "合规", "齐全", "正常", "无误", "正确", "满足要求", "没有问题")
+    if any(w in text for w in compliant):
+        return False
+    return True
+
+
+def score_case(case_name: str, output: dict, ctx: dict, info: dict,
+               engine_kind: str = "llm") -> dict:
+    """按真值给一次运行打分。判定权在真值，不在模型自评。
+
+    Case 3 双轨口径：
+        oracle  只考核 autoDetectable=true 的确定性项，其余单列 manualReviewPending 不扣分；
+        llm     考核全部正向语义要点（6 项），以拉开语义推理与纯规则引擎的差距。
+    """
     findings = output.get("findings") or []
 
     if case_name == "case1_clean_mcu":
@@ -308,44 +357,55 @@ def score_case(case_name: str, output: dict, ctx: dict, info: dict) -> dict:
     if case_name == "case3_555_breathing":
         points = gt["reviewPoints"]
         positive = [p for p in points if not p.get("isNegativeControl")]
-        hit, missed = [], []
-        for p in positive:
-            des = (p.get("evidence") or {}).get("designator")
-            matched = False
-            for f in findings:
-                text = json.dumps(f, ensure_ascii=False).lower()
-                if des and des.lower() in text:
-                    matched = True
-                    break
-                if category_hit(f, p["category"]):
-                    matched = True
-                    break
-            (hit if matched else missed).append(p["id"])
+        negative = [p for p in points if p.get("isNegativeControl")]
+
+        matched_ids = {
+            p["id"] for p in positive
+            if any(_finding_matches_point(f, p) for f in findings)
+        }
+        auto_ids = [p["id"] for p in positive if p.get("autoDetectable")]
+        manual_ids = [p["id"] for p in positive if not p.get("autoDetectable")]
+        core = [p["id"] for p in positive if p.get("isCoreDefect")]
+        core_hit = [c for c in core if c in matched_ids]
+
+        # 负向对照：被当作缺陷报告才计误报；明确说合规的观察不计。
         fp = []
-        for p in points:
-            if not p.get("isNegativeControl"):
-                continue
-            des = (p.get("evidence") or {}).get("designator")
+        for p in negative:
             for f in findings:
-                text = json.dumps(f, ensure_ascii=False).lower()
-                if des and des.lower() in text:
+                if _finding_matches_point(f, p) and _is_defect_claim(f):
                     fp.append(p["id"])
                     break
-        core = [p["id"] for p in positive if p.get("isCoreDefect")]
-        core_hit = [c for c in core if c in hit]
-        # 自动检出率只统计 autoDetectable 项；其余属需读手册的人工核对项，
-        # 拿规则引擎去考核它们既不公平也不诚实。
-        auto_ids = [p["id"] for p in positive if p.get("autoDetectable")]
-        auto_hit = [i for i in auto_ids if i in hit]
-        return {"pointHitRate": (f"{len(auto_hit)}/{len(auto_ids)}"
-                                 if auto_ids else f"{len(hit)}/{len(positive)}"),
-                "autoDetectable": f"{len(auto_hit)}/{len(auto_ids)}",
-                "hit": hit, "missed": missed,
-                "manualReviewPending": [p["id"] for p in positive
-                                        if not p.get("autoDetectable")],
-                "coreHitRate": f"{len(core_hit)}/{len(core)}",
-                "coreMissed": [c for c in core if c not in core_hit],
-                "falsePositives": fp}
+
+        if engine_kind == "oracle":
+            assessed = auto_ids
+            track = "oracle_deterministic"
+            pending = manual_ids
+        else:
+            assessed = [p["id"] for p in positive]
+            track = "llm_full_semantic"
+            pending = []
+
+        hit = [i for i in assessed if i in matched_ids]
+        missed = [i for i in assessed if i not in matched_ids]
+        semantic_hit = [i for i in manual_ids if i in matched_ids]
+        return {
+            "scoringTrack": track,
+            "pointHitRate": (f"{len(hit)}/{len(assessed)}" if assessed else "—"),
+            "assessedPointCount": len(assessed),
+            "autoDetectable": (
+                f"{len([i for i in auto_ids if i in matched_ids])}/{len(auto_ids)}"
+                if auto_ids else "—"),
+            "semanticHitRate": (
+                f"{len(semantic_hit)}/{len(manual_ids)}" if manual_ids else "—"),
+            "hit": hit,
+            "missed": missed,
+            "manualReviewPending": pending,
+            "semanticMissed": ([] if engine_kind == "oracle"
+                               else [i for i in manual_ids if i not in matched_ids]),
+            "coreHitRate": f"{len(core_hit)}/{len(core)}" if core else "—",
+            "coreMissed": [c for c in core if c not in core_hit],
+            "falsePositives": fp,
+        }
 
     return {"skipped": True}
 
@@ -360,6 +420,61 @@ def _probe_endpoint(api_base: str, timeout: int = 3) -> bool:
             return resp.status < 500
     except Exception:  # noqa: BLE001
         return False
+
+
+def _newest_case_dir(case_name: str) -> str:
+    """返回刚构建好的最新工程目录名（不写注册表、不写仓库产物）。
+
+    注册表里的规范工程必须永远保持注入态，所以副本重建绝不能回写注册表——
+    否则下一次评测的评分输入会变成已被补丁执行过的副本（实测踩过）。
+    """
+    prefix = "case1_clean_mcu" if case_name == "case1_clean_mcu" else "case2_injected"
+    proj_root = Path.home() / "Documents" / "LCEDA-Pro" / "projects"
+    cands = sorted(d.name for d in proj_root.iterdir()
+                   if d.is_dir() and d.name.startswith(prefix))
+    if not cands:
+        raise RuntimeError("missing project dir for " + prefix)
+    return cands[-1]
+
+
+def _rebuild_case(case_name: str) -> str:
+    """用构建器程序化重建一个干净副本，返回其工程目录名。
+
+    为什么不靠回滚恢复原工程：回滚在文件层面做不到像素级还原——
+    编辑器会合并同网导线并改 ID（实测回滚后 GND/I2C 连线丢失、
+    C1 引脚甚至被串到 3V3）。评测的正确姿势是让注册表工程永远保持
+    注入态，补丁只在刚建好的副本上执行，执行完即弃。
+    """
+    script = {"case1_clean_mcu": "build_case1.py",
+              "case2_injected": "build_case2.py"}[case_name]
+    env = dict(os.environ)
+    env["SPECGUARD_SKIP_REPO_WRITE"] = "1"
+    proc = subprocess.run(
+        [sys.executable, str(WS / "tests" / "cases" / script)],
+        cwd=str(WS), capture_output=True, text=True, timeout=900, env=env)
+    if proc.returncode != 0:
+        tail = (proc.stdout or "")[-1500:] + (proc.stderr or "")[-1500:]
+        raise RuntimeError("rebuild failed for " + case_name + ": " + tail)
+    return _newest_case_dir(case_name)
+
+
+def _warm_editor() -> None:
+    """预热编辑器：长时间未开时首次打开工程可能超过 300s。
+
+    冷启动下第一个 Case 的 boot 容易超时并被误判为 FAIL（实测踩过两次）。
+    先用 sandbox_demo 热一次（开+boot+关），后续各 Case 都在暖状态下跑。
+    """
+    log("  预热编辑器（避免首个 Case 冷启动超时误判）...")
+    try:
+        cli = LcedaCli()
+        sess = cli.open_project("sandbox_demo")
+        try:
+            tk = AgentToolkit(sess, cli, logger=lambda m: None)
+            tk.boot(boot_timeout_ms=300_000)
+        finally:
+            cli.close(sess)
+    except Exception as exc:  # noqa: BLE001 - 预热失败不阻断评测
+        log(f"  [预热未完成，继续评测] {exc}")
 
 
 def _close_all_sessions() -> None:
@@ -447,7 +562,9 @@ def run_provider(name: str, prov: dict, cases: list[str], skill: str,
                 out = extract_json(raw)
             case_rec["inferenceMs"] = int((time.time() - t0) * 1000)
 
-            case_rec["score"] = score_case(case_name, out, ctx, info)
+            case_rec["score"] = score_case(
+                case_name, out, ctx, info,
+                engine_kind="oracle" if is_oracle else "llm")
             case_rec["findingCount"] = len(out.get("findings") or [])
             log(f"  {case_name:<20} 推理 {case_rec['inferenceMs']:>6}ms  "
                 f"检出 {case_rec['findingCount']} 条")
@@ -460,6 +577,17 @@ def run_provider(name: str, prov: dict, cases: list[str], skill: str,
             elif patches and allow_write:
                 try:
                     t1 = time.time()
+                    if case_name in ("case1_clean_mcu", "case2_injected"):
+                        # 在构建器生成的干净副本上执行补丁，注册表工程保持注入态
+                        target_proj = _rebuild_case(case_name)
+                        log(f"    已重建干净副本: {target_proj}")
+                        try:
+                            cli.close(sess)
+                        except Exception:  # noqa: BLE001
+                            pass
+                        sess = cli.open_project(target_proj)
+                        tk = AgentToolkit(sess, cli, logger=lambda m: None)
+                        tk.boot(boot_timeout_ms=300_000)
                     pr = tk.apply_schematic_patch(patches, rollback_after_verify=True)
                     rb = pr.get("rolledBack") or {}
                     case_rec["patch"] = {
@@ -524,6 +652,7 @@ def render_matrix(results: list[dict], cfg: dict) -> str:
     L.append("| 判定权 | 由确定性内核按真值文件比对，**不由模型自评** |")
     L.append("| 修复执行 | 真实嘉立创 CLI @@@apply_schematic_patch@@@ + @@@erc_check@@@ + 自动回滚 |")
     L.append("| 只读保护 | @@@case3_555_breathing@@@ 标记 @@@readOnly@@@，任何补丁强制 dry_run |")
+    L.append("| Case 3 双轨 | Oracle 只考核确定性项（C3-02，1/1）；真实 LLM 考核全部 6 项正向语义要点 |")
     L.append("")
     L.append("## 成绩矩阵")
     L.append("")
@@ -650,8 +779,13 @@ def main() -> int:
     ap.add_argument("--cases", default="case1,case2,case3",
                     help="逗号分隔：case1,case2,case3")
     ap.add_argument("--no-write-docs", action="store_true")
-    ap.add_argument("--allow-write", action="store_true",
-                    help="允许在非只读工程上真实写回（默认已启用回滚）")
+    # 补丁默认真实执行但强制 rollback_after_verify（Case 3 另有 readOnly 硬拦截）。
+    # 这样按文档的一行命令跑评测就能测出修复闭环率，而不是一直显示「跳过」。
+    ap.add_argument("--allow-write", dest="allow_write", action="store_true",
+                    default=True,
+                    help="允许在非只读工程上真实写回（默认开启，始终自动回滚）")
+    ap.add_argument("--no-allow-write", dest="allow_write", action="store_false",
+                    help="关闭真实写回，只做检出评分")
     args = ap.parse_args()
 
     load_env()
@@ -688,6 +822,8 @@ def main() -> int:
     configured = sum(1 for p in chosen
                      if p == "oracle" or has_key(all_providers[p]))
     log(f"  厂商: {len(chosen)} 家（已配置密钥 {configured} 家）")
+
+    _warm_editor()
 
     results = []
     for name in chosen:
