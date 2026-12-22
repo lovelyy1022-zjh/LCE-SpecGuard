@@ -1,0 +1,28 @@
+{
+  "cases": 217,
+  "code": {
+    "../intent09/cosim.py": "c16e645fb5ea34ab4ff7c4fd2254d157b871579be46d1799172f4870c3b64dbc",
+    "../intent09/intent.py": "4d8ceda02a1fc97e7c10058533d0166e23d45e35ebf87b53a1b16faf1bd8bca9",
+    "../power09/bench_power.py": "7f63605b29ad7beefea42c6542d6b7b77e6bf45c64ab4a1f88dfb9ad3ac91b15",
+    "../power09/engine.py": "a6026e3131f58c0de6685a40e1d8f377b0a40fceb04eff74e977a11c8884b988",
+    "../power09/guard_power.py": "ca7faebc6561c315a513d7691b19ae91eaa1831a392d136a3cef94bf43110760",
+    "../power09/power.py": "9fca588cf01f59edca7511e7e274922ba59322cc39d9a42313753e1a5693df35",
+    "../recover09/bench.py": "10e608a0cf08da32a6bceb0421d148915298105362897d0b5c5b9707f8a318be",
+    "../recover09/recover.py": "51f2039e0ec7cf38431b982d43fa54b674c1dc3826427d900390ed5e42ba4fd5",
+    "../recover09/residual.py": "11e8aaae507860618beff2c9a97d3a948f3b5ae6cef1e51160c206aacb33bf79",
+    "../recover09/safe_review.py": "cea39c00a6566a3c6038de11a2603ef25a36a0161443cadb971abe7845856bb7",
+    "../spice09/eagle_spice.py": "50e236d15a57a721448fdaf9bce1f5c274baf69ff59658b32409d285b0968791",
+    "../spice09/simulator.py": "a45ac4d748e24aee5ba9166ba0295049f9e3116c1a5ad9b21dec0cb12bda9124",
+    "boards.json": "045a4ee37655fb103c950f31ca40e2edba0357f48ce3a4fc3041a7be70a1fdfe",
+    "functional.py": "9f427db356a196ccc9037d6f12cc4542527c8ef5f6976068b60ae1624839d91a",
+    "modules.py": "9f901fb03100a639e5b24cbe6262934deb1be9564d2e8f3f5d8995d1db7901c6",
+    "protocol.md": "784f31d68e4575c3b0d44bed6a619c3c2f33b65ac6f5ddf3451a3a0d68d28c3d",
+    "slots.py": "1cf0c3ccbaae1997e91e8e5fad6419503d86f86603ba0185a4ab92b74b1be93e",
+    "trial.py": "d318bc404e3a8ba3f7f72365dcdbcfc6d411857e493a247a611503f57b930cae"
+  },
+  "inputs": "d03972ccdef85d1bb2e2fbe921f4ec3a6f14d3564548614708fdf4df5a8f2014",
+  "labels": "e0fed84047082b499638e73b12d24b5a7fdfbc565d462ff95e8daacc18be2c73",
+  "models": "8a7a008d8d3a4352e576f66cd0696e9486a1cd14f76d8a010dd564be48e7137b",
+  "simulator": "ngspice-44.2",
+  "sources": "3cd6830f385b172eac60fc688f8255202a1fd2cc9f6cd67c6e9ba705edc0724e"
+}
