@@ -1,0 +1,104 @@
+[
+  {
+    "repo": "sparkfun/SparkFun_Environmental_Sensor_Breakout_BME680",
+    "commit": "ff6f1f269c195a209b036d0325c8b94deaeae1ab",
+    "stem": "Hardware/Qwiic Environmental BME680",
+    "files": {
+      "sch": "64699278216b2388c8fa6c35de73d295a28ba7a94403100a711e6ef61967808f",
+      "brd": "d498f766479410a327810df5c45b59f029b97ffcae867a421191dd48abf1dcf5"
+    },
+    "history": {
+      "commit": "7741fa2fabe93d27171ab157786de73946604948",
+      "stem": "Hardware/Qwiic Environmental BME680",
+      "files": {
+        "sch": "cc2b2410b5b42d7ffce297d267f3e972dd3815c88c23320037684d7ebc8941ad",
+        "brd": "440990ec706aa4227bc6519c055391c18df325c5f3b93894afc0d812c4f1dbf0"
+      }
+    }
+  },
+  {
+    "repo": "sparkfunX/Qwiic-SGP30-Breakout",
+    "commit": "174e7bb90d3a67e81dba6d853be7728ffda343a2",
+    "stem": "Hardware/SGP30 Breakout",
+    "files": {
+      "sch": "86ccae247f22a8a52c0855a799ce3735cc34b816099fe114389ed5363e62fefc",
+      "brd": "db564c98b0d40f0c9a3dc3b0c21d79eaec2896bd90d16048102d9b488f77487b"
+    },
+    "history": {
+      "commit": "698ac143ab9d5e3669417121a1623e929ebf12a6",
+      "stem": "Hardware/SGP30 Breakout",
+      "files": {
+        "sch": "61f2dffdeafb8d5483a2cdba094ba0667f9bf431263a28e6c3878f85941e9c0f",
+        "brd": "4b9831c41872b13ad334bae76e826b3b4bfb8089bbedab376a9c89fd5129ad28"
+      }
+    }
+  },
+  {
+    "repo": "adafruit/Adafruit-Si7021-PCB",
+    "commit": "6ab3474d07ba277c08b10f2d322f0f59968b0b9d",
+    "stem": "Adafruit Si7021 Temperature and Humidity",
+    "files": {
+      "sch": "80d10090b4dac7c7e7f4c4b339340cefc7ac248a37028f4ad9fca9f8ab23c985",
+      "brd": "476abc769a815dcfa9a74c83414bba0fdc080299cd7b882b0002fa3db7dbaa17"
+    },
+    "history": {
+      "commit": "66fdd7670aa7b410b48582ee49e3f2d0970d0558",
+      "stem": "Adafruit Si7021 Original",
+      "files": {
+        "sch": "043555c587b0cb1de6a70f2ac8c7a5d0794e853ed7f6d682181964921ba89b1f",
+        "brd": "6bc8a2b55091a8d122e4c1cd4057569b5c951d24f0ca3c7726241ac233392e66"
+      }
+    }
+  },
+  {
+    "repo": "adafruit/Adafruit-MCP4725-PCB",
+    "commit": "0c89d205fcd7d0a1269a4f57c5cdfa0ce09e54dd",
+    "stem": "Adafruit MCP4725 QT",
+    "files": {
+      "sch": "7ce200684aee94edec0c215b6b99b6472f3bc915fde84049f8faa8bc896574fd",
+      "brd": "01a40afc7aa2036c314f13f97608803270cc6a1aa06d7f1975aa6fd632bf4205"
+    },
+    "history": {
+      "commit": "31d6a4b9bc2a2cb7fc62f8a9e4281cae68ebf731",
+      "stem": "Adafruit MCP4725 Original",
+      "files": {
+        "sch": "fce5265e86de3e35fde8e4f4139a7503fa317b82a8248e9350d72e3375ddc570",
+        "brd": "9bcb8df67a0654acab11b0ab08343ba37c7aeb0100aa8119139f83d66b65374b"
+      }
+    }
+  },
+  {
+    "repo": "adafruit/Adafruit-DS3231-Precision-RTC-Breakout-PCB",
+    "commit": "1d60495b54bd6ff8fa4d5acca7a6e1c1a317cfe1",
+    "stem": "Adafruit DS3231 STEMMA QT",
+    "files": {
+      "sch": "3f50e15a671cd79f667e0c9636669f27069dd6fbec4dd9cbcb92ddbc2a2c8a7e",
+      "brd": "01c08bf96b77df0f2d026300c720540c41a7fdcb7ada94f49740bf9476c94a7d"
+    },
+    "history": {
+      "commit": "50fae374aef87a57349db9f0f05b1f3f208e281f",
+      "stem": "Adafruit DS3231 RTC Breakout",
+      "files": {
+        "sch": "06d67f4d3a582151c09e80944cc77f930e6dffdf93f356b95f9db0378fcb795b",
+        "brd": "94eccdcaa3acb66e469c0b006a539d414744f3d20d641aa573c948a81c32cc66"
+      }
+    }
+  },
+  {
+    "repo": "adafruit/Adafruit-BMP280-Breakout-PCB",
+    "commit": "1ba329baf692f9e681e0deb891c98ce6579a5c26",
+    "stem": "Adafruit BMP280 STEMMA QT",
+    "files": {
+      "sch": "b4f4a4beaea8bb8c213b3b7cb3859e43d0cb7a149cb11014a18f0f1bfc1de8e3",
+      "brd": "298fc9dc2b29183778cda4863d27a83792e84cfe282ea07e38645042f2c15427"
+    },
+    "history": {
+      "commit": "319b86761de3a61e7af1c17803c21423eec9c30a",
+      "stem": "Adafruit BMP280",
+      "files": {
+        "sch": "76af03eeb6b1b9805baa656ed900d6f3a7d160bdcb2f5bcc7aab9898859148fa",
+        "brd": "f650a378fb72d7fd2b663ca2927d57374bdb3327df3be2a07c0bd2f1d1284bc1"
+      }
+    }
+  }
+]
