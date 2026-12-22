@@ -1,0 +1,133 @@
+{
+  "components": [
+    {
+      "designator": "C682",
+      "footprint": "C0603",
+      "name": "CL10A106MQ8NNNC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "AUX40",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "C969",
+      "footprint": "C0603",
+      "name": "CL10A106KP8NNNC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": null,
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "J444",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "P",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "3"
+        },
+        {
+          "net": "AUX40",
+          "pinName": "AUX",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U819",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VSYS",
+          "pinNumber": "5"
+        },
+        {
+          "net": "GND",
+          "pinName": "PGND",
+          "pinNumber": "11"
+        },
+        {
+          "net": "VBUS",
+          "pinName": "EN",
+          "pinNumber": "12"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R480",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "47k"
+    }
+  ],
+  "nets": [
+    {
+      "net": "AUX40",
+      "pins": [
+        "C682.1",
+        "J444.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J444.3",
+        "R480.2",
+        "U819.11"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "pins": [
+        "C682.2",
+        "C969.1",
+        "J444.1",
+        "R480.1",
+        "U819.12",
+        "U819.5"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

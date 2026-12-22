@@ -1,0 +1,146 @@
+{
+  "components": [
+    {
+      "designator": "U860",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "VIN",
+          "pinNumber": "6"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "15"
+        },
+        {
+          "net": "12V",
+          "pinName": "EN",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "MODE",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C287",
+      "footprint": "C0603",
+      "name": "CL10A106KP8NNNC",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "RTN23",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "C398",
+      "footprint": "C0603",
+      "name": "CL10B104KB8NNNC",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "RTN23",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "100nF"
+    },
+    {
+      "designator": "U274",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "VCC",
+          "pinNumber": "6"
+        },
+        {
+          "net": "RTN23",
+          "pinName": "VSS",
+          "pinNumber": "10"
+        },
+        {
+          "net": "12V",
+          "pinName": "EN",
+          "pinNumber": "13"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "J485",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "P",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "3"
+        },
+        {
+          "net": "RTN23",
+          "pinName": "REF",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "12V",
+      "pins": [
+        "C287.1",
+        "C398.1",
+        "J485.1",
+        "U274.13",
+        "U274.6",
+        "U860.2",
+        "U860.6"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J485.3",
+        "U860.15",
+        "U860.3"
+      ]
+    },
+    {
+      "net": "RTN23",
+      "pins": [
+        "C287.2",
+        "C398.2",
+        "J485.2",
+        "U274.10"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

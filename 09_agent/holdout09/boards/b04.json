@@ -1,0 +1,91 @@
+{
+  "components": [
+    {
+      "designator": "U326",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "14"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "10"
+        },
+        {
+          "net": "SCL11",
+          "pinName": "SCL",
+          "pinNumber": "1"
+        },
+        {
+          "net": "SDA11",
+          "pinName": "SDA",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U421",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "5"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "10"
+        },
+        {
+          "net": "SCL11",
+          "pinName": "SCL",
+          "pinNumber": "6"
+        },
+        {
+          "net": "SDA11",
+          "pinName": "SDA",
+          "pinNumber": "12"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "3V3",
+      "pins": [
+        "U326.14",
+        "U421.5"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "U326.10",
+        "U421.10"
+      ]
+    },
+    {
+      "net": "SCL11",
+      "pins": [
+        "U326.1",
+        "U421.6"
+      ]
+    },
+    {
+      "net": "SDA11",
+      "pins": [
+        "U326.5",
+        "U421.12"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

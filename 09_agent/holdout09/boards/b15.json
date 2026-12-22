@@ -1,0 +1,106 @@
+{
+  "components": [
+    {
+      "designator": "U601",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VCC",
+          "pinNumber": "5"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "15"
+        },
+        {
+          "net": "5V",
+          "pinName": "EN",
+          "pinNumber": "6"
+        },
+        {
+          "net": "GND",
+          "pinName": "MODE",
+          "pinNumber": "14"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U355",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VCC",
+          "pinNumber": "9"
+        },
+        {
+          "net": "RTN29",
+          "pinName": "GND",
+          "pinNumber": "1"
+        },
+        {
+          "net": "5V",
+          "pinName": "EN",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "J545",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "P",
+          "pinNumber": "3"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "1"
+        },
+        {
+          "net": "RTN29",
+          "pinName": "REF",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "5V",
+      "pins": [
+        "J545.3",
+        "U355.2",
+        "U355.9",
+        "U601.5",
+        "U601.6"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J545.1",
+        "U601.14",
+        "U601.15"
+      ]
+    },
+    {
+      "net": "RTN29",
+      "pins": [
+        "J545.2",
+        "U355.1"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,175 @@
+{
+  "components": [
+    {
+      "designator": "C892",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "22uF"
+    },
+    {
+      "designator": "U386",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "VIN",
+          "pinNumber": "15"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "8"
+        },
+        {
+          "net": "12V",
+          "pinName": "EN",
+          "pinNumber": "11"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C430",
+      "footprint": "C0603",
+      "name": "CL10A106KP8NNNC",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "U575",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "VIN",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "2"
+        },
+        {
+          "net": "12V",
+          "pinName": "EN",
+          "pinNumber": "15"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C387",
+      "footprint": "C0603",
+      "name": "CL10A106MQ8NNNC",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "U498",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "VSYS",
+          "pinNumber": "7"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "15"
+        },
+        {
+          "net": "12V",
+          "pinName": "EN",
+          "pinNumber": "12"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "J416",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "P",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "12V",
+      "pins": [
+        "C387.1",
+        "C430.1",
+        "C892.1",
+        "J416.1",
+        "U386.11",
+        "U386.15",
+        "U498.12",
+        "U498.7",
+        "U575.15",
+        "U575.4"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "C387.2",
+        "C430.2",
+        "C892.2",
+        "J416.2",
+        "U386.8",
+        "U498.15",
+        "U575.2"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

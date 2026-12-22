@@ -1,0 +1,137 @@
+{
+  "components": [
+    {
+      "designator": "R665",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SCL17",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "VCC",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "4.7k"
+    },
+    {
+      "designator": "U636",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "15"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "16"
+        },
+        {
+          "net": "SDA17",
+          "pinName": "SDA",
+          "pinNumber": "4"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U946",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "10"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "2"
+        },
+        {
+          "net": "SCL17",
+          "pinName": "SCL",
+          "pinNumber": "3"
+        },
+        {
+          "net": "SDA17",
+          "pinName": "SDA",
+          "pinNumber": "14"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U873",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "14"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "6"
+        },
+        {
+          "net": "SCL17",
+          "pinName": "SCL",
+          "pinNumber": "7"
+        },
+        {
+          "net": "SDA17",
+          "pinName": "SDA",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "U636.16",
+        "U873.6",
+        "U946.2"
+      ]
+    },
+    {
+      "net": "SCL17",
+      "pins": [
+        "R665.2",
+        "U873.7",
+        "U946.3"
+      ]
+    },
+    {
+      "net": "SDA17",
+      "pins": [
+        "U636.4",
+        "U873.2",
+        "U946.14"
+      ]
+    },
+    {
+      "net": "VCC",
+      "pins": [
+        "R665.1",
+        "U636.15",
+        "U873.14",
+        "U946.10"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

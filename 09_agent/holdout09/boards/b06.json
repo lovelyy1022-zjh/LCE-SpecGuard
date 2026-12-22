@@ -1,0 +1,157 @@
+{
+  "components": [
+    {
+      "designator": "U765",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "12"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "7"
+        },
+        {
+          "net": "SCL18",
+          "pinName": "SCL",
+          "pinNumber": "6"
+        },
+        {
+          "net": "SDA18",
+          "pinName": "SDA",
+          "pinNumber": "9"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U303",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "6"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "8"
+        },
+        {
+          "net": "SCL18",
+          "pinName": "SCL",
+          "pinNumber": "1"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C517",
+      "footprint": "C0603",
+      "name": "CL10B103KB8NNNC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10nF"
+    },
+    {
+      "designator": "U896",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "14"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "1"
+        },
+        {
+          "net": "SCL18",
+          "pinName": "SCL",
+          "pinNumber": "9"
+        },
+        {
+          "net": "SDA18",
+          "pinName": "SDA",
+          "pinNumber": "4"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C702",
+      "footprint": "C0603",
+      "name": "CL10B104KB8NNNC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "100nF"
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C517.1",
+        "C702.2",
+        "U303.8",
+        "U765.7",
+        "U896.1"
+      ]
+    },
+    {
+      "net": "SCL18",
+      "pins": [
+        "U303.1",
+        "U765.6",
+        "U896.9"
+      ]
+    },
+    {
+      "net": "SDA18",
+      "pins": [
+        "U765.9",
+        "U896.4"
+      ]
+    },
+    {
+      "net": "VDD",
+      "pins": [
+        "C517.2",
+        "C702.1",
+        "U303.6",
+        "U765.12",
+        "U896.14"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

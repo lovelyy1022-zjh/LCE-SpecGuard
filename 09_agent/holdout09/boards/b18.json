@@ -1,0 +1,166 @@
+{
+  "components": [
+    {
+      "designator": "U270",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VSYS",
+          "pinNumber": "10"
+        },
+        {
+          "net": "GND",
+          "pinName": "PGND",
+          "pinNumber": "13"
+        },
+        {
+          "net": "VBUS",
+          "pinName": "EN",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R687",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "47k"
+    },
+    {
+      "designator": "U730",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VCC",
+          "pinNumber": "7"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "11"
+        },
+        {
+          "net": "VBUS",
+          "pinName": "EN",
+          "pinNumber": "1"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C901",
+      "footprint": "C0603",
+      "name": "CL10A106MQ8NNNC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "U908",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VSYS",
+          "pinNumber": "16"
+        },
+        {
+          "net": "RTN22",
+          "pinName": "PGND",
+          "pinNumber": "4"
+        },
+        {
+          "net": "VBUS",
+          "pinName": "EN",
+          "pinNumber": "6"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "J893",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "P",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "2"
+        },
+        {
+          "net": "RTN22",
+          "pinName": "REF",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C901.2",
+        "J893.2",
+        "R687.2",
+        "U270.13",
+        "U730.11"
+      ]
+    },
+    {
+      "net": "RTN22",
+      "pins": [
+        "J893.3",
+        "U908.4"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "pins": [
+        "C901.1",
+        "J893.1",
+        "R687.1",
+        "U270.10",
+        "U270.2",
+        "U730.1",
+        "U730.7",
+        "U908.16",
+        "U908.6"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

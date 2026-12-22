@@ -1,0 +1,177 @@
+{
+  "components": [
+    {
+      "designator": "U307",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "VIN",
+          "pinNumber": "16"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "4"
+        },
+        {
+          "net": "12V",
+          "pinName": "EN",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "J584",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "P",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "2"
+        },
+        {
+          "net": "RTN31",
+          "pinName": "REF",
+          "pinNumber": "1"
+        },
+        {
+          "net": "AUX41",
+          "pinName": "AUX",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U711",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "VIN",
+          "pinNumber": "6"
+        },
+        {
+          "net": "RTN31",
+          "pinName": "PGND",
+          "pinNumber": "16"
+        },
+        {
+          "net": "12V",
+          "pinName": "EN",
+          "pinNumber": "7"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C222",
+      "footprint": "C0603",
+      "name": "CL10B103KB8NNNC",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "AUX41",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10nF"
+    },
+    {
+      "designator": "C280",
+      "footprint": "C0603",
+      "name": "CL10A106MQ8NNNC",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "RTN31",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "U970",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "12V",
+          "pinName": "VIN",
+          "pinNumber": "12"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "5"
+        },
+        {
+          "net": "12V",
+          "pinName": "EN",
+          "pinNumber": "15"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "12V",
+      "pins": [
+        "C222.2",
+        "C280.2",
+        "J584.4",
+        "U307.16",
+        "U307.3",
+        "U711.6",
+        "U711.7",
+        "U970.12",
+        "U970.15"
+      ]
+    },
+    {
+      "net": "AUX41",
+      "pins": [
+        "C222.1",
+        "J584.3"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J584.2",
+        "U307.4",
+        "U970.5"
+      ]
+    },
+    {
+      "net": "RTN31",
+      "pins": [
+        "C280.1",
+        "J584.1",
+        "U711.16"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,176 @@
+{
+  "components": [
+    {
+      "designator": "U263",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "VIN",
+          "pinNumber": "12"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "1"
+        },
+        {
+          "net": "USB5V",
+          "pinName": "EN",
+          "pinNumber": "6"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C366",
+      "footprint": "C0603",
+      "name": "CL10A106MQ8NNNC",
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "AUX35",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "C910",
+      "footprint": "C0603",
+      "name": "CL10B104KB8NNNC",
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "100nF"
+    },
+    {
+      "designator": "U372",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "VIN",
+          "pinNumber": "14"
+        },
+        {
+          "net": "RTN25",
+          "pinName": "GND",
+          "pinNumber": "9"
+        },
+        {
+          "net": "USB5V",
+          "pinName": "EN",
+          "pinNumber": "15"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U831",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "VIN",
+          "pinNumber": "12"
+        },
+        {
+          "net": null,
+          "pinName": "VSS",
+          "pinNumber": "5"
+        },
+        {
+          "net": "USB5V",
+          "pinName": "EN",
+          "pinNumber": "13"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "J285",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "P",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "3"
+        },
+        {
+          "net": "RTN25",
+          "pinName": "REF",
+          "pinNumber": "4"
+        },
+        {
+          "net": "AUX35",
+          "pinName": "AUX",
+          "pinNumber": "1"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "AUX35",
+      "pins": [
+        "C366.1",
+        "J285.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "C910.2",
+        "J285.3",
+        "U263.1"
+      ]
+    },
+    {
+      "net": "RTN25",
+      "pins": [
+        "J285.4",
+        "U372.9"
+      ]
+    },
+    {
+      "net": "USB5V",
+      "pins": [
+        "C366.2",
+        "C910.1",
+        "J285.2",
+        "U263.12",
+        "U263.6",
+        "U372.14",
+        "U372.15",
+        "U831.12",
+        "U831.13"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,141 @@
+{
+  "components": [
+    {
+      "designator": "U951",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VSYS",
+          "pinNumber": "10"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "8"
+        },
+        {
+          "net": "5V",
+          "pinName": "EN",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U570",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VCC",
+          "pinNumber": "11"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "9"
+        },
+        {
+          "net": "5V",
+          "pinName": "EN",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R984",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "47k"
+    },
+    {
+      "designator": "U850",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VCC",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "PGND",
+          "pinNumber": "12"
+        },
+        {
+          "net": "5V",
+          "pinName": "EN",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "MODE",
+          "pinNumber": "7"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "J361",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "P",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "1"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "5V",
+      "pins": [
+        "J361.2",
+        "R984.1",
+        "U570.11",
+        "U570.3",
+        "U850.1",
+        "U850.8",
+        "U951.10",
+        "U951.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J361.1",
+        "R984.2",
+        "U570.9",
+        "U850.12",
+        "U850.7",
+        "U951.8"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

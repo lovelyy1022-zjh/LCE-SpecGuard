@@ -1,0 +1,129 @@
+{
+  "components": [
+    {
+      "designator": "U891",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "VSYS",
+          "pinNumber": "6"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "1"
+        },
+        {
+          "net": "VIN",
+          "pinName": "EN",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C631",
+      "footprint": "C0603",
+      "name": "CL10A106KP8NNNC",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "C781",
+      "footprint": "C0603",
+      "name": "CL10A106MQ8NNNC",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "U693",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "VSYS",
+          "pinNumber": "12"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "14"
+        },
+        {
+          "net": "VIN",
+          "pinName": "EN",
+          "pinNumber": "10"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "J342",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "P",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C631.1",
+        "C781.2",
+        "J342.2",
+        "U693.14",
+        "U891.1"
+      ]
+    },
+    {
+      "net": "VIN",
+      "pins": [
+        "C631.2",
+        "C781.1",
+        "J342.1",
+        "U693.10",
+        "U693.12",
+        "U891.2",
+        "U891.6"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

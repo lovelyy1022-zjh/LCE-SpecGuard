@@ -1,0 +1,157 @@
+{
+  "components": [
+    {
+      "designator": "U403",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "1"
+        },
+        {
+          "net": "SCL13",
+          "pinName": "SCL",
+          "pinNumber": "3"
+        },
+        {
+          "net": "SDA13",
+          "pinName": "SDA",
+          "pinNumber": "14"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U898",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "10"
+        },
+        {
+          "net": "SCL13",
+          "pinName": "SCL",
+          "pinNumber": "9"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C656",
+      "footprint": "C0603",
+      "name": "CL10A106KP8NNNC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "U401",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "16"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "7"
+        },
+        {
+          "net": "SCL13",
+          "pinName": "SCL",
+          "pinNumber": "10"
+        },
+        {
+          "net": "SDA13",
+          "pinName": "SDA",
+          "pinNumber": "4"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R297",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA13",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "VCC",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "4.7k"
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C656.1",
+        "U401.7",
+        "U403.1",
+        "U898.10"
+      ]
+    },
+    {
+      "net": "SCL13",
+      "pins": [
+        "U401.10",
+        "U403.3",
+        "U898.9"
+      ]
+    },
+    {
+      "net": "SDA13",
+      "pins": [
+        "R297.1",
+        "U401.4",
+        "U403.14"
+      ]
+    },
+    {
+      "net": "VCC",
+      "pins": [
+        "C656.2",
+        "R297.2",
+        "U401.16",
+        "U403.4",
+        "U898.8"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

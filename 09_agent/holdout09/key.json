@@ -1,0 +1,720 @@
+{
+  "b01": {
+    "labels": [
+      {
+        "at": "U498.7",
+        "count": "1+",
+        "net": "12V",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "U575.4",
+        "count": "1+",
+        "net": "12V",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "U386.15",
+        "count": "1+",
+        "net": "12V",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "C430.1",
+        "net": "12V",
+        "task": "rating",
+        "verdict": "LOW_RATING"
+      },
+      {
+        "at": "C387.1",
+        "net": "12V",
+        "task": "rating",
+        "verdict": "LOW_RATING"
+      },
+      {
+        "at": "C892.1",
+        "net": "12V",
+        "task": "rating",
+        "verdict": "RATING_UNKNOWN"
+      }
+    ],
+    "sha256": "dc7f3c00c4cc40529d61564733c3081db2f19763cfce27f325a9f7228b3fc16f"
+  },
+  "b02": {
+    "labels": [
+      {
+        "at": "C760.2",
+        "net": "VDDIO",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      },
+      {
+        "allowed": [
+          "U618.13",
+          "U795.14",
+          "U907.6"
+        ],
+        "net": "VDDIO",
+        "task": "power",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "allowed": [
+          "U618.10",
+          "U795.6",
+          "U907.9"
+        ],
+        "count": "1",
+        "net": "SCL12",
+        "task": "bus",
+        "verdict": "compliant:pullup_present"
+      },
+      {
+        "allowed": [
+          "U618.11",
+          "U795.9",
+          "U907.8"
+        ],
+        "count": "1",
+        "net": "SDA12",
+        "task": "bus",
+        "verdict": "compliant:pullup_present"
+      }
+    ],
+    "sha256": "de9fb0972eceed6112aa0089b3afd897c919e16ed9a3f23462f558b595473372"
+  },
+  "b03": {
+    "labels": [
+      {
+        "at": "C808.2",
+        "net": "3V3",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      },
+      {
+        "allowed": [
+          "U429.14",
+          "U789.3"
+        ],
+        "net": "3V3",
+        "task": "power",
+        "verdict": "missing_decoupling"
+      },
+      {
+        "allowed": [
+          "U429.5",
+          "U789.12"
+        ],
+        "count": "1",
+        "net": "SCL15",
+        "task": "bus",
+        "verdict": "bad_resistor"
+      },
+      {
+        "allowed": [
+          "U429.3",
+          "U789.2"
+        ],
+        "count": "1",
+        "net": "SDA15",
+        "task": "bus",
+        "verdict": "compliant:pullup_present"
+      }
+    ],
+    "sha256": "dd73d4b4520ebcaa213c769878a758157b8ed1b2da6648f07171c2f66b9538c0"
+  },
+  "b04": {
+    "labels": [
+      {
+        "allowed": [
+          "U326.14",
+          "U421.5"
+        ],
+        "net": "3V3",
+        "task": "power",
+        "verdict": "missing_decoupling"
+      },
+      {
+        "allowed": [
+          "U326.1",
+          "U421.6"
+        ],
+        "count": "0",
+        "net": "SCL11",
+        "task": "bus",
+        "verdict": "missing_pullup"
+      },
+      {
+        "allowed": [
+          "U326.5",
+          "U421.12"
+        ],
+        "count": "0",
+        "net": "SDA11",
+        "task": "bus",
+        "verdict": "missing_pullup"
+      }
+    ],
+    "sha256": "503cc9b2d4c4cb00b0d5b82d2c7f6a048fd55e393c8089b19956431371eafe89"
+  },
+  "b05": {
+    "labels": [
+      {
+        "at": "U850.1",
+        "count": "0",
+        "net": "5V",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "U570.11",
+        "count": "0",
+        "net": "5V",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "U951.10",
+        "count": "0",
+        "net": "5V",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      }
+    ],
+    "sha256": "d194542f46a39e33df8fce3986247cde2d63c53ab0f54043a47f6b0df932ea20"
+  },
+  "b06": {
+    "labels": [
+      {
+        "at": "C517.2",
+        "net": "VDD",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      },
+      {
+        "at": "C702.1",
+        "net": "VDD",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      },
+      {
+        "allowed": [
+          "U765.12",
+          "U896.14",
+          "U303.6"
+        ],
+        "net": "VDD",
+        "task": "power",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "allowed": [
+          "U765.6",
+          "U896.9",
+          "U303.1"
+        ],
+        "count": "0",
+        "net": "SCL18",
+        "task": "bus",
+        "verdict": "missing_pullup"
+      },
+      {
+        "allowed": [
+          "U765.9",
+          "U896.4"
+        ],
+        "count": "0",
+        "net": "SDA18",
+        "task": "bus",
+        "verdict": "missing_pullup"
+      }
+    ],
+    "sha256": "19591ceb237f704ff7336a818bd13c90dd2cf2f2ed6fb9ce1d1e0089261d62a6"
+  },
+  "b07": {
+    "labels": [
+      {
+        "at": "U307.16",
+        "count": "0",
+        "net": "12V",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "U711.6",
+        "count": "1+",
+        "net": "12V",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "U970.12",
+        "count": "0",
+        "net": "12V",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "C280.2",
+        "net": "12V",
+        "task": "rating",
+        "verdict": "LOW_RATING"
+      },
+      {
+        "at": "C222.2",
+        "net": "12V",
+        "task": "rating",
+        "verdict": "RATING_UNKNOWN"
+      }
+    ],
+    "sha256": "9dedf00feac85c16cc7dafc6392f5103a1c96646da8ddf11a63d347a3b13c870"
+  },
+  "b08": {
+    "labels": [
+      {
+        "at": "U642.4",
+        "count": "?",
+        "net": "VIN",
+        "task": "input",
+        "verdict": "evidence_missing"
+      },
+      {
+        "at": "U780.8",
+        "count": "1+",
+        "net": "VIN",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "U736.2",
+        "count": "0",
+        "net": "VIN",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "C579.2",
+        "net": "VIN",
+        "task": "rating",
+        "verdict": "RATING_UNKNOWN"
+      }
+    ],
+    "sha256": "b38a61ee37af0290d4354c26d7c4a126d156c5dd89b0f498b8a640ed8855f813"
+  },
+  "b09": {
+    "labels": [
+      {
+        "at": "C656.2",
+        "net": "VCC",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      },
+      {
+        "allowed": [
+          "U403.4",
+          "U401.16",
+          "U898.8"
+        ],
+        "net": "VCC",
+        "task": "power",
+        "verdict": "missing_decoupling"
+      },
+      {
+        "allowed": [
+          "U403.3",
+          "U401.10",
+          "U898.9"
+        ],
+        "count": "0",
+        "net": "SCL13",
+        "task": "bus",
+        "verdict": "missing_pullup"
+      },
+      {
+        "allowed": [
+          "U403.14",
+          "U401.4"
+        ],
+        "count": "1",
+        "net": "SDA13",
+        "task": "bus",
+        "verdict": "compliant:pullup_present"
+      }
+    ],
+    "sha256": "7fd659cfdb93712eb7735c6dde70598e97df8a30714bdd395321490f49a99e5f"
+  },
+  "b10": {
+    "labels": [
+      {
+        "at": "U372.14",
+        "count": "0",
+        "net": "USB5V",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "U263.12",
+        "count": "1+",
+        "net": "USB5V",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "U831.12",
+        "count": "?",
+        "net": "USB5V",
+        "task": "input",
+        "verdict": "evidence_missing"
+      },
+      {
+        "at": "C910.1",
+        "net": "USB5V",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      },
+      {
+        "at": "C366.2",
+        "net": "USB5V",
+        "task": "rating",
+        "verdict": "RATING_UNKNOWN"
+      }
+    ],
+    "sha256": "eeccdedc4f230f377a57dbf12fe9b05d998de12e1c40aaf3a1bafe5808bcbe58"
+  },
+  "b11": {
+    "labels": [
+      {
+        "allowed": [
+          "U873.14",
+          "U946.10",
+          "U636.15"
+        ],
+        "net": "VCC",
+        "task": "power",
+        "verdict": "missing_decoupling"
+      },
+      {
+        "allowed": [
+          "U873.7",
+          "U946.3"
+        ],
+        "count": "1",
+        "net": "SCL17",
+        "task": "bus",
+        "verdict": "compliant:pullup_present"
+      },
+      {
+        "allowed": [
+          "U873.2",
+          "U946.14",
+          "U636.4"
+        ],
+        "count": "0",
+        "net": "SDA17",
+        "task": "bus",
+        "verdict": "missing_pullup"
+      }
+    ],
+    "sha256": "e47ce263a165276a3d7ba1f968f5aa2de59e3e818fbfb6f368ff9981d6c6ce5d"
+  },
+  "b12": {
+    "labels": [
+      {
+        "at": "C573.1",
+        "net": "VDD",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      },
+      {
+        "at": "C959.1",
+        "net": "VDD",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      },
+      {
+        "allowed": [
+          "U213.13",
+          "U967.12",
+          "U543.1",
+          "U408.9"
+        ],
+        "net": "VDD",
+        "task": "power",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "allowed": [
+          "U213.8",
+          "U967.5",
+          "U543.16"
+        ],
+        "count": "1",
+        "net": "SCL14",
+        "task": "bus",
+        "verdict": "compliant:pullup_present"
+      },
+      {
+        "allowed": [
+          "U213.12",
+          "U967.9",
+          "U543.12",
+          "U408.13"
+        ],
+        "count": "0",
+        "net": "SDA14",
+        "task": "bus",
+        "verdict": "missing_pullup"
+      }
+    ],
+    "sha256": "f4b3a57bf445f537c29b7730e874fadec6857b209c489fd73e32daec84f34e2b"
+  },
+  "b13": {
+    "labels": [
+      {
+        "at": "U555.7",
+        "count": "0",
+        "net": "VDD",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "U597.4",
+        "count": "0",
+        "net": "VDD",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "C598.2",
+        "net": "VDD",
+        "task": "rating",
+        "verdict": "RATING_UNKNOWN"
+      }
+    ],
+    "sha256": "5d934a7dcfda21095895c2bac79f0aa392563720fbc7e32543ba81284aee329e"
+  },
+  "b14": {
+    "labels": [
+      {
+        "at": "C753.1",
+        "net": "VDDIO",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      },
+      {
+        "allowed": [
+          "U587.16",
+          "U658.1",
+          "U409.7",
+          "U399.11"
+        ],
+        "net": "VDDIO",
+        "task": "power",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "allowed": [
+          "U587.13",
+          "U658.13",
+          "U409.6",
+          "U399.2"
+        ],
+        "count": "0",
+        "net": "SCL16",
+        "task": "bus",
+        "verdict": "missing_pullup"
+      },
+      {
+        "allowed": [
+          "U587.3",
+          "U658.7",
+          "U409.4",
+          "U399.1"
+        ],
+        "count": "1",
+        "net": "SDA16",
+        "task": "bus",
+        "verdict": "bad_resistor"
+      }
+    ],
+    "sha256": "3afcdce5d2b927e1f9bc697eb58a75173eaea85528a2213bc6a2710069244dc2"
+  },
+  "b15": {
+    "labels": [
+      {
+        "at": "U601.5",
+        "count": "0",
+        "net": "5V",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "U355.9",
+        "count": "0",
+        "net": "5V",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      }
+    ],
+    "sha256": "5df5076f18b0747f1a9d33e1473ec0cc2d57369c3db42973ece867c6b131b65e"
+  },
+  "b16": {
+    "labels": [
+      {
+        "at": "U860.6",
+        "count": "0",
+        "net": "12V",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "U274.6",
+        "count": "1+",
+        "net": "12V",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "C287.1",
+        "net": "12V",
+        "task": "rating",
+        "verdict": "LOW_RATING"
+      },
+      {
+        "at": "C398.1",
+        "net": "12V",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      }
+    ],
+    "sha256": "d6c6d833ac58d80c32be96faa98d487d5c20b89f5e254f88f444365f0ac07795"
+  },
+  "b17": {
+    "labels": [
+      {
+        "at": "U693.12",
+        "count": "1+",
+        "net": "VIN",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "U891.6",
+        "count": "1+",
+        "net": "VIN",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "C631.2",
+        "net": "VIN",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      },
+      {
+        "at": "C781.1",
+        "net": "VIN",
+        "task": "rating",
+        "verdict": "LOW_RATING"
+      }
+    ],
+    "sha256": "d6e17c46049c4264302788f52b67591227e3137cf39102b3c2b65ff89d1be0e9"
+  },
+  "b18": {
+    "labels": [
+      {
+        "at": "U730.7",
+        "count": "1+",
+        "net": "VBUS",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "U908.16",
+        "count": "0",
+        "net": "VBUS",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "U270.10",
+        "count": "1+",
+        "net": "VBUS",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "C901.1",
+        "net": "VBUS",
+        "task": "rating",
+        "verdict": "LOW_RATING"
+      }
+    ],
+    "sha256": "9ede9025229d1d594a85bd93d773db4b1c901d3214a6f2e90ad4b23e4ccda8a0"
+  },
+  "b19": {
+    "labels": [
+      {
+        "at": "U790.9",
+        "count": "1+",
+        "net": "3V3",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "U844.5",
+        "count": "1+",
+        "net": "3V3",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "U260.1",
+        "count": "1+",
+        "net": "3V3",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "C262.2",
+        "net": "3V3",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      },
+      {
+        "at": "C802.2",
+        "net": "3V3",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      }
+    ],
+    "sha256": "6db82242ce11f8da344013aeb8297dce513512bd34e2487f3d9fcf5fde372e84"
+  },
+  "b20": {
+    "labels": [
+      {
+        "at": "U819.5",
+        "count": "0",
+        "net": "VBUS",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "C969.1",
+        "net": "VBUS",
+        "task": "rating",
+        "verdict": "RATING_UNKNOWN"
+      },
+      {
+        "at": "C682.2",
+        "net": "VBUS",
+        "task": "rating",
+        "verdict": "RATING_UNKNOWN"
+      }
+    ],
+    "sha256": "020eb86b321a4b543deb272a0694921c9835a5ed19ca572787404128ce81a421"
+  }
+}

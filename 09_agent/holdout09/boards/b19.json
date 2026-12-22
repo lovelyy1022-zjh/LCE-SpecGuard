@@ -1,0 +1,192 @@
+{
+  "components": [
+    {
+      "designator": "U260",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VSYS",
+          "pinNumber": "1"
+        },
+        {
+          "net": "RTN26",
+          "pinName": "VSS",
+          "pinNumber": "4"
+        },
+        {
+          "net": "3V3",
+          "pinName": "EN",
+          "pinNumber": "9"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U790",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VIN",
+          "pinNumber": "9"
+        },
+        {
+          "net": "GND",
+          "pinName": "PGND",
+          "pinNumber": "3"
+        },
+        {
+          "net": "3V3",
+          "pinName": "EN",
+          "pinNumber": "10"
+        },
+        {
+          "net": "GND",
+          "pinName": "MODE",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U844",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VIN",
+          "pinNumber": "5"
+        },
+        {
+          "net": "RTN26",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "3V3",
+          "pinName": "EN",
+          "pinNumber": "10"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C802",
+      "footprint": "C0603",
+      "name": "CL10B103KB8NNNC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "RTN26",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10nF"
+    },
+    {
+      "designator": "J764",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "P",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "1"
+        },
+        {
+          "net": "RTN26",
+          "pinName": "REF",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C262",
+      "footprint": "C0603",
+      "name": "CL10A106MQ8NNNC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "R875",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "47k"
+    }
+  ],
+  "nets": [
+    {
+      "net": "3V3",
+      "pins": [
+        "C262.2",
+        "C802.2",
+        "J764.2",
+        "R875.2",
+        "U260.1",
+        "U260.9",
+        "U790.10",
+        "U790.9",
+        "U844.10",
+        "U844.5"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "C262.1",
+        "J764.1",
+        "R875.1",
+        "U790.2",
+        "U790.3"
+      ]
+    },
+    {
+      "net": "RTN26",
+      "pins": [
+        "C802.1",
+        "J764.3",
+        "U260.4",
+        "U844.2"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

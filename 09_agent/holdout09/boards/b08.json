@@ -1,0 +1,165 @@
+{
+  "components": [
+    {
+      "designator": "R739",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "47k"
+    },
+    {
+      "designator": "J671",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "P",
+          "pinNumber": "3"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "2"
+        },
+        {
+          "net": "RTN28",
+          "pinName": "REF",
+          "pinNumber": "1"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U780",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "VCC",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "3"
+        },
+        {
+          "net": "VIN",
+          "pinName": "EN",
+          "pinNumber": "16"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U642",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "VSYS",
+          "pinNumber": "4"
+        },
+        {
+          "net": null,
+          "pinName": "GND",
+          "pinNumber": "16"
+        },
+        {
+          "net": "VIN",
+          "pinName": "EN",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C579",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "22uF"
+    },
+    {
+      "designator": "U736",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "VSYS",
+          "pinNumber": "2"
+        },
+        {
+          "net": "RTN28",
+          "pinName": "VSS",
+          "pinNumber": "3"
+        },
+        {
+          "net": "VIN",
+          "pinName": "EN",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C579.1",
+        "J671.2",
+        "R739.2",
+        "U780.3"
+      ]
+    },
+    {
+      "net": "RTN28",
+      "pins": [
+        "J671.1",
+        "U736.3"
+      ]
+    },
+    {
+      "net": "VIN",
+      "pins": [
+        "C579.2",
+        "J671.3",
+        "R739.1",
+        "U642.4",
+        "U642.5",
+        "U736.2",
+        "U736.5",
+        "U780.16",
+        "U780.8"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

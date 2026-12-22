@@ -1,0 +1,151 @@
+{
+  "components": [
+    {
+      "designator": "C808",
+      "footprint": "C0603",
+      "name": "CL10A106MQ8NNNC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "U429",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "14"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "1"
+        },
+        {
+          "net": "SCL15",
+          "pinName": "SCL",
+          "pinNumber": "5"
+        },
+        {
+          "net": "SDA15",
+          "pinName": "SDA",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R596",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SCL15",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "3V3",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "22k"
+    },
+    {
+      "designator": "R669",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA15",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "3V3",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "4.7k"
+    },
+    {
+      "designator": "U789",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "3"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "5"
+        },
+        {
+          "net": "SCL15",
+          "pinName": "SCL",
+          "pinNumber": "12"
+        },
+        {
+          "net": "SDA15",
+          "pinName": "SDA",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "3V3",
+      "pins": [
+        "C808.2",
+        "R596.1",
+        "R669.1",
+        "U429.14",
+        "U789.3"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "C808.1",
+        "U429.1",
+        "U789.5"
+      ]
+    },
+    {
+      "net": "SCL15",
+      "pins": [
+        "R596.2",
+        "U429.5",
+        "U789.12"
+      ]
+    },
+    {
+      "net": "SDA15",
+      "pins": [
+        "R669.2",
+        "U429.3",
+        "U789.2"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,151 @@
+{
+  "components": [
+    {
+      "designator": "R315",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "47k"
+    },
+    {
+      "designator": "J294",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "P",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "3"
+        },
+        {
+          "net": "RTN24",
+          "pinName": "REF",
+          "pinNumber": "2"
+        },
+        {
+          "net": "AUX34",
+          "pinName": "AUX",
+          "pinNumber": "4"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U555",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VSYS",
+          "pinNumber": "7"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "12"
+        },
+        {
+          "net": "VDD",
+          "pinName": "EN",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C598",
+      "footprint": "C0603",
+      "name": "CL10A106KP8NNNC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "AUX34",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "U597",
+      "footprint": "QFN",
+      "name": "REG",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VIN",
+          "pinNumber": "4"
+        },
+        {
+          "net": "RTN24",
+          "pinName": "VSS",
+          "pinNumber": "2"
+        },
+        {
+          "net": "VDD",
+          "pinName": "EN",
+          "pinNumber": "10"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "AUX34",
+      "pins": [
+        "C598.1",
+        "J294.4"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J294.3",
+        "R315.2",
+        "U555.12"
+      ]
+    },
+    {
+      "net": "RTN24",
+      "pins": [
+        "J294.2",
+        "U597.2"
+      ]
+    },
+    {
+      "net": "VDD",
+      "pins": [
+        "C598.2",
+        "J294.1",
+        "R315.1",
+        "U555.5",
+        "U555.7",
+        "U597.10",
+        "U597.4"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}
