@@ -1,6 +1,14 @@
 # LCE-SpecGuard
 
-## 开发分支 · 09 定向复核
+## 开发分支 · 09 上拉与去耦三步审查
+
+[上拉与去耦同组实测](09_agent/steps09/README.md)覆盖 12 张新合成板。三步审查准确率从 1/36 升至 17/36，检出 5/19 个注入缺陷。模型仍漏掉缺上拉和缺去耦，建议先运行独立的只读电气检查。打开输出目录的 report.md 查看元件值、引脚和连接证据。
+
+~~~powershell
+python -B -X utf8 09_agent/steps09/screen_steps.py --input 09_agent/steps09/boards/s01.json --out tmp/steps-check
+~~~
+
+### 输入滤波与耐压
 
 在嘉立创 EDA 电气快照上检查输入滤波、上拉、去耦、耐压和跨域证据。以下命令仅运行离线检查，无须编辑器、模型或密钥。Python 3.11 以上，在仓库根目录运行。
 

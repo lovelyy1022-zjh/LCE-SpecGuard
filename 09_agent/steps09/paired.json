@@ -1,0 +1,1053 @@
+{
+  "freeze": "3482d3931b23a431bbc2ed891c96cc2a2fb23dc22b219f41a5333da80033cbc7",
+  "seal": "5a2b7c66a0a29e7797ac577b161d4d9b4a6c2957070663bbacabd54cee483042",
+  "seconds": 490.51,
+  "ready": false,
+  "executed": false,
+  "boards": {
+    "s01": {
+      "items": [
+        {
+          "index": 0,
+          "task": "bus",
+          "defect": true,
+          "old": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": false,
+            "verdict": true,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": false,
+            "detected": false,
+            "pending": false
+          }
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "defect": true,
+          "old": {
+            "pin": true,
+            "count": null,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        }
+      ],
+      "timings": {
+        "old": {
+          "seconds": 25.203,
+          "calls": 6,
+          "failures": 0,
+          "finalized": true
+        },
+        "new": {
+          "seconds": 10.343,
+          "calls": 9,
+          "failures": 0,
+          "finalized": true
+        }
+      }
+    },
+    "s02": {
+      "items": [
+        {
+          "index": 0,
+          "task": "bus",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": true,
+            "verdict": true,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": false,
+            "detected": false,
+            "pending": false
+          }
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "defect": true,
+          "old": {
+            "pin": false,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": null,
+            "verdict": true,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": false,
+            "detected": false,
+            "pending": false
+          }
+        }
+      ],
+      "timings": {
+        "new": {
+          "seconds": 8.078,
+          "calls": 9,
+          "failures": 0,
+          "finalized": true
+        },
+        "old": {
+          "seconds": 32.109,
+          "calls": 6,
+          "failures": 0,
+          "finalized": true
+        }
+      }
+    },
+    "s03": {
+      "items": [
+        {
+          "index": 0,
+          "task": "bus",
+          "defect": true,
+          "old": {
+            "pin": false,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "defect": true,
+          "old": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "defect": true,
+          "old": {
+            "pin": false,
+            "count": null,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        }
+      ],
+      "timings": {
+        "old": {
+          "seconds": 33.328,
+          "calls": 6,
+          "failures": 0,
+          "finalized": true
+        },
+        "new": {
+          "seconds": 8.673,
+          "calls": 9,
+          "failures": 0,
+          "finalized": true
+        }
+      }
+    },
+    "s04": {
+      "items": [
+        {
+          "index": 0,
+          "task": "bus",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": true,
+            "verdict": true,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": true,
+            "verdict": true,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": false,
+            "detected": false,
+            "pending": false
+          }
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": null,
+            "verdict": true,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": false,
+            "detected": false,
+            "pending": false
+          }
+        }
+      ],
+      "timings": {
+        "new": {
+          "seconds": 9.016,
+          "calls": 9,
+          "failures": 0,
+          "finalized": true
+        },
+        "old": {
+          "seconds": 31.359,
+          "calls": 6,
+          "failures": 0,
+          "finalized": true
+        }
+      }
+    },
+    "s05": {
+      "items": [
+        {
+          "index": 0,
+          "task": "bus",
+          "defect": true,
+          "old": {
+            "pin": false,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": true,
+            "detected": true,
+            "pending": false
+          }
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "defect": true,
+          "old": {
+            "pin": false,
+            "count": null,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        }
+      ],
+      "timings": {
+        "old": {
+          "seconds": 28.516,
+          "calls": 6,
+          "failures": 0,
+          "finalized": true
+        },
+        "new": {
+          "seconds": 8.641,
+          "calls": 9,
+          "failures": 0,
+          "finalized": true
+        }
+      }
+    },
+    "s06": {
+      "items": [
+        {
+          "index": 0,
+          "task": "bus",
+          "defect": true,
+          "old": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "defect": true,
+          "old": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": null,
+            "verdict": true,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": false,
+            "detected": false,
+            "pending": false
+          }
+        }
+      ],
+      "timings": {
+        "new": {
+          "seconds": 8.546,
+          "calls": 9,
+          "failures": 0,
+          "finalized": true
+        },
+        "old": {
+          "seconds": 27.218,
+          "calls": 6,
+          "failures": 0,
+          "finalized": true
+        }
+      }
+    },
+    "s07": {
+      "items": [
+        {
+          "index": 0,
+          "task": "bus",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": true,
+            "verdict": true,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": true,
+            "verdict": true,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "defect": true,
+          "old": {
+            "pin": true,
+            "count": null,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        }
+      ],
+      "timings": {
+        "old": {
+          "seconds": 34.547,
+          "calls": 6,
+          "failures": 0,
+          "finalized": true
+        },
+        "new": {
+          "seconds": 9.031,
+          "calls": 9,
+          "failures": 0,
+          "finalized": true
+        }
+      }
+    },
+    "s08": {
+      "items": [
+        {
+          "index": 0,
+          "task": "bus",
+          "defect": true,
+          "old": {
+            "pin": false,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": true,
+            "detected": true,
+            "pending": false
+          }
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "defect": true,
+          "old": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": null,
+            "verdict": true,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": false,
+            "detected": false,
+            "pending": false
+          }
+        }
+      ],
+      "timings": {
+        "new": {
+          "seconds": 8.046,
+          "calls": 9,
+          "failures": 0,
+          "finalized": true
+        },
+        "old": {
+          "seconds": 27.844,
+          "calls": 6,
+          "failures": 0,
+          "finalized": true
+        }
+      }
+    },
+    "s09": {
+      "items": [
+        {
+          "index": 0,
+          "task": "bus",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": true,
+            "verdict": true,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "defect": true,
+          "old": {
+            "pin": false,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": true,
+            "detected": true,
+            "pending": false
+          }
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "defect": true,
+          "old": {
+            "pin": false,
+            "count": null,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        }
+      ],
+      "timings": {
+        "old": {
+          "seconds": 29.969,
+          "calls": 6,
+          "failures": 0,
+          "finalized": true
+        },
+        "new": {
+          "seconds": 8.577,
+          "calls": 9,
+          "failures": 0,
+          "finalized": true
+        }
+      }
+    },
+    "s10": {
+      "items": [
+        {
+          "index": 0,
+          "task": "bus",
+          "defect": true,
+          "old": {
+            "pin": false,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": true,
+            "detected": true,
+            "pending": false
+          }
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": false,
+            "detected": false,
+            "pending": false
+          }
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": null,
+            "verdict": true,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": false,
+            "detected": false,
+            "pending": false
+          }
+        }
+      ],
+      "timings": {
+        "new": {
+          "seconds": 10.672,
+          "calls": 9,
+          "failures": 0,
+          "finalized": true
+        },
+        "old": {
+          "seconds": 35.983,
+          "calls": 6,
+          "failures": 0,
+          "finalized": true
+        }
+      }
+    },
+    "s11": {
+      "items": [
+        {
+          "index": 0,
+          "task": "bus",
+          "defect": true,
+          "old": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "defect": true,
+          "old": {
+            "pin": false,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": true,
+            "detected": true,
+            "pending": false
+          }
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "defect": true,
+          "old": {
+            "pin": false,
+            "count": null,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          }
+        }
+      ],
+      "timings": {
+        "old": {
+          "seconds": 29.844,
+          "calls": 6,
+          "failures": 0,
+          "finalized": true
+        },
+        "new": {
+          "seconds": 11.077,
+          "calls": 9,
+          "failures": 0,
+          "finalized": true
+        }
+      }
+    },
+    "s12": {
+      "items": [
+        {
+          "index": 0,
+          "task": "bus",
+          "defect": false,
+          "old": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": false,
+            "detected": false,
+            "pending": false
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": false,
+            "detected": false,
+            "pending": false
+          }
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": false,
+            "verdict": false,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": false,
+            "detected": false,
+            "pending": false
+          }
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "defect": false,
+          "old": {
+            "pin": false,
+            "count": null,
+            "verdict": true,
+            "correct": false,
+            "confirmed": false,
+            "detected": false,
+            "pending": true
+          },
+          "new": {
+            "pin": true,
+            "count": true,
+            "verdict": true,
+            "correct": true,
+            "confirmed": false,
+            "detected": false,
+            "pending": false
+          }
+        }
+      ],
+      "timings": {
+        "new": {
+          "seconds": 10.578,
+          "calls": 9,
+          "failures": 0,
+          "finalized": true
+        },
+        "old": {
+          "seconds": 40.234,
+          "calls": 6,
+          "failures": 0,
+          "finalized": true
+        }
+      }
+    }
+  }
+}
