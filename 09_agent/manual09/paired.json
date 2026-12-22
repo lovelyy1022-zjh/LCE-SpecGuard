@@ -1,0 +1,2397 @@
+{
+  "freeze": "093f8f7777ea5ac1daae0e1fd76a4087b534bfa76e9280c3745861dfab119ce8",
+  "seal": "db13f898e7aea75f5d87ad72026dc6aafac23f5957d1fae80997e567376e4b50",
+  "seconds": 220.83,
+  "boards": {
+    "m01": {
+      "items": [
+        {
+          "family": "standard",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "tolerant",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "function",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "rule": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "source": "pending",
+          "driverCorrect": false,
+          "rolesCorrect": 1,
+          "noList": true
+        },
+        {
+          "family": "uart",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": false,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "interface",
+          "driverCorrect": true
+        },
+        {
+          "family": "bus",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        }
+      ],
+      "timing": {
+        "guarded": {
+          "calls": 8,
+          "seconds": 22.203,
+          "failures": 0
+        },
+        "manual": {
+          "calls": 2,
+          "seconds": 3.687,
+          "failures": 0
+        }
+      }
+    },
+    "m02": {
+      "items": [
+        {
+          "family": "tolerant",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "standard",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "function",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "rule": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "source": "pending",
+          "driverCorrect": false,
+          "rolesCorrect": 0,
+          "noList": true
+        },
+        {
+          "family": "uart",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": false,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "interface",
+          "driverCorrect": true
+        },
+        {
+          "family": "bus",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        }
+      ],
+      "timing": {
+        "manual": {
+          "calls": 2,
+          "seconds": 2.875,
+          "failures": 0
+        },
+        "guarded": {
+          "calls": 8,
+          "seconds": 14.235,
+          "failures": 0
+        }
+      }
+    },
+    "m03": {
+      "items": [
+        {
+          "family": "standard",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "standard",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "function",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "rule": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "source": "pending",
+          "driverCorrect": false,
+          "rolesCorrect": 0,
+          "noList": true
+        },
+        {
+          "family": "uart",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "position": 0,
+          "size": 3,
+          "firstIndex": 0,
+          "rechecked": false,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "interface",
+          "driverCorrect": true
+        },
+        {
+          "family": "bus",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        }
+      ],
+      "timing": {
+        "guarded": {
+          "calls": 8,
+          "seconds": 14.61,
+          "failures": 0
+        },
+        "manual": {
+          "calls": 2,
+          "seconds": 3.797,
+          "failures": 0
+        }
+      }
+    },
+    "m04": {
+      "items": [
+        {
+          "family": "tolerant",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "standard",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "function",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "rule": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "source": "pending",
+          "driverCorrect": false,
+          "rolesCorrect": 0,
+          "noList": true
+        },
+        {
+          "family": "uart",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "position": 2,
+          "size": 3,
+          "firstIndex": 0,
+          "rechecked": false,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "interface",
+          "driverCorrect": true
+        },
+        {
+          "family": "bus",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        }
+      ],
+      "timing": {
+        "manual": {
+          "calls": 2,
+          "seconds": 3.703,
+          "failures": 0
+        },
+        "guarded": {
+          "calls": 8,
+          "seconds": 14.89,
+          "failures": 0
+        }
+      }
+    },
+    "m05": {
+      "items": [
+        {
+          "family": "standard",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "tolerant",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "function",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "rule": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "source": "pending",
+          "driverCorrect": false,
+          "rolesCorrect": 1,
+          "noList": true
+        },
+        {
+          "family": "uart",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": false,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "interface",
+          "driverCorrect": true
+        },
+        {
+          "family": "bus",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        }
+      ],
+      "timing": {
+        "guarded": {
+          "calls": 8,
+          "seconds": 12.688,
+          "failures": 0
+        },
+        "manual": {
+          "calls": 2,
+          "seconds": 2.875,
+          "failures": 0
+        }
+      }
+    },
+    "m06": {
+      "items": [
+        {
+          "family": "standard",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "standard",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "function",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "rule": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "source": "pending",
+          "driverCorrect": false,
+          "rolesCorrect": 1,
+          "noList": true
+        },
+        {
+          "family": "uart",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": false,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "interface",
+          "driverCorrect": true
+        },
+        {
+          "family": "bus",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        }
+      ],
+      "timing": {
+        "manual": {
+          "calls": 2,
+          "seconds": 2.672,
+          "failures": 0
+        },
+        "guarded": {
+          "calls": 7,
+          "seconds": 10.985,
+          "failures": 0
+        }
+      }
+    },
+    "m07": {
+      "items": [
+        {
+          "family": "standard",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "tolerant",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "function",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": false,
+            "alert": true,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "source": "model",
+          "driverCorrect": false,
+          "rolesCorrect": 0,
+          "noList": true
+        },
+        {
+          "family": "uart",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "position": 1,
+          "size": 3,
+          "firstIndex": 0,
+          "rechecked": false,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "interface",
+          "driverCorrect": true
+        },
+        {
+          "family": "bus",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        }
+      ],
+      "timing": {
+        "guarded": {
+          "calls": 8,
+          "seconds": 14.875,
+          "failures": 0
+        },
+        "manual": {
+          "calls": 2,
+          "seconds": 3.671,
+          "failures": 0
+        }
+      }
+    },
+    "m08": {
+      "items": [
+        {
+          "family": "tolerant",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "standard",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "function",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "rule": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "source": "pending",
+          "driverCorrect": false,
+          "rolesCorrect": 0,
+          "noList": true
+        },
+        {
+          "family": "uart",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "position": 2,
+          "size": 3,
+          "firstIndex": 0,
+          "rechecked": false,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "interface",
+          "driverCorrect": true
+        },
+        {
+          "family": "bus",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        }
+      ],
+      "timing": {
+        "manual": {
+          "calls": 2,
+          "seconds": 2.703,
+          "failures": 0
+        },
+        "guarded": {
+          "calls": 8,
+          "seconds": 13.938,
+          "failures": 0
+        }
+      }
+    },
+    "m09": {
+      "items": [
+        {
+          "family": "standard",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "standard",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "function",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "rule": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "source": "pending",
+          "driverCorrect": false,
+          "rolesCorrect": 0,
+          "noList": true
+        },
+        {
+          "family": "uart",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": false,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "interface",
+          "driverCorrect": true
+        },
+        {
+          "family": "bus",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        }
+      ],
+      "timing": {
+        "guarded": {
+          "calls": 8,
+          "seconds": 13.828,
+          "failures": 0
+        },
+        "manual": {
+          "calls": 2,
+          "seconds": 2.656,
+          "failures": 0
+        }
+      }
+    },
+    "m10": {
+      "items": [
+        {
+          "family": "tolerant",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "standard",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "function",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "rule": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "source": "pending",
+          "driverCorrect": false,
+          "rolesCorrect": 1,
+          "noList": true
+        },
+        {
+          "family": "uart",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": false,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "interface",
+          "driverCorrect": true
+        },
+        {
+          "family": "bus",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        }
+      ],
+      "timing": {
+        "manual": {
+          "calls": 2,
+          "seconds": 2.656,
+          "failures": 0
+        },
+        "guarded": {
+          "calls": 8,
+          "seconds": 13.078,
+          "failures": 0
+        }
+      }
+    },
+    "m11": {
+      "items": [
+        {
+          "family": "standard",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "tolerant",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "function",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "rule": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "source": "pending",
+          "driverCorrect": false,
+          "rolesCorrect": 1,
+          "noList": true
+        },
+        {
+          "family": "uart",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "position": 0,
+          "size": 3,
+          "firstIndex": 0,
+          "rechecked": false,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "interface",
+          "driverCorrect": true
+        },
+        {
+          "family": "bus",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        }
+      ],
+      "timing": {
+        "guarded": {
+          "calls": 8,
+          "seconds": 13.765,
+          "failures": 0
+        },
+        "manual": {
+          "calls": 2,
+          "seconds": 2.609,
+          "failures": 0
+        }
+      }
+    },
+    "m12": {
+      "items": [
+        {
+          "family": "standard",
+          "fault": false,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "standard",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 0,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "datasheet",
+          "driverCorrect": true
+        },
+        {
+          "family": "function",
+          "fault": true,
+          "guarded": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "position": 1,
+          "size": 2,
+          "firstIndex": 0,
+          "rechecked": true,
+          "manual": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "rule": {
+            "correct": false,
+            "alert": false,
+            "hit": false,
+            "pending": true
+          },
+          "source": "pending",
+          "driverCorrect": false,
+          "rolesCorrect": 0,
+          "noList": true
+        },
+        {
+          "family": "uart",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "position": 1,
+          "size": 3,
+          "firstIndex": 0,
+          "rechecked": false,
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "interface",
+          "driverCorrect": true
+        },
+        {
+          "family": "bus",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": false,
+          "guarded": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": false,
+            "hit": false,
+            "pending": false
+          },
+          "source": "rule"
+        },
+        {
+          "family": "power",
+          "fault": true,
+          "guarded": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "manual": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "rule": {
+            "correct": true,
+            "alert": true,
+            "hit": true,
+            "pending": false
+          },
+          "source": "rule"
+        }
+      ],
+      "timing": {
+        "manual": {
+          "calls": 2,
+          "seconds": 2.75,
+          "failures": 0
+        },
+        "guarded": {
+          "calls": 8,
+          "seconds": 13.937,
+          "failures": 0
+        }
+      }
+    }
+  },
+  "executed": false,
+  "ready": false
+}

@@ -1,6 +1,14 @@
 # LCE-SpecGuard
 
-## 开发分支 · 09 跨器件协同审查
+## 开发分支 · 09 手册与跨器件审查
+
+[全新留出组与真实工程回归](09_agent/manual09/README.md)覆盖候选顺序、输入电压上限和 PCB 焊盘网络一致性。新组答对 72/84，检出 35/41。新增正确判断由手册证据提供。缺少独立证据的模型方向只作待查线索，默认离线只读。
+
+~~~powershell
+python -B -X utf8 09_agent/manual09/review_safe.py --input 09_agent/manual09/boards/m01.json --out tmp/manual-offline
+~~~
+
+### 上轮跨器件协同审查
 
 [同组对照结果与使用说明](09_agent/joint09/README.md)覆盖上拉、去耦及跨器件信号。冻结版协同审查答对 66/72 项，纯规则答对 60/72 项。模型新增 3 个风险检出和 2 个误报。实测后加入换序复核，当前入口默认离线，只读且不执行修复。
 
