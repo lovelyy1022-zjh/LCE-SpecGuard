@@ -1,0 +1,78 @@
+{
+  "checks": 195,
+  "engine": {
+    "branches": 30,
+    "cleanEdited": 0,
+    "correct": 30,
+    "extra": 0,
+    "falseAlerts": 0,
+    "functional": 18,
+    "hits": 30,
+    "n": 30,
+    "positionHits": 26,
+    "positiveHits": 20,
+    "positives": 20,
+    "strict": 17
+  },
+  "freeze": "598ff61dee57de8ba05442be3f1da398bb49a776e55855a6b2b737a9458e48e7",
+  "groups": {
+    "0": {
+      "branches": 0,
+      "cleanEdited": 0,
+      "correct": 10,
+      "extra": 0,
+      "falseAlerts": 0,
+      "functional": 0,
+      "hits": 0,
+      "n": 10,
+      "positionHits": 0,
+      "positiveHits": 0,
+      "positives": 0,
+      "strict": 0
+    },
+    "1": {
+      "branches": 10,
+      "cleanEdited": 0,
+      "correct": 10,
+      "extra": 0,
+      "falseAlerts": 0,
+      "functional": 9,
+      "hits": 10,
+      "n": 10,
+      "positionHits": 9,
+      "positiveHits": 10,
+      "positives": 10,
+      "strict": 9
+    },
+    "2": {
+      "branches": 20,
+      "cleanEdited": 0,
+      "correct": 10,
+      "extra": 0,
+      "falseAlerts": 0,
+      "functional": 9,
+      "hits": 20,
+      "n": 10,
+      "positionHits": 17,
+      "positiveHits": 10,
+      "positives": 10,
+      "strict": 8
+    }
+  },
+  "model": {
+    "correct": 12,
+    "falseAlerts": 1,
+    "hits": 3,
+    "name": "qwen3:1.7b",
+    "pending": 0,
+    "seconds": 120.37
+  },
+  "parts": 345,
+  "runtime": {
+    "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+    "version": {
+      "version": "0.40.3"
+    }
+  },
+  "seal": "c430686026a876c870f7e7b0e0ddfaae15aeecbdc0bd2ea16932e483d7d431e5"
+}

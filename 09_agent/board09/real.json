@@ -1,0 +1,87 @@
+{
+  "all": {
+    "branches": 32,
+    "cleanEdited": 0,
+    "correct": 31,
+    "extra": 0,
+    "falseAlerts": 0,
+    "functional": 27,
+    "hits": 32,
+    "n": 31,
+    "positionHits": 32,
+    "positiveHits": 27,
+    "positives": 27,
+    "strict": 27
+  },
+  "digest": "bafa83aa2823d60d3bb609c06c021addc384e13eb6e5abb4667dbb9c4652a45b",
+  "exactOriginal": 27,
+  "groups": {
+    "clean": {
+      "branches": 0,
+      "cleanEdited": 0,
+      "correct": 4,
+      "extra": 0,
+      "falseAlerts": 0,
+      "functional": 0,
+      "hits": 0,
+      "n": 4,
+      "positionHits": 0,
+      "positiveHits": 0,
+      "positives": 0,
+      "strict": 0
+    },
+    "double": {
+      "branches": 10,
+      "cleanEdited": 0,
+      "correct": 5,
+      "extra": 0,
+      "falseAlerts": 0,
+      "functional": 5,
+      "hits": 10,
+      "n": 5,
+      "positionHits": 10,
+      "positiveHits": 5,
+      "positives": 5,
+      "strict": 5
+    },
+    "single": {
+      "branches": 22,
+      "cleanEdited": 0,
+      "correct": 22,
+      "extra": 0,
+      "falseAlerts": 0,
+      "functional": 22,
+      "hits": 22,
+      "n": 22,
+      "positionHits": 22,
+      "positiveHits": 22,
+      "positives": 22,
+      "strict": 22
+    }
+  },
+  "inventory": [
+    {
+      "contacts": 74,
+      "covered": 4,
+      "passives": 15
+    },
+    {
+      "contacts": 50,
+      "covered": 1,
+      "passives": 5
+    },
+    {
+      "contacts": 26,
+      "covered": 2,
+      "passives": 4
+    },
+    {
+      "contacts": 38,
+      "covered": 4,
+      "passives": 8
+    }
+  ],
+  "outsideEdits": 0,
+  "outsideFlags": 0,
+  "unassessed": 21
+}

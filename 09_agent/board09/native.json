@@ -1,0 +1,33 @@
+{
+  "completedRuns": 2,
+  "corrected": 2,
+  "detected": 2,
+  "distinctDesigns": 1,
+  "drcAfter": 0,
+  "drcBefore": 0,
+  "drcPassed": true,
+  "ercAfter": {
+    "ATTRMATCHCODE": 1
+  },
+  "ercBefore": {
+    "ATTRMATCHCODE": 1
+  },
+  "ercPassed": false,
+  "ercTypes": {
+    "warn": 1
+  },
+  "ercUnchanged": true,
+  "injected": 2,
+  "interruptedSetupBeforeRepair": 1,
+  "matchedPads": 8,
+  "pcbValuesRestored": true,
+  "releaseReady": false,
+  "reopened": true,
+  "rollbackVerified": true,
+  "sameResultOnFreshProject": true,
+  "scope": "new headless divider fixture, value attributes only",
+  "sourceRestored": true,
+  "tracks": 10,
+  "verifiedRepair": true,
+  "verifiedRollbackProbes": 1
+}
