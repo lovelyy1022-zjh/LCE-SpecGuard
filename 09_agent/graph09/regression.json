@@ -1,0 +1,116 @@
+{
+  "cases": 59,
+  "code": {
+    "contracts_graph.py": "68c72adf61a12c044254ae90607d11ad9e0d5b156345340d16e31f4421815de9",
+    "inject_graph.py": "b34ea545b16ea02ad4c10f1957eae21e07b505a77965a37ea7334d62eb68c4f1"
+  },
+  "current": {
+    "all": {
+      "exact": 59,
+      "found": 73,
+      "lost": 0,
+      "missed": 0,
+      "unexpected": 0,
+      "variants": 59,
+      "wanted": 73
+    },
+    "combined": {
+      "exact": 20,
+      "found": 43,
+      "lost": 0,
+      "missed": 0,
+      "unexpected": 0,
+      "variants": 20,
+      "wanted": 43
+    },
+    "control": {
+      "exact": 9,
+      "found": 0,
+      "lost": 0,
+      "missed": 0,
+      "unexpected": 0,
+      "variants": 9,
+      "wanted": 0
+    },
+    "legacy": {
+      "exact": 12,
+      "found": 12,
+      "lost": 0,
+      "missed": 0,
+      "unexpected": 0,
+      "variants": 12,
+      "wanted": 12
+    },
+    "new": {
+      "exact": 18,
+      "found": 18,
+      "lost": 0,
+      "missed": 0,
+      "unexpected": 0,
+      "variants": 18,
+      "wanted": 18
+    }
+  },
+  "layoutVariants": 3,
+  "pilot": {
+    "exact": 53,
+    "found": 72,
+    "lost": 7,
+    "missed": 1,
+    "unexpected": 0,
+    "variants": 59,
+    "wanted": 73
+  },
+  "plan": "17b9aef877bd4ba43ca677ebc7de288296d2eda9ba4cffb2fb62d909e9e34d9e",
+  "previous": {
+    "all": {
+      "exact": 42,
+      "found": 54,
+      "lost": 7,
+      "missed": 19,
+      "unexpected": 0,
+      "variants": 59,
+      "wanted": 73
+    },
+    "combined": {
+      "exact": 12,
+      "found": 33,
+      "lost": 5,
+      "missed": 10,
+      "unexpected": 0,
+      "variants": 20,
+      "wanted": 43
+    },
+    "control": {
+      "exact": 9,
+      "found": 0,
+      "lost": 0,
+      "missed": 0,
+      "unexpected": 0,
+      "variants": 9,
+      "wanted": 0
+    },
+    "legacy": {
+      "exact": 12,
+      "found": 12,
+      "lost": 0,
+      "missed": 0,
+      "unexpected": 0,
+      "variants": 12,
+      "wanted": 12
+    },
+    "new": {
+      "exact": 9,
+      "found": 9,
+      "lost": 2,
+      "missed": 9,
+      "unexpected": 0,
+      "variants": 18,
+      "wanted": 18
+    }
+  },
+  "projects": 3,
+  "restored": 59,
+  "seal": "02602e52a32afa09e74226d4a741bb5f8fe7b9e5f0f09cd54327f9f6829760ac",
+  "source": "221c3d31ae7e14d48c5fc6e1865cdd51b9254330720dc244283ed328d21d9981"
+}

@@ -1,5 +1,14 @@
 # LCE-SpecGuard
 
+## 开发分支 · 09 电路图推理与反事实验证
+
+[图推理、同组实测与副本回归](09_agent/graph09/README.md)覆盖 24 对全新合成电路。相对上一版交付入口，综合准确率从 90% 升至 100%，缺陷检出率从 88.46% 升至 100%。增益来自新增支持的混合反相器链和门控复位。另在 3 份工程导出副本上完成 59 个回归变体。默认只读，模型仅供复核。
+
+~~~powershell
+python -B -X utf8 09_agent/graph09/trial_graph.py examples tmp/graph-examples
+python -B -X utf8 09_agent/graph09/review_graph.py tmp/graph-examples/g01a.json
+~~~
+
 ## 开发分支 · 09 本机大小模型对照
 
 [Qwen3 同组实测与真实工程副本注入](09_agent/scale09/README.md)覆盖 16 张新合成板。1.7B 换为 4B 后，合并准确率从 57.14% 升至 60.71%，缺陷检出率从 57.14% 升至 58.93%，多检出 1 项并多误报 3 项。另做的工程副本规则回归命中 12/12。默认只读离线，模型仅供复核。
