@@ -1,0 +1,456 @@
+{
+  "byBank": {
+    "anode": {
+      "cleanEdited": 0,
+      "correct": 6,
+      "detected": 6,
+      "edited": 6,
+      "exact": 6,
+      "falseAlarm": 0,
+      "hits": 6,
+      "n": 6,
+      "positive": 6,
+      "sites": 6,
+      "strict": 6
+    },
+    "c": {
+      "cleanEdited": 0,
+      "correct": 6,
+      "detected": 6,
+      "edited": 6,
+      "exact": 1,
+      "falseAlarm": 0,
+      "hits": 6,
+      "n": 6,
+      "positive": 6,
+      "sites": 6,
+      "strict": 6
+    },
+    "clean": {
+      "cleanEdited": 0,
+      "correct": 12,
+      "detected": 0,
+      "edited": 0,
+      "exact": 0,
+      "falseAlarm": 0,
+      "hits": 0,
+      "n": 12,
+      "positive": 0,
+      "sites": 0,
+      "strict": 0
+    },
+    "double": {
+      "cleanEdited": 0,
+      "correct": 12,
+      "detected": 12,
+      "edited": 10,
+      "exact": 7,
+      "falseAlarm": 0,
+      "hits": 24,
+      "n": 12,
+      "positive": 12,
+      "sites": 24,
+      "strict": 10
+    },
+    "gate": {
+      "cleanEdited": 0,
+      "correct": 6,
+      "detected": 6,
+      "edited": 5,
+      "exact": 5,
+      "falseAlarm": 0,
+      "hits": 6,
+      "n": 6,
+      "positive": 6,
+      "sites": 6,
+      "strict": 5
+    },
+    "mos": {
+      "cleanEdited": 0,
+      "correct": 6,
+      "detected": 6,
+      "edited": 5,
+      "exact": 5,
+      "falseAlarm": 0,
+      "hits": 6,
+      "n": 6,
+      "positive": 6,
+      "sites": 6,
+      "strict": 5
+    },
+    "r": {
+      "cleanEdited": 0,
+      "correct": 6,
+      "detected": 6,
+      "edited": 4,
+      "exact": 2,
+      "falseAlarm": 0,
+      "hits": 6,
+      "n": 6,
+      "positive": 6,
+      "sites": 6,
+      "strict": 4
+    },
+    "shunt": {
+      "cleanEdited": 0,
+      "correct": 6,
+      "detected": 6,
+      "edited": 5,
+      "exact": 5,
+      "falseAlarm": 0,
+      "hits": 6,
+      "n": 6,
+      "positive": 6,
+      "sites": 6,
+      "strict": 5
+    }
+  },
+  "byReal": {
+    "C-large": {
+      "cleanEdited": 0,
+      "correct": 4,
+      "detected": 4,
+      "edited": 0,
+      "exact": 0,
+      "falseAlarm": 0,
+      "hits": 4,
+      "n": 4,
+      "positive": 4,
+      "sites": 4,
+      "strict": 0
+    },
+    "C-mild": {
+      "cleanEdited": 0,
+      "correct": 0,
+      "detected": 0,
+      "edited": 0,
+      "exact": 0,
+      "falseAlarm": 0,
+      "hits": 0,
+      "n": 4,
+      "positive": 4,
+      "sites": 4,
+      "strict": 0
+    },
+    "R-large": {
+      "cleanEdited": 0,
+      "correct": 4,
+      "detected": 4,
+      "edited": 0,
+      "exact": 0,
+      "falseAlarm": 0,
+      "hits": 4,
+      "n": 5,
+      "positive": 5,
+      "sites": 5,
+      "strict": 0
+    },
+    "R-mild": {
+      "cleanEdited": 0,
+      "correct": 0,
+      "detected": 0,
+      "edited": 0,
+      "exact": 0,
+      "falseAlarm": 0,
+      "hits": 0,
+      "n": 5,
+      "positive": 5,
+      "sites": 5,
+      "strict": 0
+    },
+    "clean": {
+      "cleanEdited": 0,
+      "correct": 5,
+      "detected": 0,
+      "edited": 0,
+      "exact": 0,
+      "falseAlarm": 0,
+      "hits": 0,
+      "n": 5,
+      "positive": 0,
+      "sites": 0,
+      "strict": 0
+    },
+    "double": {
+      "cleanEdited": 0,
+      "correct": 5,
+      "detected": 5,
+      "edited": 5,
+      "exact": 5,
+      "falseAlarm": 0,
+      "hits": 10,
+      "n": 5,
+      "positive": 5,
+      "sites": 10,
+      "strict": 5
+    },
+    "gap": {
+      "cleanEdited": 0,
+      "correct": 5,
+      "detected": 5,
+      "edited": 5,
+      "exact": 5,
+      "falseAlarm": 0,
+      "hits": 5,
+      "n": 5,
+      "positive": 5,
+      "sites": 5,
+      "strict": 5
+    },
+    "missing": {
+      "cleanEdited": 0,
+      "correct": 5,
+      "detected": 5,
+      "edited": 0,
+      "exact": 0,
+      "falseAlarm": 0,
+      "hits": 5,
+      "n": 5,
+      "positive": 5,
+      "sites": 5,
+      "strict": 0
+    },
+    "net": {
+      "cleanEdited": 0,
+      "correct": 5,
+      "detected": 5,
+      "edited": 5,
+      "exact": 5,
+      "falseAlarm": 0,
+      "hits": 5,
+      "n": 5,
+      "positive": 5,
+      "sites": 5,
+      "strict": 5
+    },
+    "open": {
+      "cleanEdited": 0,
+      "correct": 5,
+      "detected": 5,
+      "edited": 5,
+      "exact": 5,
+      "falseAlarm": 0,
+      "hits": 5,
+      "n": 5,
+      "positive": 5,
+      "sites": 5,
+      "strict": 5
+    },
+    "swap": {
+      "cleanEdited": 0,
+      "correct": 5,
+      "detected": 5,
+      "edited": 5,
+      "exact": 5,
+      "falseAlarm": 0,
+      "hits": 5,
+      "n": 5,
+      "positive": 5,
+      "sites": 5,
+      "strict": 5
+    },
+    "value": {
+      "cleanEdited": 0,
+      "correct": 5,
+      "detected": 5,
+      "edited": 5,
+      "exact": 5,
+      "falseAlarm": 0,
+      "hits": 5,
+      "n": 5,
+      "positive": 5,
+      "sites": 5,
+      "strict": 5
+    }
+  },
+  "inventory": [
+    {
+      "connected": 13,
+      "pads": 41,
+      "project": 4,
+      "rc": 7,
+      "rc_tested": 7,
+      "tested": 9,
+      "tests": {
+        "NMOS translation": 2,
+        "pull": 5,
+        "storage": 2
+      }
+    },
+    {
+      "connected": 14,
+      "pads": 40,
+      "project": 0,
+      "rc": 8,
+      "rc_tested": 8,
+      "tested": 12,
+      "tests": {
+        "NMOS translation": 4,
+        "pull": 8
+      }
+    },
+    {
+      "connected": 14,
+      "pads": 35,
+      "project": 1,
+      "rc": 4,
+      "rc_tested": 2,
+      "tested": 2,
+      "tests": {
+        "pull": 1,
+        "storage": 1
+      }
+    },
+    {
+      "connected": 8,
+      "pads": 28,
+      "project": 2,
+      "rc": 6,
+      "rc_tested": 6,
+      "tested": 6,
+      "tests": {
+        "pull": 5,
+        "storage": 1
+      }
+    },
+    {
+      "connected": 7,
+      "pads": 23,
+      "project": 3,
+      "rc": 4,
+      "rc_tested": 4,
+      "tested": 4,
+      "tests": {
+        "pull": 3,
+        "storage": 1
+      }
+    }
+  ],
+  "layout": {
+    "cleanEdited": 0,
+    "correct": 40,
+    "detected": 35,
+    "edited": 30,
+    "exact": 30,
+    "falseAlarm": 0,
+    "hits": 40,
+    "n": 40,
+    "positive": 35,
+    "sites": 40,
+    "strict": 30
+  },
+  "projects": [
+    {
+      "cleanEdited": 0,
+      "correct": 9,
+      "detected": 8,
+      "edited": 6,
+      "exact": 6,
+      "falseAlarm": 0,
+      "hits": 9,
+      "n": 10,
+      "positive": 9,
+      "sites": 10,
+      "strict": 6
+    },
+    {
+      "cleanEdited": 0,
+      "correct": 9,
+      "detected": 8,
+      "edited": 6,
+      "exact": 6,
+      "falseAlarm": 0,
+      "hits": 9,
+      "n": 12,
+      "positive": 11,
+      "sites": 12,
+      "strict": 6
+    },
+    {
+      "cleanEdited": 0,
+      "correct": 10,
+      "detected": 9,
+      "edited": 6,
+      "exact": 6,
+      "falseAlarm": 0,
+      "hits": 10,
+      "n": 12,
+      "positive": 11,
+      "sites": 12,
+      "strict": 6
+    },
+    {
+      "cleanEdited": 0,
+      "correct": 10,
+      "detected": 9,
+      "edited": 6,
+      "exact": 6,
+      "falseAlarm": 0,
+      "hits": 10,
+      "n": 12,
+      "positive": 11,
+      "sites": 12,
+      "strict": 6
+    },
+    {
+      "cleanEdited": 0,
+      "correct": 10,
+      "detected": 9,
+      "edited": 6,
+      "exact": 6,
+      "falseAlarm": 0,
+      "hits": 10,
+      "n": 12,
+      "positive": 11,
+      "sites": 12,
+      "strict": 6
+    }
+  ],
+  "real": {
+    "cleanEdited": 0,
+    "correct": 48,
+    "detected": 43,
+    "edited": 30,
+    "exact": 30,
+    "falseAlarm": 0,
+    "hits": 48,
+    "n": 58,
+    "positive": 53,
+    "sites": 58,
+    "strict": 30
+  },
+  "runtime": {
+    "simulator": "ngspice-44.2"
+  },
+  "seal": {
+    "freeze": "124f21e03a967f37de225689c69bdbaf3ac2cccb7867e4897b08a93419160290",
+    "output": "6bb45fb05edc588702a3d9e558e4dc2789afca77f776eba9b3ab1b561f6b96f5"
+  },
+  "shared": {
+    "cleanEdited": 0,
+    "correct": 8,
+    "detected": 8,
+    "edited": 0,
+    "exact": 0,
+    "falseAlarm": 0,
+    "hits": 8,
+    "n": 18,
+    "positive": 18,
+    "sites": 18,
+    "strict": 0
+  },
+  "stages": 294,
+  "synthetic": {
+    "cleanEdited": 0,
+    "correct": 60,
+    "detected": 48,
+    "edited": 41,
+    "exact": 31,
+    "falseAlarm": 0,
+    "hits": 60,
+    "n": 60,
+    "positive": 48,
+    "sites": 60,
+    "strict": 41
+  }
+}

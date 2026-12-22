@@ -1,0 +1,32 @@
+{
+  "beforeDRC": 0,
+  "changedNet": "LED_K",
+  "counts": {
+    "arcs": 0,
+    "components": 31,
+    "lines": 307,
+    "nets": 25,
+    "pads": 109,
+    "vias": 15
+  },
+  "erc": {
+    "ATTRMATCHCODE": 1,
+    "CHECKFLOATPIN": 1,
+    "OBJECTOUTSIDESHEET": 1
+  },
+  "ercPassed": false,
+  "finalDRC": 0,
+  "geometryRestored": true,
+  "newSegments": 2,
+  "openDRC": 2,
+  "originalUnchanged": true,
+  "releaseReady": false,
+  "reopened": true,
+  "replaced": true,
+  "rollbacks": 1,
+  "routeDRC": [
+    3,
+    0
+  ],
+  "selected": "0603WAF2203T5E"
+}
