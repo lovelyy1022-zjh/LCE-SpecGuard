@@ -1,5 +1,6 @@
 """Read-only component-to-component review with a separate raw model track."""
 import argparse
+from decimal import Decimal
 import json
 from pathlib import Path
 import sys
@@ -13,7 +14,8 @@ from focused import question
 from review_focus import Offline
 from agent import save
 
-VERSION = "09.joint.1"
+TRIAL_VERSION = "09.joint.1"
+VERSION = "09.joint.2"
 HIGH = "high_to_low"
 CLEAR = "no_high_to_low"
 PENDING = "pending"
@@ -76,7 +78,9 @@ def link(rows, source):
         return dict(driver=None, receivers=[], exposed=[], verdict=PENDING)
     driver, = [r for r in rows if r["id"]==source]
     loads = [r for r in rows if r["id"] != source]
-    exposed = [x["at"] for x in loads if driver["volts"] > x["volts"] + 0.05]
+    # Compare nominal decimal voltages exactly at the inclusive 50 mV boundary.
+    threshold = Decimal(str(driver["volts"])) - Decimal("0.05")
+    exposed = [x["at"] for x in loads if Decimal(str(x["volts"])) < threshold]
     return dict(driver=driver["at"], receivers=[x["at"] for x in loads], exposed=exposed,
                 verdict=HIGH if exposed else CLEAR)
 
@@ -101,7 +105,7 @@ def prompt(net, rows, direction_only):
                     legacy.schema(**enums))
 
 
-def signal(view, card, ask):
+def signal(view, card, ask, guard_order=True):
     net = card["net"]
     rows, gap = endpoint_table(view,card)
     fixed = None
@@ -124,7 +128,18 @@ def signal(view, card, ask):
         issues.append("voltage-or-evidence")
     answer = first["source"]
     if issues:
-        answer = ask("direction",lambda:prompt(net,rows,True))["source"]
+        # Relabel positions on reversal. Compare physical endpoints, never two identical letters.
+        second = rows
+        if guard_order and not fixed:
+            second = [dict(r,id=rows[i]["id"]) for i,r in enumerate(reversed(rows))]
+        choice = ask("direction",lambda:prompt(net,second,True))["source"]
+        if second is not rows:
+            by_pin = {r["at"]:r["id"] for r in rows}
+            translated = {r["id"]:by_pin[r["at"]] for r in second}
+            answer = translated.get(choice,"?")
+            item["reversedChoice"] = choice
+        else:
+            answer = choice
         item["recheck"] = answer
     if fixed:
         # A model cannot negate a well-defined interface or its numeric comparison.
@@ -139,9 +154,10 @@ def signal(view, card, ask):
     return item
 
 
-def review(raw, client=None):
+def review(raw, client=None, *, guard_order=True):
     engine = StagedReview(raw, Offline())
-    run = dict(version=VERSION,inputSha256=engine.run["inputSha256"],readOnly=True,executed=False,
+    run = dict(version=VERSION if guard_order else TRIAL_VERSION,
+               inputSha256=engine.run["inputSha256"],readOnly=True,executed=False,
                ready=False,items=[],requests=[],failures=[],mode="local" if client else "rules")
     nets = sorted(engine.view.nets)
     require(0<len(nets)<=legacy.LIMIT,"net budget")
@@ -168,7 +184,7 @@ def review(raw, client=None):
             return rec["parsed"]
 
         try:
-            item = signal(engine.view,card,ask if client else None)
+            item = signal(engine.view,card,ask if client else None,guard_order)
         except Exception as exc:
             run["failures"].append(dict(net=net,error=type(exc).__name__))
             item = signal(engine.view,card,None)
@@ -194,6 +210,8 @@ def report(run):
                       f"低压接收端 {', '.join(y['exposed']) or '无已确认对象'}。",
                       f"- 依据 {x['source']}，模型首答 {x['model']}，复核 {x.get('recheck','无')}，"
                       f"分歧 {x['conflicts']}，备注 {x['reason'] or '无'}。"]
+            if "reversedChoice" in x:
+                lines.append(f"- 换序后原答 {x['reversedChoice']}，已按物理引脚映射回原编号比较。")
         else:
             e = x["electrical"]
             lines += [f"- 芯片脚 {', '.join(e['pins'])}，目标 {e.get('destination','待查')}，"
@@ -221,7 +239,8 @@ def main():
     inspect_snapshot(raw)
     a.out.mkdir(parents=True,exist_ok=False)
     client=Local(a.out) if a.local else Replay(a.replay) if a.replay else None
-    run=review(raw,client)
+    historical=a.replay and read(a.replay/"review.json")["version"]==TRIAL_VERSION
+    run=review(raw,client,guard_order=not historical)
     if a.replay:
         require(not client.invalid and not client.records,"unmatched wire")
         proto.guard(run,read(a.replay/"review.json"))
