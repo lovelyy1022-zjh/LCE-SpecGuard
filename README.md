@@ -18,7 +18,9 @@ python -B -X utf8 09_agent/focused09/review_focus.py --input 09_agent/frozen/cas
 |08|[可信报告](scripts/report08.py)|区分建议、执行、验证与回滚|
 |09|[定向复核](09_agent/focused09/focused.py)|逐负载筛查，保留已经核实的回答|
 
-核心库统一放在 src，09_agent 保留增量入口和测试电路。工程注册表使用离线占位标识。库中没有厂家原件，缺少文件时耐压结果为待查。当前仅完成离线开发验证，ready=false。早期版本及其演示能力见下文。
+核心库统一放在 src，09_agent 保留增量入口和测试电路。工程注册表使用离线占位标识。库中没有厂家原件，缺少文件时耐压结果为待查。早期版本及其演示能力见下文。
+
+[定向复核本机实测](09_agent/holdout09/README.md)覆盖 20 张新合成板。首答正确 10/80，复核后正确 39/80，检出 12/34 个注入缺陷。当前仍为 `ready=false`。
 
 ~~~powershell
 python -m pip install pytest

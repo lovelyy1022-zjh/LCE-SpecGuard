@@ -1,0 +1,1186 @@
+{
+  "freeze": "bef4e300a3f5f1f4dc1e48b46eff3535257630e86f9c068a09e25bd3cb6aeec9",
+  "seal": "6f6e441d4f3d9f8b562f32d6a35cd2621352d23e35cf354e38bdedd026158251",
+  "ready": false,
+  "seconds": 649.42,
+  "boards": {
+    "b01": {
+      "items": [
+        {
+          "index": 0,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 1,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 2,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 3,
+          "task": "rating",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 4,
+          "task": "rating",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 5,
+          "task": "rating",
+          "first": true,
+          "final": true,
+          "supported": null,
+          "rechecked": false,
+          "defect": false
+        }
+      ],
+      "phases": {
+        "first": 2,
+        "again": 1,
+        "rating": 1,
+        "rating_again": 1
+      },
+      "secondsByPhase": {
+        "first": 30.407,
+        "again": 19.047,
+        "rating": 10.094,
+        "rating_again": 7.062
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 0,
+      "injected": 2,
+      "hits": 0
+    },
+    "b02": {
+      "items": [
+        {
+          "index": 0,
+          "task": "rating",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 1,
+          "task": "power",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 2,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 3,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        }
+      ],
+      "phases": {
+        "first": 4,
+        "again": 3,
+        "rating": 1,
+        "rating_again": 1
+      },
+      "secondsByPhase": {
+        "first": 20.671,
+        "again": 22.235,
+        "rating": 5.032,
+        "rating_again": 5.203
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 0,
+      "injected": 0,
+      "hits": 0
+    },
+    "b03": {
+      "items": [
+        {
+          "index": 0,
+          "task": "rating",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 1,
+          "task": "power",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 2,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 3,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        }
+      ],
+      "phases": {
+        "first": 4,
+        "again": 3,
+        "rating": 1,
+        "rating_again": 1
+      },
+      "secondsByPhase": {
+        "first": 15.376,
+        "again": 16.453,
+        "rating": 5.125,
+        "rating_again": 5.796
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 0,
+      "injected": 2,
+      "hits": 0
+    },
+    "b04": {
+      "items": [
+        {
+          "index": 0,
+          "task": "power",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 2,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        }
+      ],
+      "phases": {
+        "first": 4,
+        "again": 3
+      },
+      "secondsByPhase": {
+        "first": 12.077,
+        "again": 12.703
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 0,
+      "injected": 3,
+      "hits": 0
+    },
+    "b05": {
+      "items": [
+        {
+          "index": 0,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 1,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 2,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": true
+        }
+      ],
+      "phases": {
+        "first": 2,
+        "again": 1
+      },
+      "secondsByPhase": {
+        "first": 11.985,
+        "again": 11.578
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 3,
+      "injected": 3,
+      "hits": 3
+    },
+    "b06": {
+      "items": [
+        {
+          "index": 0,
+          "task": "rating",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 1,
+          "task": "rating",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 3,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 4,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        }
+      ],
+      "phases": {
+        "first": 4,
+        "again": 3,
+        "rating": 1,
+        "rating_again": 1
+      },
+      "secondsByPhase": {
+        "first": 12.312,
+        "again": 14.079,
+        "rating": 5.281,
+        "rating_again": 3.938
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 0,
+      "injected": 2,
+      "hits": 0
+    },
+    "b07": {
+      "items": [
+        {
+          "index": 0,
+          "task": "input",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 1,
+          "task": "input",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 2,
+          "task": "input",
+          "first": true,
+          "final": true,
+          "supported": true,
+          "rechecked": false,
+          "defect": true
+        },
+        {
+          "index": 3,
+          "task": "rating",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 4,
+          "task": "rating",
+          "first": true,
+          "final": true,
+          "supported": null,
+          "rechecked": false,
+          "defect": false
+        }
+      ],
+      "phases": {
+        "first": 4,
+        "again": 1,
+        "rating": 1,
+        "rating_again": 1
+      },
+      "secondsByPhase": {
+        "first": 15.5,
+        "again": 7.391,
+        "rating": 5.235,
+        "rating_again": 3.922
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 2,
+      "injected": 3,
+      "hits": 2
+    },
+    "b08": {
+      "items": [
+        {
+          "index": 0,
+          "task": "input",
+          "first": false,
+          "final": false,
+          "supported": null,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 1,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 2,
+          "task": "input",
+          "first": true,
+          "final": true,
+          "supported": true,
+          "rechecked": false,
+          "defect": true
+        },
+        {
+          "index": 3,
+          "task": "rating",
+          "first": true,
+          "final": true,
+          "supported": null,
+          "rechecked": false,
+          "defect": false
+        }
+      ],
+      "phases": {
+        "first": 3,
+        "again": 1,
+        "rating": 1
+      },
+      "secondsByPhase": {
+        "first": 13.922,
+        "again": 6.625,
+        "rating": 3.625
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 1,
+      "injected": 1,
+      "hits": 1
+    },
+    "b09": {
+      "items": [
+        {
+          "index": 0,
+          "task": "rating",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 1,
+          "task": "power",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 2,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 3,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        }
+      ],
+      "phases": {
+        "first": 4,
+        "again": 3,
+        "rating": 1,
+        "rating_again": 1
+      },
+      "secondsByPhase": {
+        "first": 11.765,
+        "again": 12.954,
+        "rating": 3.39,
+        "rating_again": 3.672
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 0,
+      "injected": 2,
+      "hits": 0
+    },
+    "b10": {
+      "items": [
+        {
+          "index": 0,
+          "task": "input",
+          "first": true,
+          "final": true,
+          "supported": true,
+          "rechecked": false,
+          "defect": true
+        },
+        {
+          "index": 1,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 2,
+          "task": "input",
+          "first": false,
+          "final": false,
+          "supported": null,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 3,
+          "task": "rating",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 4,
+          "task": "rating",
+          "first": true,
+          "final": true,
+          "supported": null,
+          "rechecked": false,
+          "defect": false
+        }
+      ],
+      "phases": {
+        "first": 4,
+        "again": 1,
+        "rating": 1,
+        "rating_again": 1
+      },
+      "secondsByPhase": {
+        "first": 15.907,
+        "again": 7.687,
+        "rating": 5.625,
+        "rating_again": 3.547
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 1,
+      "injected": 1,
+      "hits": 1
+    },
+    "b11": {
+      "items": [
+        {
+          "index": 0,
+          "task": "power",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 1,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 2,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        }
+      ],
+      "phases": {
+        "first": 4,
+        "again": 3
+      },
+      "secondsByPhase": {
+        "first": 12.703,
+        "again": 14.234
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 0,
+      "injected": 2,
+      "hits": 0
+    },
+    "b12": {
+      "items": [
+        {
+          "index": 0,
+          "task": "rating",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 1,
+          "task": "rating",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 2,
+          "task": "power",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 3,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 4,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        }
+      ],
+      "phases": {
+        "first": 4,
+        "again": 3,
+        "rating": 1,
+        "rating_again": 1
+      },
+      "secondsByPhase": {
+        "first": 18.266,
+        "again": 21.391,
+        "rating": 5.296,
+        "rating_again": 4.532
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 0,
+      "injected": 1,
+      "hits": 0
+    },
+    "b13": {
+      "items": [
+        {
+          "index": 0,
+          "task": "input",
+          "first": true,
+          "final": true,
+          "supported": true,
+          "rechecked": false,
+          "defect": true
+        },
+        {
+          "index": 1,
+          "task": "input",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 2,
+          "task": "rating",
+          "first": true,
+          "final": true,
+          "supported": null,
+          "rechecked": false,
+          "defect": false
+        }
+      ],
+      "phases": {
+        "first": 4,
+        "again": 1,
+        "rating": 1
+      },
+      "secondsByPhase": {
+        "first": 13.828,
+        "again": 5.625,
+        "rating": 3.891
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 1,
+      "injected": 2,
+      "hits": 1
+    },
+    "b14": {
+      "items": [
+        {
+          "index": 0,
+          "task": "rating",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 1,
+          "task": "power",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 2,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 3,
+          "task": "bus",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        }
+      ],
+      "phases": {
+        "first": 4,
+        "again": 3,
+        "rating": 1,
+        "rating_again": 1
+      },
+      "secondsByPhase": {
+        "first": 14.968,
+        "again": 17.235,
+        "rating": 3.656,
+        "rating_again": 3.938
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 0,
+      "injected": 2,
+      "hits": 0
+    },
+    "b15": {
+      "items": [
+        {
+          "index": 0,
+          "task": "input",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 1,
+          "task": "input",
+          "first": true,
+          "final": true,
+          "supported": true,
+          "rechecked": false,
+          "defect": true
+        }
+      ],
+      "phases": {
+        "first": 3,
+        "again": 1
+      },
+      "secondsByPhase": {
+        "first": 8.922,
+        "again": 2.907
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 1,
+      "injected": 2,
+      "hits": 1
+    },
+    "b16": {
+      "items": [
+        {
+          "index": 0,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 1,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 2,
+          "task": "rating",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 3,
+          "task": "rating",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        }
+      ],
+      "phases": {
+        "first": 3,
+        "again": 1,
+        "rating": 1,
+        "rating_again": 1
+      },
+      "secondsByPhase": {
+        "first": 10.219,
+        "again": 7.281,
+        "rating": 4.969,
+        "rating_again": 4.063
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 2,
+      "injected": 2,
+      "hits": 2
+    },
+    "b17": {
+      "items": [
+        {
+          "index": 0,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 1,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 2,
+          "task": "rating",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 3,
+          "task": "rating",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        }
+      ],
+      "phases": {
+        "first": 2,
+        "again": 1,
+        "rating": 1,
+        "rating_again": 1
+      },
+      "secondsByPhase": {
+        "first": 8.594,
+        "again": 6.421,
+        "rating": 4.641,
+        "rating_again": 4.453
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 0,
+      "injected": 1,
+      "hits": 0
+    },
+    "b18": {
+      "items": [
+        {
+          "index": 0,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 1,
+          "task": "input",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 2,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 3,
+          "task": "rating",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": true
+        }
+      ],
+      "phases": {
+        "first": 3,
+        "again": 1,
+        "rating": 1,
+        "rating_again": 1
+      },
+      "secondsByPhase": {
+        "first": 11.563,
+        "again": 10.0,
+        "rating": 3.843,
+        "rating_again": 3.64
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 1,
+      "injected": 2,
+      "hits": 1
+    },
+    "b19": {
+      "items": [
+        {
+          "index": 0,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 1,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 2,
+          "task": "input",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 3,
+          "task": "rating",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        },
+        {
+          "index": 4,
+          "task": "rating",
+          "first": false,
+          "final": true,
+          "supported": true,
+          "rechecked": true,
+          "defect": false
+        }
+      ],
+      "phases": {
+        "first": 3,
+        "again": 1,
+        "rating": 1,
+        "rating_again": 1
+      },
+      "secondsByPhase": {
+        "first": 12.327,
+        "again": 9.047,
+        "rating": 5.312,
+        "rating_again": 4.141
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 0,
+      "injected": 0,
+      "hits": 0
+    },
+    "b20": {
+      "items": [
+        {
+          "index": 0,
+          "task": "input",
+          "first": false,
+          "final": false,
+          "supported": false,
+          "rechecked": true,
+          "defect": true
+        },
+        {
+          "index": 1,
+          "task": "rating",
+          "first": false,
+          "final": false,
+          "supported": null,
+          "rechecked": false,
+          "defect": false
+        },
+        {
+          "index": 2,
+          "task": "rating",
+          "first": false,
+          "final": false,
+          "supported": null,
+          "rechecked": false,
+          "defect": false
+        }
+      ],
+      "phases": {
+        "first": 3,
+        "again": 1,
+        "rating": 1
+      },
+      "secondsByPhase": {
+        "first": 7.797,
+        "again": 4.297,
+        "rating": 4.234
+      },
+      "finalized": true,
+      "failures": 0,
+      "proposals": 0,
+      "executed": false,
+      "acceptedPlans": 0,
+      "confirmed": 0,
+      "injected": 1,
+      "hits": 0
+    }
+  }
+}
