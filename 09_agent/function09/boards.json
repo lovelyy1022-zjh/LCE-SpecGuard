@@ -1,0 +1,65 @@
+[
+  {
+    "commit": "5b12736f17d53d22d9dc4287e4f2129bc876d180",
+    "files": {
+      "brd": "f6d78f2fafefde30ca0158e79a9ff9418baab7ee3a03571ba61d1815d04dc6d5",
+      "sch": "ee4a3b7e1662ad9be98995bd9b6d29e7b7c68b1a676033cd5eadeee1dae56511"
+    },
+    "repo": "adafruit/Adafruit-MAX31855-breakout-board",
+    "stem": "Adafruit_MAX31855 v2"
+  },
+  {
+    "commit": "59ed646dfbeafb9d4124db583fe9df9532cd3a07",
+    "files": {
+      "brd": "c72005c41e2ddad31836009a1eb815eabe01bfc849755816eae7ba56cfa12bee",
+      "sch": "be651cae0e098265f5af2e47950b70ce9384ad0ac32d023d44cb6753997c2736"
+    },
+    "repo": "adafruit/Adafruit-MCP9600-PCB",
+    "stem": "Adafruit MCP9600"
+  },
+  {
+    "commit": "28187bf4de497bd6bcff28d3767473f78b46038d",
+    "files": {
+      "brd": "e00f287eefc0a0215b000706f5ae9f04696781d66c25c60ff1ac328126fcdda5",
+      "sch": "eef0a979581d1551756267ae02931e9b393ef56a8124662f5ec18fdeb145f366"
+    },
+    "repo": "adafruit/Adafruit-PAM8302-Mono-Amplifier-PCB",
+    "stem": "Adafruit PAM8302"
+  },
+  {
+    "commit": "06ba5d10b21cc80587420c7c02cbcea12b0caaa2",
+    "files": {
+      "brd": "b3e40a722ec27137ee080475e4fb17deb29d6d464540399707ac2cafabbe9c96",
+      "sch": "c45dae5010e663ab4351c166123de732b0bfef87b149182d15abf63e9aefd3d0"
+    },
+    "repo": "sparkfun/Qwiic_Accelerometer_MMA8452Q",
+    "stem": "Hardware/Qwiic_Accelerometer-MMA8452Q"
+  },
+  {
+    "commit": "17b39a30d9ea2ae5aa8e94abd94721c7a31928aa",
+    "files": {
+      "brd": "66d605d4561e8aa24a5ac8eda0232f7803251440bdd50e3e21097a5555b3121c",
+      "sch": "211b741b871ec55d8c79acee47c2c8f8ffbc3cc66ff5455232b30ff928122f1e"
+    },
+    "repo": "sparkfun/Qwiic_PIR",
+    "stem": "Hardware/Qwiic_PIR"
+  },
+  {
+    "commit": "af01991774b84238a18030e7f02f67c530ec456c",
+    "files": {
+      "brd": "cc03e494959d2951093f3621fd7b1702219af076d48c596a0a11a0c274ed9baa",
+      "sch": "60b745cf4decafb6cf0bd4e8c1a22d5e97432769f42d3311d27dc9a86e5aaaf9"
+    },
+    "repo": "sparkfun/Qwiic_Proximity_Sensor",
+    "stem": "Hardware/Qwiic Proximity Sensor - VCNL4040"
+  },
+  {
+    "commit": "ab136d756a781f9ff104c225318d1604af385aac",
+    "files": {
+      "brd": "5d42c75b75fe770cdee436ae9db418a850a37b304bc65e12195ecabf3f494533",
+      "sch": "cf0af9cd355648e56298580aaa822646dfd0b38716a44f55ebf5ee45292bf7a4"
+    },
+    "repo": "sparkfun/Qwiic_Scale",
+    "stem": "Hardware/Qwiic_Scale"
+  }
+]
