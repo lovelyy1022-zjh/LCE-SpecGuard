@@ -1,0 +1,21 @@
+{
+  "code": {
+    "../intent09/cosim.py": "c16e645fb5ea34ab4ff7c4fd2254d157b871579be46d1799172f4870c3b64dbc",
+    "../intent09/intent.py": "4d8ceda02a1fc97e7c10058533d0166e23d45e35ebf87b53a1b16faf1bd8bca9",
+    "../power09/bench_power.py": "7f63605b29ad7beefea42c6542d6b7b77e6bf45c64ab4a1f88dfb9ad3ac91b15",
+    "../power09/engine.py": "a6026e3131f58c0de6685a40e1d8f377b0a40fceb04eff74e977a11c8884b988",
+    "../power09/guard_power.py": "ca7faebc6561c315a513d7691b19ae91eaa1831a392d136a3cef94bf43110760",
+    "../power09/power.py": "9fca588cf01f59edca7511e7e274922ba59322cc39d9a42313753e1a5693df35",
+    "../spice09/eagle_spice.py": "50e236d15a57a721448fdaf9bce1f5c274baf69ff59658b32409d285b0968791",
+    "../spice09/simulator.py": "a45ac4d748e24aee5ba9166ba0295049f9e3116c1a5ad9b21dec0cb12bda9124",
+    "bench.py": "10e608a0cf08da32a6bceb0421d148915298105362897d0b5c5b9707f8a318be",
+    "boards.json": "c70fb4d0039ed82f7f0c1958682ed73545358aa43341182b261ef1782bfdca29",
+    "protocol.md": "9c749797b11d69182a23f31c20331bcdebcacacf925292b981100b3fdbcc11df",
+    "recover.py": "51f2039e0ec7cf38431b982d43fa54b674c1dc3826427d900390ed5e42ba4fd5",
+    "residual.py": "11e8aaae507860618beff2c9a97d3a948f3b5ae6cef1e51160c206aacb33bf79"
+  },
+  "count": 212,
+  "inputs": "610fe0a7c2f2d7a5f7d435963985805742db18b74fbcf0a96d9550ef749ee98c",
+  "labels": "4dadfc84901c0b3b7ae6eb212c19d90e1e852dfcaafecd63b79125fb32e90cfb",
+  "simulator": "ngspice-44.2"
+}
