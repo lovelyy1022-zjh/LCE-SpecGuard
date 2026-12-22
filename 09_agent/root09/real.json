@@ -1,0 +1,110 @@
+{
+  "all": {
+    "cleanEdited": 0,
+    "correct": 68,
+    "detected": 64,
+    "edited": 63,
+    "extraSites": 0,
+    "falseAlarm": 0,
+    "n": 76,
+    "oldCorrect": 29,
+    "oldDetected": 25,
+    "positions": 80,
+    "positive": 72,
+    "siteBranches": 71,
+    "sites": 70,
+    "strict": 62
+  },
+  "freeze": "f8657a03b3a2c770d946005c015e93b49384819fcb0a4daccf41454ba2b8e45a",
+  "groups": {
+    "clean": {
+      "cleanEdited": 0,
+      "correct": 4,
+      "detected": 0,
+      "edited": 0,
+      "extraSites": 0,
+      "falseAlarm": 0,
+      "n": 4,
+      "oldCorrect": 4,
+      "oldDetected": 0,
+      "positions": 0,
+      "positive": 0,
+      "siteBranches": 0,
+      "sites": 0,
+      "strict": 0
+    },
+    "double": {
+      "cleanEdited": 0,
+      "correct": 8,
+      "detected": 8,
+      "edited": 8,
+      "extraSites": 0,
+      "falseAlarm": 0,
+      "n": 8,
+      "oldCorrect": 3,
+      "oldDetected": 3,
+      "positions": 16,
+      "positive": 8,
+      "siteBranches": 15,
+      "sites": 15,
+      "strict": 7
+    },
+    "single": {
+      "cleanEdited": 0,
+      "correct": 56,
+      "detected": 56,
+      "edited": 55,
+      "extraSites": 0,
+      "falseAlarm": 0,
+      "n": 64,
+      "oldCorrect": 22,
+      "oldDetected": 22,
+      "positions": 64,
+      "positive": 64,
+      "siteBranches": 56,
+      "sites": 55,
+      "strict": 55
+    }
+  },
+  "inventory": [
+    {
+      "both": 13,
+      "connected": 24,
+      "contacts": 74,
+      "elements": 34,
+      "passives": 15,
+      "sensitive": 13,
+      "uncovered": []
+    },
+    {
+      "both": 4,
+      "connected": 13,
+      "contacts": 50,
+      "elements": 23,
+      "passives": 5,
+      "sensitive": 4,
+      "uncovered": []
+    },
+    {
+      "both": 3,
+      "connected": 9,
+      "contacts": 26,
+      "elements": 17,
+      "passives": 4,
+      "sensitive": 3,
+      "uncovered": [
+        "R3"
+      ]
+    },
+    {
+      "both": 8,
+      "connected": 14,
+      "contacts": 38,
+      "elements": 29,
+      "passives": 8,
+      "sensitive": 8,
+      "uncovered": []
+    }
+  ],
+  "seal": "84682e7516bec9f99aa7ca615064424b827f610dd789c31568f90b0b9b44c8d0"
+}

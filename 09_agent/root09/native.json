@@ -1,0 +1,53 @@
+{
+  "checked": 19,
+  "connectedPads": 98,
+  "corrected": 2,
+  "counts": {
+    "arcs": 0,
+    "components": 31,
+    "lines": 307,
+    "nets": 25,
+    "pads": 109,
+    "vias": 15
+  },
+  "drc": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "erc": {
+    "ATTRMATCHCODE": 1,
+    "CHECKFLOATPIN": 1,
+    "OBJECTOUTSIDESHEET": 1
+  },
+  "ercGate": false,
+  "ercTypes": {
+    "warn": 3
+  },
+  "injected": 2,
+  "originalUnchanged": true,
+  "postHocProbes": {
+    "again": {
+      "idealFilterHz": 15915.494,
+      "idealPeriodSeconds": 3.74299478
+    },
+    "base": {
+      "idealFilterHz": 15915.494,
+      "idealPeriodSeconds": 3.74299478
+    },
+    "fixed": {
+      "idealFilterHz": 15915.494,
+      "idealPeriodSeconds": 3.74299478
+    },
+    "injected": {
+      "idealFilterHz": 1591549.431,
+      "idealPeriodSeconds": 1.34470553
+    }
+  },
+  "releaseReady": false,
+  "reopened": true,
+  "rollback": true,
+  "scope": "existing folder project copy; library identity vs value only",
+  "unchangedGeometry": true
+}
