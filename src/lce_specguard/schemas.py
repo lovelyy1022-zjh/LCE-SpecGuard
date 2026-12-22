@@ -64,7 +64,7 @@ TOOL_SCHEMAS: list[dict] = [
             "set_param（改阻值/容值/耐压）、add_wire（加导线）、add_net_label（加网络标签）、"
             "add_net_flag（加电源/地符号）、add_pullup（引脚外延+上拉电阻到指定电源网络）、"
             "add_decoupling（电源引脚加去耦电容到地）。"
-            "执行后自动走双等待屏障、解析 ERC 明细（过滤 fatalError/error）、并触发 PCB 变更导入。"
+            "执行后自动走双等待屏障、解析 ERC 明细（过滤 fatalError/error）；普通提交只写原理图、不自动同步 PCB（显式同步走票据入口 lceda_pcb_import_changes）。可传 semanticTargets 请求语义修复验证。"
             "任一操作失败会**自动回滚**本次新建的全部图元，不留半成品。"
         ),
         "inputSchema": {
@@ -105,6 +105,11 @@ TOOL_SCHEMAS: list[dict] = [
                 "rollbackAfterVerify": {
                     "type": "boolean", "default": False,
                     "description": "复验通过后自动回滚，用于取证与演示，保证工程可反复干净复现",
+                },
+                "semanticTargets": {
+                    "type": "array",
+                    "description": "可选语义修复目标（任务书04）：运行时审查发现生成的目标契约，每项含 targetId/category 及类别字段（missing_pullup: net/supplyNet/resistanceOhms; missing_decoupling: net/groundNet; insufficient_voltage_derating: designator/thresholdV/evidenceId?(引用包内预核实证据表，目标自带 evidenceTable 不被采信); over_voltage_direct_drive: net/source/target（bounds/divider 声明字段本轮不采信，跨压判 unsupported））。不传=未请求语义验证。",
+                    "items": {"type": "object"},
                 },
             },
             "required": [*IDENTITY, "operations"],

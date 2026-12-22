@@ -1,9 +1,16 @@
 {
   "_comment": "多模型兼容性评测配置。所有密钥一律从环境变量读取，严禁硬编码。protocol 决定适配器：openai=OpenAI 兼容协议（绝大多数厂商）、anthropic=Anthropic 原生、gemini=Google 原生、oracle=确定性基准。",
   "schemaVersion": 1,
+  "datasetValidation": {
+    "validated": false,
+    "revision": "legacy-unvalidated",
+    "status": "needs_rebuild",
+    "reason": "历史基准快照存在电源/地脚错接或悬空及 CC 下拉未连接，须修复构建器、重建并复验后再审定模型质量。",
+    "auditScript": "scripts/audit_benchmark_contexts.py"
+  },
   "defaults": {
     "timeoutSec": 180,
-    "maxTokens": 4096,
+    "maxTokens": 8192,
     "temperature": 0
   },
   "oracle": {

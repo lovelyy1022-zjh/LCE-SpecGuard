@@ -1,0 +1,119 @@
+{
+  "components": [
+    {
+      "designator": "J66",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "P",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U52",
+      "footprint": "QFN",
+      "name": "CTRL",
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "VIN",
+          "pinNumber": "5"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "EN",
+          "pinNumber": "9"
+        },
+        {
+          "net": null,
+          "pinName": "MODE",
+          "pinNumber": "11"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U55",
+      "footprint": "QFN",
+      "name": "CTRL",
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "VCC",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "EN",
+          "pinNumber": "9"
+        },
+        {
+          "net": null,
+          "pinName": "MODE",
+          "pinNumber": "11"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C34",
+      "footprint": "C0603",
+      "name": "0603X106K6R3NT",
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    }
+  ],
+  "nets": [
+    {
+      "net": "USB5V",
+      "pins": [
+        "J66.2",
+        "U52.5",
+        "U55.2",
+        "C34.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J66.5",
+        "U52.8",
+        "U52.9",
+        "U55.8",
+        "U55.9",
+        "C34.1"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,6 @@
+SIMULATED FIXTURE — NOT A MANUFACTURER DOCUMENT
+===============================================
+entryId : SIM-RATEDV-7V5
+part    : SIM-CAP-10U-7V5 (invented identifier)
+rated   : 7.5 V
+purpose : boundary example, exactly equal to 5V x 1.5

@@ -1,0 +1,17 @@
+{
+  "case": "case2_injected",
+  "readOnly": true,
+  "scope": "Public offline fixture with anonymized project metadata",
+  "sourceSnapshot": {
+    "path": "tests/cases/case2_injected/context_snapshot.json",
+    "sha256": "4d20dd782aaf345eb94575c3e0aa63abac7c12e7be01d52f10acf4dfb6f5efaa"
+  },
+  "modelVisibleInput": {
+    "file": "input.json",
+    "sha256": "fb245a5a47de76e336c1f3026bca9f70574050e2217c4a028a8ed540bbac9b62"
+  },
+  "scorecard": {
+    "file": "scorecard.json",
+    "sha256": "1ff945450743f6bc05076f2a458c3404dea53859e2971c8d546fc68f76222650"
+  }
+}

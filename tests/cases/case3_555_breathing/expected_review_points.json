@@ -28,7 +28,9 @@
     "coreDefects": [
       "C3-02"
     ],
-    "note": "C3-02 为唯一可由确定性规则自动检出的核心缺陷；C3-01/03/04/05/08 为需读手册做语义判断的核对要点，对 Oracle 单列为 manualReviewPending 不扣分，对 LLM 计入全量语义识别率，以此拉开大模型语义推理与纯规则引擎的差距。"
+    "note": "C3-02 为唯一可由确定性规则自动检出的核心缺陷；C3-01/03/04/05/08 为需读手册做语义判断的核对要点，对 Oracle 单列为 manualReviewPending 不扣分，对 LLM 计入全量语义识别率，以此拉开大模型语义推理与纯规则引擎的差距。",
+    "scorerVersion": "2.0.0",
+    "note2": "任务书02：数值型要点(C3-05)须公式+参数+结果齐备；C3-08因双路参数角色需逐脚确认，自动评分不可靠，标待人工核验且不计已确认正确；定性核查(01/03/04)与明确缺陷(02)分别统计。"
   },
   "modules": [
     {
@@ -163,7 +165,8 @@
             "11个"
           ]
         ]
-      }
+      },
+      "kind": "qualitative"
     },
     {
       "id": "C3-02",
@@ -212,6 +215,26 @@
             "电容"
           ]
         ]
+      },
+      "kind": "defect_auto",
+      "match": {
+        "categories": [
+          "missing_input_capacitor"
+        ],
+        "aliases": [
+          "missing_input_bypass",
+          "input_bypass_missing"
+        ],
+        "nets": [
+          "VBUS"
+        ],
+        "location": {
+          "kind": "designators",
+          "designators": [
+            "U4"
+          ],
+          "allowNetOnly": true
+        }
       }
     },
     {
@@ -263,7 +286,8 @@
             "MID"
           ]
         ]
-      }
+      },
+      "kind": "qualitative"
     },
     {
       "id": "C3-04",
@@ -307,7 +331,8 @@
             "充电截止"
           ]
         ]
-      }
+      },
+      "kind": "qualitative"
     },
     {
       "id": "C3-05",
@@ -353,6 +378,28 @@
             "1200"
           ]
         ]
+      },
+      "kind": "numeric_auto",
+      "numericCriteria": {
+        "autoAssessable": true,
+        "formulaTokens": [
+          "1200"
+        ],
+        "requiredParams": [
+          {
+            "label": "R3=2k",
+            "patterns": [
+              "R3",
+              "2k"
+            ]
+          }
+        ],
+        "result": {
+          "unit": "mA",
+          "expected": 600,
+          "tolerancePct": 10
+        },
+        "rule": "公式含1200、参数含R3与2k、结果(mA数)=600±10% 三者齐备才命中；有结果数但落在区间外=数值错误不命中；无结果数=待人工核验"
       }
     },
     {
@@ -399,7 +446,8 @@
             "termination"
           ]
         ]
-      }
+      },
+      "kind": "negative_control"
     },
     {
       "id": "C3-07",
@@ -451,7 +499,8 @@
             "滤波"
           ]
         ]
-      }
+      },
+      "kind": "negative_control"
     },
     {
       "id": "C3-08",
@@ -503,6 +552,11 @@
             "duty"
           ]
         ]
+      },
+      "kind": "numeric_pending_human",
+      "numericCriteria": {
+        "autoAssessable": false,
+        "reason": "两路555的RA/RB角色须按实际连线逐脚确认且涉及两个频率/占空比结果，单一关键词或单个数字无法可靠判定；公式对但结果错的回答不得凭频率/占空比等主题词命中。本项标待人工核验，不计已确认正确。"
       }
     }
   ],

@@ -1,19 +1,19 @@
 {
   "case": "case1_clean_mcu",
   "project": {
-    "uuid": "3cfece7ebaab95cc4462950034676e146107705e94a9f455e60c6d4647c8b52e",
-    "name": "/case1_clean_mcu_1796821930"
+    "uuid": "offline-id-case1_clean_mcu",
+    "name": "/offline_case1_clean_mcu"
   },
-  "projectName": "case1_clean_mcu_1796821930",
+  "projectName": "offline_case1_clean_mcu",
   "identity": {
     "schematicName": "Schematic1",
     "pageName": "P1"
   },
   "summary": {
-    "componentCount": 11,
-    "netCount": 5,
-    "pinCount": 90,
-    "danglingPinCount": 71
+    "componentCount": 12,
+    "netCount": 7,
+    "pinCount": 92,
+    "danglingPinCount": 46
   },
   "components": [
     {
@@ -26,7 +26,7 @@
         {
           "pinNumber": "A1B12",
           "pinName": "GND",
-          "net": null,
+          "net": "GND",
           "x": 85,
           "y": 655,
           "side": "left"
@@ -50,7 +50,7 @@
         {
           "pinNumber": "A5",
           "pinName": "CC1",
-          "net": null,
+          "net": "CC1",
           "x": 85,
           "y": 625,
           "side": "left"
@@ -98,7 +98,7 @@
         {
           "pinNumber": "B5",
           "pinName": "CC2",
-          "net": null,
+          "net": "CC2",
           "x": 85,
           "y": 565,
           "side": "left"
@@ -106,7 +106,7 @@
         {
           "pinNumber": "B4A9",
           "pinName": "VBUS",
-          "net": null,
+          "net": "VBUS",
           "x": 85,
           "y": 555,
           "side": "left"
@@ -114,7 +114,7 @@
         {
           "pinNumber": "B1A12",
           "pinName": "GND",
-          "net": null,
+          "net": "GND",
           "x": 85,
           "y": 545,
           "side": "left"
@@ -151,7 +151,11 @@
           "y": 545,
           "side": "right"
         }
-      ]
+      ],
+      "extra": {
+        "supplierFootprint": "SMD",
+        "voltageRating": "20V"
+      }
     },
     {
       "designator": "R1",
@@ -172,12 +176,19 @@
         {
           "pinNumber": "1",
           "pinName": "1",
-          "net": null,
+          "net": "CC1",
           "x": 280,
           "y": 760,
           "side": "left"
         }
-      ]
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "voltageRating": "50V",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
     },
     {
       "designator": "R2",
@@ -198,12 +209,19 @@
         {
           "pinNumber": "1",
           "pinName": "1",
-          "net": null,
+          "net": "CC2",
           "x": 280,
           "y": 700,
           "side": "left"
         }
-      ]
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "voltageRating": "50V",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
     },
     {
       "designator": "C1",
@@ -211,14 +229,14 @@
       "value": "10uF",
       "footprint": "C0603",
       "x": 450,
-      "y": 760,
+      "y": 880,
       "pins": [
         {
           "pinNumber": "1",
           "pinName": "1",
-          "net": null,
+          "net": "VBUS",
           "x": 430,
-          "y": 760,
+          "y": 880,
           "side": "left"
         },
         {
@@ -226,10 +244,15 @@
           "pinName": "2",
           "net": "GND",
           "x": 470,
-          "y": 760,
+          "y": 880,
           "side": "right"
         }
-      ]
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±10%",
+        "voltageRating": "16V"
+      }
     },
     {
       "designator": "U1",
@@ -241,7 +264,7 @@
         {
           "pinNumber": "1",
           "pinName": "ADJ(GND)",
-          "net": null,
+          "net": "GND",
           "x": 560,
           "y": 610,
           "side": "left"
@@ -257,7 +280,7 @@
         {
           "pinNumber": "3",
           "pinName": "VIN",
-          "net": null,
+          "net": "VBUS",
           "x": 560,
           "y": 590,
           "side": "left"
@@ -265,17 +288,20 @@
         {
           "pinNumber": "4",
           "pinName": "VOUT",
-          "net": null,
+          "net": "3V3",
           "x": 670,
           "y": 600,
           "side": "right"
         }
-      ]
+      ],
+      "extra": {
+        "supplierFootprint": "SOT-223"
+      }
     },
     {
       "designator": "C2",
-      "name": "0603X106K100NT",
-      "value": "10uF",
+      "name": "0603X226M100CT",
+      "value": "22uF",
       "footprint": "C0603",
       "x": 760,
       "y": 760,
@@ -284,7 +310,7 @@
           "pinNumber": "1",
           "pinName": "1",
           "net": "3V3",
-          "x": 745,
+          "x": 740,
           "y": 760,
           "side": "left"
         },
@@ -292,11 +318,16 @@
           "pinNumber": "2",
           "pinName": "2",
           "net": "GND",
-          "x": 775,
+          "x": 780,
           "y": 760,
           "side": "right"
         }
-      ]
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±20%",
+        "voltageRating": "10V"
+      }
     },
     {
       "designator": "U2",
@@ -308,7 +339,7 @@
         {
           "pinNumber": "1",
           "pinName": "VBAT",
-          "net": "I2C_SDA",
+          "net": "3V3",
           "x": 865,
           "y": 715,
           "side": "left"
@@ -316,7 +347,7 @@
         {
           "pinNumber": "2",
           "pinName": "PC13-TAMPER-RTC",
-          "net": "I2C_SCL",
+          "net": null,
           "x": 865,
           "y": 705,
           "side": "left"
@@ -364,7 +395,7 @@
         {
           "pinNumber": "8",
           "pinName": "VSSA",
-          "net": null,
+          "net": "GND",
           "x": 865,
           "y": 645,
           "side": "left"
@@ -372,7 +403,7 @@
         {
           "pinNumber": "9",
           "pinName": "VDDA",
-          "net": null,
+          "net": "3V3",
           "x": 865,
           "y": 635,
           "side": "left"
@@ -484,7 +515,7 @@
         {
           "pinNumber": "23",
           "pinName": "VSS_1",
-          "net": null,
+          "net": "GND",
           "x": 865,
           "y": 495,
           "side": "left"
@@ -492,7 +523,7 @@
         {
           "pinNumber": "24",
           "pinName": "VDD_1",
-          "net": null,
+          "net": "3V3",
           "x": 865,
           "y": 485,
           "side": "left"
@@ -580,7 +611,7 @@
         {
           "pinNumber": "35",
           "pinName": "VSS_2",
-          "net": null,
+          "net": "GND",
           "x": 1035,
           "y": 585,
           "side": "right"
@@ -588,7 +619,7 @@
         {
           "pinNumber": "36",
           "pinName": "VDD_2",
-          "net": null,
+          "net": "3V3",
           "x": 1035,
           "y": 595,
           "side": "right"
@@ -636,7 +667,7 @@
         {
           "pinNumber": "42",
           "pinName": "PB6",
-          "net": "GND",
+          "net": "I2C_SCL",
           "x": 1035,
           "y": 655,
           "side": "right"
@@ -644,7 +675,7 @@
         {
           "pinNumber": "43",
           "pinName": "PB7",
-          "net": null,
+          "net": "I2C_SDA",
           "x": 1035,
           "y": 665,
           "side": "right"
@@ -652,7 +683,7 @@
         {
           "pinNumber": "44",
           "pinName": "BOOT0",
-          "net": null,
+          "net": "GND",
           "x": 1035,
           "y": 675,
           "side": "right"
@@ -676,7 +707,7 @@
         {
           "pinNumber": "47",
           "pinName": "VSS_3",
-          "net": null,
+          "net": "GND",
           "x": 1035,
           "y": 705,
           "side": "right"
@@ -684,12 +715,15 @@
         {
           "pinNumber": "48",
           "pinName": "VDD_3",
-          "net": "GND",
+          "net": "3V3",
           "x": 1035,
           "y": 715,
           "side": "right"
         }
-      ]
+      ],
+      "extra": {
+        "supplierFootprint": "LQFP-48(7x7)"
+      }
     },
     {
       "designator": "C3",
@@ -702,7 +736,7 @@
         {
           "pinNumber": "1",
           "pinName": "1",
-          "net": null,
+          "net": "3V3",
           "x": 1085,
           "y": 760,
           "side": "left"
@@ -715,7 +749,43 @@
           "y": 760,
           "side": "right"
         }
-      ]
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±10%",
+        "voltageRating": "16V"
+      }
+    },
+    {
+      "designator": "C6",
+      "name": "0603B104K500NT",
+      "value": "100nF",
+      "footprint": "C0603",
+      "x": 1450,
+      "y": 760,
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "3V3",
+          "x": 1435,
+          "y": 760,
+          "side": "left"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "GND",
+          "x": 1465,
+          "y": 760,
+          "side": "right"
+        }
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±10%",
+        "voltageRating": "16V"
+      }
     },
     {
       "designator": "U3",
@@ -727,7 +797,7 @@
         {
           "pinNumber": "1",
           "pinName": "GND",
-          "net": "I2C_SDA",
+          "net": "GND",
           "x": 1350,
           "y": 615,
           "side": "right"
@@ -735,7 +805,7 @@
         {
           "pinNumber": "2",
           "pinName": "CSB",
-          "net": "I2C_SCL",
+          "net": "3V3",
           "x": 1350,
           "y": 605,
           "side": "right"
@@ -743,7 +813,7 @@
         {
           "pinNumber": "3",
           "pinName": "SDI",
-          "net": null,
+          "net": "I2C_SDA",
           "x": 1350,
           "y": 595,
           "side": "right"
@@ -751,7 +821,7 @@
         {
           "pinNumber": "4",
           "pinName": "SCK",
-          "net": null,
+          "net": "I2C_SCL",
           "x": 1350,
           "y": 585,
           "side": "right"
@@ -759,7 +829,7 @@
         {
           "pinNumber": "5",
           "pinName": "SDO",
-          "net": null,
+          "net": "GND",
           "x": 1250,
           "y": 585,
           "side": "left"
@@ -767,7 +837,7 @@
         {
           "pinNumber": "6",
           "pinName": "VDDIO",
-          "net": null,
+          "net": "3V3",
           "x": 1250,
           "y": 595,
           "side": "left"
@@ -775,7 +845,7 @@
         {
           "pinNumber": "7",
           "pinName": "GND",
-          "net": null,
+          "net": "GND",
           "x": 1250,
           "y": 605,
           "side": "left"
@@ -783,12 +853,15 @@
         {
           "pinNumber": "8",
           "pinName": "VDD",
-          "net": "GND",
+          "net": "3V3",
           "x": 1250,
           "y": 615,
           "side": "left"
         }
-      ]
+      ],
+      "extra": {
+        "supplierFootprint": "LGA-8(2.5x2.5)"
+      }
     },
     {
       "designator": "R3",
@@ -814,7 +887,14 @@
           "y": 950,
           "side": "left"
         }
-      ]
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "voltageRating": "50V",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
     },
     {
       "designator": "R4",
@@ -840,55 +920,104 @@
           "y": 950,
           "side": "left"
         }
-      ]
+      ],
+      "extra": {
+        "supplierFootprint": "0603",
+        "tolerance": "±1%",
+        "voltageRating": "50V",
+        "power": "100mW",
+        "type": "厚膜电阻"
+      }
     }
   ],
   "nets": [
     {
       "net": "GND",
-      "pinCount": 8,
+      "pinCount": 17,
       "pins": [
+        "J1.A1B12",
+        "J1.B1A12",
         "R1.2",
         "R2.2",
         "C1.2",
+        "U1.1",
         "C2.2",
-        "U2.42",
-        "U2.48",
+        "U2.8",
+        "U2.23",
+        "U2.35",
+        "U2.44",
+        "U2.47",
         "C3.2",
-        "U3.8"
+        "C6.2",
+        "U3.1",
+        "U3.5",
+        "U3.7"
       ],
       "designators": [
+        "J1",
         "R1",
         "R2",
         "C1",
+        "U1",
         "C2",
         "U2",
         "C3",
+        "C6",
         "U3"
       ]
     },
     {
       "net": "3V3",
-      "pinCount": 4,
+      "pinCount": 15,
       "pins": [
         "U1.2",
+        "U1.4",
         "C2.1",
+        "U2.1",
+        "U2.9",
+        "U2.24",
+        "U2.36",
+        "U2.48",
+        "C3.1",
+        "C6.1",
+        "U3.2",
+        "U3.6",
+        "U3.8",
         "R3.1",
         "R4.1"
       ],
       "designators": [
         "U1",
         "C2",
+        "U2",
+        "C3",
+        "C6",
+        "U3",
         "R3",
         "R4"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "pinCount": 4,
+      "pins": [
+        "J1.A4B9",
+        "J1.B4A9",
+        "C1.1",
+        "U1.3"
+      ],
+      "designators": [
+        "J1",
+        "C1",
+        "U1"
       ]
     },
     {
       "net": "I2C_SCL",
       "pinCount": 3,
       "pins": [
-        "U2.2",
-        "U3.2",
+        "U2.42",
+        "U3.4",
         "R4.2"
       ],
       "designators": [
@@ -901,8 +1030,8 @@
       "net": "I2C_SDA",
       "pinCount": 3,
       "pins": [
-        "U2.1",
-        "U3.1",
+        "U2.43",
+        "U3.3",
         "R3.2"
       ],
       "designators": [
@@ -912,19 +1041,33 @@
       ]
     },
     {
-      "net": "VBUS",
-      "pinCount": 1,
+      "net": "CC1",
+      "pinCount": 2,
       "pins": [
-        "J1.A4B9"
+        "J1.A5",
+        "R1.1"
       ],
       "designators": [
-        "J1"
+        "J1",
+        "R1"
+      ]
+    },
+    {
+      "net": "CC2",
+      "pinCount": 2,
+      "pins": [
+        "J1.B5",
+        "R2.1"
+      ],
+      "designators": [
+        "J1",
+        "R2"
       ]
     }
   ],
   "erc": {
     "passed": true,
     "errorCount": 0,
-    "warningCount": 16
+    "warningCount": 25
   }
 }

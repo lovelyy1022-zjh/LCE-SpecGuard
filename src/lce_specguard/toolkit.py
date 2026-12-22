@@ -14,7 +14,9 @@
 
 from __future__ import annotations
 
+import json
 import time
+from pathlib import Path
 from dataclasses import dataclass, field
 from typing import Any, Callable
 
@@ -71,6 +73,8 @@ class AgentToolkit:
         self.trace: list[ToolCall] = []
 
         self._executor: PatchExecutor | None = None
+        self.store_root = None  # 测试可注入临时事务库；默认走仓库 logs/transactions
+        self._tx_active_write = False  # 执行器事务内写入口放行旗标（见 PatchExecutor.apply）
 
     # ------------------------------------------------------------ 内部
     def _call(self, step: str, js: str, args: dict | None = None,
@@ -94,6 +98,27 @@ class AgentToolkit:
             "schematicName": self.schematic_name,
             "pageName": self.page_name,
         }
+
+    def _tx_store(self):
+        from .transaction import default_store_root
+        return Path(getattr(self, "store_root", None) or default_store_root())
+
+    def _assert_write_allowed(self, action: str) -> None:
+        """工程级隔离（任务书03A §3）：同工程存在未解除 MANUAL_REVIEW/中断事务时，
+        一切自动写入入口（直改参数/增删图元/PCB写入/导入）一律拒绝；只读不受影响。
+        事务内写入由 PatchExecutor.apply 的 _tx_active_write 旗标放行（本事务恢复）。"""
+        if getattr(self, "_tx_active_write", False):
+            return
+        from .transaction import blocking_transactions
+        blockers = blocking_transactions(self._tx_store(), self._identity_full())
+        if blockers:
+            ids = [b.get("transactionId") for b in blockers]
+            raise RuntimeError(f"工程隔离中，拒绝自动写入({action})；未解除事务: {ids}。只读诊断仍可用。")
+
+    def _identity_full(self) -> dict:
+        return {"projectId": self.project_id, "schematicName": self.schematic_name,
+                "pageName": self.page_name, "pageUuid": getattr(self, "page_uuid", ""),
+                "pcbUuid": getattr(self, "pcb_uuid", "")}
 
     # ------------------------------------------------------------ 状态感知
     def boot(self, schematic_name: str | None = None,
@@ -210,6 +235,7 @@ class AgentToolkit:
     def cleanup_probe_artifacts(self, designator_prefix: str | None = None,
                                  net_prefix: str = "AGENT_") -> dict:
         """清理上一次探测遗留的图元，保证工程可反复干净复现。
+        self._assert_write_allowed("cleanup_probe_artifacts")
 
         判据有两条，都不会碰工程原有内容：
             - 位号以 `designator_prefix` 开头（如 R9xx 这类专门留给探测的号段）
@@ -244,9 +270,46 @@ class AgentToolkit:
         """
         raw = self.sch_read()
         graph = build_graph(raw, include_coords=include_coords)
+        # 任务书 06 R4 整改 1：meta 只写**编辑器回读到的原始身份**。
+        # 缺字段就保持缺失（None），不得用 self.project_id 等缓存补齐——
+        # 否则替身返回无 identity 的读取时，缓存值会被伪装成"权威证据"。
+        raw_ident = raw.get("identity") if isinstance(raw, dict) else None
+        if not isinstance(raw_ident, dict):
+            raw_ident = {}
+        graph.meta.update({
+            "projectId": raw_ident.get("projectId"),
+            "pageUuid": raw_ident.get("pageUuid"),
+            "schematicName": raw_ident.get("schematicName"),
+            "pageName": raw_ident.get("pageName"),
+            "requestedProjectId": raw_ident.get("requestedProjectId"),
+            "identitySource": "sch_read.identity",
+            "identityComplete": bool(raw_ident.get("projectId")
+                                     and raw_ident.get("pageUuid")
+                                     and raw_ident.get("schematicName")
+                                     and raw_ident.get("pageName")),
+        })
         if as_text:
             return graph.to_prompt_text()
         return graph.as_dict(include_coords=include_coords)
+
+    # ------------------------------------------------------------ 现场身份
+    def current_project_uuid(self) -> str | None:
+        """用**编辑器接口**取当前工程 UUID（不复用请求参数、不复用缓存）。
+
+        任务书 06 R4 整改 1：现场身份必须独立取得；取不到返回 None，
+        由调用方按"身份不可核实"处理（阻断），不得回退到缓存。
+        """
+        data = self._call("16_current_project", js_ops.op(js_ops.CURRENT_PROJECT),
+                          {"requestedProjectId": self.project_id},
+                          timeout_ms=60_000)
+        if not isinstance(data, dict):
+            return None
+        return data.get("projectId") or None
+
+    def session_id(self) -> str:
+        """本 toolkit 实际绑定的会话 id（供与登记会话交叉核对）。"""
+        sess = getattr(self, "session", "")
+        return str(getattr(sess, "session_id", sess) or "")
 
     def electrical_graph(self, **kwargs) -> ElectricalGraph:
         """返回可查询的 `ElectricalGraph` 对象（不序列化）。"""
@@ -288,12 +351,14 @@ class AgentToolkit:
     # ------------------------------------------------------------ 原理图写入
     def sch_update_component(self, designator_or_id: str, properties: dict) -> dict:
         """修改器件参数（Value / Tolerance / Voltage Rating ...）。"""
+        self._assert_write_allowed("sch_update_component")
         pid = self._resolve_component_id(designator_or_id)
         return self._call("20_sch_update_component", js_ops.op(js_ops.SCH_UPDATE_COMPONENT),
                           {**self._identity(), "primitiveId": pid, "properties": properties})
 
     def sch_move_component(self, designator_or_id: str, x: float, y: float,
                            rotation: float | None = None) -> dict:
+        self._assert_write_allowed("sch_move_component")
         pid = self._resolve_component_id(designator_or_id)
         args = {**self._identity(), "primitiveId": pid, "x": x, "y": y}
         if rotation is not None:
@@ -304,6 +369,7 @@ class AgentToolkit:
                           designator: str | None = None,
                           properties: dict | None = None) -> dict:
         """从系统库放置器件，返回其真实引脚坐标。
+        self._assert_write_allowed("sch_add_component")
 
         designator 允许为空（由编辑器自动编号）：模型输出经常省略该字段，
         传 null 会被编辑器判 PARAM_INVALID，故统一转成字符串或不传。
@@ -316,16 +382,19 @@ class AgentToolkit:
 
     def sch_add_wire(self, line: list, net: str = "") -> dict:
         """新增导线。端点必须与引脚连接点完全一致才会连通（接口不吸附）。"""
+        self._assert_write_allowed("sch_add_wire")
         return self._call("23_sch_add_wire", js_ops.op(js_ops.SCH_ADD_WIRE),
                           {**self._identity(), "line": line, "net": net})
 
     def sch_add_net_label(self, net: str, x: float, y: float, rotation: float = 0) -> dict:
+        self._assert_write_allowed("sch_add_net_label")
         return self._call("24_sch_add_net_label", js_ops.op(js_ops.SCH_ADD_NET_LABEL),
                           {**self._identity(), "net": net, "x": x, "y": y, "rotation": rotation})
 
     def sch_add_net_flag(self, net: str, x: float, y: float,
                          flag_type: str = "Power", rotation: float = 0) -> dict:
         """放置网络符号。注意字段名是 `type`，取值 Power/Ground/AnalogGround/ProtectGround。"""
+        self._assert_write_allowed("sch_add_net_flag")
         return self._call("25_sch_add_net_flag", js_ops.op(js_ops.SCH_ADD_NET_FLAG),
                           {**self._identity(), "type": flag_type, "net": net,
                            "x": x, "y": y, "rotation": rotation})
@@ -337,6 +406,7 @@ class AgentToolkit:
                    net_flag_ids: list[str] | None = None,
                    with_wires: bool = True) -> dict:
         """删除原理图图元。
+        self._assert_write_allowed("sch_remove")
 
         删除顺序由 JS 侧强制：标签/符号 -> 导线 -> 器件。
         支持 `component_ids` 批量删除（补丁回滚用）。
@@ -374,18 +444,21 @@ class AgentToolkit:
     # ------------------------------------------------------------ PCB 写入
     def pcb_add_component(self, keyword: str, layer: int, x: float, y: float,
                           rotation: float = 0, designator: str | None = None) -> dict:
+        self._assert_write_allowed("pcb_add_component")
         return self._call("30_pcb_add_component", js_ops.op(js_ops.PCB_ADD_COMPONENT),
                           {"projectId": self.project_id, "pcbUuid": self.pcb_uuid,
                            "keyword": keyword, "layer": layer, "x": x, "y": y,
                            "rotation": rotation, "designator": designator})
 
     def pcb_delete_component(self, primitive_id: str) -> dict:
+        self._assert_write_allowed("pcb_delete_component")
         return self._call("31_pcb_delete_component", js_ops.op(js_ops.PCB_DELETE_COMPONENT),
                           {"projectId": self.project_id, "pcbUuid": self.pcb_uuid,
                            "primitiveId": primitive_id})
 
     def pcb_move_component(self, primitive_id: str, x: float, y: float,
                            rotation: float | None = None) -> dict:
+        self._assert_write_allowed("pcb_move_component")
         args = {"projectId": self.project_id, "pcbUuid": self.pcb_uuid,
                 "primitiveId": primitive_id, "x": x, "y": y}
         if rotation is not None:
@@ -393,6 +466,7 @@ class AgentToolkit:
         return self._call("32_pcb_move_component", js_ops.op(js_ops.PCB_MOVE_COMPONENT), args)
 
     def pcb_move_silk(self, attribute_id: str, x: float, y: float) -> dict:
+        self._assert_write_allowed("pcb_move_silk")
         return self._call("33_pcb_move_silk", js_ops.op(js_ops.PCB_MOVE_SILK),
                           {"projectId": self.project_id, "pcbUuid": self.pcb_uuid,
                            "attributeId": attribute_id, "x": x, "y": y})
@@ -405,6 +479,7 @@ class AgentToolkit:
     def pcb_create_track(self, net: str, layer: int, start: tuple, end: tuple,
                          line_width: float = 10) -> dict:
         """新建走线。必须走位置参数——对象参数会被判为「坐标必须是有限数值」。"""
+        self._assert_write_allowed("pcb_create_track")
         return self._call("35_pcb_create_track", js_ops.op(js_ops.PCB_CREATE_TRACK), {
             "projectId": self.project_id, "pcbUuid": self.pcb_uuid,
             "net": net, "layer": layer,
@@ -413,22 +488,198 @@ class AgentToolkit:
         })
 
     def pcb_modify_track(self, primitive_id: str, property: dict) -> dict:
+        self._assert_write_allowed("pcb_modify_track")
         return self._call("36_pcb_modify_track", js_ops.op(js_ops.PCB_MODIFY_TRACK),
                           {"projectId": self.project_id, "pcbUuid": self.pcb_uuid,
                            "primitiveId": primitive_id, "property": property})
 
     def pcb_delete_tracks(self, primitive_ids: list[str] | None = None,
                           cleanup_net: str | None = None) -> dict:
+        self._assert_write_allowed("pcb_delete_tracks")
         return self._call("37_pcb_delete_tracks", js_ops.op(js_ops.PCB_DELETE_TRACKS),
                           {"projectId": self.project_id, "pcbUuid": self.pcb_uuid,
                            "primitiveIds": primitive_ids or [], "cleanupNet": cleanup_net})
 
-    def pcb_import_changes(self) -> dict:
-        """原理图 -> PCB 变更导入（force=true，跳过弹窗并等待完成）。"""
-        return self._call("38_pcb_import_changes", js_ops.op(js_ops.PCB_IMPORT_CHANGES),
-                          {"projectId": self.project_id, "pcbUuid": self.pcb_uuid})
+    def capture_pcb_baseline(self, verified_by_transaction: str | None = None) -> str:
+        """在显式同步前捕获 PCB 基线指纹并绑定到票据（任务书04 B2）。
 
-    # ------------------------------------------------------------ 复验
+        同步时若当前 PCB 指纹与此基线不一致（外部修改），拒绝同步且不消费票据。
+        """
+        from .snapshot import normalize_baseline, normalize_pcb
+        from .transaction import ticket_dir, update_ticket_fields, validate_pcb_ticket
+        store = self._tx_store()
+        try:
+            current_fp = normalize_baseline(self.sch_read(), self._identity_full()).get("fingerprint")
+        except Exception:
+            current_fp = None
+        tx, reason = validate_pcb_ticket(store, verified_by_transaction, self._identity_full(), current_fp)
+        if tx is None:
+            raise RuntimeError(f"PCB 基线捕获被拒绝：{reason}")
+        baseline = normalize_pcb(self.pcb_read(), self._identity_full())
+        update_ticket_fields(store, verified_by_transaction, {"pcbBaselineFingerprint": baseline.get("fingerprint")})
+        d = ticket_dir(store, verified_by_transaction)
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "pcb_baseline.json").write_text(json.dumps(baseline, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+        return baseline.get("fingerprint")
+
+    def pcb_import_changes(self, verified_by_transaction: str | None = None) -> dict:
+        """显式同步入口（原子并发锁）：同票据同时校验窗口内只允许一个请求进入导入。
+
+        锁为票据目录下的 O_EXCL 原子创建文件（含随机令牌），第二个并发请求直接拒绝；
+        锁在 finally 核对令牌后释放。顺序重复请求由票据消费校验拒绝（双重防线）。
+        """
+        import os as _os
+        import uuid as _uuid
+        from .transaction import ticket_dir
+        if not verified_by_transaction:
+            return self._pcb_import_impl(verified_by_transaction)
+        store = self._tx_store()
+        d = ticket_dir(store, verified_by_transaction)
+        d.mkdir(parents=True, exist_ok=True)
+        lock_path = d / "sync.lock"
+        token = _uuid.uuid4().hex
+        try:
+            fd = _os.open(str(lock_path), _os.O_CREAT | _os.O_EXCL | _os.O_WRONLY)
+        except FileExistsError:
+            raise RuntimeError("PCB 同步并发被拒绝：同票据已有同步在进行中（原子锁占用），禁止重复导入")
+        try:
+            _os.write(fd, token.encode())
+            _os.close(fd)
+            return self._pcb_import_impl(verified_by_transaction)
+        finally:
+            try:
+                if lock_path.read_text(encoding="utf-8").strip() == token:
+                    lock_path.unlink()
+            except Exception:  # noqa: BLE001
+                pass
+
+    def _pcb_import_impl(self, verified_by_transaction: str | None = None) -> dict:
+        """显式原理图 -> PCB 同步（任务书04阶段B：独立于普通原理图提交）。
+
+        流程：票据校验 → PCB 基线复查 → 标记 syncUnknown → 导入恰一次 →
+        响应三分类（03B）→ success 时回读 PCB 并核对期望差异+DRC 差异才算同步已核验；
+        任一未知/失败/不符保留现场并隔离工程。完整双端原子回滚留后续。
+        """
+        from .snapshot import diff_pcb, normalize_baseline, normalize_pcb
+        from .transaction import (create_isolation_record, mark_pcb_sync, ticket_dir,
+                                  validate_pcb_ticket)
+        from .verification import check_expected_pcb_changes, diff_drc, parse_pcb_sync_response
+        store = self._tx_store()
+        try:
+            current_fp = normalize_baseline(self.sch_read(), self._identity_full()).get("fingerprint")
+        except Exception:  # noqa: BLE001
+            current_fp = None
+        tx, reason = validate_pcb_ticket(store, verified_by_transaction, self._identity_full(), current_fp)
+        if tx is None:
+            raise RuntimeError(f"PCB 导入被拒绝：{reason}")
+        ticket = verified_by_transaction
+        # PCB 基线复查（外部修改防覆盖；未捕获基线时以当前为基线并落盘）
+        try:
+            pcb_before = normalize_pcb(self.pcb_read(), self._identity_full())
+        except Exception as exc:  # noqa: BLE001 - 同步前拒绝，证明未写入
+            raise RuntimeError(f"PCB 同步前回读失败，拒绝同步（未发生导入）：{exc}") from exc
+        stored_fp = tx.get("pcbBaselineFingerprint")
+        if stored_fp and stored_fp != pcb_before.get("fingerprint"):
+            raise RuntimeError("PCB 同步被拒绝：当前 PCB 指纹与票据基线不一致（外部修改或基线过期），未发生导入")
+        try:
+            drc_before_raw = self.drc_check()
+        except Exception:  # noqa: BLE001 - DRC 不可用只记录，差异判未知在核验阶段处理
+            drc_before_raw = None
+        mark_pcb_sync(store, ticket, imported=False, fingerprint=current_fp, sync_unknown=True,
+                      extra={"pcbFingerprintBefore": pcb_before.get("fingerprint")})
+        try:
+            out = self._call("38_pcb_import_changes", js_ops.op(js_ops.PCB_IMPORT_CHANGES),
+                             {"projectId": self.project_id, "pcbUuid": self.pcb_uuid})
+        except Exception as exc:  # noqa: BLE001
+            mark_pcb_sync(store, ticket, imported=False, fingerprint=current_fp,
+                          sync_unknown=True, error=str(exc), response=None,
+                          extra={"pcbFingerprintBefore": pcb_before.get("fingerprint")})
+            create_isolation_record(store, self._identity_full(),
+                                    f"显式PCB同步调用异常/结果未知 ticket={ticket}: {exc}", ticket)
+            raise RuntimeError(f"PCB 同步调用异常，结果未知，已隔离工程待人工确认：{exc}") from exc
+        cls, why = parse_pcb_sync_response(out)
+        if cls == "failed":
+            mark_pcb_sync(store, ticket, imported=False, fingerprint=current_fp,
+                          sync_unknown=True, failed=True, error=why, response=out,
+                          extra={"pcbFingerprintBefore": pcb_before.get("fingerprint")})
+            create_isolation_record(store, self._identity_full(),
+                                    f"显式PCB同步失败且最终状态未确认 ticket={ticket}: {why} 响应={out!r}", ticket)
+            raise RuntimeError(f"PCB 同步失败且工程最终状态未确认（未记为成功，已隔离，票据作废）：{why} 响应={out!r}")
+        if cls == "unknown":
+            mark_pcb_sync(store, ticket, imported=False, fingerprint=current_fp,
+                          sync_unknown=True, error=why, response=out,
+                          extra={"pcbFingerprintBefore": pcb_before.get("fingerprint")})
+            create_isolation_record(store, self._identity_full(),
+                                    f"显式PCB同步结果未知 ticket={ticket}: {why} 响应={out!r}", ticket)
+            raise RuntimeError(f"PCB 同步结果未知（未记为成功，已隔离工程）：{why} 响应={out!r}")
+        # success 响应：回读核验（同步调用成功 ≠ 同步结果正确）
+        evidence: dict = {"ticket": ticket, "response": out, "pcbFingerprintBefore": pcb_before.get("fingerprint")}
+        try:
+            pcb_after = normalize_pcb(self.pcb_read(), self._identity_full())
+        except Exception as exc:  # noqa: BLE001
+            evidence["pcbReadAfterError"] = str(exc)
+            self._save_pcb_evidence(store, ticket, evidence)
+            mark_pcb_sync(store, ticket, imported=False, fingerprint=current_fp,
+                          sync_unknown=True, error=f"同步后PCB回读失败: {exc}", response=out,
+                          extra={"pcbFingerprintBefore": pcb_before.get("fingerprint")})
+            create_isolation_record(store, self._identity_full(),
+                                    f"同步后PCB回读失败 ticket={ticket}: {exc}", ticket)
+            raise RuntimeError(f"PCB 同步后回读失败，结果未知已隔离：{exc}") from exc
+        evidence["pcbFingerprintAfter"] = pcb_after.get("fingerprint")
+        pdiff = diff_pcb(pcb_before, pcb_after)
+        evidence["pcbDiff"] = pdiff
+        # 期望差异：由票据的原理图前后基线推导
+        sch_before, sch_after = self._load_ticket_schematic_baselines(store, ticket)
+        exp = check_expected_pcb_changes(sch_before, sch_after, pcb_before, pcb_after, pdiff)
+        evidence["expectedPcbChanges"] = exp
+        try:
+            drc_after_raw = self.drc_check()
+        except Exception:
+            drc_after_raw = None
+        evidence["drcDiff"] = diff_drc(drc_before_raw, drc_after_raw)
+        if not self._save_pcb_evidence(store, ticket, evidence):
+            mark_pcb_sync(store, ticket, imported=False, fingerprint=current_fp,
+                          sync_unknown=True, error="同步证据文件落盘失败，无法发布已核验成功", response=out,
+                          extra={"pcbFingerprintBefore": pcb_before.get("fingerprint"),
+                                 "pcbFingerprintAfter": pcb_after.get("fingerprint"), "syncVerified": None,
+                                 "evidencePersistFailed": True})
+            create_isolation_record(store, self._identity_full(),
+                                    f"同步证据落盘失败 ticket={ticket}（现场保留，禁止冒充已核验）", ticket)
+            raise RuntimeError("同步证据文件落盘失败：不发布已核验成功，已隔离待人工确认")
+        if exp.get("passed") is not True or not exp.get("padMappingAvailable"):
+            why2 = "PCB实际差异与期望不符" if exp.get("passed") is not True else "PCB焊盘映射不可用，结果未知"
+            mark_pcb_sync(store, ticket, imported=False, fingerprint=current_fp,
+                          sync_unknown=True, error=why2, response=out,
+                          extra={"pcbFingerprintBefore": pcb_before.get("fingerprint"),
+                                 "pcbFingerprintAfter": pcb_after.get("fingerprint"), "syncVerified": None})
+            create_isolation_record(store, self._identity_full(),
+                                    f"同步后核验未通过 ticket={ticket}: {why2} {exp.get('details')}", ticket)
+            raise RuntimeError(f"PCB 同步调用成功但结果核验未通过（{why2}），已隔离待人工确认")
+        mark_pcb_sync(store, ticket, imported=True, fingerprint=current_fp,
+                      sync_unknown=False, response=out,
+                      extra={"pcbFingerprintBefore": pcb_before.get("fingerprint"),
+                             "pcbFingerprintAfter": pcb_after.get("fingerprint"), "syncVerified": True,
+                             "drcNewCount": len((evidence["drcDiff"] or {}).get("new") or [])})
+        return out
+
+    def _save_pcb_evidence(self, store, ticket, evidence) -> bool:
+        """落盘同步证据；失败返回 False（调用方不得据此发布已核验成功）。"""
+        try:
+            from .transaction import ticket_dir
+            d = ticket_dir(store, ticket)
+            d.mkdir(parents=True, exist_ok=True)
+            (d / "pcb_sync.json").write_text(json.dumps(evidence, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+            return True
+        except Exception:  # noqa: BLE001
+            return False
+
+    def _load_ticket_schematic_baselines(self, store, ticket):
+        from .transaction import ticket_dir
+        d = ticket_dir(store, ticket)
+        def load(name):
+            f = d / name
+            return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else None
+        return load("snapshot_before.json"), load("snapshot_after.json")
     def erc_check(self) -> dict:
         """原理图 ERC。返回明细数组的解析结果。"""
         return self._call("40_erc_check", js_ops.op(js_ops.ERC),
@@ -463,26 +714,21 @@ class AgentToolkit:
     @property
     def executor(self) -> PatchExecutor:
         if self._executor is None:
-            self._executor = PatchExecutor(self, logger=self.log)
+            self._executor = PatchExecutor(self, logger=self.log, store_root=getattr(self, "store_root", None))
         return self._executor
 
     def apply_schematic_patch(self, operations: list[dict], *, dry_run: bool = False,
-                              rollback_after_verify: bool = False) -> dict:
-        """原子化原理图补丁。
+                              rollback_after_verify: bool = False,
+                              semantic_targets: list | None = None) -> dict:
+        """事务化原理图补丁（任务书 03）。
 
-        执行 -> 双屏障 -> ERC 明细 + PCB 导入 -> 返回闭环结果。
-        任一操作失败自动回滚本次新建的全部图元。
-
-        Args:
-            operations: 操作列表，见 `patch.PatchExecutor.OPS`。
-            dry_run: 只做前置解析（搜库 / 取引脚坐标），不写任何图元。
-            rollback_after_verify: 复验通过后自动回滚，用于取证与演示。
-
-        Returns:
-            `{applied, results, created, barriers, erc, import, rolledBack?, ercAfterRollback?}`
+        预检零写入 -> 基线快照 -> 执行 -> ERC/网表/预期变化复验 -> VERIFIED 后才允许
+        PCB 导入（演示回滚模式永不导入）；任一失败进入独立回滚核验，无法确认恢复时
+        MANUAL_REVIEW 并隔离该工程后续自动写入。返回统一事务结构，兼容旧字段。
         """
         return self.executor.apply(operations, dry_run=dry_run,
-                                   rollback_after_verify=rollback_after_verify)
+                                   rollback_after_verify=rollback_after_verify,
+                                   semantic_targets=semantic_targets)
 
     # ------------------------------------------------------------ 报告
     def trace_summary(self) -> dict:

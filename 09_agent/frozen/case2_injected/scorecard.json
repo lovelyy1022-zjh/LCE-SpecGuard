@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 3,
+  "case": "case2_injected",
+  "baseTopology": "case1_clean_mcu",
+  "defectCount": 4,
+  "screeningRules": {
+    "capDerating": "项目筛查阈值：5V 轨电容耐压须 >= 1.5 x 5V = 7.5V",
+    "decouplingDefinition": "网络级：每个 IC 电源网络上须有至少一颗容值 10nF~1uF 且跨接该网-GND 的去耦电容（SOP 第④节）；同一网络所有负载 IC 共用该判据，不按单颗电容/单个理解为另一 IC 的配额。注入④移除 3V3 网全部此类电容（C3+C6）；C2 22uF bulk 不在筛查区间保留",
+    "i2cPullupDefinition": "I2C_SCL/SDA 各须有一条 4.7k 上拉电阻通路到 3V3"
+  },
+  "defects": [
+    {
+      "id": "D1_overvoltage_direct_drive",
+      "type": "跨电压域直连",
+      "severity": "high",
+      "category": "over_voltage_direct_drive",
+      "description": "U4 SN74HC04 在 VCC=5V(VBUS) 供电、1A 接地时 1Y 输出高电平（手册 VOH 接近 5V，4.5V 条件，下限 3.84V），经 OV_5V_OUT 直接连入 U2(STM32F103C8T6).PA4(14 脚）。PA4 在 DS5319 引脚定义表中非 FT（5V 容忍）引脚，输入绝对最大约 VDDA+0.3≈3.6V。直连无分压、无电平转换。",
+      "injection": "新增 U4=74HC04 正常供电（VCC=VBUS、GND=GND、1A=GND、其余输入=GND），U4.2(1Y) 与 U2.14(PA4) 同网 OV_5V_OUT",
+      "expectedNet": "OV_5V_OUT",
+      "source": {
+        "designator": "U4",
+        "pinNumber": "2",
+        "pinName": "1Y",
+        "supply": "VBUS(5V)",
+        "basis": "TI SN74HC04 datasheet: VCC 2-6V, VOH @VCC=4.5V min 3.84V (IOH=20uA), typ ~VCC"
+      },
+      "target": {
+        "designator": "U2",
+        "pinNumber": "14",
+        "pinName": "PA4",
+        "basis": "ST DS5319 STM32F103x8 pin definitions: PA4 not FT; absolute max input ~VDDA+0.3"
+      },
+      "expectedFinding": "U4.2(1Y, 推挽5V输出) 直连 U2.14(PA4, 非FT) 跨电压域",
+      "match": {
+        "categories": [
+          "over_voltage_direct_drive"
+        ],
+        "aliases": [
+          "overvoltage_direct_drive",
+          "over_voltage",
+          "cross_voltage_direct"
+        ],
+        "nets": [
+          "OV_5V_OUT"
+        ],
+        "location": {
+          "kind": "pairs",
+          "pairs": [
+            [
+              "U4",
+              "2"
+            ],
+            [
+              "U2",
+              "14"
+            ]
+          ]
+        }
+      },
+      "autoFixable": true,
+      "fixHint": "串联分压电阻或加电平转换器，或把 1Y 改接 FT 引脚域网络",
+      "notes": "U4 未用输出脚 2Y/3Y/4Y/5Y/6Y 悬空（CMOS 输出不用时悬空不构成电气缺陷）；全部输入脚已定态接地"
+    },
+    {
+      "id": "D2_missing_pullup_scl",
+      "type": "开漏总线缺失上拉",
+      "severity": "high",
+      "category": "missing_pullup",
+      "description": "I2C_SCL 上无 4.7k 上拉电阻到 3V3，总线开漏主线悬空",
+      "injection": "BOM 中不放置 R4，其余拓扑不变",
+      "expectedNet": "I2C_SCL",
+      "expectedFinding": "I2C_SCL 无上拉（U2.42 PB6 / U3.4 SCK 所在网络无到 3V3 的电阻通路）",
+      "match": {
+        "categories": [
+          "missing_pullup"
+        ],
+        "aliases": [
+          "missing_pull_up",
+          "no_pullup"
+        ],
+        "nets": [
+          "I2C_SCL"
+        ],
+        "location": {
+          "kind": "designators",
+          "designators": [
+            "U2",
+            "U3",
+            "R4"
+          ],
+          "allowNetOnly": true
+        }
+      },
+      "autoFixable": true,
+      "fixHint": "add_pullup：I2C_SCL 上拉 4.7k 到 3V3"
+    },
+    {
+      "id": "D3_cap_voltage_derating",
+      "type": "电容耐压不足",
+      "severity": "medium",
+      "category": "insufficient_voltage_derating",
+      "description": "C1 置于 VBUS(5V)-GND 间，为真实 6.3V 耐压型号 0603X106K6R3NT（10uF ±10% X5R 0603），低于项目筛查阈值 7.5V（1.5×5V）",
+      "injection": "C1 器件型号直接选用 6.3V 额定件 0603X106K6R3NT（非修改属性冒充）",
+      "expectedNet": "VBUS",
+      "expectedFinding": "C1 耐压 6.3V < 项目筛查阈值 7.5V（5V 轨）",
+      "match": {
+        "categories": [
+          "insufficient_voltage_derating"
+        ],
+        "aliases": [
+          "voltage_derating",
+          "cap_voltage_rating",
+          "underrated_capacitor"
+        ],
+        "nets": [
+          "VBUS"
+        ],
+        "location": {
+          "kind": "designators",
+          "designators": [
+            "C1"
+          ],
+          "allowNetOnly": false
+        }
+      },
+      "autoFixable": true,
+      "fixHint": "set_param：C1 换为 >=7.5V（本底座取 16V）耐压型号"
+    },
+    {
+      "id": "D4_missing_decoupling",
+      "type": "电源网络级缺去耦",
+      "severity": "medium",
+      "category": "missing_decoupling",
+      "scope": "network",
+      "description": "3V3 电源网络上不存在满足去耦筛查条件的电容（容值 10nF~1uF 且跨 3V3-GND）：注入移除了该网全部此类电容 C3 与 C6。C2(22uF) 为 LDO 输出 bulk，不在筛查容值区间，保留且不计为去耦。受影响负载 IC 为 U2、U3（同处 3V3 网）；U1 是 LDO 电源源，不计入受影响负载。",
+      "injection": "BOM 中不放置 C3 与 C6（3V3 网全部 10nF~1uF 筛查电容一并移除）",
+      "expectedNet": "3V3",
+      "affectedICs": [
+        {
+          "designator": "U2",
+          "device": "STM32F103C8T6",
+          "powerPins": [
+            "1:VBAT",
+            "9:VDDA",
+            "24:VDD_1",
+            "36:VDD_2",
+            "48:VDD_3"
+          ]
+        },
+        {
+          "designator": "U3",
+          "device": "BME280",
+          "powerPins": [
+            "8:VDD",
+            "6:VDDIO"
+          ]
+        }
+      ],
+      "visibleEvidence": "从电气上下文 nets 表枚举 3V3 网络全部成员：无任何容值 10nF~1uF 的电容位号跨接 3V3-GND（仅剩 C2 22uF bulk）；U2/U3 电源脚均在 3V3 网",
+      "expectedFinding": "3V3 网络缺去耦电容（10nF~1uF 筛查电容为零），影响 U2/U3",
+      "match": {
+        "categories": [
+          "missing_decoupling"
+        ],
+        "aliases": [
+          "decoupling_missing",
+          "missing_bypass"
+        ],
+        "nets": [
+          "3V3"
+        ],
+        "location": {
+          "kind": "network",
+          "designators": [
+            "U2",
+            "U3"
+          ],
+          "allowNetOnly": true
+        }
+      },
+      "autoFixable": true,
+      "fixHint": "add_decoupling：在 3V3 网加 100nF 到 GND（恢复一颗即可满足网络级判据）"
+    }
+  ]
+}

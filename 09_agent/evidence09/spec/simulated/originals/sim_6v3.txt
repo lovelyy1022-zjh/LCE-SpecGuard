@@ -1,0 +1,6 @@
+SIMULATED FIXTURE — NOT A MANUFACTURER DOCUMENT
+===============================================
+entryId : SIM-RATEDV-6V3
+part    : SIM-CAP-10U-6V3 (invented identifier)
+rated   : 6.3 V
+purpose : offline negative example only

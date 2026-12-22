@@ -1,0 +1,88 @@
+{
+  "components": [
+    {
+      "designator": "J64",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "P",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U38",
+      "footprint": "QFN",
+      "name": "CTRL",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "VIN",
+          "pinNumber": "3"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "EN",
+          "pinNumber": "9"
+        },
+        {
+          "net": null,
+          "pinName": "MODE",
+          "pinNumber": "11"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C24",
+      "footprint": "C0603",
+      "name": "CL10A106KP8NNNC",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    }
+  ],
+  "nets": [
+    {
+      "net": "VIN",
+      "pins": [
+        "J64.2",
+        "U38.3",
+        "C24.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J64.5",
+        "U38.8",
+        "U38.9",
+        "C24.1"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

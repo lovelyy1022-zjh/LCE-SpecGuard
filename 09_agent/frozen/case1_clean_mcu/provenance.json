@@ -1,0 +1,17 @@
+{
+  "case": "case1_clean_mcu",
+  "readOnly": true,
+  "scope": "Public offline fixture with anonymized project metadata",
+  "sourceSnapshot": {
+    "path": "tests/cases/case1_clean_mcu/context_snapshot.json",
+    "sha256": "7459ae0820f7259353ed028d6f5d2a1ca2408b639853cb772eea891e96007dfc"
+  },
+  "modelVisibleInput": {
+    "file": "input.json",
+    "sha256": "e2ae4ed8768941f806ce421755ec34d1a0de06eda2ca35e5105655f1d80c19d7"
+  },
+  "scorecard": {
+    "file": "scorecard.json",
+    "sha256": "d02bcaad77fec18c55a712a1652f31c033f8acfa6c09e724ac6205876e908997"
+  }
+}

@@ -8,7 +8,7 @@
         "lce-specguard": {
           "command": "python",
           "args": ["-m", "lce_specguard.mcp_server"],
-          "env": { "PYTHONPATH": "D:/AI/PCB/src" }
+          "env": { "PYTHONPATH": "/path/to/LCE-SpecGuard/src" }
         }
       }
     }
@@ -47,13 +47,14 @@ except ImportError as exc:  # pragma: no cover
         f"当前导入失败：{exc}"
     ) from exc
 
-from lce_specguard import AgentToolkit, LcedaCli, TOOL_SCHEMAS
+from lce_specguard import AgentToolkit, LcedaCli, TOOL_SCHEMAS, __version__ as _PKG_VERSION
 from lce_specguard.cli_bridge import CliError
 
 # ------------------------------------------------------------------ 常量
 
 SERVER_NAME = "lce-specguard"
-SERVER_VERSION = "0.1.0"
+# 与包版本共用同一来源：发行元数据、__version__ 与 MCP 握手版本不允许各自漂移。
+SERVER_VERSION = _PKG_VERSION
 SERVER_TITLE = "LCE-SpecGuard"
 SERVER_DESCRIPTION = (
     "面向嘉立创EDA专业版的跨器件手册语义与电气安全裕量审查及自动修复 Agent 底座。"
@@ -145,6 +146,7 @@ def h_apply_schematic_patch(a: dict) -> Any:
         a["operations"],
         dry_run=a.get("dryRun", False),
         rollback_after_verify=a.get("rollbackAfterVerify", False),
+        semantic_targets=a.get("semanticTargets"),
     )
 
 
@@ -230,7 +232,8 @@ def h_pcb_delete_tracks(a: dict) -> Any:
 
 
 def h_pcb_import_changes(a: dict) -> Any:
-    return _tk(a).pcb_import_changes()
+    # 任务书03A：MCP 入口与 Python 入口共用同一票据校验（toolkit 层），无票据/失效票据一律拒绝
+    return _tk(a).pcb_import_changes(verified_by_transaction=a.get("verifiedByTransaction"))
 
 
 def h_erc_check(a: dict) -> Any:

@@ -1,0 +1,118 @@
+{
+  "components": [
+    {
+      "designator": "J70",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "P",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U80",
+      "footprint": "QFN",
+      "name": "CTRL",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VIN",
+          "pinNumber": "4"
+        },
+        {
+          "net": null,
+          "pinName": "VSS",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "EN",
+          "pinNumber": "9"
+        },
+        {
+          "net": null,
+          "pinName": "MODE",
+          "pinNumber": "11"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U83",
+      "footprint": "QFN",
+      "name": "CTRL",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VCC",
+          "pinNumber": "6"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "EN",
+          "pinNumber": "9"
+        },
+        {
+          "net": null,
+          "pinName": "MODE",
+          "pinNumber": "11"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C54",
+      "footprint": "C0603",
+      "name": "CL10A106MQ8NNNC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    }
+  ],
+  "nets": [
+    {
+      "net": "3V3",
+      "pins": [
+        "J70.2",
+        "U80.4",
+        "U83.6",
+        "C54.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J70.5",
+        "U80.9",
+        "U83.8",
+        "U83.9",
+        "C54.1"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

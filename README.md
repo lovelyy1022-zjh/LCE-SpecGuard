@@ -1,10 +1,41 @@
 # LCE-SpecGuard
 
+## 开发分支 · 09 定向复核
+
+在嘉立创 EDA 电气快照上检查输入滤波、上拉、去耦、耐压和跨域证据。以下命令仅运行离线检查，无须编辑器、模型或密钥。Python 3.11 以上，在仓库根目录运行。
+
+~~~powershell
+python -m pip install -r requirements.txt
+python -B -X utf8 09_agent/focused09/review_focus.py --input 09_agent/frozen/case3_555_breathing/input.json --out tmp/check-555
+~~~
+
+打开 tmp/check-555/report.md 和同目录 checks.json。输出目录已存在时换用新路径。[定向复核说明](09_agent/focused09/README.md)包含本机审查和离线回放命令。
+
+|阶段|代码入口|用途|
+|---|---|---|
+|06|[Agent 闭环](src/lce_specguard/agent_loop.py)|会话归属、工具调用和提案预检|
+|07|[逐网审查](src/lce_specguard/review07.py)|模型判断与参数核查|
+|08|[可信报告](scripts/report08.py)|区分建议、执行、验证与回滚|
+|09|[定向复核](09_agent/focused09/focused.py)|逐负载筛查，保留已经核实的回答|
+
+核心库统一放在 src，09_agent 保留增量入口和测试电路。工程注册表使用离线占位标识。库中没有厂家原件，缺少文件时耐压结果为待查。当前仅完成离线开发验证，ready=false。早期版本及其演示能力见下文。
+
+~~~powershell
+python -m pip install pytest
+python -B -X utf8 -m pytest -q
+python -B -X utf8 scripts/demo.py --offline
+python -B -X utf8 scripts/mcp_selfcheck.py
+python -B -X utf8 scripts/report08.py selftest --out tmp/report08
+~~~
+
+---
+
+
 > 面向嘉立创EDA专业版的**跨器件手册语义与电气安全裕量审查及自动修复 Agent**
 >
 > `#嘉立创EDA AI生态热身赛` · `#LCE-SpecGuard` · `#嘉立创EDA专业版` · `#MCP` · `#AIAgent`
 >
-> **赛道**：AI Agent 赛道 · 方向 9
+> **赛道**：AI Agent（主办方具体方向编号以正式提交页为准，本仓库不擅自推断）
 
 ---
 
@@ -38,6 +69,10 @@
 
 这四类问题的共同点：**答案在器件手册里，不在网表里。**
 
+> **当前冻结版支持边界**：第 2 类（缺上拉）与第 4 类（网络级缺去耦）提供回读 + 语义验证 + 演示回滚；
+> 第 1 类（跨压直连）仅做风险核对，分压/电平转换修复为 `unsupported`；第 3 类（耐压换料）在没有包内可信制造商证据时判 `unknown/failed`。
+> 未支持的类别会在演示中明确说明，不把“检出风险”写成“已自动修复”。
+
 ### 1.3 解决方案
 
 ```text
@@ -69,13 +104,19 @@
    但**修改的执行权收归内核**——模型只能声明「在 U1.SDA 上拉 4.7k 到 VCC」，
    具体搜库、算坐标、画线、放符号由内核确定性完成。
 
-2. **改动必须可回滚。** 任何补丁失败，自动删除本次新建的全部图元，
-   原理图要么全改，要么完全没动。绝不留半成品。
+2. **改动必须可回滚，且回滚结果要分级说明。** 补丁走事务状态机
+   `CREATED → PREFLIGHT → APPLYING → VERIFYING → COMMITTED | ROLLING_BACK → ROLLED_BACK | REJECTED | MANUAL_REVIEW`。
+   `ROLLED_BACK` 表示已回滚且回读核验基线一致；`MANUAL_REVIEW` 或未终结事务会隔离该工程、阻止后续自动写入并保留全部证据——
+   **不会把“恢复未确认”写成“已恢复”**，也不会为了演示自动解除历史隔离。
 
 3. **上下文要省。** 原始 `sch_read` 输出 63 KB，压缩成电气上下文后 11.7 KB（**-81.5%**），
    同样的窗口能装下更多器件手册片段。
 
----
+**当前可演示能力范围（04B 后冻结口径）**：语义自动验证主线为**缺上拉**与**网络级去耦筛查**两类（修改前后回读 + 负载保护契约）。**电容耐压换料**与**跨电压域修复**本轮关闭自动通过路径：耐压须命中包内预核实制造商证据表（当前为空，自填字段/描述/任意哈希一律不采信），跨压仅作直连风险核对（分压/电平转换判 unsupported），二者均不宣称已自动消除。事务执行成功与语义修复成功分开计数展示。
+
+**05A 补充口径**：上拉补丁显式锁定料号 `0603WAF4701T5E`（与 R4 的 4.7k 一致），语义验证同时核对回读的 `componentName`、`Value`、`Description`/`LCSC Part Name` 与目标网络；只改 Value、实际料号仍是 5.1k 的情况判失败，不计修复成功。首版 1.0.0 的三次上拉仅保留为旧版连接与回滚证据，不作为 4.7k 选型成功。
+
+**05A 复验收尾口径**：耐压负例退出码核验准备事务已提交且回读 `6.3V`、唯一语义目标为 `insufficient_voltage_derating`/`C1`/阈值 7.5V 且状态 `failed`、拒绝原因命中“器件库身份未变/制造商型号未变”、恢复 `6.3V` 并回滚核验通过；负例还核验 6.3 V → 25 V 的唯一证据、两笔不同事务、等待屏障、ERC、网表及预期变化，拒绝额外错误和混合拒绝原因。异常、空目标与错目标均返回非 0。九笔历史事务 ERC `errorCount=0`、原始 `gatePassed=false`；6 次上拉警告由 22 条增至 23 条，新增的是 `OBJECTOUTSIDESHEET` 对 `3V3` 的 1 条，`ATTRMATCHCODE` 条数不变但对象增加 R91；去耦保持 21 条不变。
 
 ## 2. 目标验收表（3 个梯度测试 Case）
 
@@ -92,7 +133,7 @@ Case 3 证明「复杂真实工程上依然成立且换模型也可复现」。
 | **判定链路** | `extract_electrical_context` → 模型逐条比对器件手册规格 → 输出违例清单 |
 | **通过条件（全部满足）** | ① **违例数 = 0**：4 类隐患逐项判定为「合规」<br>② **假阳性率 = 0**：不得把合法的 5V 容差 IO、已带上拉的 I2C 报成问题<br>③ 电气上下文完整：器件数 / 网络数 / 引脚数与源工程网表逐条相等<br>④ 上下文体积 ≤ 原始 `sch_read` 的 25% |
 | **已知可用 API** | `sch_PrimitiveComponent.getAll` / `sch_SourcePin.getGeometry` / `sch_Netlist.getNetlist` |
-| **当前状态** | 底座已打通（实测压缩率 **81.5%**，31 器件 / 109 引脚 / 25 网络全部无损保留）；基准板待建 |
+| **当前状态** | 基准板与上下文快照已建立（11 器件 / 90 引脚 / 5 网络）。2026-12-11 历史评测中 Oracle 零误报，Qwen 报告 12 条问题，按现有零缺陷标注未达标，基准板合规性与额外报告需审计。前述 **81.5%** 压缩记录来自 Case 3，不能代替本 Case 的完整性与体积验收 |
 
 ### Case 2 —— 典型电气隐患注入板 · 检出与自动修复闭环
 
@@ -106,7 +147,7 @@ Case 3 证明「复杂真实工程上依然成立且换模型也可复现」。
 | **目的** | 证明 Agent **100% 检出并定位到具体引脚**，且能**自动补全上拉 / 替换器件参数**，复跑 ERC/网表核验通过 |
 | **通过条件（全部满足）** | ① **检出率 = 100%**：4 类 N 处注入全部报出，无漏报<br>② **定位精度**：每条告警必须带 `(位号, 引脚号)` 或 `(x, y) mil`，与标注真值偏差 ≤ 1 mil<br>③ **假阳性率 = 0**<br>④ **自动修复成功率 = 100%**：`apply_schematic_patch` 执行后 ERC `errorCount == 0`，网表连通性符合预期<br>⑤ **原子性**：任一步失败必须完整回滚，回滚后工程与修复前**逐图元相等** |
 | **已知可用 API** | `apply_schematic_patch`（`add_pullup` / `set_param` / `add_decoupling`）/ `erc_errors` / `pcb_import_changes` |
-| **当前状态** | **`add_pullup` 已在 `sandbox_demo` 实测跑通**（见 §5），含自动回滚与网表级连通性验证 |
+| **当前状态** | 注入板、4 类缺陷真值与构建器已建立（10 器件 / 94 引脚 / 6 网络）。2026-12-11 历史评测中 Oracle 检出 4/4、误报 0；Qwen 检出 4/4、按现有真值计额外报告 48 条（评分字段称误报，物理正确性待审计）。两者均记录补丁执行、ERC 0 error 与回滚成功；完整缺陷修复、定位精度与逐图元一致性仍需逐项验收 |
 
 ### Case 3 —— 复杂真实多模块工程 · 泛化与多模型横向评测
 
@@ -117,6 +158,7 @@ Case 3 证明「复杂真实工程上依然成立且换模型也可复现」。
 | **通过条件（全部满足）** | ① 复杂拓扑下违例判定与人工标注一致率 ≥ 90%<br>② 修复成功率 ≥ 90%，且每次修复后 ERC `errorCount == 0`<br>③ 单板全流程（读取 + 推理 + 修复 + 复验）≤ 5 min<br>④ 同一 Case 在不同模型上的判定差异有据可查（不得出现「同一工程两个模型结论矛盾且都无法解释」） |
 | **已知可用 API** | 全套底座；`555呼吸灯板` 读取实测 31/109/25 与网表逐条吻合 |
 | **已知风险** | ① 部分器件手册信息不在 `otherProperty` 里，需模型外部知识兜底<br>② 多子部件符号（如 `EH` 引脚重复命名）需按 `pinNumber` 而非 `pinName` 索引 |
+| **当前状态** | 真实工程已注册并保留上下文快照，评测强制只读。当前真值含 6 项正向语义要点、2 项负向对照、1 项核心缺陷；Oracle 只考核其中 1 项确定性要点。2026-12-11 历史评测中 Qwen 命中 5/6 项与核心 1/1，另误报 1 项负向对照；真实工程修复成功率与跨模型重复性尚未验收 |
 
 ### 验收矩阵总览
 
@@ -136,37 +178,43 @@ Case 3 证明「复杂真实工程上依然成立且换模型也可复现」。
 <!-- BENCHMARK_MATRIX_START -->
 ## 成绩矩阵
 
-| 厂商 | 模型 / 版本 | Case 1 零误报 | Case 2 检出率 | Case 2 误报 | 修复闭环 | Case 3 要点率 | Case 3 核心 | 耗时 | 状态 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LCE-SpecGuard Oracle | 1.0.0 | PASS | 4/4 | 0 | PASS | 1/1 | 1/1 | 289.1s | ok |
-| DeepSeek | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
-| OpenAI | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
-| Anthropic Claude | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
-| Google Gemini | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
-| 阿里云通义千问 Qwen | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
-| 智谱 GLM | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
-| 月之暗面 Kimi | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
-| 字节豆包 Doubao | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
-| MiniMax | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
-| 零一万物 Yi | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
-| 百川智能 Baichuan | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
-| 阶跃星辰 StepFun | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
-| 硅基流动 SiliconFlow | Qwen2.5-72B-Instruct | FAIL(5) | 4/4 | 0 | PASS | 1/6 | 1/1 | 668.6s | ok |
-| OpenRouter 聚合 | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 |
-| Ollama 本地部署 | qwen2.5:14b | 待测（服务未启动） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 未连接 |
+| 厂商 / 基准 | 模型 / 版本 | Case 1 无 findings | Case 2 类别检出 | Case 2 额外报告（当前计数） | 补丁执行检查 | Case 3 要点覆盖 | Case 3 核心 | 耗时 | 运行状态 | 当前标注记录检查 | 模型质量验收 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| LCE-SpecGuard Oracle | 1.0.0 | PASS | 4/4 | 0 | PASS | 1/1 | 1/1 | 369.8s | ok | 通过 | 不适用（规则基准） |
+| DeepSeek | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 | 未测 | 未测 |
+| OpenAI | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 | 未测 | 未测 |
+| Anthropic Claude | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 | 未测 | 未测 |
+| Google Gemini | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 | 未测 | 未测 |
+| 阿里云通义千问 Qwen | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 | 未测 | 未测 |
+| 智谱 GLM | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 | 未测 | 未测 |
+| 月之暗面 Kimi | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 | 未测 | 未测 |
+| 字节豆包 Doubao | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 | 未测 | 未测 |
+| MiniMax | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 | 未测 | 未测 |
+| 零一万物 Yi | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 | 未测 | 未测 |
+| 百川智能 Baichuan | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 | 未测 | 未测 |
+| 阶跃星辰 StepFun | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 | 未测 | 未测 |
+| 硅基流动 SiliconFlow | Qwen2.5-72B-Instruct | FAIL(12) | 4/4 | 48 | PASS | 5/6 | 1/1 | 696.2s | ok | 未通过 | 未通过 |
+| OpenRouter 聚合 | — | 待测（未配置密钥） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 待测 | 未测 | 未测 |
+| Ollama 本地部署 | qwen2.5:14b | 待测（无法连接） | 待测 | 待测 | 待测 | 待测 | 待测 | — | 未连接 | 未测 | 未测 |
 
-**实测通过 2 家，待测 14 家。**
+**模型接入厂商已测 1 家：模型质量验收通过 0 家，未通过 1 家，不完整 0 家；未测 14 家。**
+当前标注记录检查通过 0 家；基准有效性门禁未通过。
+Oracle 确定性基准单列：通过（不计入模型厂商数）。
 
-> 官方口径：只统计实测通过的厂商，同一家厂商只计一次，每家须注明模型名称及版本。
+> 同一接入厂商只计一次；多版本任一完整记录通过才计该厂商通过。运行状态 ok 只表示流程结束。上述检查不构成全板安全或全部缺陷修复验收。
 > 未配置密钥的厂商一律标注「待测（未配置密钥）」，**绝不伪造数据**。
+- 硅基流动 SiliconFlow：case1_clean_mcu：补丁执行失败；Case 1：存在标注外报告；Case 2：当前评分计入额外报告；Case 3：要点识别率低于 90%；Case 3：负向对照报告与当前标注冲突。
 <!-- BENCHMARK_MATRIX_END -->
 
 **评测口径（所有模型一致）**
 
-1. 只给模型 `lceda_extract_electrical_context` 的输出 + 器件手册片段，不给工程文件
+1. 当前脚本给模型 `lceda_extract_electrical_context` 的输出与标准 SOP，不给工程文件；尚未实现器件手册片段的自动检索与注入
 2. 模型只能通过 `lceda_apply_schematic_patch` 修改，不允许直接操作编辑器
 3. 判定真值由确定性内核给出（ERC 明细 + 网表比对），不由模型自评
-4. 每模型每 Case 跑 3 次取中位数，记录完整 Prompt 与响应以便复核
+4. 当前每模型每 Case 执行一次，报告保存解析后的 `findings`、`patches`、评分与闭环结果；三次重复取中位数及完整 Prompt / 原始响应归档尚未实现
+5. 协议适配、运行完成、质量达标分别记录。Oracle 是确定性规则基准，单列展示；模型质量须结合零误报、检出率、语义要点和修复闭环判断
+
+最新开发状态见[定向复核说明](09_agent/focused09/README.md)。
 
 ---
 
@@ -223,7 +271,7 @@ result = tk.apply_schematic_patch(ops)
 
 ---
 
-## 5. 实测证据：`add_pullup` 闭环
+## 5. 历史沙箱实测：`add_pullup` 闭环（2026-12-09 记录）
 
 在 `tests/sandbox_demo` 上执行「引脚外延 → 上拉电阻 → 接 VCC → 复验 → 回滚」全链路：
 
@@ -242,6 +290,9 @@ result = tk.apply_schematic_patch(ops)
 
 回滚：{"netFlags": 1, "components": 1}          ← 自动回滚，工程回到干净基线
 ```
+
+> 本段是早期沙箱记录，不代表当前候选版本的重复性结果。当前冻结版的上拉/去耦三次重复实验、
+> 历史演示的事务记录仅在本地留存。公开版可通过离线测试复核回滚判定逻辑。
 
 **三次踩坑与修正（已固化为实现约束）**
 
@@ -263,7 +314,7 @@ result = tk.apply_schematic_patch(ops)
     "lce-specguard": {
       "command": "python",
       "args": ["-m", "lce_specguard.mcp_server"],
-      "env": { "PYTHONPATH": "D:/AI/PCB/src" }
+      "env": { "PYTHONPATH": "<仓库根>/src" }
     }
   }
 }
@@ -271,7 +322,7 @@ result = tk.apply_schematic_patch(ops)
 
 ```powershell
 python scripts/mcp_selfcheck.py            # 协议层自检（不拉起编辑器）
-python scripts/mcp_selfcheck.py --live     # 额外跑一次真实工具调用
+python scripts/demo.py --real pullup       # 需要真实编辑器的工具调用走演示入口
 ```
 
 > **版本适配提醒**：本机 MCP SDK 是 **2.x**，`mcp.server.fastmcp.FastMCP` 已更名为
@@ -286,15 +337,20 @@ python scripts/mcp_selfcheck.py --live     # 额外跑一次真实工具调用
 ```text
 .
 ├── src/lce_specguard/              核心底座（任何模型都调这一层）
-│   ├── __init__.py                 包导出
 │   ├── cli_bridge.py               LcedaCli：CLI 桥接（doctor/open/invoke/close）
 │   ├── js_ops.py                   在编辑器内执行的 JS 片段（可审计）
 │   ├── toolkit.py                  AgentToolkit：全部读写/复验/回滚工具
 │   ├── graph.py                    Electrical Graph Builder：电气上下文压缩
+│   ├── snapshot.py                 图元快照与逐项差异
+│   ├── transaction.py              事务状态机与工程隔离
 │   ├── patch.py                    PatchExecutor：原子补丁 + Snapshot/Rollback
+│   ├── verification.py             ERC/网表/预期变化复验
+│   ├── semantic_verification.py    上拉/去耦/耐压等语义验证器（1.0.1）
 │   ├── schemas.py                  20 个 MCP 工具定义
 │   └── mcp_server.py               标准 MCP Server（stdio）
 ├── scripts/
+│   ├── demo.py                     统一演示入口（离线/真实/负例）
+│   ├── run_repeatability.py        上拉/去耦重复性实验
 │   ├── probe_agent_loop.py         闭环探测器（薄封装，复用 src 底座）
 │   ├── verify_patch_loop.py        add_pullup 闭环实测取证
 │   ├── mcp_selfcheck.py            MCP 协议自检
@@ -309,11 +365,12 @@ python scripts/mcp_selfcheck.py --live     # 额外跑一次真实工具调用
 
 ---
 
-## 8. 快速开始
+## 8. 开发期探测脚本（非入门入口）
 
 ```powershell
 # 0. 确认客户端在运行（必须人工启动，Agent 不得自行拉起）
-& 'D:\lceda-pro\lceda-pro.exe' doctor
+lceda-pro doctor
+# 若 CLI 不在 PATH，请设置 LCE_LCEDA_EXE 指向本机可执行文件。
 
 # 1. 闭环探测（读 -> 改 -> 验 -> 回滚）
 python scripts/probe_agent_loop.py
@@ -325,15 +382,17 @@ python scripts/probe_agent_loop.py --project "555呼吸灯板" --read-only
 python scripts\verify_patch_loop.py --rollback
 
 # 4. MCP 自检
-python scripts/mcp_selfcheck.py --live
+python scripts/mcp_selfcheck.py
 
 # 5. 导出 MCP 工具定义
 python scripts/probe_agent_loop.py --emit-mcp-schema
 ```
 
+这些脚本面向开发/取证。新用户请使用第 1 节的快速开始；真实演示只允许新建一次性工程。
+
 ---
 
-## 9. 四条工程红线
+## 9. 五条工程红线
 
 所有实现严格遵守，且由 `src/lce_specguard` 统一强制（不依赖调用方自觉）：
 
@@ -398,21 +457,27 @@ python scripts/probe_agent_loop.py --emit-mcp-schema
 
 ---
 
-## 11. 路线图
+## 11. 版本、许可与工程隔离
+
+- 核心包和 MCP 服务使用 1.0.5，定向复核入口版本为 09.focused.1。
+- 仓库尚未指定开源许可证。外部依赖及参考资料的许可由相应权利人规定。
+- 公开快照只用于离线验证。原始工程注册信息、历史隔离记录和本机演示材料不随代码分发。
+
+## 12. 路线图
 
 | 阶段 | 内容 | 状态 |
 | --- | --- | --- |
 | M0 | CLI 环境 + Source API 连通性 + 等待屏障 | ✅ 完成 |
 | M1 | PCB 真值提取 + 生产包导出能力探测 | ✅ 完成 |
 | M2 | Agent 闭环探测（读 → 改 → 验）+ 工具函数层 | ✅ 完成 |
-| M3 | **核心底座 `src/lce_specguard/` + 电气图构建器 + MCP Server** | ✅ **完成（本次）** |
-| M4 | Case 1 基准板（零误报验证） | ⬜ 待做 |
-| M5 | Case 2 缺陷注入器 + 4 类隐患检出与自动修复 | ⬜ 待做 |
-| M6 | Case 3 真实工程泛化 + 多模型横向评测 | ⬜ 待做 |
+| M3 | **核心底座 `src/lce_specguard/` + 电气图构建器 + MCP Server** | ✅ 已实现，保留历史验证记录 |
+| M4 | Case 1 基准板（零误报验证） | 已建板并评测；Oracle 零误报，Qwen 有额外报告，合规标注与零误报目标待复核 |
+| M5 | Case 2 缺陷注入器 + 4 类隐患检出与自动修复 | 已实现并记录补丁闭环；额外报告与真值覆盖审计、完整验收待完成 |
+| M6 | Case 3 真实工程泛化 + 多模型横向评测 | 已接入真实工程只读评测；现有 1 个真实模型记录，语义覆盖、重复性与修复指标待完成 |
 
 ---
 
-## 12. 参考
+## 13. 参考
 
 - 官方 Skill 仓库：<https://github.com/easyeda/easyeda-cli-skill>
 - 嘉立创EDA专业版：<https://lceda.cn>

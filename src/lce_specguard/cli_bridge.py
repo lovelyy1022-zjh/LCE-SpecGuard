@@ -19,7 +19,20 @@ from typing import Any
 
 # ------------------------------------------------------------------ 常量
 
-DEFAULT_CLI = Path(r"D:\lceda-pro\lceda-pro.exe")
+def _default_cli() -> Path:
+    """CLI 可执行文件解析：环境变量 LCE_LCEDA_EXE > PATH 中的 lceda-pro。
+    其它机器请设 LCE_LCEDA_EXE 或把嘉立创EDA专业版加入 PATH（见 README 快速开始）。"""
+    env = os.environ.get("LCE_LCEDA_EXE")
+    if env:
+        return Path(env)
+    import shutil
+    found = shutil.which("lceda-pro")
+    if found:
+        return Path(found)
+    return Path("lceda-pro")
+
+
+DEFAULT_CLI = _default_cli()
 DEFAULT_PROJECTS_ROOT = Path(os.path.expanduser(r"~\Documents\LCEDA-Pro\projects"))
 DEFAULT_TMP = Path(__file__).resolve().parent.parent.parent / "tmp" / "lce_specguard"
 
@@ -143,6 +156,23 @@ class LcedaCli:
         """按工程名打开（约定：`<root>/<name>/<name>.eprj3`）。"""
         path = self.projects_root / project_name / f"{project_name}.eprj3"
         return self.open(path, headless=headless)
+
+    def open_blank(self, headless: bool = True) -> Session:
+        """打开一个**空白**编辑器会话（不加载任何工程）。
+
+        任务书 06 整改 P0 要求"仅用新建空白无头会话，勿打开已有 sandbox_demo
+        或注册工程"。CLI 的 `open` 不带 `--path` 即为裸编辑器窗口。
+        """
+        env = self.run(["open", "--headless", "true" if headless else "false"],
+                       timeout=300)
+        if not env.get("ok"):
+            raise CliError(f"open(blank) 失败: {env.get('error')}")
+        value = env["value"]
+        return Session(
+            session_id=value["sessionId"],
+            project_path=value.get("path") or "",
+            headless=bool(value.get("headless", headless)),
+        )
 
     def close(self, session: Session | str) -> dict:
         """关闭会话并销毁窗口。"""

@@ -1,0 +1,6 @@
+SIMULATED FIXTURE — NOT A MANUFACTURER DOCUMENT
+===============================================
+entryId : SIM-RATEDV-750MV
+part    : SIM-CAP-10U-750MV (invented identifier)
+rated   : 750 mV  (= 0.75 V)
+purpose : unit-conversion example

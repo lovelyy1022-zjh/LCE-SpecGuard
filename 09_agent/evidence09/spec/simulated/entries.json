@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "library": "simulated",
+  "note": "09 **模拟**规格证据库：仅供离线测试与开发对照，**不是**厂家证据，不得进入正式资料目录、不得计入「有证据」成绩。条目全部带 simulated=true，SpecStore 默认拒绝采信；只有显式 allow_simulated=True 且结果 evidenceLevel 仍为 simulated 时才可用于测试。原件为本地生成的测试文本，不代表任何真实器件。",
+  "entries": [
+    {
+      "entryId": "SIM-RATEDV-6V3",
+      "manufacturer": "SIMULATED-MAKER-A",
+      "manufacturerPart": "SIM-CAP-10U-6V3",
+      "simulated": true,
+      "parameters": {
+        "ratedVoltage": {
+          "name": "额定电压 (模拟)",
+          "value": 6.3,
+          "unit": "V",
+          "conditions": "模拟条目：仅用于离线正反例，不代表任何真实器件"
+        }
+      },
+      "source": {
+        "documentId": "SIM-DOC-6V3",
+        "documentType": "simulated-fixture",
+        "revision": "sim-1",
+        "page": "1",
+        "table": "模拟特性表 · 额定电压 行",
+        "sha256": "201e3b936b3aa5ec5acebe6a3006e463e87f89f7635eff25cfbee04ffdfb7f24",
+        "path": "originals/sim_6v3.txt",
+        "distributable": true
+      }
+    },
+    {
+      "entryId": "SIM-RATEDV-10V",
+      "manufacturer": "SIMULATED-MAKER-A",
+      "manufacturerPart": "SIM-CAP-10U-10V",
+      "simulated": true,
+      "parameters": {
+        "ratedVoltage": {
+          "name": "额定电压 (模拟)",
+          "value": 10.0,
+          "unit": "V",
+          "conditions": "模拟条目：仅用于离线正反例，不代表任何真实器件"
+        }
+      },
+      "source": {
+        "documentId": "SIM-DOC-10V",
+        "documentType": "simulated-fixture",
+        "revision": "sim-1",
+        "page": "1",
+        "table": "模拟特性表 · 额定电压 行",
+        "sha256": "aca95b90abbb4fe3b697b19458678a623cacad33a39c7509235f6b8f5f5701b9",
+        "path": "originals/sim_10v.txt",
+        "distributable": true
+      }
+    },
+    {
+      "entryId": "SIM-RATEDV-7V5",
+      "manufacturer": "SIMULATED-MAKER-A",
+      "manufacturerPart": "SIM-CAP-10U-7V5",
+      "simulated": true,
+      "parameters": {
+        "ratedVoltage": {
+          "name": "额定电压 (模拟)",
+          "value": 7.5,
+          "unit": "V",
+          "conditions": "模拟条目：恰好等于 5V x 1.5 的项目筛查阈值，用于验证「等于阈值算满足」"
+        }
+      },
+      "source": {
+        "documentId": "SIM-DOC-7V5",
+        "documentType": "simulated-fixture",
+        "revision": "sim-1",
+        "page": "1",
+        "table": "模拟特性表 · 额定电压 行",
+        "sha256": "74c9de77f5e484d483b9071bcdc278e87125abfe3bcc50a682de8b0292b8bc69",
+        "path": "originals/sim_7v5.txt",
+        "distributable": true
+      }
+    },
+    {
+      "entryId": "SIM-RATEDV-750MV",
+      "manufacturer": "SIMULATED-MAKER-B",
+      "manufacturerPart": "SIM-CAP-10U-750MV",
+      "simulated": true,
+      "parameters": {
+        "ratedVoltage": {
+          "name": "额定电压 (模拟，毫伏单位)",
+          "value": 750.0,
+          "unit": "mV",
+          "conditions": "模拟条目：用于验证单位换算（750 mV = 0.75 V，远低于阈值）"
+        }
+      },
+      "source": {
+        "documentId": "SIM-DOC-750MV",
+        "documentType": "simulated-fixture",
+        "revision": "sim-1",
+        "page": "2",
+        "table": "模拟特性表 · 额定电压 行",
+        "sha256": "bdb185b988796446ab3ba95b4b69cc788505cd51d09d6689ce09cf23ea92f3fc",
+        "path": "originals/sim_750mv.txt",
+        "distributable": true
+      }
+    }
+  ]
+}

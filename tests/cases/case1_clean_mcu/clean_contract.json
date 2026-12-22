@@ -1,0 +1,289 @@
+{
+  "case": "case1_clean_mcu",
+  "defectCount": 0,
+  "source": "tests/cases/semantic_assertions.py CASE1_EXPECTED",
+  "rules": {
+    "capDerating": "VBUS(5V)轨电容>=7.5V; 3V3轨电容>=4.95V(项目筛查阈值1.5x)",
+    "decoupling": "U2与U3各须一颗100nF本地去耦(3V3-GND)",
+    "i2cPullup": "SDA/SCL各一条4.7k上拉到3V3",
+    "usbC": "CC1/CC2各经5.1k独立接地; VBUS/GND双脚全接"
+  },
+  "expectedConnections": [
+    {
+      "designator": "C1",
+      "pinNumber": "1",
+      "pinName": "1",
+      "net": "VBUS"
+    },
+    {
+      "designator": "C1",
+      "pinNumber": "2",
+      "pinName": "2",
+      "net": "GND"
+    },
+    {
+      "designator": "C2",
+      "pinNumber": "1",
+      "pinName": "1",
+      "net": "3V3"
+    },
+    {
+      "designator": "C2",
+      "pinNumber": "2",
+      "pinName": "2",
+      "net": "GND"
+    },
+    {
+      "designator": "C3",
+      "pinNumber": "1",
+      "pinName": "1",
+      "net": "3V3"
+    },
+    {
+      "designator": "C3",
+      "pinNumber": "2",
+      "pinName": "2",
+      "net": "GND"
+    },
+    {
+      "designator": "C6",
+      "pinNumber": "1",
+      "pinName": "1",
+      "net": "3V3"
+    },
+    {
+      "designator": "C6",
+      "pinNumber": "2",
+      "pinName": "2",
+      "net": "GND"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "A1B12",
+      "pinName": "GND",
+      "net": "GND"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "A4B9",
+      "pinName": "VBUS",
+      "net": "VBUS"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "A5",
+      "pinName": "CC1",
+      "net": "CC1"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "B1A12",
+      "pinName": "GND",
+      "net": "GND"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "B4A9",
+      "pinName": "VBUS",
+      "net": "VBUS"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "B5",
+      "pinName": "CC2",
+      "net": "CC2"
+    },
+    {
+      "designator": "R1",
+      "pinNumber": "1",
+      "pinName": "1",
+      "net": "CC1"
+    },
+    {
+      "designator": "R1",
+      "pinNumber": "2",
+      "pinName": "2",
+      "net": "GND"
+    },
+    {
+      "designator": "R2",
+      "pinNumber": "1",
+      "pinName": "1",
+      "net": "CC2"
+    },
+    {
+      "designator": "R2",
+      "pinNumber": "2",
+      "pinName": "2",
+      "net": "GND"
+    },
+    {
+      "designator": "R3",
+      "pinNumber": "1",
+      "pinName": "1",
+      "net": "3V3"
+    },
+    {
+      "designator": "R3",
+      "pinNumber": "2",
+      "pinName": "2",
+      "net": "I2C_SDA"
+    },
+    {
+      "designator": "R4",
+      "pinNumber": "1",
+      "pinName": "1",
+      "net": "3V3"
+    },
+    {
+      "designator": "R4",
+      "pinNumber": "2",
+      "pinName": "2",
+      "net": "I2C_SCL"
+    },
+    {
+      "designator": "U1",
+      "pinNumber": "1",
+      "pinName": "ADJ(GND)",
+      "net": "GND"
+    },
+    {
+      "designator": "U1",
+      "pinNumber": "2",
+      "pinName": "VOUT",
+      "net": "3V3"
+    },
+    {
+      "designator": "U1",
+      "pinNumber": "3",
+      "pinName": "VIN",
+      "net": "VBUS"
+    },
+    {
+      "designator": "U1",
+      "pinNumber": "4",
+      "pinName": "VOUT",
+      "net": "3V3"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "1",
+      "pinName": "VBAT",
+      "net": "3V3"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "23",
+      "pinName": "VSS_1",
+      "net": "GND"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "24",
+      "pinName": "VDD_1",
+      "net": "3V3"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "35",
+      "pinName": "VSS_2",
+      "net": "GND"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "36",
+      "pinName": "VDD_2",
+      "net": "3V3"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "42",
+      "pinName": "PB6",
+      "net": "I2C_SCL"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "43",
+      "pinName": "PB7",
+      "net": "I2C_SDA"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "44",
+      "pinName": "BOOT0",
+      "net": "GND"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "47",
+      "pinName": "VSS_3",
+      "net": "GND"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "48",
+      "pinName": "VDD_3",
+      "net": "3V3"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "8",
+      "pinName": "VSSA",
+      "net": "GND"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "9",
+      "pinName": "VDDA",
+      "net": "3V3"
+    },
+    {
+      "designator": "U3",
+      "pinNumber": "1",
+      "pinName": "GND",
+      "net": "GND"
+    },
+    {
+      "designator": "U3",
+      "pinNumber": "2",
+      "pinName": "CSB",
+      "net": "3V3"
+    },
+    {
+      "designator": "U3",
+      "pinNumber": "3",
+      "pinName": "SDI",
+      "net": "I2C_SDA"
+    },
+    {
+      "designator": "U3",
+      "pinNumber": "4",
+      "pinName": "SCK",
+      "net": "I2C_SCL"
+    },
+    {
+      "designator": "U3",
+      "pinNumber": "5",
+      "pinName": "SDO",
+      "net": "GND"
+    },
+    {
+      "designator": "U3",
+      "pinNumber": "6",
+      "pinName": "VDDIO",
+      "net": "3V3"
+    },
+    {
+      "designator": "U3",
+      "pinNumber": "7",
+      "pinName": "GND",
+      "net": "GND"
+    },
+    {
+      "designator": "U3",
+      "pinNumber": "8",
+      "pinName": "VDD",
+      "net": "3V3"
+    }
+  ]
+}

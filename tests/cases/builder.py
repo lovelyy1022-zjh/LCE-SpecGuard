@@ -70,6 +70,7 @@ class CaseBuilder:
         self.session_id = session_id
         self.log = logger
         self.project_uuid = ""
+        self.project_name = ""
         self.board: dict = {}
         self.tk: AgentToolkit | None = None
         self.placed: dict[str, dict] = {}
@@ -97,10 +98,11 @@ return { uuid, opened, current: cur ? cur.uuid : null, name: cur ? cur.name : nu
 """
         res = self.cli.invoke(self.session_id, "case_create_project", code,
                               {"name": name, "friendly": friendly,
-                               "desc": "LCE-SpecGuard test case"}, timeout_ms=180_000)
+                               "desc": "LCE-SpecGuard test case"}, timeout_ms=420_000)
         if res["current"] != res["uuid"]:
             raise RuntimeError(f"工程未切换成功: {res}")
         self.project_uuid = res["uuid"]
+        self.project_name = (res.get("name") or friendly).lstrip("/")
         self.log(f"  工程: {name}  uuid={res['uuid'][:16]}...")
         return res["uuid"]
 
@@ -188,8 +190,10 @@ return result;
                 keyword=item["keyword"], x=item["x"], y=item["y"],
                 designator=item["designator"], properties=item.get("props") or None,
             )
+            res["placedX"] = item["x"]
+            res["placedY"] = item["y"]
             self.placed[item["designator"]] = res
-            pins = " ".join(f"p{p['pinNumber']}({p['x']},{p['y']})" for p in res["pins"][:4])
+            pins = " ".join(f"p{p['pinNumber']}({p.get('pinName')},{p.get('side')},{p['x']},{p['y']})" for p in res["pins"])
             self.log(f"    {item['designator']:<4} {item['role']:<14} {pins}")
         return self.placed
 
@@ -239,6 +243,35 @@ return result;
         assert self.tk is not None
         p = self.tk.resolve_pin_anchor(f"{pin[0]}.{pin[1]}")
         return self.tk.sch_add_net_label(net, p["x"], p["y"])
+
+    def label_pin_outward(self, designator: str, pin_number: str, net: str,
+                          stub: float = 70) -> dict:
+        """按引脚在符号上的 side（getGeometry 给出）向外引线并挂网络标签。
+
+        只用网络标签连网（同名即同网），不拉跨器件导线，避免 L 形导线
+        穿过其它引脚造成短路（旧 hub 汇流法实际踩过该坑）。
+        引脚不存在或 side 不是 left/right 时立即报错。
+        """
+        assert self.tk is not None
+        dev = self.placed.get(designator)
+        if not dev:
+            raise RuntimeError(f"label_pin_outward: 器件 {designator} 未放置")
+        match = [p for p in dev.get("pins", []) if str(p.get("pinNumber")) == str(pin_number)]
+        if len(match) != 1:
+            raise RuntimeError(
+                f"label_pin_outward: {designator}.{pin_number} 应恰有 1 个引脚，实际 {len(match)}")
+        pin = match[0]
+        side = str(pin.get("side") or "").lower()
+        if side == "left":
+            offset = (-stub, 0)
+        elif side == "right":
+            offset = (stub, 0)
+        else:
+            raise RuntimeError(
+                f"label_pin_outward: {designator}.{pin_number}({pin.get('pinName')}) "
+                f"side={side!r} 不是 left/right，拒绝猜测出线方向")
+        res = self.stub_and_label((designator, str(pin_number)), net, offset)
+        return {"pinName": pin.get("pinName"), "side": side, **res}
 
     # -- 收尾 ------------------------------------------------------
     def verify(self) -> dict:

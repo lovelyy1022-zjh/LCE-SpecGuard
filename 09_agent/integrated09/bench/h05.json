@@ -1,0 +1,114 @@
+{
+  "components": [
+    {
+      "designator": "J67",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "P",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U59",
+      "footprint": "QFN",
+      "name": "CTRL",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VIN",
+          "pinNumber": "6"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "EN",
+          "pinNumber": "9"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U62",
+      "footprint": "QFN",
+      "name": "CTRL",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VCC",
+          "pinNumber": "3"
+        },
+        {
+          "net": "RTN4",
+          "pinName": "GND",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "EN",
+          "pinNumber": "9"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C39",
+      "footprint": "C0603",
+      "name": "CL10A106KP8NNNC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10uF"
+    }
+  ],
+  "nets": [
+    {
+      "net": "5V",
+      "pins": [
+        "J67.2",
+        "U59.6",
+        "U62.3",
+        "C39.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J67.5",
+        "U59.8",
+        "U59.9",
+        "U62.9",
+        "C39.2"
+      ]
+    },
+    {
+      "net": "RTN4",
+      "pins": [
+        "U62.8"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,88 @@
+{
+  "components": [
+    {
+      "designator": "J69",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "P",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U73",
+      "footprint": "QFN",
+      "name": "CTRL",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VIN",
+          "pinNumber": "3"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "EN",
+          "pinNumber": "9"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C49",
+      "footprint": "C0603",
+      "name": "CL10A106MQ8NNNC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "AUX6",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10uF"
+    }
+  ],
+  "nets": [
+    {
+      "net": "VBUS",
+      "pins": [
+        "J69.2",
+        "U73.3",
+        "C49.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J69.5",
+        "U73.8",
+        "U73.9"
+      ]
+    },
+    {
+      "net": "AUX6",
+      "pins": [
+        "C49.2"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

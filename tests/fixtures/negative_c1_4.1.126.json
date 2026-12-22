@@ -1,0 +1,66 @@
+{
+  "transactionId": "00000000-0000-4000-8000-000000000001",
+  "status": "ROLLED_BACK",
+  "semanticRepairVerified": false,
+  "semanticTargets": [
+    {
+      "targetId": "offline_fixture-rating",
+      "category": "insufficient_voltage_derating",
+      "status": "failed",
+      "preconditionVerified": true,
+      "postconditionVerified": false,
+      "evidence": [
+        {
+          "check": "rating",
+          "designator": "C1",
+          "thresholdV": 7.5,
+          "before": {
+            "voltageRating": 6.3,
+            "manufacturerPart": ""
+          },
+          "after": {
+            "voltageRating": 25.0,
+            "manufacturerPart": ""
+          },
+          "evidenceTableHits": 0,
+          "manufacturerRatingV": null,
+          "supplierMismatch": false,
+          "note": "工程内可编辑字段(Voltage Rating/Description/型号字符串)不作为制造商证据"
+        }
+      ],
+      "assumptions": [],
+      "unresolved": [
+        "器件库身份未变（未实际换料）：仅修改工程字段不能证明耐压提升"
+      ],
+      "verifierVersion": "1.0.1",
+      "contextFingerprints": {
+        "before": "122c27822059f6e8ab724d95169a09987a061002a8d9b5dcab6516b96bfb0cd9",
+        "after": "156a412f0c7a113632a0676bae3bf58efd90cb8e135397e2dfcf1e3c7c059766"
+      }
+    }
+  ],
+  "rollbackVerified": true,
+  "errors": [
+    {
+      "stage": "verify",
+      "error": "复验未通过: {\"ercState\": \"passed\", \"netlistReadPassed\": true, \"expectedChangesPassed\": true}",
+      "at": "2026-12-14T14:52:55+00:00"
+    }
+  ],
+  "erc": {
+    "errorCount": 0,
+    "warningCount": 18,
+    "gatePassed": false
+  },
+  "checks": {
+    "ercState": "passed",
+    "netlistReadPassed": true,
+    "expectedChangesPassed": true,
+    "barriersPassed": true
+  },
+  "setupTransactionId": "00000000-0000-4000-8000-000000000002",
+  "setupErrors": [],
+  "setupStatus": "COMMITTED",
+  "setupRatingBefore": "6.3V",
+  "ratingAfter": "6.3V"
+}

@@ -35,7 +35,7 @@ const barriers = async (projectId) => {
   const p = await eda.sch_SourceDocument.waitForPersistReady({ projectId });
   const c = await eda.sch_Document.waitForAllDocsConsistent({ timeoutMs: 60000 });
   return {
-    persist: p && p.ok ? (p.value || {}) : { ok: false, error: p && p.error },
+    persist: p && p.ok ? { ...(p.value && typeof p.value === 'object' ? p.value : {}), ok: true } : { ok: false, error: p && p.error },
     consistent: c ? { ok: c.ok, timeout: c.timeout, startTime: c.startTime, endTime: c.endTime } : null,
   };
 };
@@ -114,19 +114,59 @@ return { barriers: await barriers(A.projectId) };
 
 # ---------------------------------------------------------------- 原理图读取
 
+# 任务书 06 R4 整改 1：现场身份的唯一权威来源。
+# 只读调用编辑器接口取当前工程 UUID，**不使用请求参数、不读缓存**。
+CURRENT_PROJECT = r"""
+let project = null;
+try { project = await eda.dmt_Project.getCurrentProjectInfo(); } catch (e) { project = null; }
+const liveId = (project && (project.uuid || project.id)) || null;
+return {
+  projectId: liveId,
+  projectName: (project && (project.name || project.title)) || null,
+  requestedProjectId: (A && A.requestedProjectId) || null,
+  matchesRequest: liveId && A && A.requestedProjectId ? liveId === A.requestedProjectId : null,
+  source: 'dmt_Project.getCurrentProjectInfo',
+};
+"""
+
+
 SCH_READ = r"""
 // 图页 uuid 在多 Board 工程里可能失效（切页后重建）。
-// 这里按 schematicName + pageName 重新解析出权威 uuid，再打开文档。
+// 任务书 06 R3 整改 1：优先按 pageUuid 选页（权威），并核对名称；
+// 仅在未提供 pageUuid 时才退回按名称匹配，避免「同名异页」读错页。
 const schs = (await eda.dmt_Schematic.getAllSchematicsInfo()) || [];
-const sch = schs.find(s => s.name === A.schematicName);
-if (!sch) throw new Error('找不到原理图: ' + A.schematicName + '；可用=' + schs.map(s=>s.name).join(','));
-const pg = (sch.page || []).find(p => p.name === A.pageName);
-if (!pg) throw new Error('原理图 ' + A.schematicName + ' 下找不到图页: ' + A.pageName
-  + '；可用=' + (sch.page||[]).map(p=>p.name).join(','));
+let sch = null, pg = null;
+if (A.pageUuid) {
+  for (const s of schs) {
+    for (const p of (s.page || [])) {
+      if (p.uuid === A.pageUuid) { sch = s; pg = p; break; }
+    }
+    if (pg) break;
+  }
+  if (!pg) throw new Error('按 pageUuid 找不到图页: ' + A.pageUuid + '（不按名称猜测）');
+  if (A.schematicName && sch.name !== A.schematicName) {
+    throw new Error('pageUuid 所属原理图 ' + sch.name + ' 与 schematicName ' + A.schematicName + ' 不一致');
+  }
+  if (A.pageName && pg.name !== A.pageName) {
+    throw new Error('pageUuid 对应图页名 ' + pg.name + ' 与 pageName ' + A.pageName + ' 不一致');
+  }
+} else {
+  sch = schs.find(s => s.name === A.schematicName);
+  if (!sch) throw new Error('找不到原理图: ' + A.schematicName + '；可用=' + schs.map(s=>s.name).join(','));
+  pg = (sch.page || []).find(p => p.name === A.pageName);
+  if (!pg) throw new Error('原理图 ' + A.schematicName + ' 下找不到图页: ' + A.pageName
+    + '；可用=' + (sch.page||[]).map(p=>p.name).join(','));
+}
 await openDoc(pg.uuid);
 // 读之前先等屏障：否则读到的是上一次写入前的旧快照，会误判成「补丁没生效」
 const preBarriers = await barriers(A.projectId);
-const identity = { projectId: A.projectId, schematicName: A.schematicName, pageName: A.pageName };
+// 任务书 06 R4 整改 1：projectId 必须来自**编辑器当前工程**，不能用请求参数 A.projectId
+// 回填——否则上层缺身份时会把缓存/请求值当成"权威证据"。
+let liveProject = null;
+try { liveProject = await eda.dmt_Project.getCurrentProjectInfo(); } catch (e) { liveProject = null; }
+const liveProjectId = (liveProject && (liveProject.uuid || liveProject.id)) || null;
+const identity = { projectId: liveProjectId, requestedProjectId: A.projectId,
+                   schematicName: sch.name, pageName: pg.name, pageUuid: pg.uuid };
 const parts = (await eda.sch_PrimitiveComponent.getAll('part')) || [];
 const flags = (await eda.sch_PrimitiveComponent.getAll('netflag')) || [];
 const wires = (await eda.sch_PrimitiveWire.getAll()) || [];
@@ -243,10 +283,13 @@ return {
     footprint: c.footprint ? c.footprint.name : null,
     layer: c.layer, x: c.x, y: c.y, rotation: c.rotation,
     padCount: (c.pads || []).length,
+    pads: (c.pads || []).map(pp => ({ padNumber: pp.padNumber, net: pp.net || null })),
   })),
   pads: pads.map(p => ({
     primitiveId: p.primitiveId, padNumber: p.padNumber, net: p.net, layer: p.layer,
     x: p.x, y: p.y, rotation: p.rotation, shape: padShape(p.pad), hole: p.hole,
+    designator: p.designator || null,
+    componentId: p.componentId || p.parentComponentId || p.componentPrimitiveId || null,
   })),
   lines: lines.map(l => ({
     primitiveId: l.primitiveId, net: l.net, layer: l.layer,
@@ -585,7 +628,10 @@ const designator = (me && me.designator) || A.designator || null;
 
 // 2) 几何：唯一可信来源
 const g = must(await eda.sch_SourcePin.getGeometry({ ...identity, primitiveId: A.primitiveId }), 'getGeometry');
-const hit = (g || []).find(x => String(x.pinNumber) === String(A.pinNumber));
+// 编号与名称都可定位：模型天然用 VOUT/VDD 这类引脚名指代，工具只认编号会误伤
+const want = String(A.pinNumber).trim().toLowerCase();
+const hit = (g || []).find(x => String(x.pinNumber).toLowerCase() === want
+  || String(x.pinName || '').trim().toLowerCase() === want);
 if (!hit) {
   throw new Error('器件 ' + (designator || A.primitiveId) + ' 上找不到引脚 ' + A.pinNumber
     + '；可用引脚=' + (g || []).map(x => x.pinNumber).join(','));
@@ -598,7 +644,7 @@ try {
   for (const c of Object.values(parsed.components || {})) {
     const des = c.designator || (c.props || {}).Designator;
     if (designator && des !== designator) continue;
-    const info = (c.pinInfoMap || {})[String(A.pinNumber)];
+    const info = (c.pinInfoMap || {})[String(hit.pinNumber)];
     if (info) { net = info.net || null; break; }
   }
 } catch (e) { /* 网表取不到就不带 net，不阻断几何解析 */ }

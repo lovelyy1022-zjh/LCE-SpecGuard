@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lce-specguard"
+version = "1.0.5"
+description = "面向嘉立创EDA专业版的跨器件手册语义与电气安全裕量审查及自动修复 Agent（演示冻结版）"
+requires-python = ">=3.11"
+# 实际验证过的直接依赖（2026-12-14 本机独立环境验证）：
+#   mcp 2.3.0（MCP 服务器运行时，anyio/starlette 等为其传递依赖）
+dependencies = [
+    "mcp>=2.0,<3.0",
+    "beautifulsoup4>=4.12,<5",
+]
+
+[project.optional-dependencies]
+# 模型实测（任务书06）所需的厂商 SDK 当前全部走标准库 urllib，无额外直接依赖。
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["lce_specguard*"]
+
+[tool.setuptools.package-data]
+lce_specguard = ["manufacturer_evidence.json"]
+
+[project.scripts]
+lce-specguard-mcp = "lce_specguard.mcp_server:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "09_agent/filter09", "09_agent/integrated09", "09_agent/focused09"]
+pythonpath = ["src", "scripts", "tests/cases"]

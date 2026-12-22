@@ -1,0 +1,63 @@
+{
+  "components": [
+    {
+      "designator": "J63",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "P",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U31",
+      "footprint": "QFN",
+      "name": "CTRL",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VIN",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "EN",
+          "pinNumber": "9"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "5V",
+      "pins": [
+        "J63.2",
+        "U31.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J63.5",
+        "U31.8",
+        "U31.9"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

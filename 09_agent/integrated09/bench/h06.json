@@ -1,0 +1,144 @@
+{
+  "components": [
+    {
+      "designator": "J68",
+      "footprint": "HEADER",
+      "name": "HEADER",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "P",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "N",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U66",
+      "footprint": "QFN",
+      "name": "CTRL",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "VIN",
+          "pinNumber": "2"
+        },
+        {
+          "net": "SEC5",
+          "pinName": "VSS",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "EN",
+          "pinNumber": "9"
+        },
+        {
+          "net": null,
+          "pinName": "MODE",
+          "pinNumber": "11"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U69",
+      "footprint": "QFN",
+      "name": "CTRL",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "VCC",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "EN",
+          "pinNumber": "9"
+        },
+        {
+          "net": null,
+          "pinName": "MODE",
+          "pinNumber": "11"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C44",
+      "footprint": "C0603",
+      "name": "CL10A106KP8NNNC",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "C46",
+      "footprint": "C0603",
+      "name": "CL10A106MQ8NNNC",
+      "pins": [
+        {
+          "net": "VIN",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "SEC5",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10uF"
+    }
+  ],
+  "nets": [
+    {
+      "net": "VIN",
+      "pins": [
+        "J68.2",
+        "U66.2",
+        "U69.4",
+        "C44.2",
+        "C46.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J68.5",
+        "U66.9",
+        "U69.8",
+        "U69.9",
+        "C44.1"
+      ]
+    },
+    {
+      "net": "SEC5",
+      "pins": [
+        "U66.8",
+        "C46.2"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

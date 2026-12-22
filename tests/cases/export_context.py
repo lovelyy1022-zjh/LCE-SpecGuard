@@ -37,7 +37,8 @@ try:
         "components": ctx["components"],
         "nets": ctx["nets"],
         "erc": {"passed": erc["passed"], "errorCount": erc["errorCount"],
-                "warningCount": erc["warningCount"]},
+                "warningCount": erc["warningCount"], "errors": erc.get("errors"),
+                "warnings": erc.get("warnings")},
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     print("written:", OUT, OUT.stat().st_size, "bytes")

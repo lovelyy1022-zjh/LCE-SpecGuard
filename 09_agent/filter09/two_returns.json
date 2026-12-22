@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "components": [
+    {
+      "designator": "J7",
+      "footprint": "",
+      "value": null,
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "P",
+          "net": "FEED"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "N",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "U1",
+      "footprint": "",
+      "value": null,
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "VIN",
+          "net": "FEED"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "VSS",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "ENABLE",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "U2",
+      "footprint": "",
+      "value": null,
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "VIN",
+          "net": "FEED"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "VSS",
+          "net": "LOCAL"
+        },
+        {
+          "pinNumber": "3",
+          "pinName": "ENABLE",
+          "net": "GND"
+        }
+      ]
+    },
+    {
+      "designator": "C4",
+      "footprint": "C0603",
+      "value": "47uF",
+      "pins": [
+        {
+          "pinNumber": "1",
+          "pinName": "1",
+          "net": "GND"
+        },
+        {
+          "pinNumber": "2",
+          "pinName": "2",
+          "net": "FEED"
+        }
+      ]
+    }
+  ],
+  "nets": [
+    {
+      "net": "FEED",
+      "pins": [
+        "J7.1",
+        "U1.1",
+        "U2.1",
+        "C4.2"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "J7.2",
+        "U1.2",
+        "U1.3",
+        "U2.3",
+        "C4.1"
+      ]
+    },
+    {
+      "net": "LOCAL",
+      "pins": [
+        "U2.2"
+      ]
+    }
+  ],
+  "note": "仅作离线规则单测的合成接线。未接入模型、评测或工程。"
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "library": "real",
+  "note": "09 真实规格证据库（可核验资料）。条目只在同时具备厂家、完整料号、参数名、数值、单位、适用条件、原件标识、页码/表格位置与**可现场重算的原件 SHA-256** 时才算可核验。本库只收录真实公开制造商原件；模拟材料在 ../simulated，两者物理分离。原件不分发时 distributable=false，交付清单会强制排除。",
+  "entries": [
+    {
+      "entryId": "REAL-SAMSUNG-CL10A106KP8NNNC-RATEDV",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "manufacturerPart": "CL10A106KP8NNNC",
+      "supplierPart": "C19702",
+      "partFamily": "CL10A106KP8NNN",
+      "simulated": false,
+      "parameters": {
+        "ratedVoltage": {
+          "name": "额定电压 (Rated Voltage)",
+          "value": 10.0,
+          "unit": "V",
+          "conditions": "厂商产品页「特性」表所列典型值；温度特性 X5R (-55 ~ +85)，容量 10.0uF，公差 ±10%，尺寸 0603 (1608)",
+          "pageText": "额定电压 10.0Vdc"
+        }
+      },
+      "source": {
+        "documentId": "SAMSUNG-SEM-CL10A106KP8NNN-product-page",
+        "documentType": "manufacturer-product-page",
+        "revision": "captured-2026-12-16T20:58:47+09:00",
+        "page": "1",
+        "table": "特性 (Features) 表 · 额定电压 行",
+        "url": "https://product.samsungsem.com/cn/mlcc/CL10A106KP8NNN.do",
+        "sha256": "a45e0f9bd8f5a720a58cef38f9f75ab32369c6861ed95cc833e47b0c181b73f3",
+        "path": "originals/samsung_CL10A106KP8NNN_product_page.txt",
+        "distributable": false,
+        "captureNote": "2026-12-16 本机只读抓取公开产品页；仅以公开完整料号检索，未登录、未上传任何工程信息。原件为本地存档，不再分发。"
+      }
+    }
+  ]
+}

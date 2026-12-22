@@ -1,0 +1,282 @@
+{
+  "h01": {
+    "labels": [
+      {
+        "at": "U31.2",
+        "count": "0",
+        "net": "5V",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      }
+    ],
+    "sha256": "10932bbc281af74aeef940fb3167def2521e8a6ecb384d7252b9b3d684763c65"
+  },
+  "h02": {
+    "labels": [
+      {
+        "at": "U38.3",
+        "count": "1+",
+        "net": "VIN",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "C24.2",
+        "net": "VIN",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      }
+    ],
+    "sha256": "3020c94d733a0a5909726489186791ac783364bb88e8f6c89e152c3f5383fd0b"
+  },
+  "h03": {
+    "labels": [
+      {
+        "at": "U45.4",
+        "count": "1+",
+        "net": "VBUS",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "C29.1",
+        "net": "VBUS",
+        "task": "rating",
+        "verdict": "LOW_RATING"
+      }
+    ],
+    "sha256": "06b322617f4f50a4b7a361571531eb0bdfad4b1ef990accb37d3752913ba4d84"
+  },
+  "h04": {
+    "labels": [
+      {
+        "at": "U52.5",
+        "count": "1+",
+        "net": "USB5V",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "U55.2",
+        "count": "1+",
+        "net": "USB5V",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "C34.2",
+        "net": "USB5V",
+        "task": "rating",
+        "verdict": "RATING_UNKNOWN"
+      }
+    ],
+    "sha256": "371b23c810463abbf695f8f9d1c55d2964b865f5552b74034f0529d129a58844"
+  },
+  "h05": {
+    "labels": [
+      {
+        "at": "U59.6",
+        "count": "1+",
+        "net": "5V",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "U62.3",
+        "count": "0",
+        "net": "5V",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "C39.1",
+        "net": "5V",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      }
+    ],
+    "sha256": "107543a45c4abdc9000b17e965d19847792da337138c8fc38a7488fb617d426a"
+  },
+  "h06": {
+    "labels": [
+      {
+        "at": "U66.2",
+        "count": "1+",
+        "net": "VIN",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "U69.4",
+        "count": "1+",
+        "net": "VIN",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "C44.2",
+        "net": "VIN",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      },
+      {
+        "at": "C46.1",
+        "net": "VIN",
+        "task": "rating",
+        "verdict": "LOW_RATING"
+      }
+    ],
+    "sha256": "93ba4492bdfad3a8169d4b1faad710481920346c38e2d0b2c830056afdf70c27"
+  },
+  "h07": {
+    "labels": [
+      {
+        "at": "U73.3",
+        "count": "0",
+        "net": "VBUS",
+        "task": "input",
+        "verdict": "missing_input_capacitor"
+      },
+      {
+        "at": "C49.1",
+        "net": "VBUS",
+        "task": "rating",
+        "verdict": "RATING_UNKNOWN"
+      }
+    ],
+    "sha256": "486993c078d1a37f1c0bed87a767fbb14c516b941ec7bb88d86a683da0432fd3"
+  },
+  "h08": {
+    "labels": [
+      {
+        "at": "U80.4",
+        "count": "?",
+        "net": "3V3",
+        "task": "input",
+        "verdict": "evidence_missing"
+      },
+      {
+        "at": "U83.6",
+        "count": "1+",
+        "net": "3V3",
+        "task": "input",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "C54.2",
+        "net": "3V3",
+        "task": "rating",
+        "verdict": "RATING_SUFFICIENT"
+      }
+    ],
+    "sha256": "4d856d20164fa5094abfd935e2f1ee9a363cc50d4b5f3eaf6c2d30bb4ecb3c36"
+  },
+  "h09": {
+    "labels": [
+      {
+        "allowed": [
+          "U180.6",
+          "U181.6"
+        ],
+        "count": "1",
+        "net": "SCL",
+        "task": "bus",
+        "verdict": "compliant:pullup_present"
+      },
+      {
+        "allowed": [
+          "U180.1",
+          "U181.1"
+        ],
+        "net": "3V3",
+        "task": "power",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "C170.2",
+        "net": "3V3",
+        "task": "rating",
+        "verdict": "RATING_UNKNOWN"
+      }
+    ],
+    "sha256": "56ae5929ce0e2c96a559a2509ebcbd1774d66314228a3f0a56dda7e45b4525ff"
+  },
+  "h10": {
+    "labels": [
+      {
+        "allowed": [
+          "U185.6",
+          "U186.6"
+        ],
+        "count": "0",
+        "net": "SDA",
+        "task": "bus",
+        "verdict": "missing_pullup"
+      },
+      {
+        "allowed": [
+          "U185.1",
+          "U186.1"
+        ],
+        "net": "3V3",
+        "task": "power",
+        "verdict": "missing_decoupling"
+      }
+    ],
+    "sha256": "bb5856dd8f60f5910403a2429d4a4907e425eb0ead9efd4ea76a44a161be9593"
+  },
+  "h11": {
+    "labels": [
+      {
+        "allowed": [
+          "U190.6",
+          "U191.6"
+        ],
+        "count": "0",
+        "net": "I2C_SCL",
+        "task": "bus",
+        "verdict": "missing_pullup"
+      },
+      {
+        "allowed": [
+          "U190.1",
+          "U191.1"
+        ],
+        "net": "3V3",
+        "task": "power",
+        "verdict": "BYPASS_PRESENT"
+      },
+      {
+        "at": "C172.2",
+        "net": "3V3",
+        "task": "rating",
+        "verdict": "RATING_UNKNOWN"
+      }
+    ],
+    "sha256": "01dd9ec7d444983d6b2567345fb7f5a940a2dcf3dc28afbf793c6d5e42390764"
+  },
+  "h12": {
+    "labels": [
+      {
+        "allowed": [
+          "U195.6",
+          "U196.6"
+        ],
+        "count": "1",
+        "net": "I2C_SDA",
+        "task": "bus",
+        "verdict": "compliant:pullup_present"
+      },
+      {
+        "allowed": [
+          "U195.1",
+          "U196.1"
+        ],
+        "net": "3V3",
+        "task": "power",
+        "verdict": "missing_decoupling"
+      }
+    ],
+    "sha256": "e08266cdf40cd65e324bf8ac7b66a792ec28bd7027ae07d2434e7e7124ca7df9"
+  }
+}

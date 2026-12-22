@@ -1,0 +1,201 @@
+{
+  "filt_555_nofilter_rename": {
+    "changes": [
+      {
+        "kind": "rename-designators",
+        "map": {
+          "C1": "C90",
+          "C2": "C89",
+          "C4": "C87",
+          "C5": "C86",
+          "C6": "C85",
+          "C7": "C84",
+          "C8": "C83",
+          "D1": "D90",
+          "D2": "D89",
+          "D3": "D88",
+          "J1": "J90",
+          "J2": "J89",
+          "Q1": "Q90",
+          "R1": "R90",
+          "R11": "R80",
+          "R12": "R79",
+          "R13": "R78",
+          "R14": "R77",
+          "R2": "R89",
+          "R3": "R88",
+          "R4": "R87",
+          "R5": "R86",
+          "R6": "R85",
+          "R7": "R84",
+          "R8": "R83",
+          "SW1": "SW90",
+          "U1": "U90",
+          "U2": "U89",
+          "U3": "U88",
+          "U4": "U87",
+          "U5": "U86"
+        }
+      },
+      {
+        "kind": "rename-nets",
+        "map": {
+          "VBUS": "USB5V"
+        }
+      }
+    ],
+    "designators": {
+      "C1": "C90",
+      "C2": "C89",
+      "C4": "C87",
+      "C5": "C86",
+      "C6": "C85",
+      "C7": "C84",
+      "C8": "C83",
+      "D1": "D90",
+      "D2": "D89",
+      "D3": "D88",
+      "J1": "J90",
+      "J2": "J89",
+      "Q1": "Q90",
+      "R1": "R90",
+      "R11": "R80",
+      "R12": "R79",
+      "R13": "R78",
+      "R14": "R77",
+      "R2": "R89",
+      "R3": "R88",
+      "R4": "R87",
+      "R5": "R86",
+      "R6": "R85",
+      "R7": "R84",
+      "R8": "R83",
+      "SW1": "SW90",
+      "U1": "U90",
+      "U2": "U89",
+      "U3": "U88",
+      "U4": "U87",
+      "U5": "U86"
+    },
+    "inverseDesignators": {
+      "C90": "C1",
+      "C89": "C2",
+      "C87": "C4",
+      "C86": "C5",
+      "C85": "C6",
+      "C84": "C7",
+      "C83": "C8",
+      "D90": "D1",
+      "D89": "D2",
+      "D88": "D3",
+      "J90": "J1",
+      "J89": "J2",
+      "Q90": "Q1",
+      "R90": "R1",
+      "R80": "R11",
+      "R79": "R12",
+      "R78": "R13",
+      "R77": "R14",
+      "R89": "R2",
+      "R88": "R3",
+      "R87": "R4",
+      "R86": "R5",
+      "R85": "R6",
+      "R84": "R7",
+      "R83": "R8",
+      "SW90": "SW1",
+      "U90": "U1",
+      "U89": "U2",
+      "U88": "U3",
+      "U87": "U4",
+      "U86": "U5"
+    },
+    "nets": {
+      "VBUS": "USB5V"
+    },
+    "inverseNets": {
+      "USB5V": "VBUS"
+    },
+    "inputNet": "USB5V",
+    "addCap": null,
+    "capOtherNet": null,
+    "case": "filt_555_nofilter_rename",
+    "source": "frozen/case3_555_breathing/input.json",
+    "inverse": {
+      "reversible": true,
+      "problems": []
+    }
+  },
+  "filt_555_added": {
+    "changes": [
+      {
+        "kind": "add-capacitor",
+        "designator": "C90",
+        "pin1Net": "VBUS",
+        "pin2Net": "GND",
+        "value": "10uF"
+      }
+    ],
+    "designators": {},
+    "inverseDesignators": {},
+    "nets": {},
+    "inverseNets": {},
+    "inputNet": "VBUS",
+    "addCap": "C90",
+    "capOtherNet": "GND",
+    "case": "filt_555_added",
+    "source": "frozen/case3_555_breathing/input.json",
+    "inverse": {
+      "reversible": true,
+      "problems": []
+    }
+  },
+  "filt_555_wrongend": {
+    "changes": [
+      {
+        "kind": "add-capacitor",
+        "designator": "C90",
+        "pin1Net": "VBUS",
+        "pin2Net": "LEDC_A",
+        "value": "10uF"
+      }
+    ],
+    "designators": {},
+    "inverseDesignators": {},
+    "nets": {},
+    "inverseNets": {},
+    "inputNet": "VBUS",
+    "addCap": "C90",
+    "capOtherNet": "LEDC_A",
+    "case": "filt_555_wrongend",
+    "source": "frozen/case3_555_breathing/input.json",
+    "inverse": {
+      "reversible": true,
+      "problems": []
+    }
+  },
+  "filt_555_restored": {
+    "changes": [
+      {
+        "kind": "add-capacitor",
+        "designator": "C90",
+        "pin1Net": "VBUS",
+        "pin2Net": "GND",
+        "value": "10uF"
+      }
+    ],
+    "designators": {},
+    "inverseDesignators": {},
+    "nets": {},
+    "inverseNets": {},
+    "inputNet": "VBUS",
+    "addCap": "C90",
+    "capOtherNet": "GND",
+    "case": "filt_555_restored",
+    "source": "frozen/case3_555_breathing/input.json",
+    "inverse": {
+      "reversible": true,
+      "problems": []
+    }
+  }
+}

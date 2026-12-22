@@ -1,10 +1,10 @@
 {
   "case": "case3_555_breathing",
   "project": {
-    "uuid": "a3eb9067c07b2785b1ef16e9bc3b5e758edfd7bbada49937408b2ca74c75de0b",
-    "name": "/555呼吸灯板"
+    "uuid": "offline-id-case3_555_breathing",
+    "name": "/offline_case3_555_breathing"
   },
-  "projectName": "555呼吸灯板",
+  "projectName": "offline_case3_555_breathing",
   "readOnly": true,
   "identity": {
     "schematicName": "Schematic1",

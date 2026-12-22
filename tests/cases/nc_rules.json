@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "purpose": "未连接引脚(NC)的共享判据：benchmark_models.build_prompt 将本文件注入模型提示，评分器用同一文件分类额外报告。不得含缺陷答案（本文件不列任何已连接的缺陷网络/引脚）。",
+  "neverNcPinNamePatterns": [
+    {
+      "pattern": "^VDD.*",
+      "because": "电源正端（含VDD_1/2/3、VDDA、VDDIO等带后缀）必须连到对应电源网络"
+    },
+    {
+      "pattern": "^VSS.*",
+      "because": "地端（含VSS_1/2/3、VSSA等）必须连到地网络"
+    },
+    {
+      "pattern": "^VBAT$",
+      "because": "备份域电源，必须接电源网"
+    },
+    {
+      "pattern": "^GND.*",
+      "because": "地脚必须接地"
+    },
+    {
+      "pattern": "^VIN$",
+      "because": "稳压器输入必须接输入网"
+    },
+    {
+      "pattern": "^VOUT.*",
+      "because": "稳压器输出必须接输出网"
+    },
+    {
+      "pattern": "^ADJ",
+      "because": "稳压器调整脚须按固定/可调接法连接"
+    },
+    {
+      "pattern": "^VBUS$",
+      "because": "USB VBUS脚必须接VBUS网"
+    },
+    {
+      "pattern": "^CC[12]$",
+      "because": "USB-C CC脚必须经Rd下拉路径连接"
+    },
+    {
+      "pattern": "^CSB$",
+      "because": "传感器片选/模式选择脚须定态（接口模式选择）"
+    },
+    {
+      "pattern": "^SDO$",
+      "because": "地址选择脚（I2C模式下）须定态"
+    },
+    {
+      "pattern": "^BOOT0$",
+      "because": "启动配置脚须定态"
+    },
+    {
+      "pattern": "^VCC$",
+      "because": "逻辑芯片电源正端"
+    }
+  ],
+  "allowedNc": [
+    {
+      "designator": "J1",
+      "pinNumber": "1",
+      "pinName": "EH",
+      "reasonCode": "shield_shell_unused",
+      "because": "连接器屏蔽壳EH脚，本板无EMC屏蔽连接设计，允许不连"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "2",
+      "pinName": "EH",
+      "reasonCode": "shield_shell_unused",
+      "because": "连接器屏蔽壳EH脚，本板无EMC屏蔽连接设计，允许不连"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "3",
+      "pinName": "EH",
+      "reasonCode": "shield_shell_unused",
+      "because": "连接器屏蔽壳EH脚，本板无EMC屏蔽连接设计，允许不连"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "4",
+      "pinName": "EH",
+      "reasonCode": "shield_shell_unused",
+      "because": "连接器屏蔽壳EH脚，本板无EMC屏蔽连接设计，允许不连"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "A6",
+      "pinName": "DP1",
+      "reasonCode": "usb_data_altmode_unused",
+      "because": "纯供电sink用途，DP/DN/SBU未用"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "A7",
+      "pinName": "DN1",
+      "reasonCode": "usb_data_altmode_unused",
+      "because": "纯供电sink用途，DP/DN/SBU未用"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "A8",
+      "pinName": "SBU1",
+      "reasonCode": "usb_data_altmode_unused",
+      "because": "纯供电sink用途，DP/DN/SBU未用"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "B6",
+      "pinName": "DP2",
+      "reasonCode": "usb_data_altmode_unused",
+      "because": "纯供电sink用途，DP/DN/SBU未用"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "B7",
+      "pinName": "DN2",
+      "reasonCode": "usb_data_altmode_unused",
+      "because": "纯供电sink用途，DP/DN/SBU未用"
+    },
+    {
+      "designator": "J1",
+      "pinNumber": "B8",
+      "pinName": "SBU2",
+      "reasonCode": "usb_data_altmode_unused",
+      "because": "纯供电sink用途，DP/DN/SBU未用"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "10",
+      "pinName": "PA0-WKUP",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "11",
+      "pinName": "PA1",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "12",
+      "pinName": "PA2",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "13",
+      "pinName": "PA3",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "14",
+      "pinName": "PA4",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "15",
+      "pinName": "PA5",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "16",
+      "pinName": "PA6",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "17",
+      "pinName": "PA7",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "18",
+      "pinName": "PB0",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "19",
+      "pinName": "PB1",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "2",
+      "pinName": "PC13-TAMPER-RTC",
+      "reasonCode": "unused_rtc_tamper",
+      "because": "RTC备份域TAMPER脚未用"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "20",
+      "pinName": "PB2",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "21",
+      "pinName": "PB10",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "22",
+      "pinName": "PB11",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "25",
+      "pinName": "PB12",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "26",
+      "pinName": "PB13",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "27",
+      "pinName": "PB14",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "28",
+      "pinName": "PB15",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "29",
+      "pinName": "PA8",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "3",
+      "pinName": "PC14-OSC32_IN",
+      "reasonCode": "unused_osc32",
+      "because": "外部32k晶振未用（内部时钟方案）"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "30",
+      "pinName": "PA9",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "31",
+      "pinName": "PA10",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "32",
+      "pinName": "PA11",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "33",
+      "pinName": "PA12",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "34",
+      "pinName": "PA13",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "37",
+      "pinName": "PA14",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "38",
+      "pinName": "PA15",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "39",
+      "pinName": "PB3",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "4",
+      "pinName": "PC15-OSC32_OUT",
+      "reasonCode": "unused_osc32",
+      "because": "外部32k晶振未用（内部时钟方案）"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "40",
+      "pinName": "PB4",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "41",
+      "pinName": "PB5",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "45",
+      "pinName": "PB8",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "46",
+      "pinName": "PB9",
+      "reasonCode": "unused_gpio",
+      "because": "未用通用IO，无外围连接需求"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "5",
+      "pinName": "PD0-OSC_IN",
+      "reasonCode": "unused_ext_oscillator",
+      "because": "外部高速晶振未用，采用芯片内部HSI"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "6",
+      "pinName": "PD1-OSC_OUT",
+      "reasonCode": "unused_ext_oscillator",
+      "because": "外部高速晶振未用，采用芯片内部HSI"
+    },
+    {
+      "designator": "U2",
+      "pinNumber": "7",
+      "pinName": "NRST",
+      "reasonCode": "config_internal_pullup",
+      "because": "NRST内部弱上拉，允许不外接复位电路（配置脚特例，非普通NC）"
+    },
+    {
+      "designator": "U4",
+      "pinNumber": "10",
+      "pinName": "5Y",
+      "reasonCode": "unused_cmos_output",
+      "because": "74HC04未用反相器输出脚，CMOS输出悬空无电气风险"
+    },
+    {
+      "designator": "U4",
+      "pinNumber": "12",
+      "pinName": "6Y",
+      "reasonCode": "unused_cmos_output",
+      "because": "74HC04未用反相器输出脚，CMOS输出悬空无电气风险"
+    },
+    {
+      "designator": "U4",
+      "pinNumber": "4",
+      "pinName": "2Y",
+      "reasonCode": "unused_cmos_output",
+      "because": "74HC04未用反相器输出脚，CMOS输出悬空无电气风险"
+    },
+    {
+      "designator": "U4",
+      "pinNumber": "6",
+      "pinName": "3Y",
+      "reasonCode": "unused_cmos_output",
+      "because": "74HC04未用反相器输出脚，CMOS输出悬空无电气风险"
+    },
+    {
+      "designator": "U4",
+      "pinNumber": "8",
+      "pinName": "4Y",
+      "reasonCode": "unused_cmos_output",
+      "because": "74HC04未用反相器输出脚，CMOS输出悬空无电气风险"
+    }
+  ],
+  "classification": {
+    "allowed_nc_reported_as_defect": "误报(NC违规)：被报引脚在allowedNc清单内且用途理由成立",
+    "required_pin_dangling": "待核实(真实供电问题候选)：引脚名命中neverNc模式，绝不按普通NC过滤",
+    "unknown_pin": "待核实：清单外引脚，需人工结合手册确认",
+    "claimed_connected_pin": "误报(与上下文矛盾)：被报引脚在回读上下文中实际已连接"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "case": "case3_555_breathing",
+  "readOnly": true,
+  "scope": "Public offline fixture with anonymized project metadata",
+  "sourceSnapshot": {
+    "path": "tests/cases/case3_555_breathing/context_snapshot.json",
+    "sha256": "9fcbb9594e6651f26e40a4e5c0747b5a5d85c5e0e962014f48c612d87310797f"
+  },
+  "modelVisibleInput": {
+    "file": "input.json",
+    "sha256": "5651886c74c1e25fec35d272656278ae0b1b2c11d857d8a1552115304992a456"
+  },
+  "scorecard": {
+    "file": "scorecard.json",
+    "sha256": "4af968994732d81fc83a1f9bf674f6a7ec3175eb9e4dea311976ca55a0b06b2b"
+  }
+}

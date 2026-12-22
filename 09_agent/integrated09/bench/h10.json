@@ -1,0 +1,79 @@
+{
+  "components": [
+    {
+      "designator": "U185",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "4"
+        },
+        {
+          "net": "SDA",
+          "pinName": "SDA",
+          "pinNumber": "6"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U186",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "VSS",
+          "pinNumber": "4"
+        },
+        {
+          "net": "SDA",
+          "pinName": "SDA",
+          "pinNumber": "6"
+        },
+        {
+          "net": null,
+          "pinName": "NC",
+          "pinNumber": "8"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "3V3",
+      "pins": [
+        "U185.1",
+        "U186.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "U185.4",
+        "U186.4"
+      ]
+    },
+    {
+      "net": "SDA",
+      "pins": [
+        "U185.6",
+        "U186.6"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

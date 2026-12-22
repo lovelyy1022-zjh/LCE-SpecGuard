@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "case": "case3_555_breathing",
+  "purpose": "任务书 06 §3.1.1 要求的答案键修正记录：列出旧值、新值、对应引脚网络与评分影响。",
+  "verifiedAgainst": {
+    "snapshot": "tests/cases/case3_555_breathing/context_snapshot.json",
+    "snapshotSha256": "9fcbb9594e6651f26e40a4e5c0747b5a5d85c5e0e962014f48c612d87310797f",
+    "note": "以下每条结论均由脚本从该快照的 components/nets 逐引脚复核，不引用旧答案键自身。"
+  },
+  "actualPinNets": {
+    "C1": {"pin1": "CONT1", "pin2": "GND", "value": "10nF", "role": "U1 控制电压旁路（非定时电容）"},
+    "C2": {"pin1": "LFO_T", "pin2": "GND", "value": "10uF", "role": "U1 定时电容"},
+    "C4": {"pin1": "PWM_T", "pin2": "GND", "value": "100nF", "role": "U2 定时电容"},
+    "C5": {"pin1": "CONT2", "pin2": "GND", "value": "10nF", "role": "U2 控制电压旁路（非定时电容）"},
+    "C6": {"pin1": "VDD_DW", "pin2": "BATN", "value": "100nF", "role": "DW01 VDD 滤波（不在 VCC）"},
+    "C7": {"pin1": "VCC", "pin2": "GND", "value": "10uF", "role": "VCC bulk"},
+    "C8": {"pin1": "VCC", "pin2": "GND", "value": "100nF", "role": "VCC 去耦（筛查区间内）"}
+  },
+  "corrections": [
+    {
+      "point": "C3-02",
+      "field": "description.evidence.note",
+      "oldValue": "C7 / C2 均为 10uF 10V，但挂在 VCC（电池侧）而非 VBUS",
+      "newValue": "C7 (10uF) 挂在 VCC-GND，是 VCC 侧 bulk；C2 (10uF) 挂在 LFO_T-GND，是 U1 定时电容，与 VCC 无关。VBUS 侧确实无任何电容。",
+      "wrongNets": {"C2": {"old": "VCC", "actual": "LFO_T"}},
+      "scoringImpact": "不影响 C3-02 的判定（核心缺陷仍成立：VBUS 无电容）。仅修正依据描述，避免把 LFO_T 上的定时电容误说成 VCC bulk。模型若按旧描述去 VCC 找 C2 会得出错误结论。",
+      "impactLevel": "description_only"
+    },
+    {
+      "point": "C3-07",
+      "field": "description.evidence.capacitors",
+      "oldValue": ["C7 10uF", "C2 10uF", "C8 100nF", "C4 100nF", "C6 100nF"],
+      "newValue": ["C7 10uF (VCC-GND)", "C8 100nF (VCC-GND)"],
+      "wrongNets": {
+        "C2": {"old": "VCC", "actual": "LFO_T"},
+        "C4": {"old": "VCC", "actual": "PWM_T"},
+        "C6": {"old": "VCC", "actual": "VDD_DW/BATN"}
+      },
+      "scoringImpact": "C3-07 是负向对照项（不应报为缺陷）。VCC 网络实际只有 C7 (10uF) 与 C8 (100nF)；其中 C8 100nF 落在 10nF~1uF 去耦筛查区间，因此「VCC 去耦齐全」这一结论仍成立，但成立的理由必须换成 C8，不能引用 C2/C4/C6。旧值会让评分器把「VCC 有 C2/C4/C6」当作正确依据，属错误真值。",
+      "impactLevel": "negative_control_reason"
+    },
+    {
+      "point": "C3-08",
+      "field": "description.evidence.U1 / U2 定时网络",
+      "oldValue": {
+        "U1": {"R7": "100kΩ", "R8": "220kΩ", "C1": "10nF", "C2": "10uF"},
+        "U2": {"R11": "1kΩ", "R12": "10kΩ", "C4": "100nF", "C5": "10nF"}
+      },
+      "newValue": {
+        "U1": {"RA": "R7 100kΩ (VCC-LFO_D)", "RB": "R8 220kΩ (LFO_D-LFO_T)", "C": "C2 10uF (LFO_T-GND)",
+               "notTiming": "C1 10nF 在 CONT1-GND，是控制电压旁路"},
+        "U2": {"RA": "R11 1kΩ (VCC-PWM_D)", "RB": "R12 10kΩ (PWM_D-PWM_T)", "C": "C4 100nF (PWM_T-GND)",
+               "notTiming": "C5 10nF 在 CONT2-GND，是控制电压旁路"}
+      },
+      "wrongNets": {
+        "C1": {"old": "U1 定时电容", "actual": "CONT1 控制电压旁路"},
+        "C5": {"old": "U2 定时电容", "actual": "CONT2 控制电压旁路"}
+      },
+      "recomputed": {
+        "U1": {"formula": "f = 1.44 / ((RA + 2*RB) * C)", "values": "RA=100k, RB=220k, C=10uF",
+               "frequencyHz": 0.2667, "periodSec": 3.75, "duty": 0.5926},
+        "U2": {"formula": "f = 1.44 / ((RA + 2*RB) * C)", "values": "RA=1k, RB=10k, C=100nF",
+               "frequencyHz": 685.71, "periodSec": 0.00146, "duty": 0.5238}
+      },
+      "scoringImpact": "C3-08 标为 numeric_pending_human、不计已确认正确，故不改变自动计分。但旧值把 C1/C5 当定时电容，若模型据此计算会得到错误频率（用 C1=10nF 代入 U1 得 266.7Hz，与真实 0.267Hz 差 1000 倍）。修正后模型有了正确的 RA/RB/C 角色，才能做有意义的数值核对。",
+      "impactLevel": "numeric_basis"
+    },
+    {
+      "point": "C3-02",
+      "field": "description（VBUS 成员）",
+      "oldValue": "J1.A4B9 / J1.B4A9 / U4.4 / U4.8 / R4.1 / R5.1",
+      "newValue": "J1.A4B9 / J1.B4A9 / U4.4 / U4.8 / R4.1 / R5.1（复核一致，无修正）",
+      "wrongNets": {},
+      "scoringImpact": "无。逐引脚复核与旧值相同。",
+      "impactLevel": "none"
+    }
+  ],
+  "crossChecks": {
+    "C7_VCC_GND": {"verified": true, "pins": {"1": "VCC", "2": "GND"}},
+    "C8_VCC_GND": {"verified": true, "pins": {"1": "VCC", "2": "GND"}},
+    "VCCNetMembers": ["R11.1", "C8.1", "SW1.1", "C7.1", "U1.4", "U1.8", "U2.4", "U2.8", "R7.1", "U3.5", "R13.1"],
+    "VCCDecouplingInRange": ["C8"],
+    "note": "任务书 06 §3.1.1 要求核对 C7/C8 的 VCC-GND 连接：两者均确认跨接 VCC 与 GND。C8=100nF 落在 10nF~1uF 去耦筛查区间，是 VCC 网络唯一合格去耦。"
+  },
+  "scoringSummary": {
+    "totalPoints": 8,
+    "coreDefects": ["C3-02"],
+    "negativeControls": ["C3-06", "C3-07"],
+    "numericPendingHuman": ["C3-08"],
+    "autoScoreAffected": false,
+    "reason": "本轮修正集中在依据描述与数值基础，不改变任何 autoDetectable 判定；C3-02 核心缺陷与 C3-06/C3-07 负向对照的最终结论均不变。"
+  }
+}

@@ -1,22 +1,25 @@
 {
-  "_comment": "LCE-SpecGuard 测试工程注册表。createProject 的工程名必须唯一，故目录名带时间戳；所有脚本一律经本表定位，不写死路径。",
+  "_comment": "Offline fixtures. Project identifiers are placeholders. Do not use for editor access.",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-12",
   "cases": {
     "case1_clean_mcu": {
       "role": "基础合规基准板：零误报验证（假阳性率 = 0）",
-      "projectName": "case1_clean_mcu_1796824914",
-      "projectUuid": "3cfece7ebaab95cc4462950034676e146107705e94a9f455e60c6d4647c8b52e",
+      "projectName": "offline_case1_clean_mcu",
+      "projectUuid": "offline-id-case1_clean_mcu",
       "boards": [
         "Board1"
       ],
       "schematic": "Schematic1",
       "page": "P1",
       "expected": {
-        "componentCount": 11,
-        "netCount": 5,
+        "componentCount": 12,
+        "netCount": 7,
+        "pinCount": 92,
         "nets": [
           "3V3",
+          "CC1",
+          "CC2",
           "GND",
           "I2C_SCL",
           "I2C_SDA",
@@ -28,8 +31,8 @@
     },
     "case2_injected": {
       "role": "4 类跨手册电气隐患注入板：检出与自动修复闭环",
-      "projectName": "case2_injected_1796892441",
-      "projectUuid": "ca684c31d757e81391a2b227844ca130e7a3c621ec179f4f767cd94eec53bd81",
+      "projectName": "offline_case2_injected",
+      "projectUuid": "offline-id-case2_injected",
       "boards": [
         "Board1"
       ],
@@ -37,9 +40,12 @@
       "page": "P1",
       "expected": {
         "componentCount": 10,
-        "netCount": 6,
+        "netCount": 8,
+        "pinCount": 100,
         "nets": [
           "3V3",
+          "CC1",
+          "CC2",
           "GND",
           "I2C_SCL",
           "I2C_SDA",
@@ -53,8 +59,8 @@
     },
     "case3_555_breathing": {
       "role": "真实复杂多模块工程泛化验证（只读）",
-      "projectName": "555呼吸灯板",
-      "projectUuid": "a3eb9067c07b2785b1ef16e9bc3b5e758edfd7bbada49937408b2ca74c75de0b",
+      "projectName": "offline_case3_555_breathing",
+      "projectUuid": "offline-id-case3_555_breathing",
       "readOnly": true,
       "rollbackRequired": true,
       "boards": [
