@@ -1,0 +1,120 @@
+{
+  "replay": {
+    "main": {
+      "cleanEdited": 0,
+      "correct": 116,
+      "detected": 110,
+      "edited": 104,
+      "errors": 0,
+      "located": 122,
+      "n": 116,
+      "positive": 110,
+      "reconciled": 1,
+      "repaired": 104,
+      "sites": 122
+    },
+    "policy": "576af026ac68d959846f6db02e030ef158baf014e7956e7f171e11e620fded53",
+    "predictions": "65ab8579afe4a872b3d89da2c2d41e737d6f9f65304a38cff5793e69b1fd5e0d",
+    "swap": {
+      "cleanEdited": 0,
+      "correct": 8,
+      "detected": 8,
+      "edited": 8,
+      "errors": 0,
+      "located": 16,
+      "n": 8,
+      "positive": 8,
+      "reconciled": 8,
+      "repaired": 8,
+      "sites": 16
+    }
+  },
+  "rollback": {
+    "retryPassed": true,
+    "rollbackMatched": true,
+    "sourceUnchanged": true
+  },
+  "swaps": {
+    "assisted": {
+      "C": {
+        "cleanEdited": 0,
+        "correct": 0,
+        "detected": 0,
+        "edited": 0,
+        "errors": 0,
+        "located": 0,
+        "n": 0,
+        "positive": 0,
+        "repaired": 0,
+        "sites": 0
+      },
+      "R": {
+        "cleanEdited": 0,
+        "correct": 8,
+        "detected": 8,
+        "edited": 0,
+        "errors": 0,
+        "located": 16,
+        "n": 8,
+        "positive": 8,
+        "repaired": 0,
+        "sites": 16
+      },
+      "all": {
+        "cleanEdited": 0,
+        "correct": 8,
+        "detected": 8,
+        "edited": 0,
+        "errors": 0,
+        "located": 16,
+        "n": 8,
+        "positive": 8,
+        "repaired": 0,
+        "sites": 16
+      }
+    },
+    "blind": {
+      "C": {
+        "cleanEdited": 0,
+        "correct": 0,
+        "detected": 0,
+        "edited": 0,
+        "errors": 0,
+        "located": 0,
+        "n": 0,
+        "positive": 0,
+        "repaired": 0,
+        "sites": 0
+      },
+      "R": {
+        "cleanEdited": 0,
+        "correct": 8,
+        "detected": 8,
+        "edited": 8,
+        "errors": 0,
+        "located": 16,
+        "n": 8,
+        "positive": 8,
+        "repaired": 8,
+        "sites": 16
+      },
+      "all": {
+        "cleanEdited": 0,
+        "correct": 8,
+        "detected": 8,
+        "edited": 8,
+        "errors": 0,
+        "located": 16,
+        "n": 8,
+        "positive": 8,
+        "repaired": 8,
+        "sites": 16
+      }
+    },
+    "seal": {
+      "code": "a6d5c38d39e75ce3f7364f5b824adbb5b8240cdbc1d3554264c205db5e66911b",
+      "inputs": "69e4df56a7d321f067be4af7716853f8b478791f416afa0faa831739a92d85bf",
+      "labels": "4bdc53c883e8766094ab2a7547d3e29f02f81ad111dcc9ea72e06de4d891a815"
+    }
+  }
+}

@@ -1,0 +1,652 @@
+{
+  "assisted": {
+    "all": {
+      "cleanEdited": 0,
+      "correct": 116,
+      "detected": 110,
+      "edited": 103,
+      "errors": 0,
+      "located": 122,
+      "n": 116,
+      "positive": 110,
+      "repaired": 103,
+      "sites": 122
+    },
+    "board": {
+      "0": {
+        "cleanEdited": 0,
+        "correct": 24,
+        "detected": 23,
+        "edited": 22,
+        "errors": 0,
+        "located": 25,
+        "n": 24,
+        "positive": 23,
+        "repaired": 22,
+        "sites": 25
+      },
+      "1": {
+        "cleanEdited": 0,
+        "correct": 22,
+        "detected": 21,
+        "edited": 20,
+        "errors": 0,
+        "located": 23,
+        "n": 22,
+        "positive": 21,
+        "repaired": 20,
+        "sites": 23
+      },
+      "2": {
+        "cleanEdited": 0,
+        "correct": 18,
+        "detected": 17,
+        "edited": 16,
+        "errors": 0,
+        "located": 19,
+        "n": 18,
+        "positive": 17,
+        "repaired": 16,
+        "sites": 19
+      },
+      "3": {
+        "cleanEdited": 0,
+        "correct": 18,
+        "detected": 17,
+        "edited": 16,
+        "errors": 0,
+        "located": 19,
+        "n": 18,
+        "positive": 17,
+        "repaired": 16,
+        "sites": 19
+      },
+      "4": {
+        "cleanEdited": 0,
+        "correct": 14,
+        "detected": 13,
+        "edited": 12,
+        "errors": 0,
+        "located": 15,
+        "n": 14,
+        "positive": 13,
+        "repaired": 12,
+        "sites": 15
+      },
+      "5": {
+        "cleanEdited": 0,
+        "correct": 20,
+        "detected": 19,
+        "edited": 17,
+        "errors": 0,
+        "located": 21,
+        "n": 20,
+        "positive": 19,
+        "repaired": 17,
+        "sites": 21
+      }
+    },
+    "group": {
+      "control": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 0,
+        "edited": 0,
+        "errors": 0,
+        "located": 0,
+        "n": 6,
+        "positive": 0,
+        "repaired": 0,
+        "sites": 0
+      },
+      "joint": {
+        "cleanEdited": 0,
+        "correct": 74,
+        "detected": 74,
+        "edited": 73,
+        "errors": 0,
+        "located": 80,
+        "n": 74,
+        "positive": 74,
+        "repaired": 73,
+        "sites": 80
+      },
+      "layout": {
+        "cleanEdited": 0,
+        "correct": 36,
+        "detected": 36,
+        "edited": 30,
+        "errors": 0,
+        "located": 42,
+        "n": 36,
+        "positive": 36,
+        "repaired": 30,
+        "sites": 42
+      }
+    },
+    "kind": {
+      "C-large": {
+        "cleanEdited": 0,
+        "correct": 11,
+        "detected": 11,
+        "edited": 11,
+        "errors": 0,
+        "located": 11,
+        "n": 11,
+        "positive": 11,
+        "repaired": 11,
+        "sites": 11
+      },
+      "C-mild": {
+        "cleanEdited": 0,
+        "correct": 11,
+        "detected": 11,
+        "edited": 11,
+        "errors": 0,
+        "located": 11,
+        "n": 11,
+        "positive": 11,
+        "repaired": 11,
+        "sites": 11
+      },
+      "R-large": {
+        "cleanEdited": 0,
+        "correct": 23,
+        "detected": 23,
+        "edited": 23,
+        "errors": 0,
+        "located": 23,
+        "n": 23,
+        "positive": 23,
+        "repaired": 23,
+        "sites": 23
+      },
+      "R-mild": {
+        "cleanEdited": 0,
+        "correct": 23,
+        "detected": 23,
+        "edited": 23,
+        "errors": 0,
+        "located": 23,
+        "n": 23,
+        "positive": 23,
+        "repaired": 23,
+        "sites": 23
+      },
+      "clean": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 0,
+        "edited": 0,
+        "errors": 0,
+        "located": 0,
+        "n": 6,
+        "positive": 0,
+        "repaired": 0,
+        "sites": 0
+      },
+      "double": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 6,
+        "edited": 6,
+        "errors": 0,
+        "located": 12,
+        "n": 6,
+        "positive": 6,
+        "repaired": 6,
+        "sites": 12
+      },
+      "gap": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 6,
+        "edited": 6,
+        "errors": 0,
+        "located": 6,
+        "n": 6,
+        "positive": 6,
+        "repaired": 6,
+        "sites": 6
+      },
+      "missing": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 6,
+        "edited": 0,
+        "errors": 0,
+        "located": 6,
+        "n": 6,
+        "positive": 6,
+        "repaired": 0,
+        "sites": 6
+      },
+      "open": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 6,
+        "edited": 6,
+        "errors": 0,
+        "located": 6,
+        "n": 6,
+        "positive": 6,
+        "repaired": 6,
+        "sites": 6
+      },
+      "paired": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 6,
+        "edited": 5,
+        "errors": 0,
+        "located": 12,
+        "n": 6,
+        "positive": 6,
+        "repaired": 5,
+        "sites": 12
+      },
+      "swap": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 6,
+        "edited": 6,
+        "errors": 0,
+        "located": 6,
+        "n": 6,
+        "positive": 6,
+        "repaired": 6,
+        "sites": 6
+      },
+      "value": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 6,
+        "edited": 6,
+        "errors": 0,
+        "located": 6,
+        "n": 6,
+        "positive": 6,
+        "repaired": 6,
+        "sites": 6
+      }
+    }
+  },
+  "blind": {
+    "all": {
+      "cleanEdited": 0,
+      "correct": 78,
+      "detected": 72,
+      "edited": 60,
+      "errors": 0,
+      "located": 80,
+      "n": 116,
+      "positive": 110,
+      "repaired": 60,
+      "sites": 122
+    },
+    "board": {
+      "0": {
+        "cleanEdited": 0,
+        "correct": 24,
+        "detected": 23,
+        "edited": 22,
+        "errors": 0,
+        "located": 25,
+        "n": 24,
+        "positive": 23,
+        "repaired": 22,
+        "sites": 25
+      },
+      "1": {
+        "cleanEdited": 0,
+        "correct": 10,
+        "detected": 9,
+        "edited": 5,
+        "errors": 0,
+        "located": 10,
+        "n": 22,
+        "positive": 21,
+        "repaired": 5,
+        "sites": 23
+      },
+      "2": {
+        "cleanEdited": 0,
+        "correct": 9,
+        "detected": 8,
+        "edited": 5,
+        "errors": 0,
+        "located": 9,
+        "n": 18,
+        "positive": 17,
+        "repaired": 5,
+        "sites": 19
+      },
+      "3": {
+        "cleanEdited": 0,
+        "correct": 8,
+        "detected": 7,
+        "edited": 5,
+        "errors": 0,
+        "located": 8,
+        "n": 18,
+        "positive": 17,
+        "repaired": 5,
+        "sites": 19
+      },
+      "4": {
+        "cleanEdited": 0,
+        "correct": 7,
+        "detected": 6,
+        "edited": 5,
+        "errors": 0,
+        "located": 7,
+        "n": 14,
+        "positive": 13,
+        "repaired": 5,
+        "sites": 15
+      },
+      "5": {
+        "cleanEdited": 0,
+        "correct": 20,
+        "detected": 19,
+        "edited": 18,
+        "errors": 0,
+        "located": 21,
+        "n": 20,
+        "positive": 19,
+        "repaired": 18,
+        "sites": 21
+      }
+    },
+    "group": {
+      "control": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 0,
+        "edited": 0,
+        "errors": 0,
+        "located": 0,
+        "n": 6,
+        "positive": 0,
+        "repaired": 0,
+        "sites": 0
+      },
+      "joint": {
+        "cleanEdited": 0,
+        "correct": 36,
+        "detected": 36,
+        "edited": 30,
+        "errors": 0,
+        "located": 38,
+        "n": 74,
+        "positive": 74,
+        "repaired": 30,
+        "sites": 80
+      },
+      "layout": {
+        "cleanEdited": 0,
+        "correct": 36,
+        "detected": 36,
+        "edited": 30,
+        "errors": 0,
+        "located": 42,
+        "n": 36,
+        "positive": 36,
+        "repaired": 30,
+        "sites": 42
+      }
+    },
+    "kind": {
+      "C-large": {
+        "cleanEdited": 0,
+        "correct": 1,
+        "detected": 1,
+        "edited": 1,
+        "errors": 0,
+        "located": 1,
+        "n": 11,
+        "positive": 11,
+        "repaired": 1,
+        "sites": 11
+      },
+      "C-mild": {
+        "cleanEdited": 0,
+        "correct": 1,
+        "detected": 1,
+        "edited": 1,
+        "errors": 0,
+        "located": 1,
+        "n": 11,
+        "positive": 11,
+        "repaired": 1,
+        "sites": 11
+      },
+      "R-large": {
+        "cleanEdited": 0,
+        "correct": 19,
+        "detected": 19,
+        "edited": 13,
+        "errors": 0,
+        "located": 19,
+        "n": 23,
+        "positive": 23,
+        "repaired": 13,
+        "sites": 23
+      },
+      "R-mild": {
+        "cleanEdited": 0,
+        "correct": 13,
+        "detected": 13,
+        "edited": 13,
+        "errors": 0,
+        "located": 13,
+        "n": 23,
+        "positive": 23,
+        "repaired": 13,
+        "sites": 23
+      },
+      "clean": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 0,
+        "edited": 0,
+        "errors": 0,
+        "located": 0,
+        "n": 6,
+        "positive": 0,
+        "repaired": 0,
+        "sites": 0
+      },
+      "double": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 6,
+        "edited": 6,
+        "errors": 0,
+        "located": 12,
+        "n": 6,
+        "positive": 6,
+        "repaired": 6,
+        "sites": 12
+      },
+      "gap": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 6,
+        "edited": 6,
+        "errors": 0,
+        "located": 6,
+        "n": 6,
+        "positive": 6,
+        "repaired": 6,
+        "sites": 6
+      },
+      "missing": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 6,
+        "edited": 0,
+        "errors": 0,
+        "located": 6,
+        "n": 6,
+        "positive": 6,
+        "repaired": 0,
+        "sites": 6
+      },
+      "open": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 6,
+        "edited": 6,
+        "errors": 0,
+        "located": 6,
+        "n": 6,
+        "positive": 6,
+        "repaired": 6,
+        "sites": 6
+      },
+      "paired": {
+        "cleanEdited": 0,
+        "correct": 2,
+        "detected": 2,
+        "edited": 2,
+        "errors": 0,
+        "located": 4,
+        "n": 6,
+        "positive": 6,
+        "repaired": 2,
+        "sites": 12
+      },
+      "swap": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 6,
+        "edited": 6,
+        "errors": 0,
+        "located": 6,
+        "n": 6,
+        "positive": 6,
+        "repaired": 6,
+        "sites": 6
+      },
+      "value": {
+        "cleanEdited": 0,
+        "correct": 6,
+        "detected": 6,
+        "edited": 6,
+        "errors": 0,
+        "located": 6,
+        "n": 6,
+        "positive": 6,
+        "repaired": 6,
+        "sites": 6
+      }
+    }
+  },
+  "coverage": {
+    "0": {
+      "all": 14,
+      "deck": "ddc00d0c9865a7d89f2253c60bd880bbce48fde763ffb58ddae8c9a1eff8ec9a",
+      "instances": {
+        "BSS138": 4,
+        "R": 8
+      },
+      "ports": 8,
+      "used": 12,
+      "vendors": 4
+    },
+    "1": {
+      "all": 15,
+      "deck": "7505c56a766629682e84354a3c1437a4a9ad1192da4a34807154db26a35d04f1",
+      "instances": {
+        "1N4148 family": 1,
+        "BSS138": 2,
+        "C": 3,
+        "LED proxy": 1,
+        "R": 7
+      },
+      "ports": 6,
+      "used": 10,
+      "vendors": 2
+    },
+    "2": {
+      "all": 13,
+      "deck": "3fc39be18a00536565485f846ca9ed7964c299306c8347babca650bbed4f1d48",
+      "instances": {
+        "C": 1,
+        "R": 4
+      },
+      "ports": 2,
+      "used": 5,
+      "vendors": 0
+    },
+    "3": {
+      "all": 12,
+      "deck": "363f2c4a4bf79c76245acad6171c5e73a9fc9d9a2ede52134cb304780f3ae7a3",
+      "instances": {
+        "BSS138": 2,
+        "C": 3,
+        "LED proxy": 1,
+        "R": 5
+      },
+      "ports": 4,
+      "used": 7,
+      "vendors": 1
+    },
+    "4": {
+      "all": 5,
+      "deck": "27272e3d7f24145787ee3715119cd0ac380a556cf0ab99e47576a060db5eb248",
+      "instances": {
+        "C": 3
+      },
+      "ports": 0,
+      "used": 3,
+      "vendors": 0
+    },
+    "5": {
+      "all": 20,
+      "deck": "61957106926e5b91afbe774e3f1ad5c054c5735a0520dee506068acc673b2168",
+      "instances": {
+        "C": 1,
+        "LED proxy": 1,
+        "R": 5,
+        "jumper": 3
+      },
+      "ports": 0,
+      "used": 9,
+      "vendors": 0
+    }
+  },
+  "freeze": {
+    "cases": 116,
+    "code": {
+      "../spice09/eagle_spice.py": "50e236d15a57a721448fdaf9bce1f5c274baf69ff59658b32409d285b0968791",
+      "../spice09/simulator.py": "a45ac4d748e24aee5ba9166ba0295049f9e3116c1a5ad9b21dec0cb12bda9124",
+      "banks.py": "8cdb15b362f9ec1e06b75d0cb89e5799d8f7935b1f200379786656382ad6b99c",
+      "boards.json": "09d5b393690528cb7d80a870df89630b17c873fe6815b6dd359a8d89c74e6feb",
+      "cosim.py": "c16e645fb5ea34ab4ff7c4fd2254d157b871579be46d1799172f4870c3b64dbc",
+      "intent.py": "4d8ceda02a1fc97e7c10058533d0166e23d45e35ebf87b53a1b16faf1bd8bca9",
+      "protocol.md": "4c0760376fddce0a45465b1c02f4f6095acdc5fcbf37619d20267325bc4d6197",
+      "trial.py": "d7d9d8e0d44986450d69079978e2549ebdbb2112eb789b286006c1df3e38a1c6"
+    },
+    "fixture": "f43a19061262795eedc6d116318875821acb75571942de70936f20dabe271123",
+    "simulator": "ngspice-44.2"
+  },
+  "predictions": {
+    "sha": "33880d51c541fd6ce816f017f52cecd5273c0eee29a296f924204d2047a9f008"
+  },
+  "releaseReady": false,
+  "synthetic": {
+    "cleanEdited": 0,
+    "correct": 48,
+    "detected": 32,
+    "edited": 32,
+    "errors": 0,
+    "fit": 48,
+    "located": 48,
+    "n": 48,
+    "positive": 32,
+    "repaired": 32,
+    "sites": 48
+  }
+}

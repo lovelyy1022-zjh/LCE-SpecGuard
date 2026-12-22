@@ -1,0 +1,68 @@
+[
+  {
+    "candidates": 20,
+    "drc": [
+      0,
+      1,
+      0,
+      2,
+      0,
+      0
+    ],
+    "erc": {
+      "ATTRMATCHCODE": 1,
+      "CHECKFLOATPIN": 1,
+      "OBJECTOUTSIDESHEET": 1
+    },
+    "footprint": "R0603",
+    "joint": false,
+    "layers": [
+      1,
+      2
+    ],
+    "originalUnchanged": true,
+    "periods": null,
+    "placement": "R8",
+    "pours": 2,
+    "releaseReady": false,
+    "reopened": true,
+    "tracks": 5,
+    "unselectedUnchanged": true,
+    "vias": 2
+  },
+  {
+    "candidates": 20,
+    "drc": [
+      0,
+      1,
+      0,
+      2,
+      0,
+      0
+    ],
+    "erc": {
+      "ATTRMATCHCODE": 1,
+      "CHECKFLOATPIN": 1,
+      "OBJECTOUTSIDESHEET": 1
+    },
+    "footprint": "R0603",
+    "joint": true,
+    "layers": [
+      1,
+      2
+    ],
+    "originalUnchanged": true,
+    "periods": {
+      "0603WAF1003T5E": 2.07944154,
+      "0603WAF2203T5E": 3.74299478,
+      "0603WAF4702T5E": 1.34470553
+    },
+    "placement": "R8",
+    "pours": 2,
+    "releaseReady": false,
+    "reopened": true,
+    "tracks": 5,
+    "unselectedUnchanged": true,
+    "vias": 2
+  }
+]
