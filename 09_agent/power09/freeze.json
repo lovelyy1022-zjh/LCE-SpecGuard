@@ -6,7 +6,7 @@
     "../spice09/eagle_spice.py": "50e236d15a57a721448fdaf9bce1f5c274baf69ff59658b32409d285b0968791",
     "../spice09/simulator.py": "a45ac4d748e24aee5ba9166ba0295049f9e3116c1a5ad9b21dec0cb12bda9124",
     "arrays_power.py": "fb7d3d1134fb5ccfdb60f62701a169c1f4b05ee9c087fb531b8d25a74864c424",
-    "bench_power.py": "530319e098fa1f77401a578e6ef5cb2a98973f98051e8fdd97db62e880693cea",
+    "bench_power.py": "7f63605b29ad7beefea42c6542d6b7b77e6bf45c64ab4a1f88dfb9ad3ac91b15",
     "boards.json": "c3504fbaf35c1bf36dbf512c1631c9a70dbec367a4609c90c7501ce689d832b3",
     "engine.py": "a6026e3131f58c0de6685a40e1d8f377b0a40fceb04eff74e977a11c8884b988",
     "power.py": "9fca588cf01f59edca7511e7e274922ba59322cc39d9a42313753e1a5693df35",

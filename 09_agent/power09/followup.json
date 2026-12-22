@@ -1,0 +1,30 @@
+{
+  "blind": {
+    "fixed": 62,
+    "n": 133,
+    "positive": 127,
+    "review": 24,
+    "written": 62
+  },
+  "cases": 10,
+  "guarded": {
+    "flagged": 10,
+    "written": 0
+  },
+  "original": {
+    "budgetmV": 25,
+    "durationNs": 100,
+    "edited": 10,
+    "flagged": 10,
+    "n": 10,
+    "stepmA": 10
+  },
+  "policy": "ca7faebc6561c315a513d7691b19ae91eaa1831a392d136a3cef94bf43110760",
+  "versioned": {
+    "fixed": 3,
+    "n": 15,
+    "positive": 15,
+    "review": 0,
+    "written": 3
+  }
+}

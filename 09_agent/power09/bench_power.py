@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 import re
 import csv
+from collections import Counter
 import math
 import copy
 from power import (HERE,MODELS,features,electrical_data,version,models,parse_pair,serial,connectivity,
