@@ -1,0 +1,508 @@
+{
+  "components": [
+    {
+      "designator": "U468",
+      "footprint": "SOT-23",
+      "name": "MONITOR",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "OUT",
+          "pinName": "IN",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U607",
+      "footprint": "QFN",
+      "name": "HOST",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "SDA372",
+          "pinName": "SDA",
+          "pinNumber": "3"
+        },
+        {
+          "net": "SCL618",
+          "pinName": "SCL",
+          "pinNumber": "4"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U398",
+      "footprint": "MSOP-8",
+      "name": "TP4056-42-EMSOP8",
+      "pins": [
+        {
+          "net": "GND",
+          "pinName": "TEMP",
+          "pinNumber": "1"
+        },
+        {
+          "net": "PROG",
+          "pinName": "PROG",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "3"
+        },
+        {
+          "net": "5V",
+          "pinName": "VCC",
+          "pinNumber": "4"
+        },
+        {
+          "net": "BAT",
+          "pinName": "BAT",
+          "pinNumber": "5"
+        },
+        {
+          "net": null,
+          "pinName": "STDBY#",
+          "pinNumber": "6"
+        },
+        {
+          "net": null,
+          "pinName": "CHRG#",
+          "pinNumber": "7"
+        },
+        {
+          "net": "5V",
+          "pinName": "CE",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "9",
+          "pinNumber": "9"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R526",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "PROG",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "2k"
+    },
+    {
+      "designator": "R450",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA372",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "3V3",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "4.7k"
+    },
+    {
+      "designator": "C552",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "100nF"
+    },
+    {
+      "designator": "U494",
+      "footprint": "SOT-23",
+      "name": "MONITOR",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "OUT",
+          "pinName": "IN",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U461",
+      "footprint": "SOT-23",
+      "name": "MONITOR",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "OUT",
+          "pinName": "IN",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U116",
+      "footprint": "QFN",
+      "name": "HOST",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "SDA372",
+          "pinName": "SDA",
+          "pinNumber": "3"
+        },
+        {
+          "net": "SCL618",
+          "pinName": "SCL",
+          "pinNumber": "4"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U463",
+      "footprint": "QFN",
+      "name": "HOST",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "SDA372",
+          "pinName": "SDA",
+          "pinNumber": "3"
+        },
+        {
+          "net": "SCL618",
+          "pinName": "SCL",
+          "pinNumber": "4"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U830",
+      "footprint": "LGA-8",
+      "name": "BME280",
+      "pins": [
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "1"
+        },
+        {
+          "net": "3V3",
+          "pinName": "CSB",
+          "pinNumber": "2"
+        },
+        {
+          "net": "SDA372",
+          "pinName": "SDI",
+          "pinNumber": "3"
+        },
+        {
+          "net": "SCL618",
+          "pinName": "SCK",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "SDO",
+          "pinNumber": "5"
+        },
+        {
+          "net": "3V3",
+          "pinName": "VDDIO",
+          "pinNumber": "6"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "7"
+        },
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "8"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U308",
+      "footprint": "SOT-23",
+      "name": "MONITOR",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "OUT",
+          "pinName": "IN",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U922",
+      "footprint": "SOIC-8",
+      "name": "TLC555IDR",
+      "pins": [
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "1"
+        },
+        {
+          "net": "T471",
+          "pinName": "TRIG",
+          "pinNumber": "2"
+        },
+        {
+          "net": "OUT",
+          "pinName": "OUT",
+          "pinNumber": "3"
+        },
+        {
+          "net": "5V",
+          "pinName": "RESET",
+          "pinNumber": "4"
+        },
+        {
+          "net": "CONT",
+          "pinName": "CONT",
+          "pinNumber": "5"
+        },
+        {
+          "net": "T471",
+          "pinName": "THRES",
+          "pinNumber": "6"
+        },
+        {
+          "net": null,
+          "pinName": "DISCH",
+          "pinNumber": "7"
+        },
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "8"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R458",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SCL618",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "3V3",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "22k"
+    }
+  ],
+  "nets": [
+    {
+      "net": "3V3",
+      "pins": [
+        "C552.1",
+        "R450.2",
+        "R458.2",
+        "U116.1",
+        "U463.1",
+        "U607.1",
+        "U830.2",
+        "U830.6",
+        "U830.8"
+      ]
+    },
+    {
+      "net": "5V",
+      "pins": [
+        "U308.1",
+        "U398.4",
+        "U398.8",
+        "U461.1",
+        "U468.1",
+        "U494.1",
+        "U922.4",
+        "U922.8"
+      ]
+    },
+    {
+      "net": "BAT",
+      "pins": [
+        "U398.5"
+      ]
+    },
+    {
+      "net": "CONT",
+      "pins": [
+        "U922.5"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "C552.2",
+        "R526.2",
+        "U116.2",
+        "U308.2",
+        "U398.1",
+        "U398.3",
+        "U398.9",
+        "U461.2",
+        "U463.2",
+        "U468.2",
+        "U494.2",
+        "U607.2",
+        "U830.1",
+        "U830.5",
+        "U830.7",
+        "U922.1"
+      ]
+    },
+    {
+      "net": "OUT",
+      "pins": [
+        "U308.3",
+        "U461.3",
+        "U468.3",
+        "U494.3",
+        "U922.3"
+      ]
+    },
+    {
+      "net": "PROG",
+      "pins": [
+        "R526.1",
+        "U398.2"
+      ]
+    },
+    {
+      "net": "SCL618",
+      "pins": [
+        "R458.1",
+        "U116.4",
+        "U463.4",
+        "U607.4",
+        "U830.4"
+      ]
+    },
+    {
+      "net": "SDA372",
+      "pins": [
+        "R450.1",
+        "U116.3",
+        "U463.3",
+        "U607.3",
+        "U830.3"
+      ]
+    },
+    {
+      "net": "T471",
+      "pins": [
+        "U922.2",
+        "U922.6"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

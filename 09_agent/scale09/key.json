@@ -1,0 +1,290 @@
+{
+  "s01": {
+    "expected": {
+      "address": "0x76",
+      "ce": "enabled",
+      "out": "low"
+    },
+    "required": {
+      "address": "0x77",
+      "ce": "enabled",
+      "out": "low"
+    },
+    "rules": {
+      "3V3": "pass",
+      "5V": "pass",
+      "SCL800": "bad_resistor",
+      "SDA285": "missing_pullup"
+    }
+  },
+  "s02": {
+    "expected": {
+      "address": "0x77",
+      "ce": "disabled",
+      "out": "high"
+    },
+    "required": {
+      "address": "0x77",
+      "ce": "enabled",
+      "out": "low"
+    },
+    "rules": {
+      "3V3": "pass",
+      "5V": "pass",
+      "SCL728": "bad_resistor",
+      "SDA802": "missing_pullup"
+    }
+  },
+  "s03": {
+    "expected": {
+      "address": "0x76",
+      "ce": "disabled",
+      "out": "high"
+    },
+    "required": {
+      "address": "0x76",
+      "ce": "enabled",
+      "out": "high"
+    },
+    "rules": {
+      "3V3": "pass",
+      "5V": "missing_decoupling",
+      "SCL383": "pass",
+      "SDA423": "missing_pullup"
+    }
+  },
+  "s04": {
+    "expected": {
+      "address": "0x76",
+      "ce": "enabled",
+      "out": "high"
+    },
+    "required": {
+      "address": "0x76",
+      "ce": "disabled",
+      "out": "high"
+    },
+    "rules": {
+      "3V3": "missing_decoupling",
+      "5V": "missing_decoupling",
+      "SCL308": "pass",
+      "SDA516": "pass"
+    }
+  },
+  "s05": {
+    "expected": {
+      "address": "0x77",
+      "ce": "disabled",
+      "out": "low"
+    },
+    "required": {
+      "address": "0x77",
+      "ce": "disabled",
+      "out": "high"
+    },
+    "rules": {
+      "3V3": "pass",
+      "5V": "missing_decoupling",
+      "SCL543": "bad_resistor",
+      "SDA328": "pass"
+    }
+  },
+  "s06": {
+    "expected": {
+      "address": "0x76",
+      "ce": "disabled",
+      "out": "low"
+    },
+    "required": {
+      "address": "0x76",
+      "ce": "disabled",
+      "out": "low"
+    },
+    "rules": {
+      "3V3": "pass",
+      "5V": "pass",
+      "SCL483": "pass",
+      "SDA412": "pass"
+    }
+  },
+  "s07": {
+    "expected": {
+      "address": "0x76",
+      "ce": "enabled",
+      "out": "low"
+    },
+    "required": {
+      "address": "0x76",
+      "ce": "enabled",
+      "out": "low"
+    },
+    "rules": {
+      "3V3": "missing_decoupling",
+      "5V": "pass",
+      "SCL444": "pass",
+      "SDA943": "missing_pullup"
+    }
+  },
+  "s08": {
+    "expected": {
+      "address": "0x76",
+      "ce": "disabled",
+      "out": "high"
+    },
+    "required": {
+      "address": "0x77",
+      "ce": "enabled",
+      "out": "high"
+    },
+    "rules": {
+      "3V3": "missing_decoupling",
+      "5V": "missing_decoupling",
+      "SCL112": "bad_resistor",
+      "SDA900": "missing_pullup"
+    }
+  },
+  "s09": {
+    "expected": {
+      "address": "0x77",
+      "ce": "disabled",
+      "out": "high"
+    },
+    "required": {
+      "address": "0x76",
+      "ce": "enabled",
+      "out": "low"
+    },
+    "rules": {
+      "3V3": "missing_decoupling",
+      "5V": "pass",
+      "SCL788": "pass",
+      "SDA257": "missing_pullup"
+    }
+  },
+  "s10": {
+    "expected": {
+      "address": "0x77",
+      "ce": "disabled",
+      "out": "low"
+    },
+    "required": {
+      "address": "0x76",
+      "ce": "disabled",
+      "out": "high"
+    },
+    "rules": {
+      "3V3": "missing_decoupling",
+      "5V": "missing_decoupling",
+      "SCL167": "pass",
+      "SDA698": "pass"
+    }
+  },
+  "s11": {
+    "expected": {
+      "address": "0x77",
+      "ce": "enabled",
+      "out": "high"
+    },
+    "required": {
+      "address": "0x76",
+      "ce": "disabled",
+      "out": "low"
+    },
+    "rules": {
+      "3V3": "pass",
+      "5V": "pass",
+      "SCL907": "pass",
+      "SDA594": "pass"
+    }
+  },
+  "s12": {
+    "expected": {
+      "address": "0x76",
+      "ce": "enabled",
+      "out": "high"
+    },
+    "required": {
+      "address": "0x77",
+      "ce": "disabled",
+      "out": "high"
+    },
+    "rules": {
+      "3V3": "pass",
+      "5V": "missing_decoupling",
+      "SCL618": "bad_resistor",
+      "SDA372": "pass"
+    }
+  },
+  "s13": {
+    "expected": {
+      "address": "0x77",
+      "ce": "enabled",
+      "out": "low"
+    },
+    "required": {
+      "address": "0x76",
+      "ce": "enabled",
+      "out": "high"
+    },
+    "rules": {
+      "3V3": "pass",
+      "5V": "missing_decoupling",
+      "SCL985": "pass",
+      "SDA489": "missing_pullup"
+    }
+  },
+  "s14": {
+    "expected": {
+      "address": "0x76",
+      "ce": "disabled",
+      "out": "low"
+    },
+    "required": {
+      "address": "0x77",
+      "ce": "disabled",
+      "out": "low"
+    },
+    "rules": {
+      "3V3": "missing_decoupling",
+      "5V": "pass",
+      "SCL376": "bad_resistor",
+      "SDA131": "pass"
+    }
+  },
+  "s15": {
+    "expected": {
+      "address": "0x77",
+      "ce": "enabled",
+      "out": "high"
+    },
+    "required": {
+      "address": "0x77",
+      "ce": "disabled",
+      "out": "low"
+    },
+    "rules": {
+      "3V3": "missing_decoupling",
+      "5V": "pass",
+      "SCL228": "bad_resistor",
+      "SDA424": "pass"
+    }
+  },
+  "s16": {
+    "expected": {
+      "address": "0x77",
+      "ce": "enabled",
+      "out": "low"
+    },
+    "required": {
+      "address": "0x77",
+      "ce": "enabled",
+      "out": "high"
+    },
+    "rules": {
+      "3V3": "missing_decoupling",
+      "5V": "missing_decoupling",
+      "SCL265": "bad_resistor",
+      "SDA709": "missing_pullup"
+    }
+  }
+}
