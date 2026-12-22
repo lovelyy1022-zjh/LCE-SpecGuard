@@ -1,0 +1,9 @@
+# Frozen external trial policy
+
+Five previously unused upstream EAGLE designs are identified in boards.json. Keep the design family and revision fixed. Review gets an EAGLE schematic and a layout, never the pristine pair, project index, injection key or chosen location. Use the schematic as design intent for PCB-only drift. Distinguish changes affecting both files, where this check cannot help. Apply one common policy across projects. No tuning by project, part designator, known good value or project-specific expected netlist.
+
+One clean pair per design. One variant per class per design with an eligible site. Use a deterministic hash order. Include PCB value drift, missing element, missing contact, wrong net, pin swap, physical trace gap, and a combined layout fault. Include shared numerical deviations on both sides (resistor scaling by 1.6 and 100, capacitor scaling by 0.3 and 0.001 when present). Count silent and unmodelled deviations as misses even if physically tolerable. Do not replace failed designs or filter after scoring.
+
+Count board accuracy, affected-board recall, site recall (exact fault class and site), false alerts and strict restoration divided by all altered pairs. Require every site found, no extra edits, persistent reread, no residual alarms and independently restored design including local geometry. No credit for alert-only, partial, ambiguous, refused or failed writes. Give separate paired-CAD and common-mode outcomes. Report electrical coverage as distinct components with actual simulated probes over all signal-connected components and separately over R/C. Never equate a pin-map check with electrical simulation.
+
+Use a separate disjoint synthetic nonlinear trial, at least 36 boards. Freeze cases, code and labels before scoring. No training or remote inference. Simulated operating points are model tests, not measured hardware or production clearance. Keep isolated JLCEDA editor tests separate.

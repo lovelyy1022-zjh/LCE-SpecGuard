@@ -1,0 +1,47 @@
+[
+  {
+    "repo": "sparkfun/Logic_Level_Bidirectional",
+    "commit": "5abaf6fa3b2a42696c7ace98af2d68c9b5e9780c",
+    "stem": "Hardware/Logic_Level_Bidirectional",
+    "files": {
+      "sch": "9bbedf7a466d56454533df9484169416c459b8cd55779fb2040df71d10e2fd25",
+      "brd": "82c89bc097be922ff3b3eda6a389665d36164efcf1ea9ace4130a184c2082b69"
+    }
+  },
+  {
+    "repo": "adafruit/Adafruit-MOSFET-Driver-STEMMA-PCB",
+    "commit": "ea11049753a79330cc2651df233909c0191a5af4",
+    "stem": "Adafruit MOSFET Driver STEMMA Breakout",
+    "files": {
+      "sch": "060ad3b4c60060b010c848af54d3dd6ae5e0caa04dde70944635ca2b8e01d81f",
+      "brd": "19ac37bca05d6322da6dea9132855b5816cc1b0fc24ee9ed07114ac8158567a4"
+    }
+  },
+  {
+    "repo": "adafruit/Adafruit-MCP9808-Breakout-PCB",
+    "commit": "5a46deacf915eeeb5fcafd82e214ce162bf4a464",
+    "stem": "Adafruit MCP9808 Breakout",
+    "files": {
+      "sch": "86f1348f6e105eb3bd5acdc84952fbb485b9b9d4882f1e2567bdb9dd51dc0d8b",
+      "brd": "2ed6ac588b0bbcd22d981995c5f9434750fd8ae554fd5183d486db98a9abfc35"
+    }
+  },
+  {
+    "repo": "sparkfun/Digital_Temperature_Sensor_Breakout_-_TMP102",
+    "commit": "36ba5a6a268163e38cb3e0a89b786ba80f15c143",
+    "stem": "Hardware/Digital Temperature Sensor Breakout - TMP102",
+    "files": {
+      "sch": "2523c8d5b553246843b75752e8c7bb018ebcf0d7ded8de17258ff9a5c8e7cd18",
+      "brd": "d256bbd2224655414d58d246a4b4364e647e6573c030583c132fb5fc44d2c921"
+    }
+  },
+  {
+    "repo": "adafruit/Adafruit-BME280-Breakout-PCB",
+    "commit": "93e2b97928ba906ba19b265e9f2d0024d29472f0",
+    "stem": "Adafruit BME280",
+    "files": {
+      "sch": "76af03eeb6b1b9805baa656ed900d6f3a7d160bdcb2f5bcc7aab9898859148fa",
+      "brd": "63b1e8a9b0b54b5bc9d352977e5ebe291e6f45c6409181c8db318636447edf64"
+    }
+  }
+]
