@@ -1,0 +1,38 @@
+{
+  "SBVM783": {
+    "preV": 3.306895,
+    "minimumV": 3.297199,
+    "lateV": 3.304835,
+    "recoveredV": 3.306895,
+    "synthetic27mA": {
+      "nearestmA": 30,
+      "rmsemV": 0.6792,
+      "marginmV": 0.90714,
+      "resolved": true
+    }
+  },
+  "SNOM483": {
+    "preV": 1.804078,
+    "minimumV": 1.800737,
+    "lateV": 1.80369,
+    "recoveredV": 1.804078,
+    "synthetic27mA": {
+      "nearestmA": 30,
+      "rmsemV": 0.24304,
+      "marginmV": 0.25311,
+      "resolved": true
+    }
+  },
+  "SBOMAM9": {
+    "preV": 1.200805,
+    "minimumV": 1.200805,
+    "lateV": 1.50085,
+    "recoveredV": 1.200805
+  },
+  "SNOM268": {
+    "preV": 1.201973,
+    "minimumV": 1.201973,
+    "lateV": 1.501974,
+    "recoveredV": 1.201974
+  }
+}

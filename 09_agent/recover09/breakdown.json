@@ -1,0 +1,372 @@
+{
+  "baseline": {
+    "atypical": {
+      "cleanWrites": 0,
+      "correct": 8,
+      "detected": 0,
+      "failed": 0,
+      "fixed": 0,
+      "located": 0,
+      "n": 8,
+      "points": 0,
+      "positive": 0,
+      "written": 0
+    },
+    "clean": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 0,
+      "failed": 0,
+      "fixed": 0,
+      "located": 0,
+      "n": 3,
+      "points": 0,
+      "positive": 0,
+      "written": 0
+    },
+    "common-open": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 0,
+      "located": 3,
+      "n": 3,
+      "points": 6,
+      "positive": 3,
+      "written": 2
+    },
+    "commonC": {
+      "cleanWrites": 0,
+      "correct": 2,
+      "detected": 2,
+      "failed": 0,
+      "fixed": 2,
+      "located": 2,
+      "n": 8,
+      "points": 8,
+      "positive": 8,
+      "written": 2
+    },
+    "commonR": {
+      "cleanWrites": 0,
+      "correct": 6,
+      "detected": 6,
+      "failed": 0,
+      "fixed": 6,
+      "located": 6,
+      "n": 18,
+      "points": 18,
+      "positive": 18,
+      "written": 6
+    },
+    "gap": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 3,
+      "located": 3,
+      "n": 3,
+      "points": 3,
+      "positive": 3,
+      "written": 3
+    },
+    "lost-open": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 0,
+      "located": 3,
+      "n": 3,
+      "points": 6,
+      "positive": 3,
+      "written": 2
+    },
+    "lostC": {
+      "cleanWrites": 0,
+      "correct": 0,
+      "detected": 0,
+      "failed": 0,
+      "fixed": 0,
+      "located": 0,
+      "n": 4,
+      "points": 4,
+      "positive": 4,
+      "written": 0
+    },
+    "lostR": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 0,
+      "located": 0,
+      "n": 15,
+      "points": 15,
+      "positive": 15,
+      "written": 0
+    },
+    "open": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 3,
+      "located": 3,
+      "n": 3,
+      "points": 3,
+      "positive": 3,
+      "written": 3
+    },
+    "swap": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 3,
+      "located": 3,
+      "n": 3,
+      "points": 3,
+      "positive": 3,
+      "written": 3
+    },
+    "two-values": {
+      "cleanWrites": 0,
+      "correct": 2,
+      "detected": 2,
+      "failed": 0,
+      "fixed": 2,
+      "located": 4,
+      "n": 6,
+      "points": 12,
+      "positive": 6,
+      "written": 2
+    },
+    "value": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 3,
+      "located": 3,
+      "n": 3,
+      "points": 3,
+      "positive": 3,
+      "written": 3
+    },
+    "value-open": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 3,
+      "located": 6,
+      "n": 3,
+      "points": 6,
+      "positive": 3,
+      "written": 3
+    }
+  },
+  "coverage": {
+    "0": {
+      "all": 15,
+      "models": {
+        "1N4148 family": 1,
+        "C": 3,
+        "R": 5
+      },
+      "used": 9
+    },
+    "1": {
+      "all": 23,
+      "models": {
+        "1N4148 family": 1,
+        "LED proxy": 1,
+        "R": 3
+      },
+      "used": 5
+    },
+    "2": {
+      "all": 21,
+      "models": {
+        "C": 1,
+        "LED proxy": 1,
+        "R": 7,
+        "jumper": 1
+      },
+      "used": 10
+    }
+  },
+  "daily": {
+    "atypical": {
+      "cleanWrites": 0,
+      "correct": 8,
+      "detected": 0,
+      "failed": 0,
+      "fixed": 0,
+      "located": 0,
+      "n": 8,
+      "points": 0,
+      "positive": 0,
+      "written": 0
+    },
+    "clean": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 0,
+      "failed": 0,
+      "fixed": 0,
+      "located": 0,
+      "n": 3,
+      "points": 0,
+      "positive": 0,
+      "written": 0
+    },
+    "common-open": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 1,
+      "located": 4,
+      "n": 3,
+      "points": 6,
+      "positive": 3,
+      "written": 3
+    },
+    "commonC": {
+      "cleanWrites": 0,
+      "correct": 2,
+      "detected": 2,
+      "failed": 0,
+      "fixed": 2,
+      "located": 2,
+      "n": 8,
+      "points": 8,
+      "positive": 8,
+      "written": 2
+    },
+    "commonR": {
+      "cleanWrites": 0,
+      "correct": 6,
+      "detected": 6,
+      "failed": 0,
+      "fixed": 6,
+      "located": 6,
+      "n": 18,
+      "points": 18,
+      "positive": 18,
+      "written": 6
+    },
+    "gap": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 3,
+      "located": 3,
+      "n": 3,
+      "points": 3,
+      "positive": 3,
+      "written": 3
+    },
+    "lost-open": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 0,
+      "located": 3,
+      "n": 3,
+      "points": 6,
+      "positive": 3,
+      "written": 0
+    },
+    "lostC": {
+      "cleanWrites": 0,
+      "correct": 4,
+      "detected": 4,
+      "failed": 0,
+      "fixed": 0,
+      "located": 0,
+      "n": 4,
+      "points": 4,
+      "positive": 4,
+      "written": 0
+    },
+    "lostR": {
+      "cleanWrites": 0,
+      "correct": 12,
+      "detected": 12,
+      "failed": 0,
+      "fixed": 0,
+      "located": 0,
+      "n": 15,
+      "points": 15,
+      "positive": 15,
+      "written": 0
+    },
+    "open": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 3,
+      "located": 3,
+      "n": 3,
+      "points": 3,
+      "positive": 3,
+      "written": 3
+    },
+    "swap": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 3,
+      "located": 3,
+      "n": 3,
+      "points": 3,
+      "positive": 3,
+      "written": 3
+    },
+    "two-values": {
+      "cleanWrites": 0,
+      "correct": 2,
+      "detected": 2,
+      "failed": 0,
+      "fixed": 2,
+      "located": 4,
+      "n": 6,
+      "points": 12,
+      "positive": 6,
+      "written": 2
+    },
+    "value": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 3,
+      "located": 3,
+      "n": 3,
+      "points": 3,
+      "positive": 3,
+      "written": 3
+    },
+    "value-open": {
+      "cleanWrites": 0,
+      "correct": 3,
+      "detected": 3,
+      "failed": 0,
+      "fixed": 3,
+      "located": 6,
+      "n": 3,
+      "points": 6,
+      "positive": 3,
+      "written": 3
+    }
+  }
+}

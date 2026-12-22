@@ -1,0 +1,57 @@
+{
+  "complete": 7,
+  "n": 12,
+  "signals": 6,
+  "estimatedOhms": 50.124,
+  "widthMM": 0.3,
+  "runs": [
+    {
+      "complete": false,
+      "vias": null
+    },
+    {
+      "complete": true,
+      "vias": 10
+    },
+    {
+      "complete": true,
+      "vias": 10
+    },
+    {
+      "complete": true,
+      "vias": 10
+    },
+    {
+      "complete": true,
+      "vias": 10
+    },
+    {
+      "complete": false,
+      "vias": null
+    },
+    {
+      "complete": false,
+      "vias": null
+    },
+    {
+      "complete": false,
+      "vias": null
+    },
+    {
+      "complete": false,
+      "vias": null
+    },
+    {
+      "complete": true,
+      "vias": 10
+    },
+    {
+      "complete": true,
+      "vias": 10
+    },
+    {
+      "complete": true,
+      "vias": 10
+    }
+  ]
+}
