@@ -1,0 +1,56 @@
+[
+  {
+    "commit": "32578c83a5ba2946249b80b1aa1fb18ae4e61e7d",
+    "files": {
+      "brd": "23450939ba27614243a1dacab0cea22af5d8514872fcb8e63a0863a8102a309c",
+      "sch": "8a6f94ed1fcf0c04a0c9d92438739bf56cec6a5e4837be6d3c93ed8ff1a8ec90"
+    },
+    "repo": "adafruit/Adafruit-16-Channel-PWM-Servo-Driver-PCB",
+    "stem": "Adafruit PCA9685"
+  },
+  {
+    "commit": "3d43edf8f1828cdbbd85560876027ded6257eae3",
+    "files": {
+      "brd": "e4fa1a50a7cde1a3e22729ff0949e3ed4a9150448817da7d31679b9c55f91415",
+      "sch": "3040d4d100b28424786a802a6484dfc0665ef47575598b45cff84160d5e818de"
+    },
+    "repo": "adafruit/Adafruit-NeoPixel-Ring",
+    "stem": "Adafruit NeoPixel Ring 12 rev B"
+  },
+  {
+    "commit": "ff0173e93d24c1c93d48a2427d4642259dd8ec45",
+    "files": {
+      "brd": "f4857ea288f022d48d4b91baca10aa388cab2063eed16279fe70e7ac6c277534",
+      "sch": "afb21ce7d58716805950c62a2a65f8fce1443c4dde79f56156c59270362a2d96"
+    },
+    "repo": "adafruit/Adafruit-Motor-Shield-V2-PCB",
+    "stem": "Adafruit Motor Shield v2.3"
+  },
+  {
+    "commit": "ccca82550404b2fb089228c52bb5467fae676fd2",
+    "files": {
+      "brd": "d055b7db2f682571b5dfb1c2ca8d2ef3b8a86b10982dc0953ae63812cadbb33e",
+      "sch": "0813c3b4798bb083a28b1967fa788017b8fe57f4e4ef72f2b858a8c3454e4b22"
+    },
+    "repo": "sparkfun/Qwiic_Quad_Relay",
+    "stem": "Hardware/Qwiic_Quad_Relay"
+  },
+  {
+    "commit": "872ce30c7db70375220e67d78398a19f7c60b9ab",
+    "files": {
+      "brd": "a17846c831faea482de2bebfd5a4d39b4f0905b54de5b96ee6fe6fb053b44f38",
+      "sch": "208c3e6add22aab057ddc77aca1a3d92ee5d8c8e084aea271a7f68ec340ff965"
+    },
+    "repo": "sparkfun/Qwiic_Joystick",
+    "stem": "Hardware/Qwiic Joystick_Eagle/Qwiic Joystick"
+  },
+  {
+    "commit": "3c219d96fedc362823868bff1757e3e6ec07d017",
+    "files": {
+      "brd": "ad7f6dc556e79fc8fadcbb98eaa701368dc0b581de4667a1c269544cf574d71b",
+      "sch": "c0062316e6e891d2898415903194570a32907a6b1789337758201a926f714920"
+    },
+    "repo": "sparkfun/Qwiic_Keypad",
+    "stem": "Hardware/Qwiic_keypad"
+  }
+]
