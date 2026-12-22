@@ -1,0 +1,29 @@
+[
+  {
+    "commit": "a58b392b20838c60256d767576a823a6984f7284",
+    "files": {
+      "brd": "18e52027f3ee0c890978fc729565ea8fadaeb62041337ac0e505e2c71e2f15a0",
+      "sch": "e4624319bca2c1ae1e0f4d2505f54cb060472b4d11d36f3ee14a028042f795e6"
+    },
+    "repo": "adafruit/Adafruit-LED-Backpacks",
+    "stem": "Adafruit 1.2in 7-segment"
+  },
+  {
+    "commit": "f975014d53db224ea030fcb11ea0412fb34c8d45",
+    "files": {
+      "brd": "62a619905f5535e59b337f5d54e5cadfbd603f83bfd5a3d1fd0ebf925c0214ed",
+      "sch": "09b93a20af89497d8d20015264ca3ff73094b6012c126ed7e25ccb8db58b499a"
+    },
+    "repo": "adafruit/Adafruit-Power-Relay-FeatherWing-PCB",
+    "stem": "Adafruit PowerRelay Wing"
+  },
+  {
+    "commit": "68fed0ebfe4ea963a69497c696047c61dd3f1b70",
+    "files": {
+      "brd": "cabba680aea74d1f0e2cb3e4524a9f695218fc105e8aeac28f6acbc7dbd519ec",
+      "sch": "a4b8c86832512c284634a2d040d071303ced8144226c656c53ea7c227de1e56a"
+    },
+    "repo": "sparkfun/Qwiic_Relay",
+    "stem": "Hardware/Qwiic_Relay"
+  }
+]
