@@ -1,0 +1,15 @@
+{
+  "cases": 116,
+  "code": {
+    "../spice09/eagle_spice.py": "50e236d15a57a721448fdaf9bce1f5c274baf69ff59658b32409d285b0968791",
+    "../spice09/simulator.py": "a45ac4d748e24aee5ba9166ba0295049f9e3116c1a5ad9b21dec0cb12bda9124",
+    "banks.py": "8cdb15b362f9ec1e06b75d0cb89e5799d8f7935b1f200379786656382ad6b99c",
+    "boards.json": "09d5b393690528cb7d80a870df89630b17c873fe6815b6dd359a8d89c74e6feb",
+    "cosim.py": "c16e645fb5ea34ab4ff7c4fd2254d157b871579be46d1799172f4870c3b64dbc",
+    "intent.py": "4d8ceda02a1fc97e7c10058533d0166e23d45e35ebf87b53a1b16faf1bd8bca9",
+    "protocol.md": "4c0760376fddce0a45465b1c02f4f6095acdc5fcbf37619d20267325bc4d6197",
+    "trial.py": "d7d9d8e0d44986450d69079978e2549ebdbb2112eb789b286006c1df3e38a1c6"
+  },
+  "fixture": "f43a19061262795eedc6d116318875821acb75571942de70936f20dabe271123",
+  "simulator": "ngspice-44.2"
+}
