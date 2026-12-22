@@ -1,0 +1,667 @@
+{
+  "components": [
+    {
+      "designator": "U704",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "LINE531",
+          "pinName": "RXD",
+          "pinNumber": "4"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U988",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "LINE531",
+          "pinName": "RXD",
+          "pinNumber": "4"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U139",
+      "footprint": "SOIC-14",
+      "name": "SN74HC04DR",
+      "pins": [
+        {
+          "net": "GND",
+          "pinName": "1A",
+          "pinNumber": "1"
+        },
+        {
+          "net": null,
+          "pinName": "1Y",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "2A",
+          "pinNumber": "3"
+        },
+        {
+          "net": "LINE272",
+          "pinName": "2Y",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "3A",
+          "pinNumber": "5"
+        },
+        {
+          "net": null,
+          "pinName": "3Y",
+          "pinNumber": "6"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "7"
+        },
+        {
+          "net": null,
+          "pinName": "4Y",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "4A",
+          "pinNumber": "9"
+        },
+        {
+          "net": null,
+          "pinName": "5Y",
+          "pinNumber": "10"
+        },
+        {
+          "net": "GND",
+          "pinName": "5A",
+          "pinNumber": "11"
+        },
+        {
+          "net": null,
+          "pinName": "6Y",
+          "pinNumber": "12"
+        },
+        {
+          "net": "GND",
+          "pinName": "6A",
+          "pinNumber": "13"
+        },
+        {
+          "net": "5V",
+          "pinName": "VCC",
+          "pinNumber": "14"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U431",
+      "footprint": "SOIC-14",
+      "name": "SN74HC04DR",
+      "pins": [
+        {
+          "net": "GND",
+          "pinName": "1A",
+          "pinNumber": "1"
+        },
+        {
+          "net": "LINE230",
+          "pinName": "1Y",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "2A",
+          "pinNumber": "3"
+        },
+        {
+          "net": null,
+          "pinName": "2Y",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "3A",
+          "pinNumber": "5"
+        },
+        {
+          "net": null,
+          "pinName": "3Y",
+          "pinNumber": "6"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "7"
+        },
+        {
+          "net": null,
+          "pinName": "4Y",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "4A",
+          "pinNumber": "9"
+        },
+        {
+          "net": null,
+          "pinName": "5Y",
+          "pinNumber": "10"
+        },
+        {
+          "net": "GND",
+          "pinName": "5A",
+          "pinNumber": "11"
+        },
+        {
+          "net": null,
+          "pinName": "6Y",
+          "pinNumber": "12"
+        },
+        {
+          "net": "GND",
+          "pinName": "6A",
+          "pinNumber": "13"
+        },
+        {
+          "net": "5V",
+          "pinName": "VCC",
+          "pinNumber": "14"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U630",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "LINE376",
+          "pinName": "CLOCK_INPUT",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C390",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "100nF"
+    },
+    {
+      "designator": "C938",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "U546",
+      "footprint": "SOIC-14",
+      "name": "SN74LVC04ADR",
+      "pins": [
+        {
+          "net": "GND",
+          "pinName": "1A",
+          "pinNumber": "1"
+        },
+        {
+          "net": null,
+          "pinName": "1Y",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "2A",
+          "pinNumber": "3"
+        },
+        {
+          "net": null,
+          "pinName": "2Y",
+          "pinNumber": "4"
+        },
+        {
+          "net": "LINE272",
+          "pinName": "3A",
+          "pinNumber": "5"
+        },
+        {
+          "net": null,
+          "pinName": "3Y",
+          "pinNumber": "6"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "7"
+        },
+        {
+          "net": null,
+          "pinName": "4Y",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "4A",
+          "pinNumber": "9"
+        },
+        {
+          "net": null,
+          "pinName": "5Y",
+          "pinNumber": "10"
+        },
+        {
+          "net": "GND",
+          "pinName": "5A",
+          "pinNumber": "11"
+        },
+        {
+          "net": null,
+          "pinName": "6Y",
+          "pinNumber": "12"
+        },
+        {
+          "net": "GND",
+          "pinName": "6A",
+          "pinNumber": "13"
+        },
+        {
+          "net": "3V3",
+          "pinName": "VCC",
+          "pinNumber": "14"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U549",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "LINE376",
+          "pinName": "CLOCK_OUTPUT",
+          "pinNumber": "3"
+        },
+        {
+          "net": "SDA516",
+          "pinName": "SDA",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U527",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "SDA516",
+          "pinName": "SDA",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R241",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA516",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "3V3",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "22k"
+    },
+    {
+      "designator": "C894",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "4.7uF"
+    },
+    {
+      "designator": "U836",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "LINE531",
+          "pinName": "TXD",
+          "pinNumber": "4"
+        },
+        {
+          "net": "SDA516",
+          "pinName": "SDA",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U119",
+      "footprint": "SOIC-14",
+      "name": "SN74HC04DR",
+      "pins": [
+        {
+          "net": "LINE230",
+          "pinName": "1A",
+          "pinNumber": "1"
+        },
+        {
+          "net": null,
+          "pinName": "1Y",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "2A",
+          "pinNumber": "3"
+        },
+        {
+          "net": null,
+          "pinName": "2Y",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "3A",
+          "pinNumber": "5"
+        },
+        {
+          "net": null,
+          "pinName": "3Y",
+          "pinNumber": "6"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "7"
+        },
+        {
+          "net": null,
+          "pinName": "4Y",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "4A",
+          "pinNumber": "9"
+        },
+        {
+          "net": null,
+          "pinName": "5Y",
+          "pinNumber": "10"
+        },
+        {
+          "net": "GND",
+          "pinName": "5A",
+          "pinNumber": "11"
+        },
+        {
+          "net": null,
+          "pinName": "6Y",
+          "pinNumber": "12"
+        },
+        {
+          "net": "GND",
+          "pinName": "6A",
+          "pinNumber": "13"
+        },
+        {
+          "net": "3V3",
+          "pinName": "VCC",
+          "pinNumber": "14"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U468",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "SDA516",
+          "pinName": "SDA",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "3V3",
+      "pins": [
+        "C938.1",
+        "R241.2",
+        "U119.14",
+        "U468.1",
+        "U527.1",
+        "U546.14",
+        "U549.1",
+        "U836.1"
+      ]
+    },
+    {
+      "net": "5V",
+      "pins": [
+        "C390.1",
+        "C894.1",
+        "U139.14",
+        "U431.14",
+        "U630.1",
+        "U704.1",
+        "U988.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "C390.2",
+        "C894.2",
+        "C938.2",
+        "U119.11",
+        "U119.13",
+        "U119.3",
+        "U119.5",
+        "U119.7",
+        "U119.9",
+        "U139.1",
+        "U139.11",
+        "U139.13",
+        "U139.3",
+        "U139.5",
+        "U139.7",
+        "U139.9",
+        "U431.1",
+        "U431.11",
+        "U431.13",
+        "U431.3",
+        "U431.5",
+        "U431.7",
+        "U431.9",
+        "U468.2",
+        "U527.2",
+        "U546.1",
+        "U546.11",
+        "U546.13",
+        "U546.3",
+        "U546.7",
+        "U546.9",
+        "U549.2",
+        "U630.2",
+        "U704.2",
+        "U836.2",
+        "U988.2"
+      ]
+    },
+    {
+      "net": "LINE230",
+      "pins": [
+        "U119.1",
+        "U431.2"
+      ]
+    },
+    {
+      "net": "LINE272",
+      "pins": [
+        "U139.4",
+        "U546.5"
+      ]
+    },
+    {
+      "net": "LINE376",
+      "pins": [
+        "U549.3",
+        "U630.3"
+      ]
+    },
+    {
+      "net": "LINE531",
+      "pins": [
+        "U704.4",
+        "U836.4",
+        "U988.4"
+      ]
+    },
+    {
+      "net": "SDA516",
+      "pins": [
+        "R241.1",
+        "U468.5",
+        "U527.5",
+        "U549.5",
+        "U836.5"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

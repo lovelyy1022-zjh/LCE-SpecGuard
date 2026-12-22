@@ -1,0 +1,1101 @@
+{
+  "m01": [
+    {
+      "driver": "U161.2",
+      "exposed": [
+        "U308.1"
+      ],
+      "family": "standard",
+      "net": "LINE288",
+      "receivers": [
+        "U308.1"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U998.4",
+      "exposed": [],
+      "family": "tolerant",
+      "net": "LINE178",
+      "receivers": [
+        "U884.5"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U460.3",
+      "exposed": [
+        "U956.3"
+      ],
+      "family": "function",
+      "net": "LINE772",
+      "receivers": [
+        "U956.3"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U352.4",
+      "exposed": [],
+      "family": "uart",
+      "net": "LINE807",
+      "receivers": [
+        "U411.4"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "allowed": [
+        "U352.5",
+        "U956.5"
+      ],
+      "count": 0,
+      "family": "bus",
+      "net": "SDA510",
+      "task": "bus",
+      "verdict": "missing_pullup"
+    },
+    {
+      "allowed": [
+        "U161.14",
+        "U411.1",
+        "U460.1",
+        "U998.14"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "5V",
+      "task": "power",
+      "verdict": "pass"
+    },
+    {
+      "allowed": [
+        "U308.14",
+        "U352.1",
+        "U884.14",
+        "U956.1"
+      ],
+      "count": 0,
+      "family": "power",
+      "net": "3V3",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    }
+  ],
+  "m02": [
+    {
+      "driver": "U262.4",
+      "exposed": [],
+      "family": "tolerant",
+      "net": "LINE121",
+      "receivers": [
+        "U517.3"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U673.6",
+      "exposed": [
+        "U399.9"
+      ],
+      "family": "standard",
+      "net": "LINE829",
+      "receivers": [
+        "U399.9"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U709.3",
+      "exposed": [],
+      "family": "function",
+      "net": "LINE929",
+      "receivers": [
+        "U462.3"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U910.4",
+      "exposed": [
+        "U109.4"
+      ],
+      "family": "uart",
+      "net": "LINE751",
+      "receivers": [
+        "U109.4"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "allowed": [
+        "U462.5",
+        "U910.5",
+        "U949.5"
+      ],
+      "count": 1,
+      "family": "bus",
+      "net": "SCL511",
+      "task": "bus",
+      "verdict": "pass"
+    },
+    {
+      "allowed": [
+        "U262.14",
+        "U462.1",
+        "U673.14",
+        "U910.1",
+        "U949.1"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "VBUS",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    },
+    {
+      "allowed": [
+        "U109.1",
+        "U399.14",
+        "U517.14",
+        "U709.1"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "VDD",
+      "task": "power",
+      "verdict": "pass"
+    }
+  ],
+  "m03": [
+    {
+      "driver": "U617.6",
+      "exposed": [
+        "U229.5"
+      ],
+      "family": "standard",
+      "net": "LINE439",
+      "receivers": [
+        "U229.5"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U800.8",
+      "exposed": [],
+      "family": "standard",
+      "net": "LINE803",
+      "receivers": [
+        "U897.11"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U153.3",
+      "exposed": [],
+      "family": "function",
+      "net": "LINE510",
+      "receivers": [
+        "U442.3"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U323.4",
+      "exposed": [],
+      "family": "uart",
+      "net": "LINE978",
+      "receivers": [
+        "U442.4",
+        "U628.4"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "allowed": [
+        "U153.5",
+        "U323.5",
+        "U661.5"
+      ],
+      "count": 1,
+      "family": "bus",
+      "net": "SDA512",
+      "task": "bus",
+      "verdict": "bad_resistor"
+    },
+    {
+      "allowed": [
+        "U442.1",
+        "U617.14",
+        "U628.1",
+        "U897.14"
+      ],
+      "count": 2,
+      "family": "power",
+      "net": "USB5V",
+      "task": "power",
+      "verdict": "pass"
+    },
+    {
+      "allowed": [
+        "U153.1",
+        "U229.14",
+        "U323.1",
+        "U661.1",
+        "U800.14"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "VCC",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    }
+  ],
+  "m04": [
+    {
+      "driver": "U908.8",
+      "exposed": [],
+      "family": "tolerant",
+      "net": "LINE169",
+      "receivers": [
+        "U309.9"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U648.10",
+      "exposed": [
+        "U674.13"
+      ],
+      "family": "standard",
+      "net": "LINE849",
+      "receivers": [
+        "U674.13"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U909.3",
+      "exposed": [
+        "U738.3"
+      ],
+      "family": "function",
+      "net": "LINE669",
+      "receivers": [
+        "U738.3"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U977.4",
+      "exposed": [
+        "U244.4",
+        "U847.4"
+      ],
+      "family": "uart",
+      "net": "LINE198",
+      "receivers": [
+        "U244.4",
+        "U847.4"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "allowed": [
+        "U909.5",
+        "U911.5",
+        "U977.5"
+      ],
+      "count": 1,
+      "family": "bus",
+      "net": "SCL513",
+      "task": "bus",
+      "verdict": "pass"
+    },
+    {
+      "allowed": [
+        "U648.14",
+        "U908.14",
+        "U909.1",
+        "U911.1",
+        "U977.1"
+      ],
+      "count": 0,
+      "family": "power",
+      "net": "5V",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    },
+    {
+      "allowed": [
+        "U244.1",
+        "U309.14",
+        "U674.14",
+        "U738.1",
+        "U847.1"
+      ],
+      "count": 2,
+      "family": "power",
+      "net": "3V3",
+      "task": "power",
+      "verdict": "pass"
+    }
+  ],
+  "m05": [
+    {
+      "driver": "U464.10",
+      "exposed": [
+        "U733.11"
+      ],
+      "family": "standard",
+      "net": "LINE609",
+      "receivers": [
+        "U733.11"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U771.12",
+      "exposed": [],
+      "family": "tolerant",
+      "net": "LINE562",
+      "receivers": [
+        "U542.1"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U300.3",
+      "exposed": [
+        "U951.3"
+      ],
+      "family": "function",
+      "net": "LINE778",
+      "receivers": [
+        "U951.3"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U960.4",
+      "exposed": [],
+      "family": "uart",
+      "net": "LINE695",
+      "receivers": [
+        "U817.4"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "allowed": [
+        "U951.5",
+        "U960.5"
+      ],
+      "count": 1,
+      "family": "bus",
+      "net": "SDA514",
+      "task": "bus",
+      "verdict": "pass"
+    },
+    {
+      "allowed": [
+        "U300.1",
+        "U464.14",
+        "U498.1",
+        "U771.14",
+        "U795.1",
+        "U817.1"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "VBUS",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    },
+    {
+      "allowed": [
+        "U542.14",
+        "U733.14",
+        "U951.1",
+        "U960.1"
+      ],
+      "count": 2,
+      "family": "power",
+      "net": "VDD",
+      "task": "power",
+      "verdict": "pass"
+    }
+  ],
+  "m06": [
+    {
+      "driver": "U398.12",
+      "exposed": [],
+      "family": "standard",
+      "net": "LINE259",
+      "receivers": [
+        "U926.13"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U524.2",
+      "exposed": [
+        "U225.3"
+      ],
+      "family": "standard",
+      "net": "LINE536",
+      "receivers": [
+        "U225.3"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U472.3",
+      "exposed": [],
+      "family": "function",
+      "net": "LINE902",
+      "receivers": [
+        "U400.3"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U422.4",
+      "exposed": [
+        "U900.4"
+      ],
+      "family": "uart",
+      "net": "LINE193",
+      "receivers": [
+        "U900.4"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "allowed": [
+        "U400.5",
+        "U422.5"
+      ],
+      "count": 0,
+      "family": "bus",
+      "net": "SCL515",
+      "task": "bus",
+      "verdict": "missing_pullup"
+    },
+    {
+      "allowed": [
+        "U400.1",
+        "U422.1",
+        "U524.14",
+        "U926.14"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "USB5V",
+      "task": "power",
+      "verdict": "pass"
+    },
+    {
+      "allowed": [
+        "U225.14",
+        "U398.14",
+        "U472.1",
+        "U503.1",
+        "U540.1",
+        "U900.1"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "VCC",
+      "task": "power",
+      "verdict": "pass"
+    }
+  ],
+  "m07": [
+    {
+      "driver": "U431.2",
+      "exposed": [
+        "U119.1"
+      ],
+      "family": "standard",
+      "net": "LINE230",
+      "receivers": [
+        "U119.1"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U139.4",
+      "exposed": [],
+      "family": "tolerant",
+      "net": "LINE272",
+      "receivers": [
+        "U546.5"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U549.3",
+      "exposed": [],
+      "family": "function",
+      "net": "LINE376",
+      "receivers": [
+        "U630.3"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U836.4",
+      "exposed": [],
+      "family": "uart",
+      "net": "LINE531",
+      "receivers": [
+        "U704.4",
+        "U988.4"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "allowed": [
+        "U468.5",
+        "U527.5",
+        "U549.5",
+        "U836.5"
+      ],
+      "count": 1,
+      "family": "bus",
+      "net": "SDA516",
+      "task": "bus",
+      "verdict": "bad_resistor"
+    },
+    {
+      "allowed": [
+        "U139.14",
+        "U431.14",
+        "U630.1",
+        "U704.1",
+        "U988.1"
+      ],
+      "count": 2,
+      "family": "power",
+      "net": "5V",
+      "task": "power",
+      "verdict": "pass"
+    },
+    {
+      "allowed": [
+        "U119.14",
+        "U468.1",
+        "U527.1",
+        "U546.14",
+        "U549.1",
+        "U836.1"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "3V3",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    }
+  ],
+  "m08": [
+    {
+      "driver": "U440.4",
+      "exposed": [],
+      "family": "tolerant",
+      "net": "LINE365",
+      "receivers": [
+        "U269.3"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U185.6",
+      "exposed": [
+        "U459.9"
+      ],
+      "family": "standard",
+      "net": "LINE235",
+      "receivers": [
+        "U459.9"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U995.3",
+      "exposed": [
+        "U322.3"
+      ],
+      "family": "function",
+      "net": "LINE634",
+      "receivers": [
+        "U322.3"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U889.4",
+      "exposed": [
+        "U467.4",
+        "U520.4"
+      ],
+      "family": "uart",
+      "net": "LINE981",
+      "receivers": [
+        "U467.4",
+        "U520.4"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "allowed": [
+        "U156.5",
+        "U692.5",
+        "U889.5",
+        "U995.5"
+      ],
+      "count": 1,
+      "family": "bus",
+      "net": "SCL517",
+      "task": "bus",
+      "verdict": "pass"
+    },
+    {
+      "allowed": [
+        "U156.1",
+        "U185.14",
+        "U440.14",
+        "U692.1",
+        "U889.1",
+        "U995.1"
+      ],
+      "count": 0,
+      "family": "power",
+      "net": "VBUS",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    },
+    {
+      "allowed": [
+        "U269.14",
+        "U322.1",
+        "U459.14",
+        "U467.1",
+        "U520.1"
+      ],
+      "count": 0,
+      "family": "power",
+      "net": "VDD",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    }
+  ],
+  "m09": [
+    {
+      "driver": "U318.6",
+      "exposed": [
+        "U872.5"
+      ],
+      "family": "standard",
+      "net": "LINE418",
+      "receivers": [
+        "U872.5"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U606.8",
+      "exposed": [],
+      "family": "standard",
+      "net": "LINE537",
+      "receivers": [
+        "U478.11"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U256.3",
+      "exposed": [
+        "U747.3"
+      ],
+      "family": "function",
+      "net": "LINE670",
+      "receivers": [
+        "U747.3"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U275.4",
+      "exposed": [],
+      "family": "uart",
+      "net": "LINE126",
+      "receivers": [
+        "U340.4"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "allowed": [
+        "U124.5",
+        "U275.5",
+        "U551.5",
+        "U667.5",
+        "U747.5"
+      ],
+      "count": 1,
+      "family": "bus",
+      "net": "SDA518",
+      "task": "bus",
+      "verdict": "pass"
+    },
+    {
+      "allowed": [
+        "U256.1",
+        "U318.14",
+        "U340.1",
+        "U478.14"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "USB5V",
+      "task": "power",
+      "verdict": "pass"
+    },
+    {
+      "allowed": [
+        "U124.1",
+        "U275.1",
+        "U551.1",
+        "U606.14",
+        "U667.1",
+        "U747.1",
+        "U872.14"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "VCC",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    }
+  ],
+  "m10": [
+    {
+      "driver": "U538.8",
+      "exposed": [],
+      "family": "tolerant",
+      "net": "LINE790",
+      "receivers": [
+        "U539.9"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U824.10",
+      "exposed": [
+        "U780.13"
+      ],
+      "family": "standard",
+      "net": "LINE226",
+      "receivers": [
+        "U780.13"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U833.3",
+      "exposed": [],
+      "family": "function",
+      "net": "LINE928",
+      "receivers": [
+        "U663.3"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U328.4",
+      "exposed": [
+        "U216.4"
+      ],
+      "family": "uart",
+      "net": "LINE395",
+      "receivers": [
+        "U216.4"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "allowed": [
+        "U328.5",
+        "U481.5",
+        "U663.5",
+        "U737.5",
+        "U919.5"
+      ],
+      "count": 1,
+      "family": "bus",
+      "net": "SCL519",
+      "task": "bus",
+      "verdict": "bad_resistor"
+    },
+    {
+      "allowed": [
+        "U328.1",
+        "U481.1",
+        "U538.14",
+        "U663.1",
+        "U737.1",
+        "U824.14",
+        "U919.1"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "5V",
+      "task": "power",
+      "verdict": "pass"
+    },
+    {
+      "allowed": [
+        "U216.1",
+        "U539.14",
+        "U780.14",
+        "U833.1"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "3V3",
+      "task": "power",
+      "verdict": "pass"
+    }
+  ],
+  "m11": [
+    {
+      "driver": "U846.10",
+      "exposed": [
+        "U466.11"
+      ],
+      "family": "standard",
+      "net": "LINE410",
+      "receivers": [
+        "U466.11"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U599.12",
+      "exposed": [],
+      "family": "tolerant",
+      "net": "LINE298",
+      "receivers": [
+        "U636.1"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U449.3",
+      "exposed": [],
+      "family": "function",
+      "net": "LINE370",
+      "receivers": [
+        "U972.3"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U313.4",
+      "exposed": [],
+      "family": "uart",
+      "net": "LINE358",
+      "receivers": [
+        "U384.4",
+        "U718.4"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "allowed": [
+        "U313.5",
+        "U449.5",
+        "U492.5",
+        "U625.5"
+      ],
+      "count": 0,
+      "family": "bus",
+      "net": "SDA520",
+      "task": "bus",
+      "verdict": "missing_pullup"
+    },
+    {
+      "allowed": [
+        "U384.1",
+        "U401.1",
+        "U599.14",
+        "U718.1",
+        "U846.14",
+        "U972.1"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "VBUS",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    },
+    {
+      "allowed": [
+        "U313.1",
+        "U449.1",
+        "U466.14",
+        "U492.1",
+        "U625.1",
+        "U636.14"
+      ],
+      "count": 2,
+      "family": "power",
+      "net": "VDD",
+      "task": "power",
+      "verdict": "pass"
+    }
+  ],
+  "m12": [
+    {
+      "driver": "U717.12",
+      "exposed": [],
+      "family": "standard",
+      "net": "LINE501",
+      "receivers": [
+        "U621.13"
+      ],
+      "task": "signal",
+      "verdict": "no_high_to_low"
+    },
+    {
+      "driver": "U163.2",
+      "exposed": [
+        "U268.3"
+      ],
+      "family": "standard",
+      "net": "LINE157",
+      "receivers": [
+        "U268.3"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U860.3",
+      "exposed": [
+        "U845.3"
+      ],
+      "family": "function",
+      "net": "LINE349",
+      "receivers": [
+        "U845.3"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "driver": "U506.4",
+      "exposed": [
+        "U307.4",
+        "U983.4"
+      ],
+      "family": "uart",
+      "net": "LINE508",
+      "receivers": [
+        "U307.4",
+        "U983.4"
+      ],
+      "task": "signal",
+      "verdict": "high_to_low"
+    },
+    {
+      "allowed": [
+        "U271.5",
+        "U293.5",
+        "U413.5",
+        "U506.5",
+        "U860.5"
+      ],
+      "count": 1,
+      "family": "bus",
+      "net": "SCL521",
+      "task": "bus",
+      "verdict": "pass"
+    },
+    {
+      "allowed": [
+        "U163.14",
+        "U271.1",
+        "U293.1",
+        "U413.1",
+        "U506.1",
+        "U621.14",
+        "U860.1"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "USB5V",
+      "task": "power",
+      "verdict": "pass"
+    },
+    {
+      "allowed": [
+        "U268.14",
+        "U307.1",
+        "U717.14",
+        "U845.1",
+        "U983.1"
+      ],
+      "count": 1,
+      "family": "power",
+      "net": "VCC",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    }
+  ]
+}

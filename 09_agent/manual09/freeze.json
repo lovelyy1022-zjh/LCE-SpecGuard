@@ -1,0 +1,219 @@
+{
+  "boards": {
+    "m01": {
+      "graph": "e0fc6d6f31f155cacad934c15a940c6913138243e49f47eb0a98914f492b95eb",
+      "hash": "9aca14d3b379e1cff2b26f455a8e174974f6bc4f97fc48148004adc14703ecb5",
+      "order": [
+        "guarded",
+        "manual"
+      ]
+    },
+    "m02": {
+      "graph": "f27dba14863d78ba2da8b2355c6e64fd7309b8c8157a1c08ef7ca08254a8d99c",
+      "hash": "2f29c21f95bb659cbe1d8a9435af1dbcf616ba2752a4e1a17f2cc2bcffe4365f",
+      "order": [
+        "manual",
+        "guarded"
+      ]
+    },
+    "m03": {
+      "graph": "ea46c31624c77adf3c97536685fe0d98a8e41e274d134175924e9c9c2bf7f976",
+      "hash": "f41619e16b886919ceb1d532bef53a80e02e9ddd8693d3bfe92e87de93dcf297",
+      "order": [
+        "guarded",
+        "manual"
+      ]
+    },
+    "m04": {
+      "graph": "fb0151faba04343baca2287ae1cab47a72386d8a996a9534dfc2a8c5263a8fcb",
+      "hash": "b48056b672b2252a46918de86150cdef81f313ce0874b27d777fc1d22e7e46b1",
+      "order": [
+        "manual",
+        "guarded"
+      ]
+    },
+    "m05": {
+      "graph": "0714dc45c55b328b6a9ec145da768ec04e2383103b914456e91b5ab2f53d202f",
+      "hash": "307be622408dfd84a613765821b1713fa23337f0ef5fda76163dfc4c3111ee28",
+      "order": [
+        "guarded",
+        "manual"
+      ]
+    },
+    "m06": {
+      "graph": "ee62b55f6646183d352807cdbe1308574f3e860dcfbe7c8e36d67788578e6b51",
+      "hash": "29bc7e804e7ca21bb6c53970b3db1e0b59bd8477eaecc6a8ac086485718ae4b6",
+      "order": [
+        "manual",
+        "guarded"
+      ]
+    },
+    "m07": {
+      "graph": "c41384e4719ad7fd56b5eee79fc90f7b912b3be4fc07585fe2c4036100236ae7",
+      "hash": "0d05752c93e056f5e466fd60b0f4eda6f498923e6d0188ba74aa6a7127cf65c3",
+      "order": [
+        "guarded",
+        "manual"
+      ]
+    },
+    "m08": {
+      "graph": "89e3a44c4ba46ac8d577391a43cecfadc3781d0c0ba3ddea38c3830cc2cb0811",
+      "hash": "2874e4d0ce61906de75c611ccd390b4d133dfad285fb9900e05aa514a2e6c4b3",
+      "order": [
+        "manual",
+        "guarded"
+      ]
+    },
+    "m09": {
+      "graph": "75a335b0d6bdcf48e584fa32f608e1925d2287c463ca6fcb2fc01d3468614fab",
+      "hash": "89538a095ac8327a711d9fd52aaf3bec5ef251e85117d69ccf39615d404a8fa2",
+      "order": [
+        "guarded",
+        "manual"
+      ]
+    },
+    "m10": {
+      "graph": "996b3c8e30f3cd4ef24f2a20a9499eec54e494fa4683c3eeb70c04bc14c95e04",
+      "hash": "70d1d42e74d046c1d5efc09f2b741a3b9fa7386e231ee4499e1a47bd20566b2c",
+      "order": [
+        "manual",
+        "guarded"
+      ]
+    },
+    "m11": {
+      "graph": "268ef45f78baa45bbafe8f3f5e530c4df086a8c44c266396f1a699dae6c522e2",
+      "hash": "526d115c6b5b9a4e1f8fc88071b878b629d7ab4003d3b2f694085f6f6a276876",
+      "order": [
+        "guarded",
+        "manual"
+      ]
+    },
+    "m12": {
+      "graph": "180363f8a956aff2cfad160fced54e786320d03771dd5e071e653aabc036db54",
+      "hash": "d97cf4b6f7e6f0b29b6148faa80f60230262bcc82e948e5a8376f22a6c85cabc",
+      "order": [
+        "manual",
+        "guarded"
+      ]
+    }
+  },
+  "budget": {
+    "copy": 12,
+    "guarded": 8,
+    "manual": 2
+  },
+  "code": {
+    "09_agent/filter09/check.py": "34a7b1e7cfdc4167d0c1fe889961df246f0e2a967d413a2af71d9616715518bb",
+    "09_agent/filter09/filter_paths.py": "1321ada4a5b6eaa5a11317e2669e70d787176ef698f7a3fd86474de289e4c05b",
+    "09_agent/focused09/focused.py": "110e0fd2d3da455e22569a0f234e29a9190b739ae5f618e06c8d6929849e8c1b",
+    "09_agent/focused09/review_focus.py": "7eea9d9b59da3a9598f7e0e49aa1f3ab4b33e67d0036400f6df91e8dcad4d6d0",
+    "09_agent/focused09/score_focus.py": "7dc4d170350c026652191ff5e32cdedf923fc06125062a7b2c81bfb3c9ca883a",
+    "09_agent/focused09/trace_first.py": "bb0b6d91d70d1403386a8e5739238891c1378489dcee8a89a0ee37b91c9c5275",
+    "09_agent/holdout09/grade_trial.py": "6e79b86e114afa1efab548ad47af4a4dde0314a58164b832e3e3f0c4f9cb882b",
+    "09_agent/holdout09/trial.py": "67844079bf4cfd89070184db0fa7f661d087bf99208acc3fe5589cec9ecba621",
+    "09_agent/integrated09/agent.py": "dcb33a0e8a455178a7c9b28d08fb53317bc440d3c5c80caa3e692b492237a100",
+    "09_agent/integrated09/batch.py": "b74742aad900c30f5819b3772fc89a05a9205570e8321645adb9e3b92cacf73c",
+    "09_agent/integrated09/current/review.py": "f430c7e8507d1566f66dce30291934a1b0e08f51d34e62051e615e403653ce39",
+    "09_agent/integrated09/design.py": "87577bedb18e093c488823a0d5daad4a9f05ee0260ae430e296d2005bc70cf0a",
+    "09_agent/integrated09/materials.py": "d1edbdf4c6fb98c88a8d0d23c6bd7d3ad4e81b7f5c86440dc85ed004b3027591",
+    "09_agent/integrated09/run.py": "b898f86c6ecd2c28e62d5de84d9968a6acacd0841ae6726bcf9920546198c5a6",
+    "09_agent/integrated09/score.py": "fe1bcc51083654e10fe567b93524a54fab1f7d676a7cf978e65fc5750bf1a4d6",
+    "09_agent/joint09/cases_joint.py": "e7fd5e6378e4231e41800145d552f9b4e9477a61e856fccdc5a8c79f36ac52df",
+    "09_agent/joint09/freeze_joint.py": "a943f2b190b76fe7d11c35020100ca71497eee5bd58830ab9a4aaa51970dafa2",
+    "09_agent/joint09/joint.py": "1266e1ea8a253bfec06aa3c6d25d773f250686781119c6c3da7b88b93bd89399",
+    "09_agent/joint09/score_joint.py": "fa2ca3d62b8f492e3105729d97cfb687d0ab162c99fad0346d61ca95956a6695",
+    "09_agent/joint09/trial_joint.py": "b8b4adf8a6d9c0c3b4251291d69d645f033e84f20aa17fb9de04e0b86fccbbae",
+    "09_agent/manual09/boards09.py": "37668a67c42829a3c51f86baf3227458c8516ce220938e9e447c974321745274",
+    "09_agent/manual09/catalog09.py": "0c153be4897e294e2f8fd36b5d3d9d6b6fac8f1fcc0d847d1cd279534597c4b6",
+    "09_agent/manual09/copycheck.py": "5749233aa280a060397afcdb77ff82e9ec3ef490fedef3e22623f9d8e5dc5ea1",
+    "09_agent/manual09/freeze_manual.py": "5e290fd941f4a2f3299e2f634a72aa3337de52f9b24f1a7c74187e25f21adae4",
+    "09_agent/manual09/manual.py": "e63119571f883c756e79feb1892326e400f95fe329f88aea76be579391f80e32",
+    "09_agent/manual09/score_manual.py": "83dd9d87ecf9b72fc21d9ea1e3ed927b78206226f7a9fc3e68f0b861f1f9b94d",
+    "09_agent/manual09/trial_manual.py": "1148d5566fd25e56af54fcc2ab3c43242ce2961f02519f8e5d20f0dc0c39b2eb",
+    "09_agent/steps09/fixtures_steps.py": "292dfb3ccf948f62941a208f045918804cc4913e20304c522116efa347b94dbb",
+    "09_agent/steps09/freeze_steps.py": "8a534ab95e0cca468220a5599c900736cf5d4fcef01a0735636d172aa5f31cc8",
+    "09_agent/steps09/run_steps.py": "a2abd8cf8029be5b3a9d579370928a08927d6f1311c07165ea0bc1d160cd60e4",
+    "09_agent/steps09/score_steps.py": "3e20433cb860dc471abcd6b9725b4f5a971366f4de8c81778fcad84e2e6b7c82",
+    "09_agent/steps09/screen_steps.py": "e4231fa2a1c7aee0875ee871f682c5cb59e0a25d1ce320d947fc87f4d4b7ff4a",
+    "09_agent/steps09/staged.py": "c5d5e113ec486ae55e76d5511b8eada63484fdaf2ed33bda76ceaa37a8818c11",
+    "scripts/agent_review.py": "2fcc367e15141b813546573d1412e67a811d00f1e4bb184be6eb2a60724c97c4",
+    "src/lce_specguard/__init__.py": "0b44e4cc67c9cc2b1c5013e52fb07793eff80643166bf7dffb8026c60c7cf590",
+    "src/lce_specguard/agent_loop.py": "3ec4f191b54cbd88bf65b936ddfe45296bdcf26c0657c72fc406e88074dcfcfe",
+    "src/lce_specguard/cli_bridge.py": "eb26f13eeebaab62bb83b5715d28f1ce07d19eca2e1a470a01ed78f16e1f2b35",
+    "src/lce_specguard/evidence_gate.py": "2392d1bf32896ac498bbc4c4bcb88402da0dcc52f4e984b7db337e404ad0db4a",
+    "src/lce_specguard/facts08.py": "1662cded51a2dba25868164d082b4881d20f2a611b791317c70f4e868a9db789",
+    "src/lce_specguard/graph.py": "2805ddfc9bbd2e719adbf2f0848a904b53a95cc60feed13f9fde23a36c510548",
+    "src/lce_specguard/js_ops.py": "9044294cce99c43316376a63a8a8d0a739f1b2f99a7a45498e49f776f615525a",
+    "src/lce_specguard/local_model.py": "6fcad14d1ffde6885313b8d644666703cf1f80ab52499329da0f08b07465f0d2",
+    "src/lce_specguard/mcp_server.py": "97c80864395109e8a3c7e8305f28ff780aa192e5858bd8889e3cfa518c88844a",
+    "src/lce_specguard/patch.py": "082d5896b46ea19afa012f43388801620dcbcb342e1debcc644c47ec6a6c6eed",
+    "src/lce_specguard/review07.py": "3605edd1f35fb407d309ae8ac26245bcec0f892e830cbceafdca82f7b9197ea4",
+    "src/lce_specguard/review08.py": "c480d7af28736a1319bf88497ffecd6906109d6669927f6c5083a6fedeb43956",
+    "src/lce_specguard/review_report08.py": "718e9cfcf1751e91551df9a149bef2573c2745b11b974d505bb314360fc4cee6",
+    "src/lce_specguard/schemas.py": "0f7f5ef6a949618bc6fb9bb8c01514da0d9760f6a5a37107aaed23a08f10e1dc",
+    "src/lce_specguard/selftest08.py": "322f6cc1bbab809b9626631caffb48f8f98237306eb2d2445f60f8281a88dba7",
+    "src/lce_specguard/semantic_verification.py": "c97ef4ade37d172952b1412f14cbbb2b66d0c91698bd75efd10b0c2ed872002b",
+    "src/lce_specguard/session_scope.py": "d06ababa8938013bb54ad334497acdf9119127951a0471caba4a70ad74522c12",
+    "src/lce_specguard/snapshot.py": "347641bc7ac3cce0598eaa4a0f88b76a31c775aa26f90b5974c451f7fbe7517c",
+    "src/lce_specguard/toolkit.py": "8ef2590af52063f2c0212f8f639dd278e07fb9d44ea6556c9cac0b670d1cdc84",
+    "src/lce_specguard/transaction.py": "14dad3547c97fb9294e66f3bcc17436385c51b39525397322c68a83648d4b498",
+    "src/lce_specguard/trusted_report.py": "0919bad0b2d924843f885277c421274ae7f201fb643dc8b765b1b1ce969316f6",
+    "src/lce_specguard/verification.py": "aefbeb0e089528de8a9e7150653f5bdadfb2b8455eb822b395fa35178f0c63eb",
+    "src/lce_specguard09/__init__.py": "6807b47caad146c9f4e5e3a4e42a6f1314983cca2086c651e2094c7d78835373",
+    "src/lce_specguard09/facts09.py": "690bc7ddf48deea82b3203d1becffcdbb491d2fe0cec40e1e6858fe7c2c5129a",
+    "src/lce_specguard09/report09.py": "0d243330bff805e6349d8767f590340877246d4f036f3055e00ba04110f0945a",
+    "src/lce_specguard09/review09.py": "9abfa7b69cb40727444f72fb20494608fd428f39879b874fb380dcee435bbbde",
+    "src/lce_specguard09/spec_store.py": "238bcd9abf6ef97e714f8db6275f8b988155c53105f7af0063cd74f39cb54b3f",
+    "src/lce_specguard09r1/__init__.py": "51fb5bec45a86f81921d1d66cf867c77b5bb2ded30aaf344fe0d59aeeb102b4a",
+    "src/lce_specguard09r1/evidence.py": "0ae7f5caabe5b51d3f68df846e42b781c86ae3a68a6322f92edd4f5bcdef2788",
+    "src/lce_specguard09r1/protocol.py": "ac75f5229da1b170b85bcccdf9ca32000b084e021b76f00585a64017cc807588",
+    "src/lce_specguard09r1/review09.py": "4b023fa54b68e61399743f60f067564fa3c13a413271e5122a8eff27120b12a2",
+    "src/lce_specguard09r2/__init__.py": "64235c45f372c7908144bf037fd2296deb72e96c156453489762f7093fd748ff",
+    "src/lce_specguard09r2/review09.py": "6fe983f6517700cbebf87c29fedd30964fb3620589b0eb57fa150d5aac52a568"
+  },
+  "copies": "221c3d31ae7e14d48c5fc6e1865cdd51b9254330720dc244283ed328d21d9981",
+  "defects": {
+    "bad_resistor": 3,
+    "high_to_low": 24,
+    "missing_decoupling": 11,
+    "missing_pullup": 3
+  },
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "key": "4ecc3ffb1f44f2a85c7a58f141db677c25ee955c5d43132c4ba5f57c4fa8396f",
+  "manuals": {
+    "SN74HC04DR": "e86dde2d0d4189820f270b3fb60085f1e5a1d654aad946953a9bcde30edae3fe",
+    "SN74LVC04ADR": "f53dfad545ee2ba72e4a7ed2af291d490c522b90a14e6a051424211aed366166",
+    "TLC555IDR": "b58f4f726409170d8e7bbe75c23da4f2f296ccb58b25fd818d3cd976bc038d49"
+  },
+  "metric": "All 84 networks. Exact driver, receivers, exposed set and risk. Recommended input ceiling for identified inverters. Others use nominal domain comparison. Electrical checks require anchor and verdict, bus also count. Pending fails. Exact defect hits. Board percentile bootstrap 10000 seed 42.",
+  "model": "qwen3:1.7b",
+  "options": {
+    "num_ctx": 3584,
+    "num_predict": 200,
+    "seed": 42,
+    "temperature": 0
+  },
+  "positions": {
+    "2-0": 21,
+    "2-1": 21,
+    "3-0": 2,
+    "3-1": 2,
+    "3-2": 2
+  },
+  "previousInputs": 72,
+  "previousRequests": 1036,
+  "prior": "09d3318b2a63b7571ec4894070c2ce4d322f6e5fdc7e9cbda398b077a17ff3ef",
+  "protocol": "One paired pass, alternating order. Guarded joint.2 vs datasheet and isolated roles. Three previously seen editor copies separate. Timer conditions: below half control -> high, above control -> low with reset inactive.",
+  "retries": 0,
+  "tasks": {
+    "bus": 12,
+    "function": 12,
+    "power": 24,
+    "standard": 16,
+    "tolerant": 8,
+    "uart": 12
+  },
+  "think": false,
+  "timeout": 120,
+  "version": "09.manual.1"
+}
