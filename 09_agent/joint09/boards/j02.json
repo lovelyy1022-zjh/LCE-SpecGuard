@@ -1,0 +1,288 @@
+{
+  "components": [
+    {
+      "designator": "U539",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "peripheral"
+      },
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "VDD",
+          "pinNumber": "17"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "24"
+        },
+        {
+          "net": "LINK110",
+          "pinName": "RXD",
+          "pinNumber": "19"
+        },
+        {
+          "net": "LINK600",
+          "pinName": "SCK",
+          "pinNumber": "11"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U973",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "controller"
+      },
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "14"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "7"
+        },
+        {
+          "net": "LINK600",
+          "pinName": "SCK",
+          "pinNumber": "6"
+        },
+        {
+          "net": "SDA302",
+          "pinName": "SDA",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U259",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "12"
+        },
+        {
+          "net": "LINK102",
+          "pinName": "CAPTURE",
+          "pinNumber": "7"
+        },
+        {
+          "net": "SDA302",
+          "pinName": "SDA",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U246",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "VDD",
+          "pinNumber": "9"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "20"
+        },
+        {
+          "net": "LINK110",
+          "pinName": "RXD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "LINK102",
+          "pinName": "EMIT",
+          "pinNumber": "22"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U800",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "LINK110",
+          "pinName": "TXD",
+          "pinNumber": "13"
+        },
+        {
+          "net": "SDA302",
+          "pinName": "SDA",
+          "pinNumber": "6"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R177",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA302",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "VCC",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "4.7k"
+    },
+    {
+      "designator": "U827",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "VDD",
+          "pinNumber": "14"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "1"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C560",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "USB5V",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "C783",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "100nF"
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C560.1",
+        "C783.2",
+        "U246.20",
+        "U259.12",
+        "U539.24",
+        "U800.2",
+        "U827.1",
+        "U973.7"
+      ]
+    },
+    {
+      "net": "LINK102",
+      "pins": [
+        "U246.22",
+        "U259.7"
+      ]
+    },
+    {
+      "net": "LINK110",
+      "pins": [
+        "U246.1",
+        "U539.19",
+        "U800.13"
+      ]
+    },
+    {
+      "net": "LINK600",
+      "pins": [
+        "U539.11",
+        "U973.6"
+      ]
+    },
+    {
+      "net": "SDA302",
+      "pins": [
+        "R177.2",
+        "U259.2",
+        "U800.6",
+        "U973.5"
+      ]
+    },
+    {
+      "net": "USB5V",
+      "pins": [
+        "C560.2",
+        "U246.9",
+        "U539.17",
+        "U827.14"
+      ]
+    },
+    {
+      "net": "VCC",
+      "pins": [
+        "C783.1",
+        "R177.1",
+        "U259.4",
+        "U800.1",
+        "U973.14"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

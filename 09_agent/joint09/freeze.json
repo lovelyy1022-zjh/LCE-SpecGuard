@@ -1,0 +1,197 @@
+{
+  "boards": {
+    "j01": {
+      "graph": "4e8cd61791ab8efeaf476b57bf0c5f9de423abe89244581d9b429ede10bed437",
+      "hash": "1279451c08d51fe16aedec554975a16da9389b8c8d1070edbc9ed59192e8f740",
+      "order": [
+        "old",
+        "joint"
+      ]
+    },
+    "j02": {
+      "graph": "45858ce74c8d2a6d07f9dacc11f272f920548398287c1ad0f1ea7f4cb0af7b3a",
+      "hash": "073b18fb93daccac025920380b9dfac14af007d743d48bac8a2e9752e77974e3",
+      "order": [
+        "joint",
+        "old"
+      ]
+    },
+    "j03": {
+      "graph": "b852f84b26803205cbc0b6eb6f89454c701ad3df6bc7be2fe487f2670b9a2e1b",
+      "hash": "b5a4cb795a3f6d5aeb91b2d6d8d0398a318c519f8c704a218cbca4a0b80842cc",
+      "order": [
+        "old",
+        "joint"
+      ]
+    },
+    "j04": {
+      "graph": "5e6ae636fafcac17e9b888ad6dc2a7c423ae242157b9c401963f5340e304cdbe",
+      "hash": "edf10ef7ec4f454b4504bd1e5e3fc4de2d3cb976e73d689ac8e7cc65ff2cf178",
+      "order": [
+        "joint",
+        "old"
+      ]
+    },
+    "j05": {
+      "graph": "e81d0f5b7f82715e54565be9343a14f7f8616df502f7eb6bbffa0e1110e24ac6",
+      "hash": "69a99e2c0def209ec7fcafdf2aad77a562bd4102e0b24877961f4b136b449dd1",
+      "order": [
+        "old",
+        "joint"
+      ]
+    },
+    "j06": {
+      "graph": "507c902b53e2a7d037a88f00763e132fb067efe98092527cb0a1ee0031f0d792",
+      "hash": "cfd650e1da5be68719a69d7334414baa73fa334c444f38218e7f782bea53cac7",
+      "order": [
+        "joint",
+        "old"
+      ]
+    },
+    "j07": {
+      "graph": "29c839b0bfe84d2427485751e6e8353d709746f64504079c23247eb32f7ff658",
+      "hash": "79f052338c8f228a3558ddcb156caafec1cac852c3b0789cefb2d0eb065c01b5",
+      "order": [
+        "old",
+        "joint"
+      ]
+    },
+    "j08": {
+      "graph": "58e5367d9d61edebd6f806545ce39ee87350b2c7d68395896f5f2c24a6af58fa",
+      "hash": "9cd33a85f8be9b2b169e888087df31380a1f8fe4eb4612063641154732ea5576",
+      "order": [
+        "joint",
+        "old"
+      ]
+    },
+    "j09": {
+      "graph": "76724a42137efab03745b9cfb67185e5bb821236c4246f641d9a06abbdfa19aa",
+      "hash": "e18efc02dc2e760bf4a2141aa67400c631b7bf2cf3a90b028baa132b01c32195",
+      "order": [
+        "old",
+        "joint"
+      ]
+    },
+    "j10": {
+      "graph": "ddf2c87f3eeafa2a90caf1c0866bb0fb7b331058cb45d0a4f5e9fcccedba4f55",
+      "hash": "3598818ab6963943610af9e380e9ba58fc0eda25906cd96698f6146c24111457",
+      "order": [
+        "joint",
+        "old"
+      ]
+    },
+    "j11": {
+      "graph": "5422596e7d913170ef59eae8ffa62a6b995a7961ae516128f11abfd0575fade8",
+      "hash": "3b1dd6dfd6458cf80e78850156e5ddd192cb0f09f872d7612c08813fd3befd6b",
+      "order": [
+        "old",
+        "joint"
+      ]
+    },
+    "j12": {
+      "graph": "4bcdcf4282ced5dbe2798c7f2e5202b97ae82ed6ae079bc957b82bb01bd4e4b9",
+      "hash": "7460439b2c1f8923640a550b2db7b99a5023a8183a29cf8f4b1285562bf4b3b7",
+      "order": [
+        "joint",
+        "old"
+      ]
+    }
+  },
+  "budget": {
+    "joint": 6,
+    "old": 18
+  },
+  "code": {
+    "09_agent/filter09/check.py": "34a7b1e7cfdc4167d0c1fe889961df246f0e2a967d413a2af71d9616715518bb",
+    "09_agent/filter09/filter_paths.py": "1321ada4a5b6eaa5a11317e2669e70d787176ef698f7a3fd86474de289e4c05b",
+    "09_agent/focused09/focused.py": "110e0fd2d3da455e22569a0f234e29a9190b739ae5f618e06c8d6929849e8c1b",
+    "09_agent/focused09/review_focus.py": "7eea9d9b59da3a9598f7e0e49aa1f3ab4b33e67d0036400f6df91e8dcad4d6d0",
+    "09_agent/focused09/score_focus.py": "7dc4d170350c026652191ff5e32cdedf923fc06125062a7b2c81bfb3c9ca883a",
+    "09_agent/focused09/trace_first.py": "bb0b6d91d70d1403386a8e5739238891c1378489dcee8a89a0ee37b91c9c5275",
+    "09_agent/holdout09/grade_trial.py": "6e79b86e114afa1efab548ad47af4a4dde0314a58164b832e3e3f0c4f9cb882b",
+    "09_agent/holdout09/trial.py": "67844079bf4cfd89070184db0fa7f661d087bf99208acc3fe5589cec9ecba621",
+    "09_agent/integrated09/agent.py": "dcb33a0e8a455178a7c9b28d08fb53317bc440d3c5c80caa3e692b492237a100",
+    "09_agent/integrated09/batch.py": "b74742aad900c30f5819b3772fc89a05a9205570e8321645adb9e3b92cacf73c",
+    "09_agent/integrated09/current/review.py": "f430c7e8507d1566f66dce30291934a1b0e08f51d34e62051e615e403653ce39",
+    "09_agent/integrated09/design.py": "87577bedb18e093c488823a0d5daad4a9f05ee0260ae430e296d2005bc70cf0a",
+    "09_agent/integrated09/materials.py": "d1edbdf4c6fb98c88a8d0d23c6bd7d3ad4e81b7f5c86440dc85ed004b3027591",
+    "09_agent/integrated09/run.py": "b898f86c6ecd2c28e62d5de84d9968a6acacd0841ae6726bcf9920546198c5a6",
+    "09_agent/integrated09/score.py": "fe1bcc51083654e10fe567b93524a54fab1f7d676a7cf978e65fc5750bf1a4d6",
+    "09_agent/joint09/cases_joint.py": "e7fd5e6378e4231e41800145d552f9b4e9477a61e856fccdc5a8c79f36ac52df",
+    "09_agent/joint09/freeze_joint.py": "a943f2b190b76fe7d11c35020100ca71497eee5bd58830ab9a4aaa51970dafa2",
+    "09_agent/joint09/joint.py": "c60c53b2f0cf009f5a160b13d0bbc1c2b77181beaee2b7a1bf332a0d00930dc5",
+    "09_agent/joint09/score_joint.py": "fa2ca3d62b8f492e3105729d97cfb687d0ab162c99fad0346d61ca95956a6695",
+    "09_agent/joint09/trial_joint.py": "b8b4adf8a6d9c0c3b4251291d69d645f033e84f20aa17fb9de04e0b86fccbbae",
+    "09_agent/steps09/fixtures_steps.py": "292dfb3ccf948f62941a208f045918804cc4913e20304c522116efa347b94dbb",
+    "09_agent/steps09/freeze_steps.py": "8a534ab95e0cca468220a5599c900736cf5d4fcef01a0735636d172aa5f31cc8",
+    "09_agent/steps09/run_steps.py": "a2abd8cf8029be5b3a9d579370928a08927d6f1311c07165ea0bc1d160cd60e4",
+    "09_agent/steps09/score_steps.py": "3e20433cb860dc471abcd6b9725b4f5a971366f4de8c81778fcad84e2e6b7c82",
+    "09_agent/steps09/screen_steps.py": "e4231fa2a1c7aee0875ee871f682c5cb59e0a25d1ce320d947fc87f4d4b7ff4a",
+    "09_agent/steps09/staged.py": "c5d5e113ec486ae55e76d5511b8eada63484fdaf2ed33bda76ceaa37a8818c11",
+    "scripts/agent_review.py": "2fcc367e15141b813546573d1412e67a811d00f1e4bb184be6eb2a60724c97c4",
+    "src/lce_specguard/__init__.py": "0b44e4cc67c9cc2b1c5013e52fb07793eff80643166bf7dffb8026c60c7cf590",
+    "src/lce_specguard/agent_loop.py": "3ec4f191b54cbd88bf65b936ddfe45296bdcf26c0657c72fc406e88074dcfcfe",
+    "src/lce_specguard/cli_bridge.py": "eb26f13eeebaab62bb83b5715d28f1ce07d19eca2e1a470a01ed78f16e1f2b35",
+    "src/lce_specguard/evidence_gate.py": "2392d1bf32896ac498bbc4c4bcb88402da0dcc52f4e984b7db337e404ad0db4a",
+    "src/lce_specguard/facts08.py": "1662cded51a2dba25868164d082b4881d20f2a611b791317c70f4e868a9db789",
+    "src/lce_specguard/graph.py": "2805ddfc9bbd2e719adbf2f0848a904b53a95cc60feed13f9fde23a36c510548",
+    "src/lce_specguard/js_ops.py": "9044294cce99c43316376a63a8a8d0a739f1b2f99a7a45498e49f776f615525a",
+    "src/lce_specguard/local_model.py": "6fcad14d1ffde6885313b8d644666703cf1f80ab52499329da0f08b07465f0d2",
+    "src/lce_specguard/mcp_server.py": "97c80864395109e8a3c7e8305f28ff780aa192e5858bd8889e3cfa518c88844a",
+    "src/lce_specguard/patch.py": "082d5896b46ea19afa012f43388801620dcbcb342e1debcc644c47ec6a6c6eed",
+    "src/lce_specguard/review07.py": "3605edd1f35fb407d309ae8ac26245bcec0f892e830cbceafdca82f7b9197ea4",
+    "src/lce_specguard/review08.py": "c480d7af28736a1319bf88497ffecd6906109d6669927f6c5083a6fedeb43956",
+    "src/lce_specguard/review_report08.py": "718e9cfcf1751e91551df9a149bef2573c2745b11b974d505bb314360fc4cee6",
+    "src/lce_specguard/schemas.py": "0f7f5ef6a949618bc6fb9bb8c01514da0d9760f6a5a37107aaed23a08f10e1dc",
+    "src/lce_specguard/selftest08.py": "322f6cc1bbab809b9626631caffb48f8f98237306eb2d2445f60f8281a88dba7",
+    "src/lce_specguard/semantic_verification.py": "c97ef4ade37d172952b1412f14cbbb2b66d0c91698bd75efd10b0c2ed872002b",
+    "src/lce_specguard/session_scope.py": "d06ababa8938013bb54ad334497acdf9119127951a0471caba4a70ad74522c12",
+    "src/lce_specguard/snapshot.py": "347641bc7ac3cce0598eaa4a0f88b76a31c775aa26f90b5974c451f7fbe7517c",
+    "src/lce_specguard/toolkit.py": "8ef2590af52063f2c0212f8f639dd278e07fb9d44ea6556c9cac0b670d1cdc84",
+    "src/lce_specguard/transaction.py": "14dad3547c97fb9294e66f3bcc17436385c51b39525397322c68a83648d4b498",
+    "src/lce_specguard/trusted_report.py": "0919bad0b2d924843f885277c421274ae7f201fb643dc8b765b1b1ce969316f6",
+    "src/lce_specguard/verification.py": "aefbeb0e089528de8a9e7150653f5bdadfb2b8455eb822b395fa35178f0c63eb",
+    "src/lce_specguard09/__init__.py": "6807b47caad146c9f4e5e3a4e42a6f1314983cca2086c651e2094c7d78835373",
+    "src/lce_specguard09/facts09.py": "690bc7ddf48deea82b3203d1becffcdbb491d2fe0cec40e1e6858fe7c2c5129a",
+    "src/lce_specguard09/report09.py": "0d243330bff805e6349d8767f590340877246d4f036f3055e00ba04110f0945a",
+    "src/lce_specguard09/review09.py": "9abfa7b69cb40727444f72fb20494608fd428f39879b874fb380dcee435bbbde",
+    "src/lce_specguard09/spec_store.py": "238bcd9abf6ef97e714f8db6275f8b988155c53105f7af0063cd74f39cb54b3f",
+    "src/lce_specguard09r1/__init__.py": "51fb5bec45a86f81921d1d66cf867c77b5bb2ded30aaf344fe0d59aeeb102b4a",
+    "src/lce_specguard09r1/evidence.py": "0ae7f5caabe5b51d3f68df846e42b781c86ae3a68a6322f92edd4f5bcdef2788",
+    "src/lce_specguard09r1/protocol.py": "ac75f5229da1b170b85bcccdf9ca32000b084e021b76f00585a64017cc807588",
+    "src/lce_specguard09r1/review09.py": "4b023fa54b68e61399743f60f067564fa3c13a413271e5122a8eff27120b12a2",
+    "src/lce_specguard09r2/__init__.py": "64235c45f372c7908144bf037fd2296deb72e96c156453489762f7093fd748ff",
+    "src/lce_specguard09r2/review09.py": "6fe983f6517700cbebf87c29fedd30964fb3620589b0eb57fa150d5aac52a568"
+  },
+  "defects": {
+    "bad_resistor": 3,
+    "high_to_low": 18,
+    "missing_decoupling": 12,
+    "missing_pullup": 3
+  },
+  "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "key": "fb9e08ab709516e606c352823656cef862e1da8cb9690663f9a79b6c7c4405fa",
+  "metric": "Strict correct net verdict and location. Bus count required. Old signal gets one valid anchor and SAME_DOMAIN counts as negative even on reverse links. Joint requires driver, receivers and exposed set. Model requires source and risk. Missing/pending fails. Recall requires correct alert, old confirmed only. Paired whole-board bootstrap 10000 seed 42.",
+  "model": "qwen3:1.7b",
+  "options": {
+    "num_ctx": 3584,
+    "num_predict": 200,
+    "seed": 42,
+    "temperature": 0
+  },
+  "previousInputs": 60,
+  "previousRequests": 825,
+  "prior": "3d3dc9d8bf315951ba7d855376f24a4abba374a291a29fe366c9a0495bd7f4c7",
+  "protocol": "One paired pass, alternating arm order. Same 72 nets. No repair. Rule-only, first semantic model answer and joint scores separate. At most one voltage-blind direction recheck.",
+  "retries": 0,
+  "tasks": {
+    "bus": 12,
+    "function": 12,
+    "power": 24,
+    "spi": 12,
+    "uart": 12
+  },
+  "think": false,
+  "timeout": 120,
+  "version": "09.joint.1"
+}

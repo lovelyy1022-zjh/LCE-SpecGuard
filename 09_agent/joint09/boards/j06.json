@@ -1,0 +1,268 @@
+{
+  "components": [
+    {
+      "designator": "U820",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "20"
+        },
+        {
+          "net": "LINK979",
+          "pinName": "RXD",
+          "pinNumber": "21"
+        },
+        {
+          "net": "LINK667",
+          "pinName": "SERIAL_TX",
+          "pinNumber": "7"
+        },
+        {
+          "net": "SDA306",
+          "pinName": "SDA",
+          "pinNumber": "1"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C154",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "1nF"
+    },
+    {
+      "designator": "U138",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "17"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "4"
+        },
+        {
+          "net": "LINK979",
+          "pinName": "TXD",
+          "pinNumber": "14"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R622",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA306",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "3V3",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "4.7k"
+    },
+    {
+      "designator": "U877",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "controller"
+      },
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "17"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "8"
+        },
+        {
+          "net": "LINK979",
+          "pinName": "RXD",
+          "pinNumber": "15"
+        },
+        {
+          "net": "LINK477",
+          "pinName": "MISO",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U289",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "22"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "8"
+        },
+        {
+          "net": "LINK979",
+          "pinName": "RXD",
+          "pinNumber": "6"
+        },
+        {
+          "net": "SDA306",
+          "pinName": "SDA",
+          "pinNumber": "20"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U223",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "7"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "10"
+        },
+        {
+          "net": "LINK667",
+          "pinName": "SERIAL_RX",
+          "pinNumber": "22"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U610",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "peripheral"
+      },
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "11"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "4"
+        },
+        {
+          "net": "LINK477",
+          "pinName": "MISO",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "3V3",
+      "pins": [
+        "R622.1",
+        "U289.22",
+        "U820.4",
+        "U877.17"
+      ]
+    },
+    {
+      "net": "5V",
+      "pins": [
+        "C154.2",
+        "U138.17",
+        "U223.7",
+        "U610.11"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "C154.1",
+        "U138.4",
+        "U223.10",
+        "U289.8",
+        "U610.4",
+        "U820.20",
+        "U877.8"
+      ]
+    },
+    {
+      "net": "LINK477",
+      "pins": [
+        "U610.2",
+        "U877.3"
+      ]
+    },
+    {
+      "net": "LINK667",
+      "pins": [
+        "U223.22",
+        "U820.7"
+      ]
+    },
+    {
+      "net": "LINK979",
+      "pins": [
+        "U138.14",
+        "U289.6",
+        "U820.21",
+        "U877.15"
+      ]
+    },
+    {
+      "net": "SDA306",
+      "pins": [
+        "R622.2",
+        "U289.20",
+        "U820.1"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,268 @@
+{
+  "components": [
+    {
+      "designator": "C944",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "100nF"
+    },
+    {
+      "designator": "U313",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VDD",
+          "pinNumber": "13"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "23"
+        },
+        {
+          "net": "LINK321",
+          "pinName": "TXD",
+          "pinNumber": "14"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U349",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "controller"
+      },
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VDD",
+          "pinNumber": "24"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "11"
+        },
+        {
+          "net": "LINK321",
+          "pinName": "RXD",
+          "pinNumber": "4"
+        },
+        {
+          "net": "LINK537",
+          "pinName": "SCK",
+          "pinNumber": "10"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U665",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "23"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "14"
+        },
+        {
+          "net": "LINK733",
+          "pinName": "DATA_LATCH",
+          "pinNumber": "10"
+        },
+        {
+          "net": "SCL307",
+          "pinName": "SCL",
+          "pinNumber": "20"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U456",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VDD",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "15"
+        },
+        {
+          "net": "LINK321",
+          "pinName": "RXD",
+          "pinNumber": "6"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U414",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "peripheral"
+      },
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "22"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "21"
+        },
+        {
+          "net": "LINK537",
+          "pinName": "SCK",
+          "pinNumber": "14"
+        },
+        {
+          "net": "SCL307",
+          "pinName": "SCL",
+          "pinNumber": "19"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C623",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "U257",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "15"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "1"
+        },
+        {
+          "net": "LINK733",
+          "pinName": "DATA_SEND",
+          "pinNumber": "3"
+        },
+        {
+          "net": "SCL307",
+          "pinName": "SCL",
+          "pinNumber": "21"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C623.2",
+        "C944.1",
+        "U257.1",
+        "U313.23",
+        "U349.11",
+        "U414.21",
+        "U456.15",
+        "U665.14"
+      ]
+    },
+    {
+      "net": "LINK321",
+      "pins": [
+        "U313.14",
+        "U349.4",
+        "U456.6"
+      ]
+    },
+    {
+      "net": "LINK537",
+      "pins": [
+        "U349.10",
+        "U414.14"
+      ]
+    },
+    {
+      "net": "LINK733",
+      "pins": [
+        "U257.3",
+        "U665.10"
+      ]
+    },
+    {
+      "net": "SCL307",
+      "pins": [
+        "U257.21",
+        "U414.19",
+        "U665.20"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "pins": [
+        "C623.1",
+        "U313.13",
+        "U349.24",
+        "U456.2"
+      ]
+    },
+    {
+      "net": "VDD",
+      "pins": [
+        "C944.2",
+        "U257.15",
+        "U414.22",
+        "U665.23"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

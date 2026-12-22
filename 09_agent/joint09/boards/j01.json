@@ -1,0 +1,236 @@
+{
+  "components": [
+    {
+      "designator": "U878",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "peripheral"
+      },
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "22"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "15"
+        },
+        {
+          "net": "LINK700",
+          "pinName": "MOSI",
+          "pinNumber": "16"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U547",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VDD",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "14"
+        },
+        {
+          "net": "LINK543",
+          "pinName": "RECEIVE",
+          "pinNumber": "20"
+        },
+        {
+          "net": "SCL301",
+          "pinName": "SCL",
+          "pinNumber": "23"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U340",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "5"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "11"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C123",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "100nF"
+    },
+    {
+      "designator": "U395",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VDD",
+          "pinNumber": "21"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "6"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U857",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "14"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "9"
+        },
+        {
+          "net": "LINK617",
+          "pinName": "RXD",
+          "pinNumber": "7"
+        },
+        {
+          "net": "LINK543",
+          "pinName": "SEND",
+          "pinNumber": "1"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U737",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "controller"
+      },
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VDD",
+          "pinNumber": "12"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "20"
+        },
+        {
+          "net": "LINK617",
+          "pinName": "TXD",
+          "pinNumber": "22"
+        },
+        {
+          "net": "LINK700",
+          "pinName": "MOSI",
+          "pinNumber": "1"
+        },
+        {
+          "net": "SCL301",
+          "pinName": "SCL",
+          "pinNumber": "18"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C123.2",
+        "U340.11",
+        "U395.6",
+        "U547.14",
+        "U737.20",
+        "U857.9",
+        "U878.15"
+      ]
+    },
+    {
+      "net": "LINK543",
+      "pins": [
+        "U547.20",
+        "U857.1"
+      ]
+    },
+    {
+      "net": "LINK617",
+      "pins": [
+        "U737.22",
+        "U857.7"
+      ]
+    },
+    {
+      "net": "LINK700",
+      "pins": [
+        "U737.1",
+        "U878.16"
+      ]
+    },
+    {
+      "net": "SCL301",
+      "pins": [
+        "U547.23",
+        "U737.18"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "pins": [
+        "C123.1",
+        "U395.21",
+        "U547.2",
+        "U737.12"
+      ]
+    },
+    {
+      "net": "VDD",
+      "pins": [
+        "U340.5",
+        "U857.14",
+        "U878.22"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,308 @@
+{
+  "components": [
+    {
+      "designator": "C216",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "1nF"
+    },
+    {
+      "designator": "C113",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "47nF"
+    },
+    {
+      "designator": "R211",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA310",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "VBUS",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "4.7k"
+    },
+    {
+      "designator": "U930",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VDD",
+          "pinNumber": "18"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "12"
+        },
+        {
+          "net": "SDA310",
+          "pinName": "SDA",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C812",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "22uF"
+    },
+    {
+      "designator": "U918",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "13"
+        },
+        {
+          "net": "LINK929",
+          "pinName": "SERIAL_RECV",
+          "pinNumber": "15"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U202",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "controller"
+      },
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "16"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "24"
+        },
+        {
+          "net": "LINK438",
+          "pinName": "TXD",
+          "pinNumber": "23"
+        },
+        {
+          "net": "LINK754",
+          "pinName": "MOSI",
+          "pinNumber": "4"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U813",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "20"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "14"
+        },
+        {
+          "net": "LINK438",
+          "pinName": "RXD",
+          "pinNumber": "1"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U280",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VDD",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "15"
+        },
+        {
+          "net": "LINK929",
+          "pinName": "SERIAL_SEND",
+          "pinNumber": "10"
+        },
+        {
+          "net": "SDA310",
+          "pinName": "SDA",
+          "pinNumber": "22"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U632",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "peripheral"
+      },
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VDD",
+          "pinNumber": "5"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "3"
+        },
+        {
+          "net": "LINK438",
+          "pinName": "RXD",
+          "pinNumber": "13"
+        },
+        {
+          "net": "LINK754",
+          "pinName": "MOSI",
+          "pinNumber": "24"
+        },
+        {
+          "net": "SDA310",
+          "pinName": "SDA",
+          "pinNumber": "20"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C113.1",
+        "C216.2",
+        "C812.2",
+        "U202.24",
+        "U280.15",
+        "U632.3",
+        "U813.14",
+        "U918.13",
+        "U930.12"
+      ]
+    },
+    {
+      "net": "LINK438",
+      "pins": [
+        "U202.23",
+        "U632.13",
+        "U813.1"
+      ]
+    },
+    {
+      "net": "LINK754",
+      "pins": [
+        "U202.4",
+        "U632.24"
+      ]
+    },
+    {
+      "net": "LINK929",
+      "pins": [
+        "U280.10",
+        "U918.15"
+      ]
+    },
+    {
+      "net": "SDA310",
+      "pins": [
+        "R211.2",
+        "U280.22",
+        "U632.20",
+        "U930.5"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "pins": [
+        "C113.2",
+        "C812.1",
+        "R211.1",
+        "U280.4",
+        "U632.5",
+        "U930.18"
+      ]
+    },
+    {
+      "net": "VDD",
+      "pins": [
+        "C216.1",
+        "U202.16",
+        "U813.20",
+        "U918.8"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,256 @@
+{
+  "components": [
+    {
+      "designator": "U524",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "20"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "1"
+        },
+        {
+          "net": "LINK236",
+          "pinName": "RXD",
+          "pinNumber": "15"
+        },
+        {
+          "net": "LINK807",
+          "pinName": "CLOCK_SENSE",
+          "pinNumber": "9"
+        },
+        {
+          "net": "SDA304",
+          "pinName": "SDA",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U467",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "7"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "3"
+        },
+        {
+          "net": "LINK236",
+          "pinName": "TXD",
+          "pinNumber": "1"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C319",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "1nF"
+    },
+    {
+      "designator": "U745",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "peripheral"
+      },
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VDD",
+          "pinNumber": "17"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "19"
+        },
+        {
+          "net": "LINK625",
+          "pinName": "MISO",
+          "pinNumber": "20"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U507",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VDD",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "16"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U603",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "controller"
+      },
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "12"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "21"
+        },
+        {
+          "net": "LINK625",
+          "pinName": "MISO",
+          "pinNumber": "1"
+        },
+        {
+          "net": "SDA304",
+          "pinName": "SDA",
+          "pinNumber": "18"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R925",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA304",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "VDD",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "4.7k"
+    },
+    {
+      "designator": "U561",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VBUS",
+          "pinName": "VDD",
+          "pinNumber": "11"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "23"
+        },
+        {
+          "net": "LINK807",
+          "pinName": "CLOCK_GEN",
+          "pinNumber": "15"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C319.1",
+        "U467.3",
+        "U507.16",
+        "U524.1",
+        "U561.23",
+        "U603.21",
+        "U745.19"
+      ]
+    },
+    {
+      "net": "LINK236",
+      "pins": [
+        "U467.1",
+        "U524.15"
+      ]
+    },
+    {
+      "net": "LINK625",
+      "pins": [
+        "U603.1",
+        "U745.20"
+      ]
+    },
+    {
+      "net": "LINK807",
+      "pins": [
+        "U524.9",
+        "U561.15"
+      ]
+    },
+    {
+      "net": "SDA304",
+      "pins": [
+        "R925.2",
+        "U524.5",
+        "U603.18"
+      ]
+    },
+    {
+      "net": "VBUS",
+      "pins": [
+        "U507.2",
+        "U561.11",
+        "U745.17"
+      ]
+    },
+    {
+      "net": "VDD",
+      "pins": [
+        "C319.2",
+        "R925.1",
+        "U467.7",
+        "U524.20",
+        "U603.12"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

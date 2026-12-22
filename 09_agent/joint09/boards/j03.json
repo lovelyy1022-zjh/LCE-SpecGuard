@@ -1,0 +1,302 @@
+{
+  "components": [
+    {
+      "designator": "C578",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "22uF"
+    },
+    {
+      "designator": "U496",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "20"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "1"
+        },
+        {
+          "net": "LINK909",
+          "pinName": "LISTEN",
+          "pinNumber": "15"
+        },
+        {
+          "net": "SCL303",
+          "pinName": "SCL",
+          "pinNumber": "21"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C135",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "47nF"
+    },
+    {
+      "designator": "R695",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SCL303",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "5V",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "22k"
+    },
+    {
+      "designator": "C792",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "100nF"
+    },
+    {
+      "designator": "U707",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "peripheral"
+      },
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "13"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "21"
+        },
+        {
+          "net": "LINK339",
+          "pinName": "MISO",
+          "pinNumber": "9"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U887",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "controller"
+      },
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "19"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "16"
+        },
+        {
+          "net": "LINK387",
+          "pinName": "RXD",
+          "pinNumber": "3"
+        },
+        {
+          "net": "LINK339",
+          "pinName": "MISO",
+          "pinNumber": "21"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U381",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "23"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "8"
+        },
+        {
+          "net": "LINK387",
+          "pinName": "RXD",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U752",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "16"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "21"
+        },
+        {
+          "net": "LINK909",
+          "pinName": "PUBLISH",
+          "pinNumber": "19"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U605",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "23"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "4"
+        },
+        {
+          "net": "LINK387",
+          "pinName": "TXD",
+          "pinNumber": "18"
+        },
+        {
+          "net": "SCL303",
+          "pinName": "SCL",
+          "pinNumber": "24"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "3V3",
+      "pins": [
+        "C792.1",
+        "U381.23",
+        "U707.13",
+        "U752.16"
+      ]
+    },
+    {
+      "net": "5V",
+      "pins": [
+        "C135.1",
+        "C578.2",
+        "R695.1",
+        "U496.20",
+        "U605.23",
+        "U887.19"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "C135.2",
+        "C578.1",
+        "C792.2",
+        "U381.8",
+        "U496.1",
+        "U605.4",
+        "U707.21",
+        "U752.21",
+        "U887.16"
+      ]
+    },
+    {
+      "net": "LINK339",
+      "pins": [
+        "U707.9",
+        "U887.21"
+      ]
+    },
+    {
+      "net": "LINK387",
+      "pins": [
+        "U381.3",
+        "U605.18",
+        "U887.3"
+      ]
+    },
+    {
+      "net": "LINK909",
+      "pins": [
+        "U496.15",
+        "U752.19"
+      ]
+    },
+    {
+      "net": "SCL303",
+      "pins": [
+        "R695.2",
+        "U496.21",
+        "U605.24"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,274 @@
+{
+  "components": [
+    {
+      "designator": "C927",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "U673",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "controller"
+      },
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "23"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "20"
+        },
+        {
+          "net": "LINK895",
+          "pinName": "RXD",
+          "pinNumber": "12"
+        },
+        {
+          "net": "LINK455",
+          "pinName": "SCK",
+          "pinNumber": "8"
+        },
+        {
+          "net": "SDA312",
+          "pinName": "SDA",
+          "pinNumber": "17"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R951",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA312",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "3V3",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "4.7k"
+    },
+    {
+      "designator": "U670",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "otherProperty": {
+        "spiRole": "peripheral"
+      },
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "3"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "19"
+        },
+        {
+          "net": "LINK455",
+          "pinName": "SCK",
+          "pinNumber": "20"
+        },
+        {
+          "net": "LINK613",
+          "pinName": "FRAME_SEND",
+          "pinNumber": "1"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U139",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "22"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "16"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U642",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "21"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "13"
+        },
+        {
+          "net": "LINK895",
+          "pinName": "RXD",
+          "pinNumber": "17"
+        },
+        {
+          "net": "SDA312",
+          "pinName": "SDA",
+          "pinNumber": "6"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U428",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "5V",
+          "pinName": "VDD",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "4"
+        },
+        {
+          "net": "LINK895",
+          "pinName": "RXD",
+          "pinNumber": "20"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U137",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "11"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "24"
+        },
+        {
+          "net": "LINK895",
+          "pinName": "TXD",
+          "pinNumber": "21"
+        },
+        {
+          "net": "LINK613",
+          "pinName": "FRAME_RECV",
+          "pinNumber": "12"
+        },
+        {
+          "net": "SDA312",
+          "pinName": "SDA",
+          "pinNumber": "15"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "3V3",
+      "pins": [
+        "R951.1",
+        "U137.11",
+        "U642.21",
+        "U673.23"
+      ]
+    },
+    {
+      "net": "5V",
+      "pins": [
+        "C927.2",
+        "U139.22",
+        "U428.8",
+        "U670.3"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "C927.1",
+        "U137.24",
+        "U139.16",
+        "U428.4",
+        "U642.13",
+        "U670.19",
+        "U673.20"
+      ]
+    },
+    {
+      "net": "LINK455",
+      "pins": [
+        "U670.20",
+        "U673.8"
+      ]
+    },
+    {
+      "net": "LINK613",
+      "pins": [
+        "U137.12",
+        "U670.1"
+      ]
+    },
+    {
+      "net": "LINK895",
+      "pins": [
+        "U137.21",
+        "U428.20",
+        "U642.17",
+        "U673.12"
+      ]
+    },
+    {
+      "net": "SDA312",
+      "pins": [
+        "R951.2",
+        "U137.15",
+        "U642.6",
+        "U673.17"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}
