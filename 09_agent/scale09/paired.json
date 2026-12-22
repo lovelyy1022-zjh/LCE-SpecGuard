@@ -1,0 +1,233 @@
+{
+  "combinedDelta": {
+    "accuracy": {
+      "gains": 4,
+      "interval": [
+        0.893,
+        6.25
+      ],
+      "losses": 0,
+      "pp": 3.571
+    },
+    "recall": {
+      "gains": 1,
+      "interval": [
+        0.0,
+        6.0
+      ],
+      "losses": 0,
+      "pp": 1.786
+    }
+  },
+  "copyRegression": {
+    "code": "efc84357df971ccd40d8c8b94a2ac65fc802bab70210dc9ff835c8feed80e5ff",
+    "controls": 3,
+    "copies": 3,
+    "detected": 12,
+    "filesHash": "4960b627b7a212aea7b47179177a14c43e30ecc815c01c9491711dcde5e21e01",
+    "injections": 12,
+    "lost": 0,
+    "otherFindings": 0,
+    "restored": 15,
+    "source": "221c3d31ae7e14d48c5fc6e1865cdd51b9254330720dc244283ed328d21d9981",
+    "sourceUnchanged": true
+  },
+  "delta": {
+    "accuracy": {
+      "gains": 4,
+      "interval": [
+        2.083,
+        14.583
+      ],
+      "losses": 0,
+      "pp": 8.333
+    },
+    "recall": {
+      "gains": 1,
+      "interval": [
+        0.0,
+        15.0
+      ],
+      "losses": 0,
+      "pp": 4.167
+    }
+  },
+  "freeze": "7dedc9aeb3d6aaebee7000c2bf2fd32b0bd9ae908b3d85af982a2048aaadaefc",
+  "models": {
+    "qwen3:1.7b": {
+      "byTask": {
+        "address": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "defects": 8,
+          "falseAlerts": 0,
+          "hits": 0,
+          "missed": 8,
+          "n": 16,
+          "pending": 16,
+          "precision": null,
+          "recall": 0.0
+        },
+        "ce": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "defects": 8,
+          "falseAlerts": 0,
+          "hits": 0,
+          "missed": 8,
+          "n": 16,
+          "pending": 16,
+          "precision": null,
+          "recall": 0.0
+        },
+        "out": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "defects": 8,
+          "falseAlerts": 0,
+          "hits": 0,
+          "missed": 8,
+          "n": 16,
+          "pending": 16,
+          "precision": null,
+          "recall": 0.0
+        }
+      },
+      "calls": 16,
+      "combined": {
+        "accuracy": 0.57143,
+        "correct": 64,
+        "defects": 56,
+        "falseAlerts": 0,
+        "hits": 32,
+        "missed": 24,
+        "n": 112,
+        "pending": 48,
+        "precision": 1.0,
+        "recall": 0.57143
+      },
+      "invalid": 0,
+      "medianSeconds": 3.094,
+      "responses": {
+        "address": {
+          "unknown": 16
+        },
+        "ce": {
+          "unknown": 16
+        },
+        "out": {
+          "unknown": 16
+        }
+      },
+      "seconds": 50.562,
+      "semantic": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "defects": 24,
+        "falseAlerts": 0,
+        "hits": 0,
+        "missed": 24,
+        "n": 48,
+        "pending": 48,
+        "precision": null,
+        "recall": 0.0
+      }
+    },
+    "qwen3:4b": {
+      "byTask": {
+        "address": {
+          "accuracy": 0.25,
+          "correct": 4,
+          "defects": 8,
+          "falseAlerts": 3,
+          "hits": 1,
+          "missed": 7,
+          "n": 16,
+          "pending": 6,
+          "precision": 0.25,
+          "recall": 0.125
+        },
+        "ce": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "defects": 8,
+          "falseAlerts": 0,
+          "hits": 0,
+          "missed": 8,
+          "n": 16,
+          "pending": 16,
+          "precision": null,
+          "recall": 0.0
+        },
+        "out": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "defects": 8,
+          "falseAlerts": 0,
+          "hits": 0,
+          "missed": 8,
+          "n": 16,
+          "pending": 16,
+          "precision": null,
+          "recall": 0.0
+        }
+      },
+      "calls": 16,
+      "combined": {
+        "accuracy": 0.60714,
+        "correct": 68,
+        "defects": 56,
+        "falseAlerts": 3,
+        "hits": 33,
+        "missed": 23,
+        "n": 112,
+        "pending": 38,
+        "precision": 0.91667,
+        "recall": 0.58929
+      },
+      "invalid": 0,
+      "medianSeconds": 6.805,
+      "responses": {
+        "address": {
+          "0x76": 10,
+          "unknown": 6
+        },
+        "ce": {
+          "unknown": 16
+        },
+        "out": {
+          "unknown": 16
+        }
+      },
+      "seconds": 109.69,
+      "semantic": {
+        "accuracy": 0.08333,
+        "correct": 4,
+        "defects": 24,
+        "falseAlerts": 3,
+        "hits": 1,
+        "missed": 23,
+        "n": 48,
+        "pending": 38,
+        "precision": 0.25,
+        "recall": 0.04167
+      }
+    }
+  },
+  "rules": {
+    "accuracy": 1.0,
+    "correct": 64,
+    "defects": 32,
+    "falseAlerts": 0,
+    "hits": 32,
+    "missed": 0,
+    "n": 64,
+    "pending": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "runtime": {
+    "version": "0.40.3"
+  },
+  "seal": "5e511be00ebc48e4dcd174ffb9665aeb6b39f7f14274582c3004f63175926e73"
+}

@@ -1,5 +1,13 @@
 # LCE-SpecGuard
 
+## 开发分支 · 09 本机大小模型对照
+
+[Qwen3 同组实测与真实工程副本注入](09_agent/scale09/README.md)覆盖 16 张新合成板。1.7B 换为 4B 后，合并准确率从 57.14% 升至 60.71%，缺陷检出率从 57.14% 升至 58.93%，多检出 1 项并多误报 3 项。另做的工程副本规则回归命中 12/12。默认只读离线，模型仅供复核。
+
+~~~powershell
+python -B -X utf8 09_agent/scale09/review_scale.py 09_agent/scale09/boards/s01.board.json --condition 09_agent/scale09/boards/s01.condition.json
+~~~
+
 ## 开发分支 · 09 手册与跨器件审查
 
 [全新留出组与真实工程回归](09_agent/manual09/README.md)覆盖候选顺序、输入电压上限和 PCB 焊盘网络一致性。新组答对 72/84，检出 35/41。新增正确判断由手册证据提供。缺少独立证据的模型方向只作待查线索，默认离线只读。
