@@ -1,0 +1,11 @@
+{
+  "cases": 76,
+  "code": {
+    "eagle_root.py": "55e86f9e20fcdc086fc152c350b58ce7199ede185e18e946b9d74ddbc16db939",
+    "real_root.py": "cca1168e388963a456bd4437dcff0dca41b2fb3f26453fa4be4eb8ab929d7dd8",
+    "root_engine.py": "cfe217e9895d5040367cbc104d25a9676ba72039758122c3b1235486bc913df6"
+  },
+  "inputs": "c70fa712f2babd98716bf6f93907951a9b6875dc763141c69d158b41a8449c58",
+  "labels": "aac5aae42944033cecfb840922466e97f90e33e4e57005cd5219e92308960d20",
+  "metric": "All injected changes including unmodelled sites. Alarm on the affected probe counts as branch detection; exact position credit only for changed locations. Strict restoration requires both files byte-identical to originals. Sensitivity requires a solo alarm for at least one perturbation. No exclusions after scoring."
+}
