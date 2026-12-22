@@ -1,0 +1,56 @@
+[
+  {
+    "commit": "865a9f0c1221f477e8491f59ca49b9fd74711140",
+    "files": {
+      "brd": "ae754cb5f2c91bf3c3cb7b42e72ea7850db42391604fb922427eb4e9a3e89976",
+      "sch": "8e17141ddf1dd7abf4c0357792c24d0be3732bc178081c57d9214bca091b12ee"
+    },
+    "repo": "adafruit/4-Channel-Level-Shifter-PCB",
+    "stem": "Adafruit FET 4-Channel Shifter"
+  },
+  {
+    "commit": "1ef873512150740edc9798f90028facfa35fd81f",
+    "files": {
+      "brd": "5953c86428a7e8e0c8e5cadc6cf0de3d312d2fe9cfa3c05005c4e0170cdc69b9",
+      "sch": "3c734c2bce34fda502dfeaa486c2d6464c2a916313b183ce69f4326c4e5b85d6"
+    },
+    "repo": "adafruit/Adafruit-VL53L0X-ToF-Distance-Sensor-PCB",
+    "stem": "Adafruit VL530X STEMMA QT"
+  },
+  {
+    "commit": "6fbc2f2fd8afe26760e791ae2f3d00977a3f1d6b",
+    "files": {
+      "brd": "70f06bf914a16d83663a3447265374dfcb3b36b3c32a25687348a96367421d3a",
+      "sch": "49f15dcbe09648500a4bcb3fab4da1d2b9463162a39f248d0b4e47c885cc5d34"
+    },
+    "repo": "adafruit/Adafruit-INA260-PCB",
+    "stem": "Adafruit INA260"
+  },
+  {
+    "commit": "9a352b1841ff45b684a7263721490af9cc6a455f",
+    "files": {
+      "brd": "6244b55dba42e5284ec43f8161aed0f176cc36af163e12a19896a7e13bd093cf",
+      "sch": "8679a6d3f03e39423c02a2f38ab7f235e200acb43bec3e09d3c79837214f5569"
+    },
+    "repo": "adafruit/Adafruit-HTU21D-Breakout-PCB",
+    "stem": "Adafruit HTU21D-F STEMMA QT"
+  },
+  {
+    "commit": "8e83a624bcaea0a3071885c58634b56fbefa346d",
+    "files": {
+      "brd": "c24922728d0d5e47a2ae2fc88ac5c1f9433176839e0dfac97392f58ebb3ae5ba",
+      "sch": "1ca358d24cc7b226e3a95ddc1944b6dc33b06dbd7d4242354fbf29ee530c4f7f"
+    },
+    "repo": "sparkfun/ADXL345_Breakout",
+    "stem": "Hardware/ADXL345_Breakout"
+  },
+  {
+    "commit": "e89a82fe2ddb293bfe0d6d9f63ccf4782a77c359",
+    "files": {
+      "brd": "c2783580884e2a6cfbae09d2224165c3b5d5da435c00d818f0dd3c50dadfbce4",
+      "sch": "25bc8fdd93d1510385b9621aece5b182ba709d6c7d31f36d6d3152237e1ecb0d"
+    },
+    "repo": "sparkfun/Qwiic_Button",
+    "stem": "Hardware/Qwiic_Button"
+  }
+]
