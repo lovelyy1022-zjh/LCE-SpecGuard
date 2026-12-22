@@ -1,0 +1,241 @@
+{
+  "components": [
+    {
+      "designator": "R970",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SCL69",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "VDD",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "4.7k"
+    },
+    {
+      "designator": "U877",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "6"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "12"
+        },
+        {
+          "net": "SCL69",
+          "pinName": "SCL",
+          "pinNumber": "4"
+        },
+        {
+          "net": "SDA69",
+          "pinName": "SDA",
+          "pinNumber": "10"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U490",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "3"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "10"
+        },
+        {
+          "net": "SCL69",
+          "pinName": "SCL",
+          "pinNumber": "7"
+        },
+        {
+          "net": "SDA69",
+          "pinName": "SDA",
+          "pinNumber": "8"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U169",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "12"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "13"
+        },
+        {
+          "net": "SCL69",
+          "pinName": "SCL",
+          "pinNumber": "5"
+        },
+        {
+          "net": "SDA69",
+          "pinName": "SDA",
+          "pinNumber": "14"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U648",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "10"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "SCL69",
+          "pinName": "SCL",
+          "pinNumber": "5"
+        },
+        {
+          "net": "SDA69",
+          "pinName": "SDA",
+          "pinNumber": "6"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C811",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "1nF"
+    },
+    {
+      "designator": "U162",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "8"
+        },
+        {
+          "net": "SCL69",
+          "pinName": "SCL",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R137",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA69",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "4.7k"
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C811.1",
+        "R137.2",
+        "U162.8",
+        "U169.13",
+        "U490.10",
+        "U648.2",
+        "U877.12"
+      ]
+    },
+    {
+      "net": "SCL69",
+      "pins": [
+        "R970.2",
+        "U162.5",
+        "U169.5",
+        "U490.7",
+        "U648.5",
+        "U877.4"
+      ]
+    },
+    {
+      "net": "SDA69",
+      "pins": [
+        "R137.1",
+        "U169.14",
+        "U490.8",
+        "U648.6",
+        "U877.10"
+      ]
+    },
+    {
+      "net": "VDD",
+      "pins": [
+        "C811.2",
+        "R970.1",
+        "U162.1",
+        "U169.12",
+        "U490.3",
+        "U648.10",
+        "U877.6"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,157 @@
+{
+  "components": [
+    {
+      "designator": "U334",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "12"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "3"
+        },
+        {
+          "net": "SCL61",
+          "pinName": "SCL",
+          "pinNumber": "15"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U745",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "5"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "1"
+        },
+        {
+          "net": "SDA61",
+          "pinName": "SDA",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R235",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA61",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "VDD",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "4.7k"
+    },
+    {
+      "designator": "U949",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "6"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "7"
+        },
+        {
+          "net": "SCL61",
+          "pinName": "SCL",
+          "pinNumber": "9"
+        },
+        {
+          "net": "SDA61",
+          "pinName": "SDA",
+          "pinNumber": "8"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U416",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDD",
+          "pinName": "VDD",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "2"
+        },
+        {
+          "net": "SDA61",
+          "pinName": "SDA",
+          "pinNumber": "16"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "U334.3",
+        "U416.2",
+        "U745.1",
+        "U949.7"
+      ]
+    },
+    {
+      "net": "SCL61",
+      "pins": [
+        "U334.15",
+        "U949.9"
+      ]
+    },
+    {
+      "net": "SDA61",
+      "pins": [
+        "R235.1",
+        "U416.16",
+        "U745.3",
+        "U949.8"
+      ]
+    },
+    {
+      "net": "VDD",
+      "pins": [
+        "R235.2",
+        "U334.12",
+        "U416.4",
+        "U745.5",
+        "U949.6"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

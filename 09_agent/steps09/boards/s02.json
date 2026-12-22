@@ -1,0 +1,229 @@
+{
+  "components": [
+    {
+      "designator": "U769",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "3"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "7"
+        },
+        {
+          "net": "SCL62",
+          "pinName": "SCL",
+          "pinNumber": "5"
+        },
+        {
+          "net": "SDA62",
+          "pinName": "SDA",
+          "pinNumber": "11"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U941",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "11"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "1"
+        },
+        {
+          "net": "SCL62",
+          "pinName": "SCL",
+          "pinNumber": "15"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R525",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA62",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "3V3",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "470"
+    },
+    {
+      "designator": "U102",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "10"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "8"
+        },
+        {
+          "net": "SCL62",
+          "pinName": "SCL",
+          "pinNumber": "3"
+        },
+        {
+          "net": "SDA62",
+          "pinName": "SDA",
+          "pinNumber": "12"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C346",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "100nF"
+    },
+    {
+      "designator": "U304",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "11"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "1"
+        },
+        {
+          "net": "SCL62",
+          "pinName": "SCL",
+          "pinNumber": "7"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R392",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SCL62",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "3V3",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "4.7k"
+    },
+    {
+      "designator": "U423",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "3V3",
+          "pinName": "VDD",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "14"
+        },
+        {
+          "net": "SDA62",
+          "pinName": "SDA",
+          "pinNumber": "1"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "3V3",
+      "pins": [
+        "C346.2",
+        "R392.2",
+        "R525.1",
+        "U102.10",
+        "U304.11",
+        "U423.2",
+        "U769.3",
+        "U941.11"
+      ]
+    },
+    {
+      "net": "GND",
+      "pins": [
+        "C346.1",
+        "U102.8",
+        "U304.1",
+        "U423.14",
+        "U769.7",
+        "U941.1"
+      ]
+    },
+    {
+      "net": "SCL62",
+      "pins": [
+        "R392.1",
+        "U102.3",
+        "U304.7",
+        "U769.5",
+        "U941.15"
+      ]
+    },
+    {
+      "net": "SDA62",
+      "pins": [
+        "R525.2",
+        "U102.12",
+        "U423.1",
+        "U769.11"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

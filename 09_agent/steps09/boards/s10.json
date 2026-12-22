@@ -1,0 +1,255 @@
+{
+  "components": [
+    {
+      "designator": "U902",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "5"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "6"
+        },
+        {
+          "net": "SCL70",
+          "pinName": "SCL",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U562",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "12"
+        },
+        {
+          "net": "SDA70",
+          "pinName": "SDA",
+          "pinNumber": "13"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U568",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "15"
+        },
+        {
+          "net": "SDA70",
+          "pinName": "SDA",
+          "pinNumber": "10"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U108",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "16"
+        },
+        {
+          "net": "SCL70",
+          "pinName": "SCL",
+          "pinNumber": "7"
+        },
+        {
+          "net": "SDA70",
+          "pinName": "SDA",
+          "pinNumber": "10"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U707",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "10"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "8"
+        },
+        {
+          "net": "SCL70",
+          "pinName": "SCL",
+          "pinNumber": "16"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U624",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "VDD",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "1"
+        },
+        {
+          "net": "SCL70",
+          "pinName": "SCL",
+          "pinNumber": "16"
+        },
+        {
+          "net": "SDA70",
+          "pinName": "SDA",
+          "pinNumber": "13"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "C469",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VCC",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "47nF"
+    },
+    {
+      "designator": "R592",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA70",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "VCC",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "4.7k"
+    },
+    {
+      "designator": "R530",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SCL70",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "VCC",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "470"
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C469.1",
+        "U108.16",
+        "U562.12",
+        "U568.15",
+        "U624.1",
+        "U707.8",
+        "U902.6"
+      ]
+    },
+    {
+      "net": "SCL70",
+      "pins": [
+        "R530.2",
+        "U108.7",
+        "U624.16",
+        "U707.16",
+        "U902.2"
+      ]
+    },
+    {
+      "net": "SDA70",
+      "pins": [
+        "R592.2",
+        "U108.10",
+        "U562.13",
+        "U568.10",
+        "U624.13"
+      ]
+    },
+    {
+      "net": "VCC",
+      "pins": [
+        "C469.2",
+        "R530.1",
+        "R592.1",
+        "U108.1",
+        "U562.4",
+        "U568.2",
+        "U624.8",
+        "U707.10",
+        "U902.5"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

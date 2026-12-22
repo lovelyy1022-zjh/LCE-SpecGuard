@@ -1,0 +1,223 @@
+{
+  "components": [
+    {
+      "designator": "C764",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VDDIO",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10uF"
+    },
+    {
+      "designator": "R625",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SCL68",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "VDDIO",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "2.2k"
+    },
+    {
+      "designator": "C717",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VDDIO",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "100nF"
+    },
+    {
+      "designator": "U728",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDDIO",
+          "pinName": "VDD",
+          "pinNumber": "4"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "15"
+        },
+        {
+          "net": "SDA68",
+          "pinName": "SDA",
+          "pinNumber": "10"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R437",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SCL68",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "VDDIO",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "22k"
+    },
+    {
+      "designator": "U174",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDDIO",
+          "pinName": "VDD",
+          "pinNumber": "15"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "8"
+        },
+        {
+          "net": "SCL68",
+          "pinName": "SCL",
+          "pinNumber": "14"
+        },
+        {
+          "net": "SDA68",
+          "pinName": "SDA",
+          "pinNumber": "12"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U727",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDDIO",
+          "pinName": "VDD",
+          "pinNumber": "10"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "9"
+        },
+        {
+          "net": "SCL68",
+          "pinName": "SCL",
+          "pinNumber": "2"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U678",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDDIO",
+          "pinName": "VDD",
+          "pinNumber": "7"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "15"
+        },
+        {
+          "net": "SCL68",
+          "pinName": "SCL",
+          "pinNumber": "11"
+        },
+        {
+          "net": "SDA68",
+          "pinName": "SDA",
+          "pinNumber": "3"
+        }
+      ],
+      "value": null
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C717.2",
+        "C764.2",
+        "U174.8",
+        "U678.15",
+        "U727.9",
+        "U728.15"
+      ]
+    },
+    {
+      "net": "SCL68",
+      "pins": [
+        "R437.1",
+        "R625.2",
+        "U174.14",
+        "U678.11",
+        "U727.2"
+      ]
+    },
+    {
+      "net": "SDA68",
+      "pins": [
+        "U174.12",
+        "U678.3",
+        "U728.10"
+      ]
+    },
+    {
+      "net": "VDDIO",
+      "pins": [
+        "C717.1",
+        "C764.1",
+        "R437.2",
+        "R625.1",
+        "U174.15",
+        "U678.7",
+        "U727.10",
+        "U728.4"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}

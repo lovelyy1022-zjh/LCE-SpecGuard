@@ -1,0 +1,464 @@
+{
+  "s01": [
+    {
+      "allowed": [
+        "U334.15",
+        "U949.9"
+      ],
+      "count": "0",
+      "net": "SCL61",
+      "task": "bus",
+      "verdict": "missing_pullup"
+    },
+    {
+      "allowed": [
+        "U416.16",
+        "U745.3",
+        "U949.8"
+      ],
+      "count": "1",
+      "net": "SDA61",
+      "task": "bus",
+      "verdict": "compliant:pullup_present"
+    },
+    {
+      "allowed": [
+        "U334.12",
+        "U416.4",
+        "U745.5",
+        "U949.6"
+      ],
+      "count": "0",
+      "net": "VDD",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    }
+  ],
+  "s02": [
+    {
+      "allowed": [
+        "U102.3",
+        "U304.7",
+        "U769.5",
+        "U941.15"
+      ],
+      "count": "1",
+      "net": "SCL62",
+      "task": "bus",
+      "verdict": "compliant:pullup_present"
+    },
+    {
+      "allowed": [
+        "U102.12",
+        "U423.1",
+        "U769.11"
+      ],
+      "count": "1",
+      "net": "SDA62",
+      "task": "bus",
+      "verdict": "bad_resistor"
+    },
+    {
+      "allowed": [
+        "U102.10",
+        "U304.11",
+        "U423.2",
+        "U769.3",
+        "U941.11"
+      ],
+      "count": "1",
+      "net": "3V3",
+      "task": "power",
+      "verdict": "BYPASS_PRESENT"
+    }
+  ],
+  "s03": [
+    {
+      "allowed": [
+        "U441.1",
+        "U719.3",
+        "U923.6"
+      ],
+      "count": "1",
+      "net": "SCL63",
+      "task": "bus",
+      "verdict": "bad_resistor"
+    },
+    {
+      "allowed": [
+        "U184.3",
+        "U441.14",
+        "U531.2",
+        "U719.12",
+        "U923.16"
+      ],
+      "count": "0",
+      "net": "SDA63",
+      "task": "bus",
+      "verdict": "missing_pullup"
+    },
+    {
+      "allowed": [
+        "U184.4",
+        "U441.16",
+        "U531.11",
+        "U719.14",
+        "U923.7"
+      ],
+      "count": "1",
+      "net": "VCC",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    }
+  ],
+  "s04": [
+    {
+      "allowed": [
+        "U268.1",
+        "U471.5",
+        "U741.13",
+        "U989.6"
+      ],
+      "count": "1",
+      "net": "SCL64",
+      "task": "bus",
+      "verdict": "compliant:pullup_present"
+    },
+    {
+      "allowed": [
+        "U268.11",
+        "U741.10"
+      ],
+      "count": "1",
+      "net": "SDA64",
+      "task": "bus",
+      "verdict": "compliant:pullup_present"
+    },
+    {
+      "allowed": [
+        "U268.8",
+        "U471.2",
+        "U741.2",
+        "U989.13"
+      ],
+      "count": "1",
+      "net": "VDDIO",
+      "task": "power",
+      "verdict": "BYPASS_PRESENT"
+    }
+  ],
+  "s05": [
+    {
+      "allowed": [
+        "U363.7",
+        "U499.14",
+        "U563.9"
+      ],
+      "count": "1",
+      "net": "SCL65",
+      "task": "bus",
+      "verdict": "bad_resistor"
+    },
+    {
+      "allowed": [
+        "U349.3",
+        "U382.1",
+        "U499.5",
+        "U535.16"
+      ],
+      "count": "1",
+      "net": "SDA65",
+      "task": "bus",
+      "verdict": "compliant:pullup_present"
+    },
+    {
+      "allowed": [
+        "U349.13",
+        "U363.16",
+        "U382.16",
+        "U499.10",
+        "U535.7",
+        "U563.10"
+      ],
+      "count": "2+",
+      "net": "VDD",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    }
+  ],
+  "s06": [
+    {
+      "allowed": [
+        "U225.3",
+        "U284.15"
+      ],
+      "count": "0",
+      "net": "SCL66",
+      "task": "bus",
+      "verdict": "missing_pullup"
+    },
+    {
+      "allowed": [
+        "U196.7",
+        "U225.4",
+        "U284.10",
+        "U509.9",
+        "U638.3"
+      ],
+      "count": "0",
+      "net": "SDA66",
+      "task": "bus",
+      "verdict": "missing_pullup"
+    },
+    {
+      "allowed": [
+        "U196.16",
+        "U225.14",
+        "U284.8",
+        "U509.3",
+        "U638.14"
+      ],
+      "count": "1",
+      "net": "VCC",
+      "task": "power",
+      "verdict": "BYPASS_PRESENT"
+    }
+  ],
+  "s07": [
+    {
+      "allowed": [
+        "U183.15",
+        "U586.10",
+        "U603.4",
+        "U655.13",
+        "U831.5"
+      ],
+      "count": "1",
+      "net": "SCL67",
+      "task": "bus",
+      "verdict": "compliant:pullup_present"
+    },
+    {
+      "allowed": [
+        "U183.13",
+        "U586.14",
+        "U603.9",
+        "U620.3",
+        "U655.14",
+        "U831.12"
+      ],
+      "count": "2+",
+      "net": "SDA67",
+      "task": "bus",
+      "verdict": "compliant:pullup_present"
+    },
+    {
+      "allowed": [
+        "U183.5",
+        "U586.7",
+        "U603.10",
+        "U620.11",
+        "U655.1",
+        "U831.2"
+      ],
+      "count": "0",
+      "net": "3V3",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    }
+  ],
+  "s08": [
+    {
+      "allowed": [
+        "U174.14",
+        "U678.11",
+        "U727.2"
+      ],
+      "count": "2+",
+      "net": "SCL68",
+      "task": "bus",
+      "verdict": "bad_resistor"
+    },
+    {
+      "allowed": [
+        "U174.12",
+        "U678.3",
+        "U728.10"
+      ],
+      "count": "0",
+      "net": "SDA68",
+      "task": "bus",
+      "verdict": "missing_pullup"
+    },
+    {
+      "allowed": [
+        "U174.15",
+        "U678.7",
+        "U727.10",
+        "U728.4"
+      ],
+      "count": "2+",
+      "net": "VDDIO",
+      "task": "power",
+      "verdict": "BYPASS_PRESENT"
+    }
+  ],
+  "s09": [
+    {
+      "allowed": [
+        "U162.5",
+        "U169.5",
+        "U490.7",
+        "U648.5",
+        "U877.4"
+      ],
+      "count": "1",
+      "net": "SCL69",
+      "task": "bus",
+      "verdict": "compliant:pullup_present"
+    },
+    {
+      "allowed": [
+        "U169.14",
+        "U490.8",
+        "U648.6",
+        "U877.10"
+      ],
+      "count": "1",
+      "net": "SDA69",
+      "task": "bus",
+      "verdict": "bad_resistor"
+    },
+    {
+      "allowed": [
+        "U162.1",
+        "U169.12",
+        "U490.3",
+        "U648.10",
+        "U877.6"
+      ],
+      "count": "1",
+      "net": "VDD",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    }
+  ],
+  "s10": [
+    {
+      "allowed": [
+        "U108.7",
+        "U624.16",
+        "U707.16",
+        "U902.2"
+      ],
+      "count": "1",
+      "net": "SCL70",
+      "task": "bus",
+      "verdict": "bad_resistor"
+    },
+    {
+      "allowed": [
+        "U108.10",
+        "U562.13",
+        "U568.10",
+        "U624.13"
+      ],
+      "count": "1",
+      "net": "SDA70",
+      "task": "bus",
+      "verdict": "compliant:pullup_present"
+    },
+    {
+      "allowed": [
+        "U108.1",
+        "U562.4",
+        "U568.2",
+        "U624.8",
+        "U707.10",
+        "U902.5"
+      ],
+      "count": "1",
+      "net": "VCC",
+      "task": "power",
+      "verdict": "BYPASS_PRESENT"
+    }
+  ],
+  "s11": [
+    {
+      "allowed": [
+        "U272.2",
+        "U533.3",
+        "U795.5",
+        "U868.7"
+      ],
+      "count": "0",
+      "net": "SCL71",
+      "task": "bus",
+      "verdict": "missing_pullup"
+    },
+    {
+      "allowed": [
+        "U311.4",
+        "U533.10"
+      ],
+      "count": "1",
+      "net": "SDA71",
+      "task": "bus",
+      "verdict": "bad_resistor"
+    },
+    {
+      "allowed": [
+        "U272.3",
+        "U311.12",
+        "U533.1",
+        "U795.3",
+        "U868.15"
+      ],
+      "count": "2+",
+      "net": "3V3",
+      "task": "power",
+      "verdict": "missing_decoupling"
+    }
+  ],
+  "s12": [
+    {
+      "allowed": [
+        "U224.7",
+        "U252.14",
+        "U262.16",
+        "U910.6",
+        "U932.14",
+        "U958.10"
+      ],
+      "count": "2+",
+      "net": "SCL72",
+      "task": "bus",
+      "verdict": "compliant:pullup_present"
+    },
+    {
+      "allowed": [
+        "U252.7",
+        "U932.1",
+        "U958.5"
+      ],
+      "count": "1",
+      "net": "SDA72",
+      "task": "bus",
+      "verdict": "compliant:pullup_present"
+    },
+    {
+      "allowed": [
+        "U224.5",
+        "U252.3",
+        "U262.7",
+        "U910.2",
+        "U932.9",
+        "U958.14"
+      ],
+      "count": "2+",
+      "net": "VDDIO",
+      "task": "power",
+      "verdict": "BYPASS_PRESENT"
+    }
+  ]
+}

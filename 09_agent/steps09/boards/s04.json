@@ -1,0 +1,203 @@
+{
+  "components": [
+    {
+      "designator": "C671",
+      "footprint": "C0603",
+      "name": "MLCC",
+      "pins": [
+        {
+          "net": "VDDIO",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "GND",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10nF"
+    },
+    {
+      "designator": "U471",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDDIO",
+          "pinName": "VDD",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "15"
+        },
+        {
+          "net": "SCL64",
+          "pinName": "SCL",
+          "pinNumber": "5"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U741",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDDIO",
+          "pinName": "VDD",
+          "pinNumber": "2"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "14"
+        },
+        {
+          "net": "SCL64",
+          "pinName": "SCL",
+          "pinNumber": "13"
+        },
+        {
+          "net": "SDA64",
+          "pinName": "SDA",
+          "pinNumber": "10"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "U989",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDDIO",
+          "pinName": "VDD",
+          "pinNumber": "13"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "4"
+        },
+        {
+          "net": "SCL64",
+          "pinName": "SCL",
+          "pinNumber": "6"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R539",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SCL64",
+          "pinName": "2",
+          "pinNumber": "2"
+        },
+        {
+          "net": "VDDIO",
+          "pinName": "1",
+          "pinNumber": "1"
+        }
+      ],
+      "value": "1k"
+    },
+    {
+      "designator": "U268",
+      "footprint": "QFN",
+      "name": "LOGIC",
+      "pins": [
+        {
+          "net": "VDDIO",
+          "pinName": "VDD",
+          "pinNumber": "8"
+        },
+        {
+          "net": "GND",
+          "pinName": "GND",
+          "pinNumber": "9"
+        },
+        {
+          "net": "SCL64",
+          "pinName": "SCL",
+          "pinNumber": "1"
+        },
+        {
+          "net": "SDA64",
+          "pinName": "SDA",
+          "pinNumber": "11"
+        }
+      ],
+      "value": null
+    },
+    {
+      "designator": "R835",
+      "footprint": "R0603",
+      "name": "RES",
+      "pins": [
+        {
+          "net": "SDA64",
+          "pinName": "1",
+          "pinNumber": "1"
+        },
+        {
+          "net": "VDDIO",
+          "pinName": "2",
+          "pinNumber": "2"
+        }
+      ],
+      "value": "10k"
+    }
+  ],
+  "nets": [
+    {
+      "net": "GND",
+      "pins": [
+        "C671.2",
+        "U268.9",
+        "U471.15",
+        "U741.14",
+        "U989.4"
+      ]
+    },
+    {
+      "net": "SCL64",
+      "pins": [
+        "R539.2",
+        "U268.1",
+        "U471.5",
+        "U741.13",
+        "U989.6"
+      ]
+    },
+    {
+      "net": "SDA64",
+      "pins": [
+        "R835.1",
+        "U268.11",
+        "U741.10"
+      ]
+    },
+    {
+      "net": "VDDIO",
+      "pins": [
+        "C671.1",
+        "R539.1",
+        "R835.2",
+        "U268.8",
+        "U471.2",
+        "U741.2",
+        "U989.13"
+      ]
+    }
+  ],
+  "schemaVersion": 1
+}
