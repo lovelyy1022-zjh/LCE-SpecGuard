@@ -1,0 +1,16 @@
+{
+  "banks": 60,
+  "code": {
+    "boards.json": "3ef0b3d64d62752b26e56e78e09edeef7cab40c394d0e117dd3555c9be091a98",
+    "eagle_spice.py": "50e236d15a57a721448fdaf9bce1f5c274baf69ff59658b32409d285b0968791",
+    "protocol.md": "88c2f49c90b3c89c5e05d6f5f9564d7f9fe8465024471ab7fe3110e167d8c4e7",
+    "simulator.py": "a45ac4d748e24aee5ba9166ba0295049f9e3116c1a5ad9b21dec0cb12bda9124",
+    "switches.py": "d93c70055f9a9a495abd7e38ec54d69fca3ca4ed5e67565c1575409cc1ffefa0",
+    "trial_spice.py": "1df0935d26b1e4aff056265a6af47f990fd0286e4a764890358fded5e10ac9ae"
+  },
+  "inputs": "37d356d7da6b211a9c06b212672ec33eebf9ee124f9716219c8850d4f58b2654",
+  "labels": "69bf01866b5400d16efd9ac9a116a3e5f4e3d4b42094d066b0d68d2fe7db4fdf",
+  "real": 58,
+  "sites": 118,
+  "syntheticMetric": "Exact site set changed, correct alarm set and electrical recovery. Also report exact original parameters. Clean samples excluded from recovery."
+}
