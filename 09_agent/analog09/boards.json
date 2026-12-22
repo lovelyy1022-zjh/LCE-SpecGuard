@@ -1,0 +1,38 @@
+[
+  {
+    "repo": "adafruit/Adafruit-PowerBoost-500-Basic-PCB",
+    "revision": "ce7199be2eb4bc33deb4a0a9f407b9dc05df20ea",
+    "stem": "Adafruit PowerBoost 500 Basic",
+    "files": {
+      "sch": "f34403fc2a120e54c7681891cb795c21a003823c6513b073775397491a1c6a79",
+      "brd": "9c34123a1b9213dad10fc2b593b0a41751f17e0cf3b4adcb4d6fa29890206ccb"
+    }
+  },
+  {
+    "repo": "adafruit/Adafruit-INA219-Current-Sensor-PCB",
+    "revision": "f7ef6a540648572549d64ff2b9b1932f17173e40",
+    "stem": "Adafruit INA219 STEMMA QT",
+    "files": {
+      "sch": "aae501499a55fb911ec5418e81642cc26a381a5ff33407b0273707c4cdc962fd",
+      "brd": "2a114d101bf924a550649b8eadee45d16584debab93e88410f6f2ab86a05fb45"
+    }
+  },
+  {
+    "repo": "sparkfun/MCP4725_Breakout",
+    "revision": "669e8aeca5987b5b91f3b7a623907a0f53e6e9fd",
+    "stem": "Hardware/MCP4725_Breakout",
+    "files": {
+      "sch": "fa0b20cef5f761888d02013e362be58c10c7dab054688d6a5b17507aa15d2369",
+      "brd": "428b32dfb80685944f5934955b802a24f589e3906e9a4312c753cfe729828d3c"
+    }
+  },
+  {
+    "repo": "sparkfun/Lipo_Fuel_Gauge",
+    "revision": "e3e707c39049de7c6ebeac7bd36e45bb6d1290e3",
+    "stem": "Hardware/SparkFun_Lipo_Fuel_Gauge",
+    "files": {
+      "sch": "721c1c6979e2be887961ac82dacec61935e04890a31263e1c27f5e4066552440",
+      "brd": "d9a60b9f0ef1078054ce6d638c2b1ef6fae0b35a50f5848ff2f600d26f6e1ce1"
+    }
+  }
+]

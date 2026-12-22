@@ -1,0 +1,126 @@
+{
+  "cornerOnly": 4,
+  "engine": {
+    "accuracy": 1.0,
+    "correct": 60,
+    "defects": 30,
+    "falseAlerts": 0,
+    "hits": 30,
+    "missed": 0,
+    "n": 60,
+    "pending": 0,
+    "recall": 1.0
+  },
+  "families": {
+    "divider": {
+      "engine": {
+        "accuracy": 1.0,
+        "correct": 12,
+        "defects": 6,
+        "falseAlerts": 0,
+        "hits": 6,
+        "missed": 0,
+        "n": 12,
+        "pending": 0,
+        "recall": 1.0
+      },
+      "repaired": 5
+    },
+    "feed": {
+      "engine": {
+        "accuracy": 1.0,
+        "correct": 12,
+        "defects": 6,
+        "falseAlerts": 0,
+        "hits": 6,
+        "missed": 0,
+        "n": 12,
+        "pending": 0,
+        "recall": 1.0
+      },
+      "repaired": 5
+    },
+    "filter": {
+      "engine": {
+        "accuracy": 1.0,
+        "correct": 12,
+        "defects": 6,
+        "falseAlerts": 0,
+        "hits": 6,
+        "missed": 0,
+        "n": 12,
+        "pending": 0,
+        "recall": 1.0
+      },
+      "repaired": 5
+    },
+    "headroom": {
+      "engine": {
+        "accuracy": 1.0,
+        "correct": 12,
+        "defects": 6,
+        "falseAlerts": 0,
+        "hits": 6,
+        "missed": 0,
+        "n": 12,
+        "pending": 0,
+        "recall": 1.0
+      },
+      "repaired": 2
+    },
+    "loss": {
+      "engine": {
+        "accuracy": 1.0,
+        "correct": 12,
+        "defects": 6,
+        "falseAlerts": 0,
+        "hits": 6,
+        "missed": 0,
+        "n": 12,
+        "pending": 0,
+        "recall": 1.0
+      },
+      "repaired": 5
+    }
+  },
+  "freeze": "11e1516d630b94b6923d991147e94bff56450894498d7413b55d6aa7e92e1d7f",
+  "invalid": 0,
+  "maxAbsoluteDifference": 4.707345624410664e-14,
+  "model": {
+    "accuracy": 0.5,
+    "correct": 30,
+    "defects": 30,
+    "falseAlerts": 0,
+    "hits": 0,
+    "missed": 30,
+    "n": 60,
+    "pending": 0,
+    "recall": 0.0
+  },
+  "modelName": "qwen3:1.7b",
+  "pairs": {
+    "engine": 30,
+    "model": 0
+  },
+  "repairs": {
+    "actions": {
+      "ambiguous": 3,
+      "no-authorized-solution": 5,
+      "repaired": 22
+    },
+    "editable": 25,
+    "faults": 30,
+    "overall": 0.733333,
+    "succeeded": 22,
+    "unwanted": 0,
+    "withinScope": 0.88
+  },
+  "runtime": {
+    "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+    "version": {
+      "version": "0.40.3"
+    }
+  },
+  "seal": "b3721e2cce7a427e066a8218bb07bfd47f656e8577fbc1315320bcc6fa75dfdb",
+  "seconds": 155.671
+}

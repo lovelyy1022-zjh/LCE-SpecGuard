@@ -29,5 +29,5 @@ lce_specguard = ["manufacturer_evidence.json"]
 lce-specguard-mcp = "lce_specguard.mcp_server:main"
 
 [tool.pytest.ini_options]
-testpaths = ["tests", "09_agent/filter09", "09_agent/integrated09", "09_agent/focused09", "09_agent/holdout09", "09_agent/steps09", "09_agent/joint09", "09_agent/manual09", "09_agent/scale09", "09_agent/graph09"]
+testpaths = ["tests", "09_agent/filter09", "09_agent/integrated09", "09_agent/focused09", "09_agent/holdout09", "09_agent/steps09", "09_agent/joint09", "09_agent/manual09", "09_agent/scale09", "09_agent/graph09", "09_agent/analog09"]
 pythonpath = ["src", "scripts", "tests/cases"]

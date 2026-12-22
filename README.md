@@ -1,5 +1,14 @@
 # LCE-SpecGuard
 
+## 开发分支 · 09 模拟网络与自动修复
+
+[模拟电路与电源网络实测](09_agent/analog09/README.md)覆盖带载分压、RC 幅值比、供电压降、稳压余量和电阻功耗。60 个新合成样本中检出 30/30，自动修复 22/30，另有 5 个锁定、3 个多解。独立 EAGLE 工程仅检查选定支路，26 个注入值错误均在副本恢复，13 个对照无误改。
+
+~~~powershell
+python -B -X utf8 09_agent/analog09/trial_analog.py examples tmp/analog-cases
+python -B -X utf8 09_agent/analog09/repair_review.py tmp/analog-cases/a02b.json --repair-copy tmp/analog-repair
+~~~
+
 ## 开发分支 · 09 电路图推理与反事实验证
 
 [图推理、同组实测与副本回归](09_agent/graph09/README.md)覆盖 24 对全新合成电路。相对上一版交付入口，综合准确率从 90% 升至 100%，缺陷检出率从 88.46% 升至 100%。增益来自新增支持的混合反相器链和门控复位。另在 3 份工程导出副本上完成 59 个回归变体。默认只读，模型仅供复核。
