@@ -22,23 +22,37 @@ python -B -X utf8 scripts/report08.py review --render path/to/review.json --out 
 
 ## GPT 对照准备
 
-先检查[充电使能计分更正](graph09/ce_correction.md)。对照复用 graph09 的 24 对公开合成电路，每对只改变一个引脚。题目为传感器地址、定时器输出和充电使能，每类 8 对。运行前核对原始输入、问题和标签摘要，提问只用原问题与输出格式，答案留在本地计分。每题独立请求，不读取真实工程、编辑器、密钥文件或封存的本机回复。
+[充电使能计分更正](graph09/ce_correction.md)后，graph09 的 24 对公开合成电路可以用于模型同题对照。每对只改变一个引脚。传感器地址、定时器输出和充电使能每类 8 对。程序在运行前核对原始输入、问题和标签摘要。每道题单独请求，只向服务商发送合成题面、输出格式和模型参数。答案留在本地计分。真实工程、编辑器和历史回答不参与请求。
+
+### Windows 本地配置
+
+双击 [configure_pcb_gpt.cmd](../scripts/configure_pcb_gpt.cmd)，核对服务商和计价后填写 HTTPS 基地址、模型 ID 和密钥。程序会自动追加 `/chat/completions`。保存时密钥使用 Windows DPAPI 加密，绑定当前用户、地址和模型。本地文件位于 `artifacts/gpt-local/config.json`，基地址和模型名为明文。该目录已排除在 Git 之外，已有配置不会被覆盖。配置工具不联网。
+
+在仓库根目录使用 Windows PowerShell。以下两条只生成计划，不解密也不发送请求。
+
+```powershell
+./scripts/run_pcb_gpt.ps1 -Stage Probe
+./scripts/run_pcb_gpt.ps1 -Stage Missing
+```
+
+1. 先核对服务商是否支持严格 JSON Schema、`max_completion_tokens`、返回模型名和 token 用量。确认计费后，给 Probe 命令显式加 `-SendRequests 2`，得到两题的本地结果目录。
+2. 用 [probe_cost.py](graph09/probe_cost.py) 读取本次 graph 的 `report.json`。使用服务商给出的每百万输入与输出 token 的美元单价和实际倍率。工具按已记录用量估算总共 48 题的费用和剩余费用。中途失败时仅报告已知小计。预估无法限制扣费，以账单为准。
+3. 用 `./scripts/run_pcb_gpt.ps1 -Stage Compare -ReuseProbe <两题目录>` 离线验证接续计划。确认费用后再加 `-SendRequests 46`。程序核对计划摘要、服务地址、型号、逐题文件、计分和用量，复用前两题。若接续条件不同则停止，不自动重发。两题试跑只用于检查兼容性与计费，完整报告按 48 题计，前两题只计一次。
+4. [缺件与多故障开发题](witness09/missing_probe.md)单独运行。Missing 阶段发送需显式加 `-SendRequests 24`。12 题要求在已知位置和候选值下判断缺件取值是否唯一，12 题判断两处故障是否均恢复。这里测试电气约束推理，实板缺件定位和 EDA 操作需另行验证。
+
+Windows 启动脚本每次显式发送会创建独立结果目录，重新发送会再次计费。完整模型对照的 `deltaPercentagePoints` 表示本次减更正后的 Qwen3 成绩，误报率差值越低越好。准确率分母 48，缺陷检出率、正常误报率、整对正确率分母各 24。未知按错计。服务异常时保留已完成项，未完成的整轮不计分。返回型号中途变化时立即停止。
+
+### 直接使用 Python
+
+以下命令只生成计划或读取已有报告。将费率占位符替换成实际价格。未设置密钥也能离线运行。
 
 ```sh
-python -B -X utf8 09_agent/graph09/gpt_probe.py --pairs 1
 python -B -X utf8 09_agent/graph09/gpt_probe.py --pairs 24
+python -B -X utf8 09_agent/graph09/gpt_probe.py --suite missing --pairs 12
+python -B -X utf8 09_agent/graph09/probe_cost.py <report.json> --input-usd <输入价> --output-usd <输出价> --multiplier <倍率>
 ```
 
-上面两条命令只生成计划，不会发送请求。使用本机进程环境变量 `LCE_GPT_API_KEY`，密钥不要放进命令行或代码。实际调用需确认服务支持 HTTPS 的 Chat Completions、严格 JSON Schema、`max_completion_tokens`、返回模型名和 token 用量。下面的示例使用占位域名，仅在已核对服务商、模型与费用后替换执行。
-
-```sh
-python -B -X utf8 09_agent/graph09/gpt_probe.py --base https://service.example/v1 --model MODEL_ID --pairs 1 --cap 2 --limit 128 --out artifacts/gpt-probe-01 --send
-```
-
-- 先用 1 对检查兼容性和计费。确认后再用新目录、24 对、48 次上限做同组对照。两轮独立计费，完整轮会再次询问试跑的两题。请求数和单次输出 token 有上限，美元费用按服务商实际计价核对。
-- `--base` 填 API 基地址，程序追加 `/chat/completions`。拒绝重定向、覆盖旧目录及自动重试。服务返回模型名、用量或答案异常就停止。报告保存请求模型名和服务返回的型号，别名对应的实际部署需向服务商核实。
-- 完整 48 题才计算 `deltaPercentagePoints`，按本次减更正后的 Qwen3 基线计算百分点差。误报率差值越低越好。准确率分母为 48，缺陷检出率、正常误报率、整对正确率分母各为 24。未知回答算错。服务异常导致整轮未完成时，报告保留已完成项，不给该轮成绩。
-- 本组用于同题回归。独立泛化测试仍需另外冻结新工程和新题目。
+直接调用时使用进程环境变量 `LCE_GPT_API_KEY`，命令行不接收密钥。真实服务需明确传入 `--send --base <基地址> --model <型号> --cap <新增请求上限> --out <新目录>`。先做 `--pairs 1`，对照时用 `--pairs 24 --reuse-probe <两题目录>`。接续必须使用相同输出限制，默认每题最多 128 个输出 token。两阶段都禁止重定向与自动重试。独立泛化测试需另选新工程与新题目。
 
 ## 版本与验收
 

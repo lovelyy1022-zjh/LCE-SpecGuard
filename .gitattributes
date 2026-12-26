@@ -30,3 +30,5 @@
 # Preserve byte-exact hashes of offline electrical inputs and test evidence.
 09_agent/**/*.json -text whitespace=cr-at-eol
 09_agent/evidence09/spec/simulated/originals/*.txt -text whitespace=cr-at-eol
+
+/scripts/configure_pcb_gpt.cmd text eol=crlf
