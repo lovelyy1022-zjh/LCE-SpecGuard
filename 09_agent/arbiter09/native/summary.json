@@ -1,0 +1,399 @@
+{
+  "scope": "native development",
+  "cases": [
+    {
+      "case": "pairing",
+      "index": 3,
+      "normalAlert": false,
+      "injectionVerified": true,
+      "templatePeers": 2,
+      "samePackage": 4,
+      "missingAlert": true,
+      "missingExact": true,
+      "flagPair": false,
+      "terminalPair": true,
+      "array": false,
+      "numbering": true,
+      "valueExact": true,
+      "openExact": true,
+      "exactSites": 3,
+      "sites": 3,
+      "originalChecks": [
+        1,
+        1
+      ],
+      "damageChecks": [
+        6,
+        1
+      ],
+      "pads": [
+        83,
+        81
+      ],
+      "tracks": [
+        98,
+        98
+      ],
+      "stages": [
+        "correct",
+        "reopen",
+        "build",
+        "repour",
+        "final"
+      ],
+      "checks": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "mode": "paired",
+      "posthocGeometry": {
+        "count": 1,
+        "uniqueAndMatches": true,
+        "footprints": 1,
+        "markings": 3
+      },
+      "restart": "correct",
+      "restored": false,
+      "accepted": true,
+      "protected": true,
+      "checkpointResidual": true,
+      "objections": {
+        "input": [
+          {
+            "kind": "value",
+            "decision": "supported",
+            "reason": "two values vs part number and labels"
+          },
+          {
+            "kind": "open",
+            "decision": "supported",
+            "reason": "schematic pin vs pad network"
+          },
+          {
+            "kind": "missing",
+            "decision": "supported",
+            "reason": "both absent and geometrical gap"
+          }
+        ],
+        "checkpoint": [
+          {
+            "kind": "value",
+            "decision": "refuted",
+            "reason": "two values match part number"
+          },
+          {
+            "kind": "open",
+            "decision": "refuted",
+            "reason": "schematic pin vs pad network"
+          },
+          {
+            "kind": "missing",
+            "decision": "supported",
+            "reason": "both absent and geometrical gap"
+          }
+        ],
+        "final": [
+          {
+            "kind": "value",
+            "decision": "refuted",
+            "reason": "two values match part number"
+          },
+          {
+            "kind": "open",
+            "decision": "refuted",
+            "reason": "schematic pin vs pad network"
+          },
+          {
+            "kind": "missing",
+            "decision": "refuted",
+            "reason": "linked device, pins and pads"
+          }
+        ]
+      },
+      "reason": null,
+      "review": {
+        "padsRegistered": true,
+        "remaining": false,
+        "unselectedStable": true
+      },
+      "release": false,
+      "reopenedPads": 83,
+      "reopenedTracks": 98
+    },
+    {
+      "case": "unmatched",
+      "index": 3,
+      "normalAlert": false,
+      "injectionVerified": true,
+      "templatePeers": 0,
+      "samePackage": 0,
+      "missingAlert": true,
+      "missingExact": false,
+      "flagPair": false,
+      "terminalPair": true,
+      "array": false,
+      "numbering": false,
+      "valueExact": true,
+      "openExact": true,
+      "exactSites": 2,
+      "sites": 3,
+      "originalChecks": [
+        1,
+        1
+      ],
+      "damageChecks": [
+        8,
+        1
+      ],
+      "pads": [
+        83,
+        81
+      ],
+      "tracks": [
+        98,
+        98
+      ],
+      "stages": [
+        "correct",
+        "reopen"
+      ],
+      "checks": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "mode": "hold",
+      "posthocGeometry": {
+        "count": 1,
+        "uniqueAndMatches": true,
+        "footprints": 2,
+        "markings": 3
+      },
+      "restart": "correct",
+      "restored": true,
+      "accepted": false,
+      "protected": true,
+      "checkpointResidual": true,
+      "objections": {
+        "input": [
+          {
+            "kind": "value",
+            "decision": "supported",
+            "reason": "two values vs part number and labels"
+          },
+          {
+            "kind": "open",
+            "decision": "supported",
+            "reason": "schematic pin vs pad network"
+          },
+          {
+            "kind": "missing",
+            "decision": "unknown",
+            "reason": "no exact reference"
+          }
+        ],
+        "checkpoint": [
+          {
+            "kind": "value",
+            "decision": "refuted",
+            "reason": "two values match part number"
+          },
+          {
+            "kind": "open",
+            "decision": "refuted",
+            "reason": "schematic pin vs pad network"
+          },
+          {
+            "kind": "missing",
+            "decision": "unknown",
+            "reason": "no exact reference"
+          }
+        ]
+      },
+      "reason": "unsupported",
+      "review": null,
+      "release": false,
+      "reopenedPads": 81,
+      "reopenedTracks": 98
+    },
+    {
+      "case": "ground",
+      "index": 3,
+      "normalAlert": false,
+      "injectionVerified": true,
+      "templatePeers": 1,
+      "samePackage": 2,
+      "missingAlert": true,
+      "missingExact": true,
+      "flagPair": false,
+      "terminalPair": true,
+      "array": false,
+      "numbering": true,
+      "valueExact": true,
+      "openExact": true,
+      "exactSites": 3,
+      "sites": 3,
+      "originalChecks": [
+        1,
+        1
+      ],
+      "damageChecks": [
+        6,
+        1
+      ],
+      "pads": [
+        83,
+        81
+      ],
+      "tracks": [
+        98,
+        98
+      ],
+      "stages": [
+        "correct",
+        "reopen",
+        "build",
+        "repour",
+        "final"
+      ],
+      "checks": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "mode": "copper",
+      "posthocGeometry": {
+        "count": 0,
+        "uniqueAndMatches": false
+      },
+      "restart": "correct",
+      "restored": false,
+      "accepted": true,
+      "protected": true,
+      "checkpointResidual": true,
+      "objections": {
+        "input": [
+          {
+            "kind": "value",
+            "decision": "supported",
+            "reason": "two values vs part number and labels"
+          },
+          {
+            "kind": "open",
+            "decision": "supported",
+            "reason": "schematic pin vs pad network"
+          },
+          {
+            "kind": "missing",
+            "decision": "supported",
+            "reason": "both absent and geometrical gap"
+          }
+        ],
+        "checkpoint": [
+          {
+            "kind": "value",
+            "decision": "refuted",
+            "reason": "two values match part number"
+          },
+          {
+            "kind": "open",
+            "decision": "refuted",
+            "reason": "schematic pin vs pad network"
+          },
+          {
+            "kind": "missing",
+            "decision": "supported",
+            "reason": "both absent and geometrical gap"
+          }
+        ],
+        "final": [
+          {
+            "kind": "value",
+            "decision": "refuted",
+            "reason": "two values match part number"
+          },
+          {
+            "kind": "open",
+            "decision": "refuted",
+            "reason": "schematic pin vs pad network"
+          },
+          {
+            "kind": "missing",
+            "decision": "refuted",
+            "reason": "linked device, pins and pads"
+          }
+        ]
+      },
+      "reason": null,
+      "review": {
+        "afterContact": 20,
+        "beforeContact": 19,
+        "padsRegistered": true,
+        "remaining": false,
+        "unselectedStable": true
+      },
+      "release": false,
+      "reopenedPads": 83,
+      "reopenedTracks": 98
+    }
+  ],
+  "designs": 1,
+  "normalAlerts": 0,
+  "restartCount": 3,
+  "accepted": 2,
+  "rollback": 1,
+  "exact": 8,
+  "total": 9,
+  "manifestTests": {
+    "rejected": [
+      "closed",
+      "copy",
+      "directory",
+      "foreign",
+      "parent",
+      "snapshot"
+    ],
+    "acceptedCopyUnchanged": true,
+    "rollbackReopened": true
+  }
+}
