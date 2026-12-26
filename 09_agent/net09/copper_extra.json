@@ -1,0 +1,89 @@
+{
+  "StickHub": {
+    "counts": {
+      "cachedPolygons": 11,
+      "customPads": 2,
+      "ovalNPTH": 1,
+      "pads": 273,
+      "traceArcs": 180,
+      "vias": 87,
+      "zones": 5
+    },
+    "localClearance": {
+      "disconnectedPadNets": 1,
+      "layer": "B.Cu",
+      "marginMM": 0.1,
+      "missingPadLinks": 1,
+      "regionsTouched": 1
+    },
+    "releaseReady": false,
+    "sha256": "eee1c88ee02d0101851c50e430fd98b18440ed828d633e6e3973a07cda1d34ce",
+    "withFill": {
+      "apparentSpokePads": 1,
+      "components": 47,
+      "crossNetPairs": 0,
+      "disconnectedPadNets": 0,
+      "emptyIslands": 0,
+      "fillContacts": 448,
+      "floatingFillGroups": 0,
+      "missingPadLinks": 0,
+      "mixedComponents": 0,
+      "padFillTouches": 103
+    },
+    "withoutFill": {
+      "apparentSpokePads": 0,
+      "components": 80,
+      "crossNetPairs": 0,
+      "disconnectedPadNets": 1,
+      "emptyIslands": 0,
+      "fillContacts": 0,
+      "floatingFillGroups": 0,
+      "missingPadLinks": 33,
+      "mixedComponents": 0,
+      "padFillTouches": 0
+    }
+  },
+  "pic_programmer": {
+    "counts": {
+      "cachedPolygons": 3,
+      "customPads": 2,
+      "excludedCopperGraphics": 19,
+      "pads": 240,
+      "vias": 6,
+      "zones": 1
+    },
+    "localClearance": {
+      "disconnectedPadNets": 1,
+      "layer": "B.Cu",
+      "marginMM": 0.1,
+      "missingPadLinks": 1,
+      "regionsTouched": 1
+    },
+    "releaseReady": false,
+    "sha256": "470e9b32954f3c92e1c74c5b4c29934adf28b6fd60f504803942466163da99d9",
+    "withFill": {
+      "apparentSpokePads": 38,
+      "components": 115,
+      "crossNetPairs": 0,
+      "disconnectedPadNets": 0,
+      "emptyIslands": 0,
+      "fillContacts": 42,
+      "floatingFillGroups": 0,
+      "missingPadLinks": 0,
+      "mixedComponents": 0,
+      "padFillTouches": 40
+    },
+    "withoutFill": {
+      "apparentSpokePads": 0,
+      "components": 154,
+      "crossNetPairs": 0,
+      "disconnectedPadNets": 1,
+      "emptyIslands": 0,
+      "fillContacts": 0,
+      "floatingFillGroups": 0,
+      "missingPadLinks": 39,
+      "mixedComponents": 0,
+      "padFillTouches": 0
+    }
+  }
+}

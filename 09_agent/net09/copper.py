@@ -56,6 +56,27 @@ def area_parts(g):
 def pad_outline(pad, center):
     kind = str(pad[3])
     w,h = pos(pad,"size")
+    if kind == "custom":
+        opts, = nodes(pad,"options")
+        prims = field(pad,"primitives")
+        if str(field(opts,"anchor",[""])[0]) != "rect" or not prims:
+            raise ValueError("unsupported custom pad anchor")
+        shapes = [box(-w/2,-h/2,w/2,h/2)]
+        for item in prims:
+            if (str(item[0]) != "gr_poly" or field(item,"width") != [0]
+                    or str(field(item,"fill",[""])[0]) != "yes"):
+                raise ValueError("unsupported custom pad primitive")
+            pts, = nodes(item,"pts")
+            if len(nodes(pts,"xy")) != len(pts)-1:
+                raise ValueError("nonlinear custom pad polygon")
+            polygon = Polygon([x[1:] for x in nodes(pts,"xy")])
+            if not polygon.is_valid:
+                raise ValueError("invalid custom pad")
+            shapes.append(polygon)
+        poly = union_all(shapes)
+        if poly.geom_type != "Polygon":
+            raise ValueError("split custom pad")
+        return orient(poly,pad,center)
     if kind == "circle":
         return Point(center).buffer(w/2,quad_segs=32)
     if kind == "oval":
@@ -72,6 +93,10 @@ def pad_outline(pad, center):
     else:
         core = box(-x,-y,x,y)
     poly = core.buffer(r,quad_segs=24) if r else core
+    return orient(poly,pad,center)
+
+
+def orient(poly,pad,center):
     at = field(pad,"at")
     a = float(at[2]) if len(at)>2 else 0
     return affinity.translate(affinity.rotate(poly,-a,origin=(0,0)),*center)
@@ -148,6 +173,32 @@ def graph(pieces):
                 missingPadLinks=sum(len(k)-1 for k in nets.values()))
 
 
+def curved_trace(a,mid,b):
+    """Tessellate a directed three-point arc with <= 0.0001 mm chord error."""
+    u,v = mid[0]-a[0],mid[1]-a[1]
+    x,y = b[0]-a[0],b[1]-a[1]
+    det = 2*(u*y-v*x)
+    if abs(det)<1e-12:
+        raise ValueError("degenerate arc")
+    m,n = u*u+v*v,x*x+y*y
+    cx,cy = a[0]+(m*y-v*n)/det, a[1]+(u*n-m*x)/det
+    r = math.hypot(cx-a[0],cy-a[1])
+    angles = [math.atan2(q-cy,p-cx) for p,q in (a,mid,b)]
+    points = [a]
+    for left,right,end in zip(angles,angles[1:],(mid,b)):
+        delta = (right-left)%math.tau
+        if det<0:
+            delta -= math.tau
+        count = max(1,math.ceil(abs(delta)*math.sqrt(r/.0008)))
+        if count>10000:
+            raise ValueError("arc precision limit")
+        for i in range(1,count):
+            t = left+i*delta/count
+            points.append((cx+r*math.cos(t),cy+r*math.sin(t)))
+        points.append(end)
+    return LineString(points)
+
+
 def geometry(raw):
     board = sexpdata.loads(raw.decode("utf-8-sig"))
     if str(board[0])!="kicad_pcb":
@@ -169,8 +220,11 @@ def geometry(raw):
             raise ValueError("unknown layer")
         pieces.append(Piece(layer,net(x),g,kind,barrel))
 
-    if nodes(board,"arc"):
-        raise ValueError("unsupported track arcs")
+    for t in nodes(board,"arc"):
+        width, = field(t,"width")
+        curve = curved_trace(pos(t,"start"),pos(t,"mid"),pos(t,"end"))
+        add(t,field(t,"layer")[0],"trace",curve.buffer(width/2,quad_segs=24))
+        stats["traceArcs"]+=1
     for t in nodes(board,"segment"):
         a,b = pos(t,"start"),pos(t,"end")
         width, = field(t,"width")
@@ -178,10 +232,16 @@ def geometry(raw):
 
     def drilled(x,layers,center):
         drill = field(x,"drill")
-        if len(drill)!=1 or not isinstance(drill[0],(int,float)):
+        if len(drill)==1 and isinstance(drill[0],(int,float)):
+            bore = Point(center).buffer(drill[0]/2,quad_segs=24)
+        elif (len(drill)==3 and str(drill[0])=="oval" and str(x[0])=="pad"
+              and str(x[2])=="np_thru_hole" and str(x[3])=="oval" and tuple(drill[1:])==pos(x,"size")):
+            bore = pad_outline(x,center)
+            stats["ovalNPTH"]+=1
+        else:
             raise ValueError("unsupported drill")
         for layer in layers:
-            drills[layer].append(Point(center).buffer(drill[0]/2,quad_segs=24))
+            drills[layer].append(bore)
 
     def check_layers(x):
         if str(field(x,"remove_unused_layers",["no"])[0])=="yes" or nodes(x,"padstack"):
@@ -211,6 +271,8 @@ def geometry(raw):
             if "*.Cu" not in active and not set(active).intersection(layers):
                 continue
             g = pad_outline(p,center)
+            if str(p[3])=="custom":
+                stats["customPads"]+=1
             if plated:
                 if "*.Cu" not in active:
                     raise ValueError("nonstandard drill span")

@@ -1,0 +1,125 @@
+{
+  "sourceUnchanged": true,
+  "sessionsClosed": true,
+  "distinctLayouts": 2,
+  "boards": {
+    "board1": {
+      "counts": {
+        "components": 2,
+        "pads": 36,
+        "lines": 16,
+        "arcs": 0,
+        "vias": 0,
+        "nets": 16
+      },
+      "pours": 0,
+      "fills": 0,
+      "events": [
+        {
+          "mode": "single",
+          "gaps": 1,
+          "open": 40,
+          "restored": 38,
+          "fills": [
+            0,
+            0
+          ]
+        },
+        {
+          "mode": "pair",
+          "gaps": 2,
+          "open": 42,
+          "restored": 38,
+          "fills": [
+            0,
+            0
+          ]
+        }
+      ],
+      "erc": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "drc": [
+        38,
+        38,
+        38,
+        38
+      ],
+      "layout": "5a1e7e99272e411c1e736c737b9186163f04d35f716f14490ddce5323d68e7b5",
+      "reopened": true,
+      "unselectedLineChanges": [
+        0,
+        0,
+        0
+      ],
+      "unchangedOutsideSelection": true,
+      "copperEquivalent": true,
+      "sameSegments": true,
+      "strict": true,
+      "reopenedLines": 16,
+      "releaseReady": false
+    },
+    "board3": {
+      "counts": {
+        "components": 33,
+        "pads": 83,
+        "lines": 98,
+        "arcs": 0,
+        "vias": 0,
+        "nets": 17
+      },
+      "pours": 1,
+      "fills": 1,
+      "events": [
+        {
+          "mode": "single",
+          "gaps": 1,
+          "open": 3,
+          "restored": 1,
+          "fills": [
+            1,
+            1
+          ]
+        },
+        {
+          "mode": "pair",
+          "gaps": 2,
+          "open": 5,
+          "restored": 1,
+          "fills": [
+            1,
+            1
+          ]
+        }
+      ],
+      "erc": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "drc": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layout": "efa93e8cdcd499d46f36afef9f548164a1f3f40c7455fbb77979c4dcb584a61a",
+      "reopened": true,
+      "unselectedLineChanges": [
+        0,
+        1,
+        1
+      ],
+      "unchangedOutsideSelection": false,
+      "copperEquivalent": true,
+      "sameSegments": false,
+      "strict": false,
+      "reopenedLines": 97,
+      "releaseReady": false
+    }
+  }
+}
