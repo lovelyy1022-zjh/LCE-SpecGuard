@@ -1,0 +1,145 @@
+{
+  "protocol": "source-only sensitivity analysis, separate from original sample",
+  "manifest": "b003a90b4979430e3eb556117cdaa44b59a99543b6bfd913994d05ca0f9ddc2c",
+  "historicalRepositories": 833,
+  "comparisons": 10062,
+  "omit": [
+    "p03",
+    "p09",
+    "p10"
+  ],
+  "omitIncludingPlatform": [
+    "p03",
+    "p09",
+    "p10",
+    "p12"
+  ],
+  "pairs": [
+    {
+      "ids": [
+        "p03"
+      ],
+      "kind": "sameDeviceToken",
+      "deviceTokens": [
+        "nrf24l01"
+      ],
+      "prefix": [
+        "transceiver",
+        "breakout",
+        "nrf24l01"
+      ],
+      "repos": [
+        "sparkfun/Transceiver_Breakout-nRF24L01",
+        "sparkfun/Transceiver_Breakout-nRF24L01_RP-SMA"
+      ],
+      "sameBatch": false,
+      "counts": [
+        {
+          "connectedRefs": 23,
+          "rcRefs": 12,
+          "icRefs": 2,
+          "signals": 18,
+          "eligible": 12
+        },
+        {
+          "connectedRefs": 20,
+          "rcRefs": 12,
+          "icRefs": 2,
+          "signals": 18,
+          "eligible": 12
+        }
+      ],
+      "sameCounts": false,
+      "sameCommit": false,
+      "sameFiles": {
+        "sch": false,
+        "brd": false
+      }
+    },
+    {
+      "ids": [
+        "p12"
+      ],
+      "kind": "sharedPlatformBlock",
+      "deviceTokens": [],
+      "prefix": [
+        "edison"
+      ],
+      "repos": [
+        "sparkfun/Edison_UART_Block",
+        "sparkfun/edison_i2c_breakout_block"
+      ],
+      "sameBatch": false
+    },
+    {
+      "ids": [
+        "p12"
+      ],
+      "kind": "sharedPlatformBlock",
+      "deviceTokens": [],
+      "prefix": [
+        "edison"
+      ],
+      "repos": [
+        "sparkfun/Edison_UART_Block",
+        "sparkfun/edison_oled_block"
+      ],
+      "sameBatch": false
+    },
+    {
+      "ids": [
+        "p12"
+      ],
+      "kind": "sharedPlatformBlock",
+      "deviceTokens": [],
+      "prefix": [
+        "edison"
+      ],
+      "repos": [
+        "sparkfun/Edison_UART_Block",
+        "sparkfun/edison_pi_block"
+      ],
+      "sameBatch": false
+    },
+    {
+      "ids": [
+        "p09",
+        "p10"
+      ],
+      "kind": "sameThreeTokenPrefix",
+      "deviceTokens": [],
+      "prefix": [
+        "breadboard",
+        "power",
+        "supply"
+      ],
+      "repos": [
+        "sparkfun/Breadboard_Power_Supply_5V_3.3V",
+        "sparkfun/Breadboard_Power_Supply_Stick_5V-3.3V"
+      ],
+      "sameBatch": true,
+      "counts": [
+        {
+          "connectedRefs": 17,
+          "rcRefs": 7,
+          "icRefs": 1,
+          "signals": 9,
+          "eligible": 7
+        },
+        {
+          "connectedRefs": 23,
+          "rcRefs": 7,
+          "icRefs": 1,
+          "signals": 9,
+          "eligible": 7
+        }
+      ],
+      "sameCounts": false,
+      "sameCommit": false,
+      "sameFiles": {
+        "sch": false,
+        "brd": false
+      }
+    }
+  ]
+}

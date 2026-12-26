@@ -1,0 +1,3733 @@
+{
+  "version": "rescan09/v1",
+  "history": {
+    "inventory": {
+      "3dd5bc58994a4b06040c9c644359ef22d374ceac": {},
+      "2d5b88014a0d647c443909ca47dbe41caa7e8dc0": {},
+      "9e59fe3cd1ea37aa6caaf5780fa80956e6ccd74b": {
+        "Adafruit Grand Central M4 Express rev B.brd": "7adc8d39c08c1551c4308ce6b2b27081df919c07dbd8185815f4bc3adfd043f7",
+        "Adafruit Grand Central M4 Express rev B.sch": "f7bd56b9925061a307c87d61cc0d8692397a725befe0adcf7ec06a2abdc82aff"
+      },
+      "a6feea0020a168ff8686f5dd5cdf0f7a252b982b": {
+        "Hardware/Lumenati_90R.sch": "1f37f561f91f8b0eeeaf32d9fbc89f010c05006697440d0293e914fc0244470b"
+      },
+      "ff682d3ec628a3553b9e54831d7d3ba879f8f8e5": {
+        "Hardware/Pi_Block.brd": "882774ee497b60fb7662b81590e0e3f687b11c9d337a1c15bd49b4f2d7b1d8f2",
+        "Hardware/Pi_Block.sch": "b1abaa01231246cb77305289d3f680a317c8a8b8fee7e5e042b4b937ae954c06",
+        "Production Files/Pi_Block-GiantPanel-v10.brd": "6a7d3e5d97f22510979298e74d5f4bd10c403bcddff0370765658d61cf1e269a",
+        "Production Files/Pi_Block-Panel-v10.brd": "75edd21c269ef16a97860562d05499348158261cea9365a46241e1baeadfbcdd"
+      },
+      "40c4e91795fd0ff51ad8a57d3bb4a0057dd15d5c": {},
+      "6ff8320a7a7ee6db94fa60809b415f70009c8b32": {
+        "Hardware/nRF2401A-Trace-v13.sch": "bfc8b1789c78b2767ce93f5047c0d4e4c6b0ba64f6f47afc85fcae92993139c1",
+        "Hardware/nRF2401A-Trace.brd": "9706b7f6870179c16f4342e63a4820d5e64509a2373c148aac158c952aab4206"
+      },
+      "47ff9d8588a4b841b6d0a1efa42fc9275463c16e": {
+        "Adafruit Verter TPS63060 2A BoostBuck.brd": "a502c47d76176d0ad4d87fde9a5014352116ec9f48de4e06cf53f20b6e70edfd",
+        "Adafruit Verter TPS63060 2A BoostBuck.sch": "64da290fb975b669352cf63e2c187b6d28431df4864f31dc31252d978b1784e5"
+      },
+      "90d9aa7ba3f892fd4adb31815c99ede26c10757c": {
+        "Adafruit PyPortal Pynt.brd": "aa7f2abd938c370cd0e93b7e4af267845e8d1dd9ae239a2cf17825dc5e51c796",
+        "Adafruit PyPortal Pynt.sch": "d089ae945899d4559d3469a05f99f2159957d6b589ea9cd59ff305ff42f08218",
+        "Adafruit PyPortal Titano.brd": "352e2b6da8c7c2412d1f52e2c658d770e3962df8b4f29cc15d771e365dcd3b2d",
+        "Adafruit PyPortal Titano.sch": "cbcd8b5efc0c20de6fc3550407728baf4d49189e4b4482019a5da1e0375fc7bf",
+        "Adafruit PyPortal.brd": "3ab4ccad5c199c688f1c048c3a171134b6a2de7729d96bd02621de6e355b3643",
+        "Adafruit PyPortal.sch": "e6fc1077994e71ae5d1c4b1b7e4f08d78760206d7642426b6e436a317a8f1a0d"
+      },
+      "eadcc30132b2f58532b5c2f24138491a75bc0b61": {},
+      "c58c948ae9ebcf335d19d785b63d085f71195fe9": {
+        "Hardware/LilyPad_Temperature_Sensor.brd": "7fe4de065d521f90b092f99efa2f817dc1f476136aed78246a399e6c2e19efa0",
+        "Hardware/LilyPad_Temperature_Sensor.sch": "e55da6df9e14c2700bc47df1741e33b464a51c46c7321cad0bde43aa9279f320"
+      },
+      "24782f048a7a7b2bca25f557da86fbf45c940d5d": {
+        "Hardware/LilyPad_Protoboard_Small.brd": "24b90882397e4208d4b8f3db48a8be67a4b918f82eff103b223db5f12e85fb96",
+        "Hardware/LilyPad_Protoboard_Small.sch": "7ed4bdf8faae779659562f3de959977534035f6140e5284dc0a0a8f477512137"
+      },
+      "39b20cc3a9a1b1163f14fdfb8812c754926734c8": {},
+      "7f440f31f34d1a5276297e4d6c9a606be63007f1": {
+        "Hardware/Spectacle_Motion_Board.brd": "09101f77cdba304f5fdbbe77126ea830341666ab8a18f6881eed7c2488503f71",
+        "Hardware/Spectacle_Motion_Board.sch": "286c8e4303258f400f3904bc2e0b3412b41a0017b8afd3dfd4f27c6db392bc6e",
+        "Production/13465-Spectacle_Motion_Board-panel.v10.brd": "da0d44aad47a181a09a3e4341479051b48a34dc760fa23a40506245cd3d997ed"
+      },
+      "7b570b683977344c6326c91de085fa2087e38a5d": {
+        "Adafruit USB Serial Char LCD.brd": "9758fa6960e0f0ef98a519476287bdc4c5405486ce1fb91e81edc08febc4bce0",
+        "Adafruit USB Serial Char LCD.sch": "d845ca1d6772b7814f0d6792fa02ba76abb163d17e31d71ba0ffcaa9ce849208"
+      },
+      "09248dcfb81ee6ed241ffa9d6cb2a6793885dbf3": {},
+      "eb022866b738f738971172c8725546e7b221369f": {
+        "Adafruit CH9102F.brd": "210bf179614c7d111edf135b1b49dba4d0d21fad38688f27133298880928af13",
+        "Adafruit CH9102F.sch": "9508a2b89bbb403e43e1b850dfa9a986e75b5c08f419f2885610413d509e1821"
+      },
+      "e2a85759d3b85907b3c2422f3c140d6bb45390d7": {
+        "Adafruit VL53L1X.brd": "592e231f3c91e05bf92ff5940062d8f59d4b8f6984e1db51e58a6d60c5faf6d4",
+        "Adafruit VL53L1X.sch": "7ed27e02880bf1afe3df2329b77dc40caf0808b40e6ec2025db270ffb24c6a1a"
+      },
+      "de475b8aede92ff30e66671ded9ec015fc0df6ba": {
+        "Adafruit VL53L4CD.brd": "1337c456f84bd293f373b6cd54446571d814e987d21461f0d168223b28bc02c9",
+        "Adafruit VL53L4CD.sch": "7f2992ebf5d1fe9b1a3863b040e0002245f74e66e19ad1339c6d10314c4e1391"
+      },
+      "2d2e6ea5e7ed23f049389dab598643fbaf242440": {
+        "PiGRRL-ButtonPCB.brd": "f7bb5c5c56e10110040e6bd4dcca505081f185c045ccdbac96d494ba59c541bc",
+        "PiGRRL-ButtonPCB.sch": "719e8153dc01443a64db3f079cbc21bc832affcbace60cf2e096a6ef34722b40",
+        "PiGRRL_Zero_buttonpad.brd": "d75eec637a1daebc9deedabfc4761fcdc5523599c1ae6f5900ef7f68e5329913",
+        "PiGRRL_Zero_buttonpad.sch": "d34702c578897c93946c3b3dccf9898e002be3f6a809167b434ebce429daa33a"
+      },
+      "a3a78504780ae9dec4596f87e519a06a8837155f": {
+        "Hardware/Teensy_3_1 XBee _Adapter.brd": "78273d8e6c30e6e8f8a25297ca05763c17c890ae6ecef73b9dc362465d42a3a0",
+        "Hardware/Teensy_3_1 XBee _Adapter.sch": "2be012f583b6c26eae000eb9184208b51e121d02f494c7473839e0f4965f65d5",
+        "Production/Teensy_3_1_XBee Adapter_Panel_v10.brd": "16a9c1e70a30c5baf0e71d7db9c9180a7a9e0a9cae105f32fc49b298a4b1cb1e"
+      },
+      "d0a09ec3911a96ee79e2ae4074cf84989fd338f9": {},
+      "87ab89a043b8c01b602eeaf1bcf08474abe0336d": {
+        "Adafruit Circuit Playground Bluefruit.brd": "c037e94f46267b505a3878940f1563721355cd6bba7cfe5271e011f44767f3aa",
+        "Adafruit Circuit Playground Bluefruit.sch": "6ec55610e3d4381a3a7e5ad024e19b69b1c5c5236c28321a0d3038a1cf233086"
+      },
+      "5ab91c0ff1096f7e9ddcd28940336250b9781375": {
+        "Production Files/11872_sound-detector-big.panel-v11.brd": "4c44b79556d08603ba001edb3fa17ea30df8632e0d4830a8521da8f0972f17ad",
+        "Production Files/sound-detector-panel-v11.brd": "ca37156f4fc8b79399479d6ba9107e94aa73312afc131ca0986145ca3ce2e39e",
+        "hardware/sound-detector.brd": "4e55c1eb8f4926172e6493d8e51c73fcc45fe2fc3f70dd429b2d2bf414efb34b",
+        "hardware/sound-detector.sch": "677ec57dd5ea4e0dcfd7a768e3bad2a0fa954a5087b82cc4cfb47571222db9ff"
+      },
+      "413ce0dd8db9915a982eab83b68ea9a01c70db77": {
+        "Adafruit EyeLights LED Glasses Driver.brd": "eed0c1a1f11dabfc6c2b1eb9a29c30b03fb2d641131c260d56f74eb02acafda0",
+        "Adafruit EyeLights LED Glasses Driver.sch": "d20b872bced09ba9d796b723a76d6a16d5e5921a97e2b9ae634ae83b164dae9b",
+        "Adafruit EyeLights LED Glasses.brd": "02125224de96e661674e80bee749f318eb42c7da11250ba63f705d65cadf8fc1",
+        "Adafruit EyeLights LED Glasses.sch": "2bba51d5947a40957d2d149c14640b98c09633581add534d7d07dab695a06b26"
+      },
+      "51f2d1a6633f3626a86952b0f7dd4badd72b1b6b": {},
+      "0636188ddf8206d166b9859e9f18d2bb62e65999": {},
+      "8e287e0d06293984a3c2b4e14180830dda2e3acc": {
+        "Adafruit VL53L4CX.brd": "670e3e878c6fe85aa93e0b2f8b2983412aeb366be20b46bc2fbe26d1ba20e695",
+        "Adafruit VL53L4CX.sch": "7f2992ebf5d1fe9b1a3863b040e0002245f74e66e19ad1339c6d10314c4e1391"
+      },
+      "11a5d518bac2d73989a15c8c9e2dcd97611ef6ab": {
+        "Adafruit USB Type C Plug Breakout.brd": "b80c3e751655f75034cd39061f65298ff1a800066df9b829f6c1d06be1bacac5",
+        "Adafruit USB Type C Plug Breakout.sch": "b417ed13c1c357af47d92626c57effb6ec1cacc462be3bd32a5abf47ae53d0b1"
+      },
+      "53c602e97d82ec5722f49521e3dbe6c71da10422": {
+        "Adafruit HUSB238 USB-C PD Breakout.brd": "5c99400328f11ad21f835db0b2ade5e4f43ff88045cffdbcf1c84359ce222794",
+        "Adafruit HUSB238 USB-C PD Breakout.sch": "168a2b2ddd13106b3bd2ce152771a7b43c39b9f6881d9f3ba6ca37db06dc9e96"
+      },
+      "fcb0f12bb62142336634dfb3a8a8ffc5c15bb90e": {
+        "Adafruit_Breadboard_NeoPixel.brd": "0992ebc56e332a783d2c930136177dc28b54698957433717e1587d3e701c7e26",
+        "Adafruit_Breadboard_NeoPixel.sch": "817dde498d1a961e7c7aab88694b859575d9785b94818a5b1f3ba9f92758b2c0"
+      },
+      "410f330652adf6d18da32f48d73485ba5d7a322d": {
+        "Hardware/ZX_Gesture_Sensor_SMD.brd": "407eda2feffebf987badcbe16c704a72a6a301e82c7cb460c8078db2718cc71d",
+        "Hardware/ZX_Gesture_Sensor_SMD.sch": "ed522e08f7bf745c5bf8641a9da7ce1589360054a3392ae9abe0fe72e5e55a65",
+        "Production/12003-ZX_Gesture_Sensor_SMD-panel-.v10.brd": "12683ab59c9fc32eb40aeb40b011dcda4097c47ae0a146629874370f3da181bf"
+      },
+      "42134985243912d4803d1ff985458e44d11f1ee0": {
+        "Hardware/SparkFun_STUSB4500_USB-PD.brd": "0374382c148b9cdc5aaa05af364bee6e7597a6b91e7a6938ab3964815aa81603",
+        "Hardware/SparkFun_STUSB4500_USB-PD.sch": "7259a2bdeb7dce838237755e35495d328c0cde28770295a53bb47a2cd1587861"
+      },
+      "225d54ede9570e090363a8ec88a6815e68536534": {},
+      "2962c0cb972e031d070303bbeda3ed95a2098951": {
+        "Adafruit Circuit Playground Express.brd": "3f7d4965962adae25659f97c6f5be85897ae6740108ef3fd1e4eadd7742d9690",
+        "Adafruit Circuit Playground Express.sch": "7d3dadba8147bb3239c5a4c3401fd8a17fd65bc106498505477086b0ae4dd077"
+      },
+      "4646af3c08884bc62905b49d4bd7e6d80f458d17": {
+        "Hardware/LTC4150_BOB.brd": "f65e5214238d3aa6f6e00fca51c94da043262cfe4848fcd715f3946c88bb47d5",
+        "Hardware/LTC4150_BOB.sch": "c8507ae3b6d87ed095e09789332d456315d3df452ac6a1ecc8c3105928e2e00d",
+        "Production Files/LTC4150_BOB-Panel-v10.brd": "daf10f0a09a1bbf551fdd11d224f05f7766c8b3dcaf60192dd3b148bb5e43ffe"
+      },
+      "b4f7d71c2f54b84703f9b98c9acad8d709c038a9": {
+        "Hardware/SparkFun_BadgerArray.brd": "dc72892b7a826abc3dcc5a34d5090516a282c46f9a7ff1251d66aaee811dbb39",
+        "Hardware/SparkFun_BadgerArray.sch": "0cd9290ca54ed258d9feb0fba9ef5b7b04d2d30b4df97b44ead00b56e4e87d9e",
+        "Production/SparkFun_LED_Array_8x7_Charlieplex-Panel-v10.brd": "ce157c831422002a8da514ca94886da386345eb17acc1d710efab199b97578d0"
+      },
+      "d3f2e25c4f9211553e32b36ffce03212f414ead3": {
+        "Adafruit Wii Nunchuck Breakout Adapter.brd": "c4546fc875dfbe4e2075f1feab40bdafde7e62b77d1d9abbef205d43a66010fc",
+        "Adafruit Wii Nunchuck Breakout Adapter.sch": "387dbc551eda8927a2ace91a9968cc9a16c0c566d7d8264e9e850219325e4e20"
+      },
+      "56dc3b26c14a202ee8db53184b9ac5c2ba787e03": {
+        "Adafruit SHT4x Trinkey.brd": "44a683b77c8f0ddedba67233d9971b72323b304ef40731590fea13f5c659395c",
+        "Adafruit SHT4x Trinkey.sch": "b04262783803ebb565f3adcdc5e312418473f006c6219bcf9f8a465c664b38aa"
+      },
+      "24076afe1a14927e0a7cc2fb2cabb8cb0a7cdd27": {
+        "Adafruit Hallowing M4.brd": "09cf259848c308a9d2783e053de8d17dadc349d42cf11c545a7b23a345fa6dd3",
+        "Adafruit Hallowing M4.sch": "c780bc98427605009974cb4c9a982c4a733614542cd2752ae5e502b9684d525e"
+      },
+      "f44971c3259ce05d7f92f7632f8ebb7c27dbceff": {},
+      "ac886c5792dd29ff6c0f1a263ab7c3f77ccaebf3": {
+        "Adafruit MONSTER M4SK.sch": "cd320ec0d07617b8eb838b9916a3bbbe729626ee1a35a5616ff36a96f3980ddb"
+      },
+      "c8e28313e50278649ba308fe26abd6c183416fc1": {},
+      "1d635d70533c446c925ec77240370cfee4fba7ad": {
+        "Metro Mini 328 V2 - STEMMA QT.brd": "ca07cb15e82b465354b43ed4b78f29fe992ec81fdf850f2518d7823699516e2c",
+        "Metro Mini 328 V2 - STEMMA QT.sch": "76a054aa8fd03c079976590528368323e2a5d7f8b0d112c3d2663054424eb3fc",
+        "Metro Mini Rev A.brd": "e19f74b75e244793d5aa2c15bbc9c316433172c06df3e079d2e484bec036f51c",
+        "Metro Mini Rev A.sch": "e0296e1b567508108419902285890406f078dad9528d598819a6dcc0c33bc1bd",
+        "Metro Mini Rev B.brd": "3653921fd55dc20205625128915a379832397da6534df40eadaebc9c5d1a9e04",
+        "Metro Mini Rev B.sch": "63affd89ed783f798f51bec79c3dd81a62d2716dd39e1afd6e99142a43dcbee1",
+        "Metro THM+LDO Rev B.brd": "84d9b4eef2b121cddfd4966b18c42cd758f662e44849a11dc21355ed3a81d6a6",
+        "Metro THM+LDO Rev B.sch": "46873594882dd7bae9ccfcbcf873d4e3f08f4d2ae7cea69587b7aca9255b2f7f",
+        "Metro THM+LDO Rev C - CP2104.brd": "683ec429334c86c8da5ffd1286872cacc77376bec9f9b9a67cf85158740fcd84",
+        "Metro THM+LDO Rev C - CP2104.sch": "d88e875f9ca98af6d9212a92f0e5f122f95a76755ee03c5566dc4501dba18f25"
+      },
+      "236d6e79ec916e1cd56b950b063ad0fda0d06765": {
+        "hardware/sparkpunk_sequencer.brd": "3076beaf34a8e372715ab7b9a74e39a21a00cca4bb2d9b9c113320defea0441a",
+        "hardware/sparkpunk_sequencer.sch": "0d6f4c4eda1ac92b636e692c49fe7e2d4bc3792fe9c7b5061a07fc28e3060a8a"
+      },
+      "7a45f900d6ce0c1d60d67a9efbbba6dbd55ef31a": {
+        "Adafruit Sparkle Motion WLED Friend.brd": "6c53d03408e548cd1b6cd2b7afb9a77a93c7f89b330533870b6ad768874e1e42",
+        "Adafruit Sparkle Motion WLED Friend.sch": "afd13602a71467809ec14da7e0e05a57195fea23a556b6a3562d81a8059683ac",
+        "Adafruit Sparkle Motion WLED Friend_Rev D.brd": "38dd7dbc182fa0d136f87b39efe2fd845c5315e6c0a1825695544d2f3e890612",
+        "Adafruit Sparkle Motion WLED Friend_Rev D.sch": "63245b5f0b24baffc181f28b3735ccd80d124e612f0d36b782db7d4a76d69c35"
+      },
+      "4be9e408b1b06ce0b12df49f8929009d31ac610c": {
+        "Adafruit VL53L7CX rev B.brd": "74c518143ef990b078f5b5067fec5650935575cd21e55c17f1ac6ab25885cb8f",
+        "Adafruit VL53L7CX rev B.sch": "8cfe4efb7b6096ed46339bde124e1f72660f96dc47f249752a38e80c3e5326c7"
+      },
+      "d8ab4b0f00c69a9f337a8d697bd15e0b9bae2e25": {
+        "Adafruit MicroLipo Charger v2.brd": "a4514c06ca23227c7ee1c2518c38279245eaa5ec0626643bc8a16ce2a4c100ef",
+        "Adafruit MicroLipo Charger v2.sch": "ee01d96a02671c4667edd65013d7ec646260af6375bfdcb81a07e7f04fec03f7",
+        "Adafruit MicroLipo.brd": "4e70ed986287751ab9a383d47f75e1712cc6c8a83550b9fed5cb42f24c51fcd5",
+        "Adafruit MicroLipo.sch": "34e54ef99c59dc91ebc35f2cc2a0f65756ce876d89333c8f701f6222a066fd01",
+        "Adafruit MicroUSB Lipo.brd": "7cce1568b6d0f97c3eea92b4ebda8b68a5fc9f0d8279fc53cdf2f13c2e28af44",
+        "Adafruit MicroUSB Lipo.sch": "3f56d3e80b3a99c316c9e18cb0c8cec82252752f21afc32f1e684c210a2eb821",
+        "Adafruit MiniLipo.brd": "2960f338bafe1e061a6a50343a305c1f994ab5e7334ec4d519dbbfca73eef125",
+        "Adafruit MiniLipo.sch": "0d51f189a7e156f39b5ae160deb63d95e2d40c577e20ef487d5b9afb96156ee1",
+        "Adafruit USB C microlipo charger.brd": "b8e763aba83878db3fe9ff061a46e61d8c958ce7d2dfae46ad26c27f44c36639",
+        "Adafruit USB C microlipo charger.sch": "9c192a9e6798051c342fc1a4cf98961865ffef42d8c8a86f07fbf9cfe44b5752",
+        "Adafruit protrinket backpack.brd": "833a5700dac40707e15678b797406fa27a0b5c3ed4a20277c2bc704a7cf7ada7",
+        "Adafruit protrinket backpack.sch": "a9b428b092510f49c89abd18161f406528b3ebcdb5ceddf93543127f6248e856"
+      },
+      "8c86130b12cc9c24c73f9aff11e31f6c2832ffec": {},
+      "5d8dc248b63ff39d1ca1ddbf29ea7fc30e9d4278": {
+        "Adafruit-LPS22-Rev-A.brd": "92be560552151bec0d3a5ec653d71fb4ecf4797da6ecefd2197af427493222d1",
+        "Adafruit-LPS22-Rev-A.sch": "18d9df93f1ec01a10648271ed5c8e232e80b56be33f50528004ec9756985d5f1",
+        "Adafruit-LPS25-Rev-A.brd": "e17b4ad4a2f25c2e7441a0a9a7364a44e87db2e6e68de9f874c880d82102cf65",
+        "Adafruit-LPS25-Rev-A.sch": "cfa10b4a8516b307033a8086470a2f0138873a275f012731b8a44de0aa9da11a"
+      },
+      "5eaf87daa95ed151774027371fe393a3ec79ccf4": {
+        "Hardware/LilyPad_LED_5pcs.brd": "622f7e12912fa3d6bf0cfc63c302cda29d295c56e2212410b8f1819a1fc3aabe",
+        "Hardware/LilyPad_LED_5pcs.sch": "6702ff75d374aa6a6fd64d3ffe7b0f001ee6c436bff76a57ed1b0fe8663d36ac",
+        "Production/LilyPad_LED_5pcs_Panel_v10.brd": "a332910a724cbbe70c375455405b0b057e92cca61822fc596a58ec65ce148365"
+      },
+      "d20f59094c1d7a4e9a1747663bc88a6df2e4bed8": {
+        "Hardware/SparkFun_MOSFET_Power_Controller.brd": "971244da9f2c86b71e2753a4f3c90cbcaff4e15aa76e1979e935bf74de7c1dbc",
+        "Hardware/SparkFun_MOSFET_Power_Controller.sch": "c5f8461989f85e7ec4c833128b20eab3d9f3a032fc56ca3e0d470c91a13c7ad5",
+        "Production/SparkFun_MOSFET_Power_Controller_Panel_v10.brd": "15d562f6932558a4190a4f09621bb774402f97f7bae24f23009b7cfe5400d5a6"
+      },
+      "7ea6ecc46f438929c2e8800ec35fe250c6015ec1": {
+        "Hardware/SparkFun_Transceiver_Breakout_RPSMA.brd": "722558ea59e9266e480e13e2349e6ba8baea4d81a7d7a3370c9fa6f497cee517",
+        "Hardware/SparkFun_Transceiver_Breakout_RPSMA.sch": "0e6dd8c05516b6a142c9f7f86df841f31820204a64143a4ffdbd63f6a343d1dc",
+        "Production/SparkFun_Transceiver_Breakout_RPSMA_Panel_v11.brd": "4c8712963910fa5aee2aab4db71c46743cb722064ad9f47591092bc8852b1342"
+      },
+      "49ab70ed5c93c14472054126c281255f1f6c6c38": {
+        "Hardware/SparkFun_LilyPad_Vibe_Board.brd": "db5f660f7e9fb12b7864ea3c54b6e1c28bc012d85345fe9131fb3c0d48234718",
+        "Hardware/SparkFun_LilyPad_Vibe_Board.sch": "adb92a1dda032cdf2e346100e9643f0e5bdb5d1b5a46c9d3b06f15291c2115ff",
+        "Production Files/LilyPad_Vibeboard_Panel_v11.brd": "531f7778e14ebb080575936100de22b2614acc8b58dc5e7b10b3eb05c4c6ec2e"
+      },
+      "87c032da2dbf014200a70f7aa7501fbecdf4b4a9": {
+        "Hardware/GatorParticle.brd": "2db7fe42904a19ac471bf93d326703feae13189458bbe796f67e8895abce9264",
+        "Hardware/GatorParticle.sch": "987a79c4aef71d7d24366f369d2fb7c348d00eb1a4c42bed49d8fbe1324d2285"
+      },
+      "f9be7ef988d5ae79ad58d0e5105dabf0bacab807": {
+        "Adafruit QSPI DIP Breakout.brd": "dcf92de1cdaa3dd5e36297662ec9e5fe0b7178d774ff1e13c043d2a610b83419",
+        "Adafruit QSPI DIP Breakout.sch": "4d7f9e49ba88377cf16a57ee89a64a4019819742fcd07e5c1681ca9156a55341"
+      },
+      "402b17139da4c5e3deb3798019e2605ae2bca9cb": {},
+      "a6fd6571e2b2e369c09d09684e76d13113633360": {},
+      "789d986f34e7949f0477ffd4a9567d1a4c07b310": {
+        "Adafruit Qualia S3 RGB666.brd": "f5d989b22819b861268a9d0d6baa56661835d2029f268c9159ef97b7ddc6e97d",
+        "Adafruit Qualia S3 RGB666.sch": "1e2a679fdf5c6f3b1f469d25276b3f82ba087f9112f9e623fa73fc41246c8e53"
+      },
+      "a47410f6282bd6afe806039041cf7a4f79a1440a": {},
+      "f3bfdeeae2f5d27df6bd22550256a9f3381993dc": {},
+      "252dc09456ee447b3d7eeb4fa99877898503e81a": {
+        "Adafruit Fruit Jam Front Plate.brd": "8b61b956867b5042507a00f3a3a217caa2ad8a5358e6168b041c70412b9fd279",
+        "Adafruit Fruit Jam Front Plate.sch": "5e29e67506608bb52b6898a891914190df39126f075c1d2a8e941d8ef68649eb",
+        "Adafruit Fruit Jam.brd": "571ec1277eca19953b4a42cab63c684f2350238a65dba70669beb7a540c22d62",
+        "Adafruit Fruit Jam.sch": "a5016c7d1abe705a7b3c368f5b46b84f6b00167c797732cad5dc8ee2f01e7c5b"
+      },
+      "c884788284c1347c56e08148a6f87db115c484a8": {
+        "Adafruit CyberDeck Bonnet.sch": "cc93cb89033d43d91724311aa9ac06d5045c2d32df5ded20637429c3fec3d35c",
+        "Adafruit CyberDeck HAT.sch": "3960e7c3561aa04b78b9909f21f5f42864954c34cd0576a7f60b4acce3a4539e"
+      },
+      "7ab085193a5180f3ebc9a4a0971910ae7ee4553b": {
+        "Adafruit USB Type-C CC Resistor Fixer.brd": "48b671c9698bb90a4eca2751f28c6b6f3d81b2fc7b88543d4696f5bc33a38900",
+        "Adafruit USB Type-C CC Resistor Fixer.sch": "d6effd0c45389c6c3eba1c698c5d1e2a451d2d2a53d30fc6fa4300b8e6738c23"
+      },
+      "5a2fd7a7e1ae0e15677335af38f3ba7fcb5a308f": {
+        "Adafruit Sparkle Motion Stick.brd": "352b9ba368154d800b5963f8127d364d227564cfca578719cc7beaea9aad8819",
+        "Adafruit Sparkle Motion Stick.sch": "b537124d85e35431283ca437753a4a15d7a4cf60cdf8e7a1c69067509dfa948f"
+      },
+      "41862c355b6d1bd3bc0f65fd0f7e4933e05276d7": {
+        "Hardware/SparkFun-OpenPIR-NCS36000.brd": "a89369e26fd96867a6bdf28eceeeea901b681041c058e4dc1fa3bb7dc259a5d7",
+        "Hardware/SparkFun-OpenPIR-NCS36000.sch": "680c8aee591a7c3579ba3e46c057a5664f928ebe36331286e9132d9e4e3b11a4",
+        "Production/13433-SparkFun-OpenPIR-NCS36000-panel.v10.brd": "407ae4e47a5e58e91362a3ec4ff5af5acfc19e802f823a5025cf3f4adb195fcc",
+        "Production/SparkFun-OpenPIR-NCS36000_PROTO_Panel_v01.brd": "98ed9494af226749906dfe9a69ead740c15fecfb99d798c762248845b0d00753"
+      },
+      "2c29150d79a7e4539b1e595055df8d9086d79dda": {
+        "Adafruit Mini Sparkle Motion.brd": "b892a4ef001136b97081193ae3bb08cc24894ade7887780fa9827c29a2026d09",
+        "Adafruit Mini Sparkle Motion.sch": "a2a88ba81f76f8a1daf122fa411153b3b1091f4d591b7d197f1bcfd45c4157e4"
+      },
+      "c83995482b4c830a835caef158e6196a507025b3": {
+        "Adafruit SCD-41.brd": "ff2209c94618f266f03a1f8fcde63c90703752aaea600e6d5fa7c5a4af365881",
+        "Adafruit SCD-41.sch": "59101ea20d5b37776fa443fbcab116a5ad97d42766aed2d6c70cdef376103a18",
+        "Adafruit SCD43 rev A.brd": "6f7fc00e9efa317afb414456aa410247864ca3bfdb56ae0974be43bff97b9d94",
+        "Adafruit SCD43 rev A.sch": "a38c76e40399aa838449ccfc8c938237549312d1113f23a39a2a0cc1c3349a3a"
+      },
+      "e3e69ded94b6a887e2ac5441627ae324a3e148bd": {
+        "Hardware/SparkFun_BLEMate2.brd": "d42be887d9c030b0cd9462639f0925d1af55bd3e1f472633baec7637be079b48",
+        "Hardware/SparkFun_BLEMate2.sch": "796e67808f8c397eaaae52a10ef05894191bf9df4a5b45126c43d773b9f52e6c",
+        "Production/BLE_Mate2-Panel-v10.brd": "519d3db6746474e1e7e30d6131d01d26a6d83a21d456d5ad7939b6eacf20b37f"
+      },
+      "9f63021b093c43259278f662b7fab0de2a7c1ffc": {},
+      "4d8cb249c480c1fc4cf6891359cfbdf1c264d2a9": {
+        "Adafruit FunHouse.brd": "15872cf8eac67f6cba03f3ec270be79affcdbc070e0d080bf083f982e1fb6209",
+        "Adafruit FunHouse.sch": "8300fd10edf46c18d49a8702da00b5e027c30bb41e00b7394059058fc3b33243"
+      },
+      "e31cd4a8048c4d7944a3c22ecb4a60748d708710": {},
+      "9e0dd5c585f4a20fd82b898cd68c0f9895eb8213": {},
+      "c28a63a0ea526e857aea5e4e3e1889ede669275d": {
+        "Hardware/LilyPad_Protoboard_Large.brd": "9bb89e53dd4455daf4899f912e7aa978bae10fad2fff086665262d9332cb3d3f",
+        "Hardware/LilyPad_Protoboard_Large.sch": "4ada0b2a07c702627e5d7a9bf4dcb41c55f6f08adab59832ee250022f37bb1de"
+      },
+      "6d30eb9de72a43302919d690a2e7d5d0ac07bcf0": {
+        "Adafruit_PyRuler.brd": "1041a180ef7db11a184fd84de21485a416f88517f06a0fa597e3e5a09d8671e5",
+        "Adafruit_PyRuler.sch": "28b9c33fe5f431d7e15c6db007135cc8f1a1c6b70114c2fd03a33c6ad5f5ce4e"
+      },
+      "ce323d9f40e63fbe0ae231c9287abce5d2070663": {
+        "Adafruit CLUE nRF52840 Express.brd": "ba44baa53c43296f9951ce4f54b7ed1d829a9dca9dc65ff241238f7eb2315b31",
+        "Adafruit CLUE nRF52840 Express.sch": "99a6b75cd03a1df2519a7a4c73651da035d1ad1a11790cbd9e06e2edfb138322"
+      },
+      "f14cd3a1d9eeb3a06cc89ea6326e031a7a247cff": {
+        "Hardware/SparkFun_Micro_Bit_Moto_Bit.brd": "103353428144e667ba6fb359416b0e19efdf2bd631c20fe26c6195fc8dfdcb9c",
+        "Hardware/SparkFun_Micro_Bit_Moto_Bit.sch": "e81fceeaeb6d11f1e01b5a027b9364cc60f6a5fb8ad58223fff2d2db7d6b5c46",
+        "Production/Micro_Bit_Moto_Bit_Panel_v10.brd": "e69b7b786386c412b94e712306726687ef4e47160b563723d36d7b726cfb0004"
+      },
+      "c335489f6235bf754d7062424aaa388694e7af6d": {},
+      "0e8a1d9b82942bcf10b9ec4fde3e242e3356fb82": {
+        "Hardware/Micro_Bit_Controller_Bit.brd": "ab5624808e094969cabab705c105f8aa6606cc1de6c4537c559d8a5d63e24c29",
+        "Hardware/Micro_Bit_Controller_Bit.sch": "69dd8738a7c9285dc0bddd307777e04dfd16e926bf7101695b782ddd23c520d3",
+        "Hardware/Production/Micro_Bit_Controller_Bit-Panel_v21.brd": "995b7a237fc6fb0fd874d9d22777c37152891a72a62d5dc5ec5177cefc939768"
+      },
+      "9a0927aa41c9a2b6cb3f4e198425ffd6a30149b2": {
+        "Adafruit Voice Bonnet.brd": "3cac1d43b1f0999bc7efd5d446288b1804225b1c52f1d916aee7c7f8ac05b3bb",
+        "Adafruit Voice Bonnet.sch": "ce808effb279a5c366babf1396a929f92cb32bdb2cabbaa92b01229d35c43c3d"
+      },
+      "8169e041d0f3bd5092280e82d616e418fb652053": {
+        "Hardware/Tiny_Programmer.brd": "c53e5ae0d1696965136bc0229a15e7cb46bf99f67e2d98a7f9a02278af434351",
+        "Hardware/Tiny_Programmer.sch": "e761d74d1c4ba70349454a1c4f4f8db1732c6373d94d1dac08e323387d973539",
+        "Production/Tiny_Programmer-Panel-v13.brd": "bcd22c74eea94b331ce5a9254a24a529376d5f504e1d6adda3dbab926c8b3c90"
+      },
+      "5f531c04c5f4cf12e2f0e8c0cade637fe23c591b": {},
+      "618da56679c56b97583774e2c2f724c453e78396": {
+        "Adafruit_PCF8591.brd": "1707df29ec83e1947cac18dfd43d668d71f39834fb69cb5c1074ab919afe2b8b",
+        "Adafruit_PCF8591.sch": "72b1f8bbce7f5b4f444822a84ed5440b18d15d7ad60d94d5fb219bafce8748ff"
+      },
+      "8a30864c6cfe7dfd3faf86a2778dadc0db75f96f": {
+        "Adafruit Cobbler Plus.brd": "6bc3ddacc421c14377a522750e11f09f0615222ad433c91f74d70a891ade7cc9",
+        "Adafruit Cobbler Plus.sch": "f6c6c76e355f816e66b6ddb4650e265e915ed1065b4cfa937f8a200408c8c3b6",
+        "Adafruit Cobbler.brd": "543d5e384b217da2ac6cea651afbb0152ae2e1ecd592f1aea7605b86b713dab0",
+        "Adafruit Cobbler.sch": "49b38d5b0f75107c31026a77c7e6513590071c5b5ee0d358516a3b4e10594a07",
+        "Adafruit T-Cobbler Plus.brd": "465b37ff63f4ec5e9f80e6dc261d25c072ffa26262343965c5d32303b241426a",
+        "Adafruit T-Cobbler Plus.sch": "f6c6c76e355f816e66b6ddb4650e265e915ed1065b4cfa937f8a200408c8c3b6",
+        "Adafruit T-Cobbler.brd": "fc1ba5d54beb51e4f3d5b763730cb8c6aa60f5f10b7b8f229f585131aa3b44a5",
+        "Adafruit T-Cobbler.sch": "d1b48a71e859cc40ba977cd6aa5dfcd447c8503fd0dd5beca3cebf8c4d51f780"
+      },
+      "3e7ea152fc18804519abb0774bacf88edacfb60f": {
+        "Hardware/Qwiic_RTC_RV8803.brd": "2127e2c8ebbf97e776a6f41944f2fa848065d341c9c4fa40fc059ee04b2f4d1a",
+        "Hardware/Qwiic_RTC_RV8803.sch": "48bbe12512d7e9c37f51a1e2ec14eccf9f2121252ca029e447787b8e00970fc7"
+      },
+      "2b7bdbd08b28164e3bf4c40216db85fcfae36f89": {
+        "Hardware/Production/Qwiic_FM_Transceiver_Si4721-Panel.brd": "0607b877e7a92d71d040cdda22397e12fc616d135ed4b37cb361ffbf4efbcafa",
+        "Hardware/Qwiic_FM_Transceiver_Si4721.brd": "e75eed9b92de169c99c288bc65e20efe4df686102fa4399554061c841056f048",
+        "Hardware/Qwiic_FM_Transceiver_Si4721.sch": "ca8d8e07125207202c944dc8fd961b6ee53357792dc81385fbd377390e8eba69"
+      },
+      "e8e6d4089a779768a5bfdd3a061ab0e80a5e6830": {},
+      "5491d5a190750d4ebae4b6f5b79faff9a4ab0354": {
+        "Hardware/oled_block.brd": "eff8def75f22fc4ccc4b65aabf8639c64c7768648a8a17c80a93b8a7f5a3ba7b",
+        "Hardware/oled_block.sch": "d201e3a43fef9e0ecc3f69533a6e2b378e9e1b51ca5df281066da634145c1571",
+        "Production/OLED_Block-GiantPanel-v10.brd": "7c908e0760e4e03e088b64a4dc253599e0de9b9ef4b1adf56fd5a0606597dd39",
+        "Production/OLED_Block-Panel-v10.brd": "53e645eb7463405bdb3615c5c5bb7f2a5398da090cab727841d3469a2ed99bc9"
+      },
+      "105617bf7da24f9790540381e3de1b5d53ef76ba": {},
+      "cc235c16a1f2104c928b55bb81e4c9e06d7613f7": {
+        "Hardware/SparkFun-SX1509-Breakout.brd": "25e7d43b3c777ecea034e4f0a6e56997984e6cf947d41190173f128ed45fae57",
+        "Hardware/SparkFun-SX1509-Breakout.sch": "e9b932104b18db885c025564964a1ddf989a51249524480fe15517330035067c",
+        "Production/SX1509-Breakout_Panel_v20.brd": "4049d7a9af8243c4e8667d112463ec85941b75a53bc01dadaa9c37f750b57d55"
+      },
+      "b7652cdb17b08a799611b5dc0b8a0750b4f047c8": {
+        "Hardware/cryptocape.brd": "523123ab8d09bb2a07ea52842b88255484b7c05aa0f8707d7a139ed03dd78403",
+        "Hardware/cryptocape.sch": "fa3948c7c5047a47369cb6b7d4ef82d24b9f9e0a24bfdb923b21610baa214e02",
+        "Production/cryptocape-panel-v02.brd": "89e871bdb936d57e13b429f85dea9e2e5e4cfcbce33b23acda6bc0503e03ee75"
+      },
+      "a7151bd5491db792afc4dab141a30d357086d816": {},
+      "9f45d921dc178d5d2cd3043407f033deef9ccc1a": {
+        "Adafruit VL53L5CX Time of Flight rev B.brd": "52350a3104b5292cd166178fd3f65f6e2d7756116fefc52b0b67af71cc9d30c1",
+        "Adafruit VL53L5CX Time of Flight rev B.sch": "8ddfa9f7664144b70c1f98ffa7204196efb85800769373efbdfcca93f0bb6037"
+      },
+      "412fb33dba25c7b84994b1aa90161a8e67a379b2": {
+        "Adafruit USB Type C Vertical Breakout.brd": "da6725da602cbdd4b940fde1702d3a8eeee2d3dcbc99dee6374f19a15fb376e5",
+        "Adafruit USB Type C Vertical Breakout.sch": "b08eab884c2ea6f85eb0a648d3f319e76465d25c790904fff531c5a9149b1d5f"
+      },
+      "31cb105d70fa07023cc52af5751763bbcf8a5098": {
+        "Hardware/Production/Sparkfun_AS6212_Qwiic-Panel.brd": "13a684dc82222385edcd0e74fe1158d2c83ca65b1de93cddacb2d759b69b4c3a",
+        "Hardware/Sparkfun_AS6212_Qwiic.brd": "c0b9b45ee1f90565ec783a5df804662a61154b8a6b7d03dd2b0ba5354c131173",
+        "Hardware/Sparkfun_AS6212_Qwiic.sch": "d65b637cbd80f0732f2047ab3ead63f8a80bb78d44345a045e0f98c8a27b0276"
+      },
+      "eb07a285443c74bfb7e7bbe090d0e37670ce668c": {},
+      "1b2f68585281418a1cb2661713ab41a19623bc92": {},
+      "6013b8b9aa67f74778996c69ec765875c787ff53": {
+        "Adafruit Power Switch.brd": "ecd6831c8ee5282f05be4e9cb793bfcc77007b54dd919f670d3c1d8fa5444d8e",
+        "Adafruit Power Switch.sch": "63817c5e44bb3567bad5bcbd3a2c6b14237e5cedd1f4201cc7d4935b797ce03f"
+      },
+      "d0cf768c2c68bdfbf9bea673901089f8ac2cae7c": {
+        "Hardware/LilyPad_Rainbow_LED_v02.brd": "6c8e91e555c7699fafddb471db82afd14aba23a06ad069da231580fafba3d968",
+        "Hardware/LilyPad_Rainbow_LED_v02.sch": "acf658099d9c026283aadcbddca6fac5e4f57a051f3bdf81ab300fc6c77a254c",
+        "Production/LilyPad_Rainbow_LED_Panel_v10.brd": "870596f291c2e5c77669cb48dccf3460bdff3ce3be0844d766d3206feb83fb93"
+      },
+      "da06d4686b1067d85027d88b1607fdd3d8d6a381": {
+        "Adafruit Qwiic Stemma QT Breakout.brd": "7d5b2106cddc3affb06969ec2ade96f67605d014cd71285aca0a162882738d59",
+        "Adafruit Qwiic Stemma QT Breakout.sch": "4ff17ed92d8ca93fc56e7c4b2eab8ff8edd3a1ba99b22e82eebb5ffffee190aa"
+      },
+      "618d2124daa9b3865b55c9bf389d3fd9157ee4d7": {
+        "Adafruit LTR-303.brd": "e1b7a6d39451373cacb3d20734b3d0fc5455b35a56122f5a090a27b28a59fd6b",
+        "Adafruit LTR-303.sch": "3adcfcea84c946fcf0738f660e6a027a0e482f3be52ff1a6d90a81fd04f5fefb",
+        "Adafruit LTR-329.brd": "75a284f0829cb49651a8815fe8b003ee3253b3bebd2a21844e9a9665206e4934",
+        "Adafruit LTR-329.sch": "6502470486827304915e97adb1156ae8ba9ae672d77e17b2b06dc774bc3726b3"
+      },
+      "0dc263aaff419a6f150e74e4a9b6e94b6b4057be": {
+        "Adafruit USB Power Gauge.brd": "f8a94616a7c2bfcb678f2cb4614f5e74ca20ee8f8c102109d13a7a1534eeeff6",
+        "Adafruit USB Power Gauge.sch": "e2724ca67c19637b70d3437235215b02900cf72da77d555e6af88a67c502d8b8"
+      },
+      "29e43b944ee301bb40fc6b1186318d224451363f": {},
+      "e99a964dda0d6deb42314f8d9a376e4dd714fe59": {
+        "Adafruit BMP388 QT.brd": "8da365177271ff6d46a8429a87f41dbda6fffbbd15b5c93f75fe4443ca5512f1",
+        "Adafruit BMP388 QT.sch": "e6b8b9a3104ddd91aaf14f527d62c57d0eef18d12bf3fadacf70328cae2d1bd4",
+        "Adafruit BMP388.brd": "17b64fa34e96e3612389ce3b43c69697cfa9a7cfd1c4949573c49a9649fb10d3",
+        "Adafruit BMP388.sch": "39b4dfa5b0bacbd4e6aed1fe1ee0bc83e7f0fdcad9bbef748d8d873eb4269a55",
+        "Adafruit BMP390.brd": "651c66ce7083f6c4aa6d04698f00e2795a9f414cd89e77779be4727de467cb8b",
+        "Adafruit BMP390.sch": "e6b8b9a3104ddd91aaf14f527d62c57d0eef18d12bf3fadacf70328cae2d1bd4"
+      },
+      "2c7f1ba8791a65e9b3886cb34356d6ec1abe54de": {
+        "adafruit minty permaproto.brd": "479014ca32b7d15698d41ee3c08f1fee5277c8d3d59c18ad8a104357189b0d10",
+        "adafruit minty permaproto.sch": "2bf93b8a00020cc87151181f090c515483c9ce3a9ca15fa35d83ed777a88dab0",
+        "adafruit permaproto fullbreadboard.brd": "f9c77254b6068b28778faf2732053801eb305a312ac8f5717c1cebcaae14f446",
+        "adafruit permaproto halfbreadboard.brd": "80096912cfa4d9bd58d512586213c24b7b2abbb61b2647ed19d0742102b89efe",
+        "adafruit permaproto quarterbreadboard.brd": "b329d14973c2eb572492f387ae6f7c2a6c35cb5a517b88785b4b7b79083cb617",
+        "adafruit permaproto smalls.brd": "092eccb7a750c539ab5145af0dec242eaf9daa93b82b761611842861f5c4735a"
+      },
+      "5634f095a19d343cd917d203350731da6121af2e": {
+        "Hardware/EiBotBoard-v23.brd": "a7fb977e27f63b9901fa0747c2eb4da7a5d7e624b6b8cec33ce343b5f3130d44",
+        "Hardware/EiBotBoard-v23.sch": "6a4fb202aab83f6752e7b04e5547a79bf89b43291051d4f25341d32bfcedcff4"
+      },
+      "c18e03df42092d8ff437a62149fa94b33d80927f": {
+        "Hardware/LilyPad_Simple_Power.brd": "da173e59108aa04487ca91be2425d516310ff89da9a17f02195390a564c5c83a",
+        "Hardware/LilyPad_Simple_Power.sch": "a45b04448ae0f895e8025fecc3c56b6447c8bf0d2cecc0a1f55a9c8789aaf5a8",
+        "Production/LilyPad_SimplePower_Panel_v21.brd": "2750a1473432d1631624dc7f13024770007629a2865e5032ebf76a001d9ed816"
+      },
+      "d10701c22751842250420a06cf4d39d50d58c750": {
+        "Adafruit USB Type C PD Switchable.brd": "0283cd4565897ae5e3f984343465f49e174f7326ee4c64a81fb03785bf49c009",
+        "Adafruit USB Type C PD Switchable.sch": "bb9cfcdf46b261ae724fe647bd7009bb0f4006350217cfcdb05921db0399670a"
+      },
+      "8aaf35d75f856d1722d795cc57673f4490c52867": {},
+      "840dd9a8fd8b55499abd1aee8c2c1400536fc49d": {
+        "Hardware/SparkFun_EL_Escudo_Dos.brd": "ec50d4a859a38d9f08ee8719ab451129bd17c54f78987e5bbed5b0e8fe884d49",
+        "Hardware/SparkFun_EL_Escudo_Dos.sch": "d47029dca7847ef6a08ec347863f7d9181be571a19044fe94bcea4e82d175530",
+        "Production/SparkFun_EL_Escudo_Dos_Panel_v21.brd": "ea6f05acd095886febb1be1a03106bca1fa1b48e2ac399859e71ee965ddf2816"
+      },
+      "301d58877bb213064f1f0844298729e8a024c850": {
+        "Hardware/Production/gator-bit-Panel.brd": "91927496082fbd2a3d3fa11691257c21b3ba0e97ea18721a47129b9e16df0ca5",
+        "Hardware/gator-bit.brd": "28f00a207df39b06d57dfc0fb9da390b90550340094514376f495af9483c9a67",
+        "Hardware/gator-bit.sch": "d2bf42f98be663dddb6db366817bfd81e7f84e5f6e51ec7676c6977481569af4"
+      },
+      "3331f2f048f8ea2769698f96f35f18969f4f3619": {
+        "Adafruit Pixel Trinkey.brd": "699fc219b5ce445228eb371b6e0d5a1b1bb74d61632bfa188492399e7ca6816c",
+        "Adafruit Pixel Trinkey.sch": "b545080d1f27950100e2b81c3694656443e4561b2eef2f29a97594b7c9f96ca8"
+      }
+    },
+    "exclusionSHA256": "1bcd62c81ee3f59f3b98babf270eb3df4d9b946e83f88c2cc53544b6401c2b60"
+  },
+  "selection": {
+    "method": "Untouched tail of the roles09 public listing in frozen order. First pair per revision, structural role counts descending, archive and family exclusion.",
+    "criteria": "8 to 50 connected, >=5 R/C, >=4 eligible, strictPeer/noPeer/noClass counts capped at 4, CC-BY-SA",
+    "metadata": "Public non-fork non-archived GitHub org repos sorted by full_name ascending, 100 per page, SparkFun pages 1-16, Adafruit pages 1-11, size 5-5200 KiB. Adafruit PCB in name. SparkFun excludes library|firmware|examples|tutorial|arduino|python|support|code|libraries|micropython|software|education|demo. Both exclude display|tft|matrix|shield|feather|qt.py|watch|keyboard|itsy|trinket|esp32|rp2040|esp8266|rp2350|lcd, previous discovery names, prior product series, commit and file-hash matches.",
+    "checked": 365,
+    "candidates": [
+      {
+        "repo": "sparkfun/9DOF_Sensor_Stick",
+        "commit": "43a5b909fbc27dec1d12eed3fa17fce2b784dcff",
+        "stem": "Hardware/SparkFun_9DoF_Sensor_Stick",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_9DoF_Sensor_Stick.sch",
+            "sha256": "688c7e68c9951812aa3cab50094ade378a28492a7cfa07c6deb09eb247c769eb",
+            "url": "https://github.com/sparkfun/9DOF_Sensor_Stick/blob/43a5b909fbc27dec1d12eed3fa17fce2b784dcff/Hardware/SparkFun_9DoF_Sensor_Stick.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_9DoF_Sensor_Stick.brd",
+            "sha256": "6bf4ab3cbb4101159df5ea0441392006b59db960cf4d8c3faeb682b4c35db0b9",
+            "url": "https://github.com/sparkfun/9DOF_Sensor_Stick/blob/43a5b909fbc27dec1d12eed3fa17fce2b784dcff/Hardware/SparkFun_9DoF_Sensor_Stick.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/PCA9306_Level_Translator_Breakout",
+        "commit": "900d87cd963127ef8dbb335c340fc24a5815aa8b",
+        "stem": "Hardware/SparkFun_Level_Translator_PCA9306",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_Level_Translator_PCA9306.sch",
+            "sha256": "bf9fc37413758b479027d2c2c92b279d6e95149955cc748fe7765cf930747a34",
+            "url": "https://github.com/sparkfun/PCA9306_Level_Translator_Breakout/blob/900d87cd963127ef8dbb335c340fc24a5815aa8b/Hardware/SparkFun_Level_Translator_PCA9306.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_Level_Translator_PCA9306.brd",
+            "sha256": "bf2ffa8dcf3e10f98e833dc5d25452a6f2aa58364b0f1598e21af37a5ff215c3",
+            "url": "https://github.com/sparkfun/PCA9306_Level_Translator_Breakout/blob/900d87cd963127ef8dbb335c340fc24a5815aa8b/Hardware/SparkFun_Level_Translator_PCA9306.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/Nerf-Atrium-Defense-System",
+        "commit": "7c35dda4383ea27386bd41c650a5b030bbdeab6a",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Spectacle_Button_Input_Board",
+        "commit": "ace0f5096ef834001e78aad4ec57f8ce1352cfe9",
+        "stem": "Hardware/Spectacle_Button_Board",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/gator_UV",
+        "commit": "b2a66cdca87a57e2a0abaceec7f283d5027b2993",
+        "stem": "Hardware/gator_UV",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/RaspiRobot",
+        "commit": "0f42b3c1cadf59943eb3cd9217b978da90cc6aea",
+        "stem": "hardware/RaspiRobot_Board",
+        "files": {
+          "sch": {
+            "path": "hardware/RaspiRobot_Board.sch",
+            "sha256": "b4f7c28d93f05389a8684e39c6b4b43b093a3b187fde7253891cf2c6acff2828",
+            "url": "https://github.com/sparkfun/RaspiRobot/blob/0f42b3c1cadf59943eb3cd9217b978da90cc6aea/hardware/RaspiRobot_Board.sch"
+          },
+          "brd": {
+            "path": "hardware/RaspiRobot_Board.brd",
+            "sha256": "4b7d7dd643043062d2637ea9df32fa342e8bb5005eb273169a636440a8d90607",
+            "url": "https://github.com/sparkfun/RaspiRobot/blob/0f42b3c1cadf59943eb3cd9217b978da90cc6aea/hardware/RaspiRobot_Board.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      {
+        "repo": "sparkfun/BMPtoArray",
+        "commit": "75b30340e05e453fd82e175b0a097eb0d2427c0e",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Large_Digit_Driver",
+        "commit": "10e7c4d8e63a7fee790a0cef35d12d5dc099fbbd",
+        "stem": "Hardware/SparkFunLargeDigitDriver",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LSM6DS3_Breakout",
+        "commit": "df42bfe49b23f38f3d9cb0a94e5d3b37519db31b",
+        "stem": "Hardware/LSM6DS3_Breakout",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SOT23_DIP_Adapter",
+        "commit": "1f63fc1de420be96a14e310b6c1b1e2e89500cc0",
+        "stem": "Hardware/SparkFun_SOT23-DIP-Adapter-v10",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Light_Sensor",
+        "commit": "9f8b86e4a21cf8d2e07b4cf6bd16962ed412e3e4",
+        "stem": "Hardware/LilyPad_Light_Sensor",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Flexible_Grayscale_OLED",
+        "commit": "71633ad011b0bc9513b308cfea5ba657b4da26f7",
+        "stem": "Hardware/1.81_Grayscale_OLED_Breakout",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Transparent_OLED_HUD",
+        "commit": "a7a6ec8931fb1f958dfa0b2ff5fa88ad5ff9b6e7",
+        "stem": "Hardware/QwiicHUD",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/ProtoSnap-Pro_Mini",
+        "commit": "efd48af73e96a7703a92fa465742754407c44196",
+        "stem": "Hardware/ProtoSnap-v14a",
+        "reason": "not well-formed (invalid token): line 1,"
+      },
+      {
+        "repo": "sparkfun/Edison_ADC_Block",
+        "commit": "2ff2ae361431d845ffb789b75f7db6487891174c",
+        "stem": "Hardware/ADC_Block",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Qwiic_MultiStar_Board_Promo_Constellation",
+        "commit": "04d805d123eeb0026970922b6362c59c48df4577",
+        "stem": "Hardware/Qwiic_MultiStar",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Big_Easy_Driver",
+        "commit": "675d8dfd5d6cec1a6da35859dd267557b04cf717",
+        "stem": "Hardware/BigEasyDriver",
+        "files": {
+          "sch": {
+            "path": "Hardware/BigEasyDriver.sch",
+            "sha256": "df18e7baa0f0781e4f32901fc8993fad2ce9b0ee57cf943c9069db53cf676055",
+            "url": "https://github.com/sparkfun/Big_Easy_Driver/blob/675d8dfd5d6cec1a6da35859dd267557b04cf717/Hardware/BigEasyDriver.sch"
+          },
+          "brd": {
+            "path": "Hardware/BigEasyDriver.brd",
+            "sha256": "161d3665ba599aa15171e82e6ee5e2b6a25a48f3d674fd537d785bbb855eca04",
+            "url": "https://github.com/sparkfun/Big_Easy_Driver/blob/675d8dfd5d6cec1a6da35859dd267557b04cf717/Hardware/BigEasyDriver.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/ClockIt",
+        "commit": "f160ea50b6209bfaf3863ae75f2bdbdb2a44529f",
+        "stem": "Hardware/Clock-v16",
+        "reason": "not well-formed (invalid token): line 1,"
+      },
+      {
+        "repo": "sparkfun/Inventors_Kit_For_Photon_Experiments",
+        "commit": "c5356a7c228c067042fc339556e232fe259ced25",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Digital_Sandbox",
+        "commit": "7beb6e06b7f9e4145ad74d121e28df897f0e7bab",
+        "stem": "Hardware/DigitalSandbox",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Qwiic_ADXL313_Py",
+        "commit": "06ea84251145c54cfa0fb05f876b6cd840bf4404",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/RPi_PanTilt_Camera_Kit",
+        "commit": "ccacbccb351ca3f85e01e5faa47f81971fec41f1",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Servo_Trigger",
+        "commit": "92e979266c02ae5d4a299a0ea645edb494bfdf73",
+        "stem": "Hardware/SparkFun_Servo_Trigger",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_Servo_Trigger.sch",
+            "sha256": "e3e0ad0f813ca97e7becffad215fb6ba7755a399c30bb8d564b5f4a7ac30af95",
+            "url": "https://github.com/sparkfun/Servo_Trigger/blob/92e979266c02ae5d4a299a0ea645edb494bfdf73/Hardware/SparkFun_Servo_Trigger.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_Servo_Trigger.brd",
+            "sha256": "c891ae61398f1943bb29b6a94c5bdc44f366dd48da34d227fe98137282d22338",
+            "url": "https://github.com/sparkfun/Servo_Trigger/blob/92e979266c02ae5d4a299a0ea645edb494bfdf73/Hardware/SparkFun_Servo_Trigger.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/jenkhub",
+        "commit": "452d1a8b905484594b06e539a2a009b8ca08298a",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Edison_PWM_Block",
+        "commit": "944a0e9369a9f3e0a617156ac0c0905018b991e0",
+        "stem": "Hardware/PWM_Block",
+        "files": {
+          "sch": {
+            "path": "Hardware/PWM_Block.sch",
+            "sha256": "79900bdc65f2f727cdc3c8a4c7c35c87e149825a648594cda4c511253a33d0d6",
+            "url": "https://github.com/sparkfun/Edison_PWM_Block/blob/944a0e9369a9f3e0a617156ac0c0905018b991e0/Hardware/PWM_Block.sch"
+          },
+          "brd": {
+            "path": "Hardware/PWM_Block.brd",
+            "sha256": "b051372e6d21444fb27552197fa53b534c31bce657f3675f684d412e02b37796",
+            "url": "https://github.com/sparkfun/Edison_PWM_Block/blob/944a0e9369a9f3e0a617156ac0c0905018b991e0/Hardware/PWM_Block.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/samd_windows7_installer",
+        "commit": "184c2e8b81603e902c35e28d6c4cabe901428553",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Qtechknow_ArduSensor_Learning_Kit",
+        "commit": "6f79ab1d7baa8e5bd22bc39dd48368bf94ab0f19",
+        "stem": "ArduSensor PCB/Hardware/SensorBoard-v11",
+        "files": {
+          "sch": {
+            "path": "ArduSensor PCB/Hardware/SensorBoard-v11.sch",
+            "sha256": "288b55a258fcc5aa9e265ed7a0b99f46b9ad3d523e38a9a155f47d37a2de47bf",
+            "url": "https://github.com/sparkfun/Qtechknow_ArduSensor_Learning_Kit/blob/6f79ab1d7baa8e5bd22bc39dd48368bf94ab0f19/ArduSensor%20PCB/Hardware/SensorBoard-v11.sch"
+          },
+          "brd": {
+            "path": "ArduSensor PCB/Hardware/SensorBoard-v11.brd",
+            "sha256": "56032832551d4d21e4b46c4a6a359be33cf4dc2fa11c6589351b857c217e7ef2",
+            "url": "https://github.com/sparkfun/Qtechknow_ArduSensor_Learning_Kit/blob/6f79ab1d7baa8e5bd22bc39dd48368bf94ab0f19/ArduSensor%20PCB/Hardware/SensorBoard-v11.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/IoT_FridgeCam",
+        "commit": "ba5b0f30546cf0ee789220fbcad20e97e6bb584f",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Edison_H-Bridge_Block",
+        "commit": "062cc0b9b808077e5d288a3305ed7ce851286bdc",
+        "stem": "Hardware/Dual_H-Bridge_Block",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/XBee_Explorer_Serial",
+        "commit": "aa0a1ae5ca83d2024b15da35c1f46d06214be0c1",
+        "stem": "Hardware/SparkFun_XBee_Serial_Explorer",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/OpenSegment",
+        "commit": "ad36ec250b4b8f2ed147187e00e6092aab4048ca",
+        "stem": "Hardware/OpenSegment",
+        "files": {
+          "sch": {
+            "path": "Hardware/OpenSegment.sch",
+            "sha256": "b51482eedf615b3dde82439b7941c733eff5eeab16f18960253a4e3d070d9136",
+            "url": "https://github.com/sparkfun/OpenSegment/blob/ad36ec250b4b8f2ed147187e00e6092aab4048ca/Hardware/OpenSegment.sch"
+          },
+          "brd": {
+            "path": "Hardware/OpenSegment.brd",
+            "sha256": "8659973b2f3ed9aca290aee2b616bc22171c1e62352eaa50b9ec9cfd315f136e",
+            "url": "https://github.com/sparkfun/OpenSegment/blob/ad36ec250b4b8f2ed147187e00e6092aab4048ca/Hardware/OpenSegment.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      {
+        "repo": "sparkfun/MicroView_USB_Programmer",
+        "commit": "7057bea2c0b54db610f1ea53f22856b7026088ea",
+        "stem": "Hardware/SparkFun_MicroViewUSB",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_MicroViewUSB.sch",
+            "sha256": "8dbc467dcb27369fbbb5ca6c29db91e36919212faa88199d272df8c32a7dbbfe",
+            "url": "https://github.com/sparkfun/MicroView_USB_Programmer/blob/7057bea2c0b54db610f1ea53f22856b7026088ea/Hardware/SparkFun_MicroViewUSB.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_MicroViewUSB.brd",
+            "sha256": "b21311867af4f50fa930db97abed6fe8acbee3a62586b59bd6455a5f2b1f46a4",
+            "url": "https://github.com/sparkfun/MicroView_USB_Programmer/blob/7057bea2c0b54db610f1ea53f22856b7026088ea/Hardware/SparkFun_MicroViewUSB.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/SparkFun_u-blox_UBX_HLA",
+        "commit": "4e211102620d0fa1ed76544bdf0d0318b1446d0f",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/gator_log",
+        "commit": "5e6d7913638bfa4cbe17080481c820457ab3bfba",
+        "stem": "Hardware/GatorLog",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Large_OLED_Py",
+        "commit": "74542b77f8921596c8fedde3231d63b5eb37db38",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Qwiic_RFID_ID-XXLA",
+        "commit": "78989e5954a674eb3848a7ec43b353622003aab9",
+        "stem": "Hardware/Qwiic RFID - IDXXLA",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SOIC8-DIP_Adapter",
+        "commit": "d66a7341f08b11a1671031dfddfaf9ac607b7688",
+        "stem": "Hardware/SparkFun_SOIC8-DIP-Adapter",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/MiP_Proto-Back",
+        "commit": "e3d9267ef19f664ac6ad048bf158dd372611038b",
+        "stem": "Hardware/MiP_Proto-Back",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/XBee_Explorer_Dongle",
+        "commit": "4cb68052dfc5e8f37b921ec27df40bbae25c4817",
+        "stem": "Hardware/XBee-Explorer-Dongle",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Qwiic_EEPROM_Py",
+        "commit": "b688f6f318d3dd7fd5b39d4dfbcb1ec64c3a8d4c",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/sparkfun-pico",
+        "commit": "13183df95dc67e80b6cd65cb4e56e80e74821607",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/xbeeconfigure",
+        "commit": "a507a131c88c5a93551e204ed44164ca461dd0fc",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Toaster_Oven_Reflow_Hack",
+        "commit": "22579a4a984222ddc7798c5903c615e2fe1fe8be",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Snappable_P-Board",
+        "commit": "94150f770682fadc2c2fe86258981a055e13f677",
+        "stem": "Hardware/SparkFun_Snappable_P-Board",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/IoT_Weight_Logging_Scale",
+        "commit": "8ca3b20a7780ccdae75b638e43176f518a4fa47a",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Dino_Eggs",
+        "commit": "94ef021407d4e95384610a2a81cff85fd9f32325",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/RedBot_Accelerometer",
+        "commit": "dc04b82d3abcb1f428d3d7b37406e565d15d90bc",
+        "stem": "Hardware/RedBot Accelerometer",
+        "files": {
+          "sch": {
+            "path": "Hardware/RedBot Accelerometer.sch",
+            "sha256": "97abd2727389e7aa8a0205b92bf87d4629ff0ef6544b0580dcbf9f11db366a61",
+            "url": "https://github.com/sparkfun/RedBot_Accelerometer/blob/dc04b82d3abcb1f428d3d7b37406e565d15d90bc/Hardware/RedBot%20Accelerometer.sch"
+          },
+          "brd": {
+            "path": "Hardware/RedBot Accelerometer.brd",
+            "sha256": "48929265fd322f1736e2bd13750406356aa4dffc7e5ae36d74118337187153f4",
+            "url": "https://github.com/sparkfun/RedBot_Accelerometer/blob/dc04b82d3abcb1f428d3d7b37406e565d15d90bc/Hardware/RedBot%20Accelerometer.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/VReg_Temp_Mobile_App",
+        "commit": "00896893372e621f4ce52256b34a883979fbdaed",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/USB_RS-485_Converter",
+        "commit": "e3bfcce6f1337815f9c0c660933a33232da7d610",
+        "stem": "Hardware/SparkFun_USB_RS485_Converter",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_USB_RS485_Converter.sch",
+            "sha256": "8b0c2fd11ce79fd5ac9ef550a9a0e0eebfde07198b670c572b2cf6933b6382cd",
+            "url": "https://github.com/sparkfun/USB_RS-485_Converter/blob/e3bfcce6f1337815f9c0c660933a33232da7d610/Hardware/SparkFun_USB_RS485_Converter.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_USB_RS485_Converter.brd",
+            "sha256": "57899470255fb3987e013632cb8f851b84d589425cfd26f67d286c1a38a69568",
+            "url": "https://github.com/sparkfun/USB_RS-485_Converter/blob/e3bfcce6f1337815f9c0c660933a33232da7d610/Hardware/SparkFun_USB_RS485_Converter.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/SIM_Card_Breakout",
+        "commit": "9a9e1751c6ae69d9c76797d829cb1a3879996651",
+        "stem": "Hardware/Sim_Breakout",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Wimp_Weather_Station",
+        "commit": "8fb4f8052ee94b945a8d5a44dab230c936724fdf",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Qwiic_AS6212_Py",
+        "commit": "87e19908e66b7f014efb87947a133bedcaf17e1c",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Rotary_Switch_Potentiometer",
+        "commit": "834715375db24d45c88cd4f23ed63f84718f1120",
+        "stem": "Hardware/Rotary_Switch_Potentiometer",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Lumenati_8-pack",
+        "commit": "c36a2900370b3197a14fd952f291a7600583cced",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/according-to-pete",
+        "commit": "17ed6dfd4e9c24b41b6d4b3e4243b5ac17396ce0",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Elevator_TARDIS",
+        "commit": "f8545d8ad3dc95a8261700fdb55f16639ba39fb0",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SSOP-DIP_Adapter_16-Pin",
+        "commit": "1c74f8e2b546ddc2cc1b15d7dc272140229de54b",
+        "stem": "Hardware/SparkFun_SSOP16_Breakout",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LiPo_Charger_Plus",
+        "commit": "9d7e84882af0dbf906813329b7b90db39ca04635",
+        "stem": "Hardware/SparkFun_LiPo_Charger_Plus",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Battery_Babysitter",
+        "commit": "c3cb25541fb2fba7b2803e078727e8bec7a3da13",
+        "stem": "Hardware/sparkfun-battery-babysitter",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SparkFun_UV_Sensor",
+        "commit": "e06622c2ed8da69be8a0b48764931f8f7e43670a",
+        "stem": "Hardware/Qwiic_UV_Sensor_VEML6075",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Edison_9DOF_Block",
+        "commit": "b90f8ad45691ceff9fc1e30a1689f87de48f6d63",
+        "stem": "Hardware/9dof_block",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Benchtop_Power_Board_Kit",
+        "commit": "f38ca3b82429907dff7f212c6ffd9a9f3620a80e",
+        "stem": "Hardware/Benchtop Power Supply",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Single_Supply_Logic_Level_Converter",
+        "commit": "5f675f2d775cb42f4a4552231788bdc252794832",
+        "stem": "Hardware/Single_Supply_Logic_Level_Converter",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SevSeg",
+        "commit": "aeb5fcd281cbf81d700f4232cc060736e6137b6a",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Binary_Blaster",
+        "commit": "23d7ff5ab64d74801fd9966252d231124393bf54",
+        "stem": "Hardware/Binary_Blaster",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/RedBoard_Edge",
+        "commit": "186dc531b1e939833299b7234856fb3991a4389b",
+        "stem": "Hardware/modified_eagle_files/RedBoard",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/MicroPressure_Sensor",
+        "commit": "8dbe741d6e9372edd12e93c4f34f845914d4b4b4",
+        "stem": "Hardware/SparkFun_MicroPressure_Sensor",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/usb-scale",
+        "commit": "102a6d059b0f0f042926d6d74acf37181a02eeb6",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SparkFun_u-blox_SAM-M8Q",
+        "commit": "5ee7b9c309cabd6f88e2d8c3587cb4244a5ce656",
+        "stem": "Hardware/SparkFun_Ublox SAM-M8Q",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Button_Board",
+        "commit": "7108ef23887e3ac677720aa37b0ad82e38acc886",
+        "stem": "Hardware/SparkFun_LilyPad-Button",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/CherryMX-Chord-Keyer",
+        "commit": "3243f6c3525daa7f4acc8c799ab4412e8a534dcf",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Inventors_Kit_For_Edison_Experiments",
+        "commit": "5ac30df53a94fa7531a8805ae3294e229b3673b7",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SparkFun_WebSerialPlotter",
+        "commit": "0ca8c479cd2d70a3d9d21c89a0725df80d558d6b",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Interactive_Badges",
+        "commit": "c6a0c4f9e406932bd66ba8ed62745682b893fa08",
+        "stem": "Hardware/Interactive_SparkFun_Badge",
+        "files": {
+          "sch": {
+            "path": "Hardware/Interactive_SparkFun_Badge.sch",
+            "sha256": "d12a3864917709ca7e0f987aa5d209fb6a5e64ede43af71ca794ef676bcad2be",
+            "url": "https://github.com/sparkfun/Interactive_Badges/blob/c6a0c4f9e406932bd66ba8ed62745682b893fa08/Hardware/Interactive_SparkFun_Badge.sch"
+          },
+          "brd": {
+            "path": "Hardware/Interactive_SparkFun_Badge.brd",
+            "sha256": "e237c47020251e0caa0c01f4914c71e78c11fe974705dad4d798696fd6c4f8cd",
+            "url": "https://github.com/sparkfun/Interactive_Badges/blob/c6a0c4f9e406932bd66ba8ed62745682b893fa08/Hardware/Interactive_SparkFun_Badge.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/eng_application",
+        "commit": "0eb3c64a5e52a53c1989a5b751635ffc31f988dc",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/MicroSD_Sniffer",
+        "commit": "cb837970e6bd69acb9d3e0466fef1f0d04ab7078",
+        "stem": "Hardware/SparkFun_MicroSD_Sniffer",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/RooTooth",
+        "commit": "40bc9089a81fb809cf0a39fa9cd6bba28ae6a114",
+        "stem": "Hardware/RN41_Rootooth",
+        "files": {
+          "sch": {
+            "path": "Hardware/RN41_Rootooth.sch",
+            "sha256": "17e333f7735a165325ff55aa6e44c045dba6c2818f76981cb7cc2156636357f9",
+            "url": "https://github.com/sparkfun/RooTooth/blob/40bc9089a81fb809cf0a39fa9cd6bba28ae6a114/Hardware/RN41_Rootooth.sch"
+          },
+          "brd": {
+            "path": "Hardware/RN41_Rootooth.brd",
+            "sha256": "3ec4aa2253c742d4d7bb36f0979af2b4cf21f95ac4b0c9e14af38339ee326cfe",
+            "url": "https://github.com/sparkfun/RooTooth/blob/40bc9089a81fb809cf0a39fa9cd6bba28ae6a114/Hardware/RN41_Rootooth.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      {
+        "repo": "sparkfun/Simblee-LilyPad-Fitness-Bracer",
+        "commit": "4165037d91f10c2d52d5624b28f4b930e22a3dc4",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Papa_Soundie_Audio_Player",
+        "commit": "4e9ec89fd3c340a151444ce6ca96b06bffa25a2e",
+        "stem": "Hardware/Papa_Soundie",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/AT407_Tilt_Sensor",
+        "commit": "6f73658e943d54147d389247bafdd23984e77a25",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SparkFun_u-blox_ZOE-M8Q",
+        "commit": "bf58e3f337237006bffb924f88ee2facc8c8e1a1",
+        "stem": "Hardware/SparkFun_ZOE-M8Q GPS",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Ublox_Gps_Py",
+        "commit": "bab7abe93c5a1f1904f761e87ee276d1ab9a153f",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Conference_Room_Signs",
+        "commit": "6a9e09668601d131a099245ab1620a22175c2023",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/ISP_Pogo_Board",
+        "commit": "ee9cca8d6ec18dd05d77343160bfa45dd271ec17",
+        "stem": "Hardware/ISP_Pogo_Board",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/IMU_Digital_Combo_Board",
+        "commit": "bed0a9ad362c3b7270ace097fdbe349aa527b0f1",
+        "stem": "Hardware/IMU_Digital_Combo_Board _-_6_Degrees_of_Freedom_-_ITG3200_-_ADXL345",
+        "files": {
+          "sch": {
+            "path": "Hardware/IMU_Digital_Combo_Board _-_6_Degrees_of_Freedom_-_ITG3200_-_ADXL345.sch",
+            "sha256": "7092e2b87b6bd420a774e963ea3e6eca558551c02e8fab2b6455eaa532300860",
+            "url": "https://github.com/sparkfun/IMU_Digital_Combo_Board/blob/bed0a9ad362c3b7270ace097fdbe349aa527b0f1/Hardware/IMU_Digital_Combo_Board%20_-_6_Degrees_of_Freedom_-_ITG3200_-_ADXL345.sch"
+          },
+          "brd": {
+            "path": "Hardware/IMU_Digital_Combo_Board _-_6_Degrees_of_Freedom_-_ITG3200_-_ADXL345.brd",
+            "sha256": "f543cde856f88905fcc866641ad639d079f2155c0a6b5496266b6d4f9682182d",
+            "url": "https://github.com/sparkfun/IMU_Digital_Combo_Board/blob/bed0a9ad362c3b7270ace097fdbe349aa527b0f1/Hardware/IMU_Digital_Combo_Board%20_-_6_Degrees_of_Freedom_-_ITG3200_-_ADXL345.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/SillyString_Shooter",
+        "commit": "28a4ecf636c2f2f387c87e998de91d7659df3b5b",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SparkFun_RGB_CBI",
+        "commit": "7e411ad9eca17adf1e508975a7ccc37e640fc150",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/RedBot_Buzzer",
+        "commit": "7350bc2147a993451c2c33e246287812646325ae",
+        "stem": "Hardware/RedBot_Buzzer",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH",
+        "commit": "7d6bde80688871b4ce9355815a1cfc40219b901d",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Lipo_Charger_Basic-miniUSB",
+        "commit": "2337e59b6f3262da4831704031a2917ebb83dce3",
+        "stem": "Hardware/SparkFun_LiPo-Charger-Basic-MiniUSB",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/LuMini_1_Inch",
+        "commit": "a9f94e3dd22e99e382a9002c1f0aa2694c91f47c",
+        "stem": "Hardware/LuMini_1Inch",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Slide_Switch",
+        "commit": "200c196a481a4ad5b8502a35fea67e333a3b7124",
+        "stem": "Hardware/LilyPad_Slide_Switch",
+        "reason": "not well-formed (invalid token): line 1,"
+      },
+      {
+        "repo": "sparkfun/Sparkpunk",
+        "commit": "dcc9836a229a5fc89475ff87f20d26f68e7e2f39",
+        "stem": "hardware/sparkpunk",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Alphabet_Boards",
+        "commit": "8e10c3c291ff50adc1539db4586d036166ca9231",
+        "stem": "Hardware/Alphabet_Boards",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LilyTiny_LilyTwinkle",
+        "commit": "6b949c36604923574a0b14c1621452ecea00948f",
+        "stem": "Hardware/LilyTiny",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/LuMini_2_Inch",
+        "commit": "e5762eddab12f12b73c3b0370be73e9e47d2391b",
+        "stem": "Hardware/LuMini_2Inch",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/MP3_Trigger",
+        "commit": "70269588b7f73f5346ff6d2a3f9d176977c28482",
+        "stem": "Hardware/mp3-trigger",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/QwiicBus_EndPoint",
+        "commit": "4e79187c4bd47fad1128c5e7f99eec37661c2d2f",
+        "stem": "Hardware/SparkFun_QwiicBus_Endpoint",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/MOSFET_Power_Control_Kit",
+        "commit": "a299921f38e068ea66bd29bedf1bdf65fc806cbc",
+        "stem": "Hardware/SparkFun_MOSFET_Power_Control_Kit",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SOIC28-DIP_Adapter",
+        "commit": "10551d93fd8df43176fea67b3461998400cf0689",
+        "stem": "Hardware/SparkFun_SOIC28-DIP-Adapter-v10",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Resistance_Combinator_Calculator",
+        "commit": "978a57c5279fc296f5107eb17bb22f73ad60ebcd",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/HC-SR04_UltrasonicSensor",
+        "commit": "546d01c07ed2047f20b9835cb505dd3b37467bfa",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/LuMini_3_Inch",
+        "commit": "0b710e47ecffac9cfc8d69380eb3c198dcc0d1f7",
+        "stem": "Hardware/LuMini_3Inch",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Qwiic_pHAT_Extension",
+        "commit": "571793c5ad78317e58c8af851ab91404821a02da",
+        "stem": "Hardware/SparkFun_Qwiic_pHAT_Extension",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Scratchr",
+        "commit": "af1a104c9eb3d68af5d249ee2f6455f8fc2b30b8",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Audio_Amplifier_Kit-STA540",
+        "commit": "7afc80331002c5f58d240f6a51a36f19265d8374",
+        "stem": "hardware/SparkFun_STA540_Audio_Amp",
+        "reason": "not well-formed (invalid token): line 1,"
+      },
+      {
+        "repo": "sparkfun/DeadOn_RTC",
+        "commit": "c5d6d0ee0d7e84953a3c0a122b234d60a61bf15d",
+        "stem": "Hardware/DeadOn RTC - DS3234 Breakout-v11",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Bad_Breath_Showdown",
+        "commit": "238c4e801493610504682e326f6362946cfafbd8",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/IR-Control-Kit",
+        "commit": "79144a95f33627f61ab9aed5ff7b0bb473e034da",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Bus_Pirate",
+        "commit": "f72dd29315f981bdb2202d67e157903043b255da",
+        "stem": "Hardware/BusPirate-v3.6a",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Fio_v3",
+        "commit": "da19c4c1443a274b43c9afd1564b661ec90220a0",
+        "stem": "Hardware/Arduino-Fio",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SunnyBuddy",
+        "commit": "3041064d76c5fa103a498e55c80259d8e6d31aa1",
+        "stem": "Hardware/SunnyBuddy",
+        "files": {
+          "sch": {
+            "path": "Hardware/SunnyBuddy.sch",
+            "sha256": "5d4beb35207a5b799cca4e1ed1f8e705552e042b9cd814c05eb16aa89231ee0f",
+            "url": "https://github.com/sparkfun/SunnyBuddy/blob/3041064d76c5fa103a498e55c80259d8e6d31aa1/Hardware/SunnyBuddy.sch"
+          },
+          "brd": {
+            "path": "Hardware/SunnyBuddy.brd",
+            "sha256": "116c922513beb351652795b3c91fff180368fb5e44bc0578a8ab4a65cfbbd647",
+            "url": "https://github.com/sparkfun/SunnyBuddy/blob/3041064d76c5fa103a498e55c80259d8e6d31aa1/Hardware/SunnyBuddy.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/SparkFun_KiCad_BOM_Generator",
+        "commit": "6b715f89dd7095971ef81677bd49861bb4424401",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/AD_Stereo_Converter-PCM1803A",
+        "commit": "8551f232cb40e3b6de7c3fc9bc9b32ef18cb5a4c",
+        "stem": "Hardware/PCM1803A_Breakout-v11",
+        "files": {
+          "sch": {
+            "path": "Hardware/PCM1803A_Breakout-v11.sch",
+            "sha256": "0b5b55779dd3bfea37da73c9a9f19bf5801b10045e920764a695ba13621b05bd",
+            "url": "https://github.com/sparkfun/AD_Stereo_Converter-PCM1803A/blob/8551f232cb40e3b6de7c3fc9bc9b32ef18cb5a4c/Hardware/PCM1803A_Breakout-v11.sch"
+          },
+          "brd": {
+            "path": "Hardware/PCM1803A_Breakout-v11.brd",
+            "sha256": "a2e58127cc193c2382bd8adba7df0727df859df386de8e4f90091b51566e642b",
+            "url": "https://github.com/sparkfun/AD_Stereo_Converter-PCM1803A/blob/8551f232cb40e3b6de7c3fc9bc9b32ef18cb5a4c/Hardware/PCM1803A_Breakout-v11.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/IoT_Power_Relay",
+        "commit": "a976c32691697ff796a95948b3747fd606e105f1",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Arudino_Release_Form.io",
+        "commit": "e25a319561469a65c7fb6b9a02658dbe76796a4a",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Edison_GPIO_Block",
+        "commit": "9227b280c031cd8f25467adebc820bf22b5fd24c",
+        "stem": "Hardware/GPIO_Block",
+        "files": {
+          "sch": {
+            "path": "Hardware/GPIO_Block.sch",
+            "sha256": "276b1a671e49c5c8a606919b73d5dd2b8420a86127dc6f832b36fabad948ab18",
+            "url": "https://github.com/sparkfun/Edison_GPIO_Block/blob/9227b280c031cd8f25467adebc820bf22b5fd24c/Hardware/GPIO_Block.sch"
+          },
+          "brd": {
+            "path": "Hardware/GPIO_Block.brd",
+            "sha256": "6eaeb5134dd1c095b7f0a8885c6c09ebf9300d84de4e8c2569b0ba112f210ddd",
+            "url": "https://github.com/sparkfun/Edison_GPIO_Block/blob/9227b280c031cd8f25467adebc820bf22b5fd24c/Hardware/GPIO_Block.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/SparkFun_Red-V_Thing_Plus",
+        "commit": "f070a32961887692f1d988bd41f9c036962369a0",
+        "stem": "Hardware/RedVThingPlus",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/IoT_SmartMirror",
+        "commit": "cc65e68a3f40c5518e2bd4dd0804222ca609123f",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Color_Light_Sensor_Evaluation_Board",
+        "commit": "08ef0bf23b76ea32c53ad554510784822b18e42d",
+        "stem": "Hardware/ADJD-S311_Breakout-v10",
+        "reason": "not well-formed (invalid token): line 1,"
+      },
+      {
+        "repo": "sparkfun/ProtoSnap-LilyPad_Development_Board",
+        "commit": "db42ac18f7eb621b26489e87df1fe4d1dfa47f86",
+        "stem": "Hardware/LilyPad-Dev-v34",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Lumenati_3x3",
+        "commit": "a4dad3a09722d4af382b026b97553f3148f3ce49",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Solderable_Breadboard_Large",
+        "commit": "f43631c73258a42b78be45b8ba5273af6fc2c7f2",
+        "stem": "hardware/Solderable_Breadboard_Large",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Edison_Console_Block",
+        "commit": "8177870db7980d8354841b9477fb4cbee2c5d630",
+        "stem": "Hardware/Console_Block",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/PicoBuck",
+        "commit": "2a41992a24f352af5ce7c0c3a2334665850e2b72",
+        "stem": "hardware/picoBuck",
+        "files": {
+          "sch": {
+            "path": "hardware/picoBuck.sch",
+            "sha256": "9000a7aaec37b5e7a41ac0b8a4d1d067e6ab0c018e032dc3f066190682a6c24d",
+            "url": "https://github.com/sparkfun/PicoBuck/blob/2a41992a24f352af5ce7c0c3a2334665850e2b72/hardware/picoBuck.sch"
+          },
+          "brd": {
+            "path": "hardware/picoBuck.brd",
+            "sha256": "9d61eb339c769397aa3b599e7bfdcdab41261a0aeb544be63e92d25705b80ae7",
+            "url": "https://github.com/sparkfun/PicoBuck/blob/2a41992a24f352af5ce7c0c3a2334665850e2b72/hardware/picoBuck.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/Lumenati_4-pack",
+        "commit": "20f09e72a070a05e63a345e0f908985e3df78dd2",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-log",
+        "commit": "31a992b509cfe8ef3e84d42d791849bb32cba682",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SparkFun_SMD_LED_Light_Pipe",
+        "commit": "ba9a58ae0f4c132c9c9b7c4b20135b6009b66536",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Spectacle_Accelerometer_Input_Board",
+        "commit": "020c9efacd633baf436d19e3f1c54adbf391720c",
+        "stem": "Hardware/Spectacle_Accelerometer_Input_Board",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LilyPad_LiPower",
+        "commit": "14cfd35a6b819c9086de281a5e192ec9e44aaef2",
+        "stem": "Hardware/LilyPad_LiPower",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/AD8232_Heart_Rate_Monitor",
+        "commit": "ab0cd10c3778c69e92ea8688af58af6d9db29e8a",
+        "stem": "Hardware/AD8232_Heart_Rate_Monitor",
+        "files": {
+          "sch": {
+            "path": "Hardware/AD8232_Heart_Rate_Monitor.sch",
+            "sha256": "9c48a198432c0007dd06dd94a9ef7a58f0b1bffbeb83b88c644d9da4b2f16aad",
+            "url": "https://github.com/sparkfun/AD8232_Heart_Rate_Monitor/blob/ab0cd10c3778c69e92ea8688af58af6d9db29e8a/Hardware/AD8232_Heart_Rate_Monitor.sch"
+          },
+          "brd": {
+            "path": "Hardware/AD8232_Heart_Rate_Monitor.brd",
+            "sha256": "1d562046c53a735c0c2e647393af2aff8d5aff4fab66636e9b49448fbac835ea",
+            "url": "https://github.com/sparkfun/AD8232_Heart_Rate_Monitor/blob/ab0cd10c3778c69e92ea8688af58af6d9db29e8a/Hardware/AD8232_Heart_Rate_Monitor.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 4,
+        "noClass": 1
+      },
+      {
+        "repo": "sparkfun/Electric_Imp_Breakout",
+        "commit": "034f73aab36e63f81ea8029bc3cdfb0df274e38a",
+        "stem": "hardware/electric-imp-breakout",
+        "files": {
+          "sch": {
+            "path": "hardware/electric-imp-breakout.sch",
+            "sha256": "3b1e7b3c98783a441b650af160fbb516a1bd3c34a9b0835ffc5c20f9bbf72bb2",
+            "url": "https://github.com/sparkfun/Electric_Imp_Breakout/blob/034f73aab36e63f81ea8029bc3cdfb0df274e38a/hardware/electric-imp-breakout.sch"
+          },
+          "brd": {
+            "path": "hardware/electric-imp-breakout.brd",
+            "sha256": "8ae6fb578acd70c3481d088e747dc23455353ada233c52bd592b1da57fdc2dec",
+            "url": "https://github.com/sparkfun/Electric_Imp_Breakout/blob/034f73aab36e63f81ea8029bc3cdfb0df274e38a/hardware/electric-imp-breakout.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/LogicBlocks",
+        "commit": "7688b17e6c9a871178cb5f84763ce505358223c2",
+        "stem": "hardware/AND/logicBlocks-AND",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Mr.Roboto",
+        "commit": "84f59ea2ba368edc63e639123969aeac4f27cc7f",
+        "stem": "Hardware/MrRoboto",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/BadgerStick",
+        "commit": "20dc66aae38480764036bda764d3752306cb3d83",
+        "stem": "Hardware/SparkFun_BadgerStick",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LED_Gumball_Machine",
+        "commit": "b2e49d969b59bb9c244a66bc39ca57f32092eb79",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/BeagleBone_Black_Proto_Cape",
+        "commit": "871ed79f65a153803e854631c18e5d0679ee8a25",
+        "stem": "Hardware/BBB_Breakout_Cape",
+        "files": {
+          "sch": {
+            "path": "Hardware/BBB_Breakout_Cape.sch",
+            "sha256": "31d2cc3a7f1b09e37caebf58b989ee47a1952910e184fac4015082581793a04c",
+            "url": "https://github.com/sparkfun/BeagleBone_Black_Proto_Cape/blob/871ed79f65a153803e854631c18e5d0679ee8a25/Hardware/BBB_Breakout_Cape.sch"
+          },
+          "brd": {
+            "path": "Hardware/BBB_Breakout_Cape.brd",
+            "sha256": "6916e27b5145fa3d83b006c6388c689d1994ad2e7c0a0ea5eff30e32feb3de25",
+            "url": "https://github.com/sparkfun/BeagleBone_Black_Proto_Cape/blob/871ed79f65a153803e854631c18e5d0679ee8a25/Hardware/BBB_Breakout_Cape.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/Line_Follower_Array",
+        "commit": "085d5392b6d6eb41aa79620b34c0454d9ededbc9",
+        "stem": "Hardware/SparkFun Line Follower Array",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Alphanumeric_GPS_Clock",
+        "commit": "22bd28305bafd2a9852ab7d77e8e1ee990e521dd",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Pokedex",
+        "commit": "0efb11ce59cafa1d08efa831f2cfea94f6a3b769",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Pi_SHIM",
+        "commit": "b1803830bd5c8b9f264a86ea724303ac92b6563b",
+        "stem": "Hardware/Qwiic Pi SHIM",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/GitHub_API_Scripts",
+        "commit": "cbf87e3e2ab2aac882af6cebc802a6beee7a962d",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/USB_LiPolyCharger_SingleCell",
+        "commit": "e5664fa9629993abbe3d522ae9f64d17e0a21f6d",
+        "stem": "Hardware/SparkFun_USB_LiPolyCharger_SingleCell",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Pi_Servo_Hat",
+        "commit": "612f2398355650d2f3a6270dcfd83d8760738eac",
+        "stem": "Hardware/Pi_Servo_pHAT",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SparkFunDMX",
+        "commit": "df287d9ff83fc5ac5819e79a09a54274d4649784",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SparkFun_UM980_Galileo_HAS_E6_Convergence_Test",
+        "commit": "11ff74a0b36c2465d04570cb0bdc16356c3f8093",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Top_pHAT_Button_Py",
+        "commit": "da24cc9e6c2a49b00d7d4a8831086aebc81791de",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Variable_Load",
+        "commit": "71ae9ecd46493cfdd94b00d553651951da92e3f5",
+        "stem": "Hardware/Variable_Load",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Swarm_M138_GUI",
+        "commit": "0cc9bd6c049e4234703f965f731cdfea87fab732",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Rogue_Router",
+        "commit": "1c07fa04e1f1f9bc5f6657e20d4dfa4ae67e6d32",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/XBee3_Thing_Plus",
+        "commit": "624c5b54180645034c3d2f315639a831f0518abc",
+        "stem": "Hardware/XBEE3_Thing_Plus",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Gainer_PSoC_Development_Board",
+        "commit": "4a255236ea3aa4835d917915a7803e5458967575",
+        "stem": "Hardware/SparkFun_Gainer_PSoC_Dev_Board",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_Gainer_PSoC_Dev_Board.sch",
+            "sha256": "2b3dbab9c04beef0c92a6da93e1bfce5b812946e8677e60eb023734bf9c503ae",
+            "url": "https://github.com/sparkfun/Gainer_PSoC_Development_Board/blob/4a255236ea3aa4835d917915a7803e5458967575/Hardware/SparkFun_Gainer_PSoC_Dev_Board.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_Gainer_PSoC_Dev_Board.brd",
+            "sha256": "e17d97f5975511a2ffd88efe52caf0c081c8381a556055a8f0cb2a61e5985edf",
+            "url": "https://github.com/sparkfun/Gainer_PSoC_Development_Board/blob/4a255236ea3aa4835d917915a7803e5458967575/Hardware/SparkFun_Gainer_PSoC_Dev_Board.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/SparkFun_TouchInput_Driver_FT5xx6",
+        "commit": "4ee2b3bfbd70a2ef8e904fcbf9cb1aae062b21bb",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/RF_Transceiver_Breakout-RFM22B",
+        "commit": "47f1c1e3d3036f3c603fbbc8e735248a733c89ab",
+        "stem": "Hardware/SparkFun_RF_Transceiver-RFM22B",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Papilio_Button_LED_Wing",
+        "commit": "4e5b3fefc6f0bcef773c9275237c8910655cf252",
+        "stem": "Hardware/Papilio-Button_LED_Wing",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/IoT_Weight_for_Treats",
+        "commit": "c0eded5e69ea5a8b37d2bcf70f41d73203786aca",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SparkFun_u-blox_GNSS_v4",
+        "commit": "b37bd41779b76698b52cfb05e72f528ee06fc8f1",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Default_KiCad_Setup",
+        "commit": "f8061d05c0ed9c98bd907adb173c9ae355590fa3",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/IMU_Fusion_Board",
+        "commit": "40a5edd5f54b453b5bb5cf76718ff5fd7801efd7",
+        "stem": "Hardware/SparkFun_IMU_Fusion_Board",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_IMU_Fusion_Board.sch",
+            "sha256": "80d6b620bb38550ba9cec49057a27391fe35f0c086e64c3484717f324b5e1b80",
+            "url": "https://github.com/sparkfun/IMU_Fusion_Board/blob/40a5edd5f54b453b5bb5cf76718ff5fd7801efd7/Hardware/SparkFun_IMU_Fusion_Board.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_IMU_Fusion_Board.brd",
+            "sha256": "81d4f323bbf9e84906fc2cf4c8f217f5e88d8bdfb98fbec0b192678762653172",
+            "url": "https://github.com/sparkfun/IMU_Fusion_Board/blob/40a5edd5f54b453b5bb5cf76718ff5fd7801efd7/Hardware/SparkFun_IMU_Fusion_Board.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/Addressable-LED-Neon-Flex-Rope",
+        "commit": "a7c0937ed4010ee3052211e411a385453a813fe6",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Easy_Driver",
+        "commit": "e9a837d2d62bce969f3b7b8bddde6330001a6b99",
+        "stem": "Hardware/EasyDriver_v45",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/BigTime",
+        "commit": "86c817220366889f3d0a92acbbdc802f67de6b70",
+        "stem": "Hardware/BigTime",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Sparkfun_Big_Red_Box_Proto_Board",
+        "commit": "e40b5c361770dddfb4438c081b69cdaf12924fa6",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Digital_Handpan",
+        "commit": "66779e3345e2e0624457ffb967e86e7af898af6a",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Proximity_Py",
+        "commit": "7f73cc351d0abd3303d2a7588070df9d0e70d9a3",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Quadstepper_Motor_Driver",
+        "commit": "11eb4ca5ae08809133013f77357e962f9ba222a6",
+        "stem": "Hardware/SparkFun_quadstep-v11assembly",
+        "reason": "not well-formed (invalid token): line 1,"
+      },
+      {
+        "repo": "sparkfun/LilyPixel",
+        "commit": "c29d59c8c31cc6130489b7043b1abc5ac510a9c6",
+        "stem": "Hardware/SparkFunLilyPixel",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/The_Flying_Jalapeno",
+        "commit": "86f31df7475e3bc90537740c57023a57d37ec81a",
+        "stem": "HARDWARE/The Flying Jalapeno",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Lil_Soundie_Audio_Player",
+        "commit": "437114696f40f7e2bba5c254e0b63266d3dc6b3b",
+        "stem": "Hardware/SparkFun_Lil_Soundie_Audio_Player",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/RedBot",
+        "commit": "9a9ef921bd061bc5ffffa895bb10b2f56e24720d",
+        "stem": "Hardware/RedBot",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LilyPad_SimpleSnap_Protoboard",
+        "commit": "b03428e54fb2371298a60b13d67d4d246a7af099",
+        "stem": "Hardware/LilyPad_SimpleSnap_ProtoBoard",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Stepoko",
+        "commit": "e55313217498ae0e66df0bcfef5ba7eee5cfbcd7",
+        "stem": "Hardware/SparkFun_Stepoko",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Digital_Load",
+        "commit": "087005447889529a44c1487b79c4d8498423ca34",
+        "stem": "Hardware/SparkFun_FreeSoC2_load",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Breadboard_Power_Supply_5V_3.3V",
+        "commit": "6e4b69f6b8ca4871a802177e6a615fdfc8e82f1b",
+        "stem": "Hardware/SparkFun_Breadboard_Power_Supply_5_3.3V",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_Breadboard_Power_Supply_5_3.3V.sch",
+            "sha256": "6aea6c5d52b33f08593508c36ae94e8350f44f8053687a1fd13d1abc9570a0a9",
+            "url": "https://github.com/sparkfun/Breadboard_Power_Supply_5V_3.3V/blob/6e4b69f6b8ca4871a802177e6a615fdfc8e82f1b/Hardware/SparkFun_Breadboard_Power_Supply_5_3.3V.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_Breadboard_Power_Supply_5_3.3V.brd",
+            "sha256": "7113735be2ee2cd6b031ff80bb022d8af5c9a106ce92d892bb73e90d0872cd67",
+            "url": "https://github.com/sparkfun/Breadboard_Power_Supply_5V_3.3V/blob/6e4b69f6b8ca4871a802177e6a615fdfc8e82f1b/Hardware/SparkFun_Breadboard_Power_Supply_5_3.3V.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      {
+        "repo": "sparkfun/Beefy_3",
+        "commit": "1a71bb997699b4622a6928de9686144e5ce14850",
+        "stem": "Hardware/Beefy_3",
+        "files": {
+          "sch": {
+            "path": "Hardware/Beefy_3.sch",
+            "sha256": "63cfc5916c4719701094950fd821d71dd6229c60c6e9c136a7b2ba837f710e3c",
+            "url": "https://github.com/sparkfun/Beefy_3/blob/1a71bb997699b4622a6928de9686144e5ce14850/Hardware/Beefy_3.sch"
+          },
+          "brd": {
+            "path": "Hardware/Beefy_3.brd",
+            "sha256": "2a5f6d7f3b71db3b06455a548020e55566afc1febbd6de59ae03bc8b69cab612",
+            "url": "https://github.com/sparkfun/Beefy_3/blob/1a71bb997699b4622a6928de9686144e5ce14850/Hardware/Beefy_3.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/Bluetooth_Mate",
+        "commit": "dd06faa22554e0b6483e261b29d2deafe047c2dc",
+        "stem": "Hardware/BluetoothMate",
+        "files": {
+          "sch": {
+            "path": "Hardware/BluetoothMate.sch",
+            "sha256": "1128a9c791b176ffcdc6f469bfe94259d20a83d653118ab53549000c0c0e7001",
+            "url": "https://github.com/sparkfun/Bluetooth_Mate/blob/dd06faa22554e0b6483e261b29d2deafe047c2dc/Hardware/BluetoothMate.sch"
+          },
+          "brd": {
+            "path": "Hardware/BluetoothMate.brd",
+            "sha256": "65062385d5a8330672bae5990a87d879f6a83cd5fd5cc701756a5aca69533862",
+            "url": "https://github.com/sparkfun/Bluetooth_Mate/blob/dd06faa22554e0b6483e261b29d2deafe047c2dc/Hardware/BluetoothMate.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/QuickLogic_Thing_Plus",
+        "commit": "07d226cfc7c69327714011948f35a965764fa982",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/artemis_dev_platform",
+        "commit": "f2836b9d17fff9874828460ba668077e1afa3fda",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Distance_RFD77402",
+        "commit": "29ba96c681d2a097533f635ce68c0cf99b0a71cd",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SIK_Case_Inserts",
+        "commit": "33ffefbba9155603f6c9efab0200b3219ab83c34",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Qwiic_I2C_Py",
+        "commit": "670c3c02b8fb1357918bc5a9d7b25805b1ad29e8",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Random_PickUp_Line_Generator",
+        "commit": "2bdc92b4c1a714a29cc8748e7165541ce8d37bef",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/LED_Array_8x7",
+        "commit": "1d487e80d40a6637f883c7c65cc9b7390d905a5f",
+        "stem": "Hardware/SparkFun_LED_Array_8x7",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Flex_Glove_Controller",
+        "commit": "98ef9c0e35209480c9cf1f5288c5c7142c99c8d5",
+        "stem": "Hardware/Qwiic Flex Glove Controller",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SAMD21_Dev_Breakout",
+        "commit": "862b35cc1abcdfbde8416d9ef31178513cbc61a1",
+        "stem": "Hardware/sparkfun-samd21-pro-breakout",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Buck-Boost",
+        "commit": "977d85b82b2e424d27c7dbc94ec67f9917fcc6e6",
+        "stem": "Hardware/SparkFun_Buck-Boost",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/L6470-AutoDriver",
+        "commit": "6e71cacf06aa1cfe9e1be81cd59270bbe5a98a66",
+        "stem": "Hardware/L6470 AutoDriver",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Transceiver_Breakout-nRF24L01",
+        "commit": "0c6c96582be98cf78d87e75cad7a73154ec408ce",
+        "stem": "Hardware/SparkFun_Tranceiver_Breakout-nRF24L01",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_Tranceiver_Breakout-nRF24L01.sch",
+            "sha256": "03a97fcf39858d5b5b60f6f0f2cefae83d724081e6221872aeebbb88221abe53",
+            "url": "https://github.com/sparkfun/Transceiver_Breakout-nRF24L01/blob/0c6c96582be98cf78d87e75cad7a73154ec408ce/Hardware/SparkFun_Tranceiver_Breakout-nRF24L01.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_Tranceiver_Breakout-nRF24L01.brd",
+            "sha256": "6c55361b4716ec419180cf122956d4dd9e2fb28d6e7b45977d5cbc97ccd6e9ce",
+            "url": "https://github.com/sparkfun/Transceiver_Breakout-nRF24L01/blob/0c6c96582be98cf78d87e75cad7a73154ec408ce/Hardware/SparkFun_Tranceiver_Breakout-nRF24L01.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 3,
+        "noClass": 3
+      },
+      {
+        "repo": "sparkfun/Flashlight",
+        "commit": "46556b2d6d6a7b6c1566dc6dee126c7ca12eb58d",
+        "stem": "Hardware/Flashlight",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Papilio_VGA_Wing",
+        "commit": "4f3bed04cba74876a11008f6cfc140fad2bf3d3e",
+        "stem": "Hardware/Papilio-VGA_Wing",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/red_vision",
+        "commit": "2823b914889d1f2674053be2199fc6eda5f93d17",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Reed_Switch",
+        "commit": "f506571aaca02f01d22a90adcd81710cbc83ed1e",
+        "stem": "Hardware/LilyPad-reed",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/hacker-application",
+        "commit": "b4a8a9bb03061f9e27e434216ef2b65911f28100",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Qwiic_PIR_Py",
+        "commit": "2a827618efee6cc0d7342718afe2cb623d686d21",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Edison_Base_Block",
+        "commit": "44ed5369b4c45c394212bd857d462be58aafb9a0",
+        "stem": "Hardware/Base_Block",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/TRRS_3.5mm_Jack_Breakout",
+        "commit": "1e6fa3677d11380108fc276f8680482839ed4603",
+        "stem": "Hardware/SparkFun_TRRS_3.5mm_Jack_Breakout",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/LumiDrive",
+        "commit": "d5c3298491ebe1eed3a400d41316dbb4f61b5e61",
+        "stem": "HARDWARE/LumiDrive",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Eagle_Class_Tools",
+        "commit": "8226ac074c6fc5f99eb76aa3cbb8fee9f3fb6549",
+        "stem": "projects/Bare Bones Arduino/Bare Bones Arduino",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SPI_Shortcut",
+        "commit": "5f7b38c394fce858102454b0229c626adcd4bccc",
+        "stem": "Hardware/SPIShortcut",
+        "files": {
+          "sch": {
+            "path": "Hardware/SPIShortcut.sch",
+            "sha256": "5a0cad5216ee23c5bd23c660e2fed36b9b9ebcecd4cc7e94f27bd6551951e4ea",
+            "url": "https://github.com/sparkfun/SPI_Shortcut/blob/5f7b38c394fce858102454b0229c626adcd4bccc/Hardware/SPIShortcut.sch"
+          },
+          "brd": {
+            "path": "Hardware/SPIShortcut.brd",
+            "sha256": "c39855790a5e3e3e45e259d1083c5ab0c4c7a7da1ad8adcab55f77ec8069d6e1",
+            "url": "https://github.com/sparkfun/SPI_Shortcut/blob/5f7b38c394fce858102454b0229c626adcd4bccc/Hardware/SPIShortcut.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 3,
+        "noClass": 3
+      },
+      {
+        "repo": "sparkfun/Edison_Micro_SD_Block",
+        "commit": "d03e0de437046e3637e94fecb9454dd63d959f00",
+        "stem": "Hardware/Micro_SD_Block",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/spectacleapp_livetest",
+        "commit": "95fb05bbd24bc95ff3a3f68f51f67e4a72fbd351",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Purpletooth_Jamboree",
+        "commit": "7d49b86a7160077d46137d4a8d0313fa167dc074",
+        "stem": "Hardware/Purpletooth_Jamboree",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/RedStick",
+        "commit": "c32bb0f0b43fc2c54a8eb0dfa90014e64407e1ea",
+        "stem": "Hardware/SparkFun_RedStick",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/pxt-gamer-bit",
+        "commit": "bb71e369977755999f43a20cbbaaccdc97f15ffa",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/FemtoBuck",
+        "commit": "a8c1d405c867f411621c6bb665164cd317c4679b",
+        "stem": "hardware/femtobuck",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Thermal_Printer",
+        "commit": "d1bfbb0db0d250a893ec595f0732dacabed94446",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Breadboard_Power_Supply_Stick_5V-3.3V",
+        "commit": "61db9993900f6341ecfdf4ad78172a0a0ff155b8",
+        "stem": "Hardware/SparkFun_Breadboard_Power_Supply-5v_3V_SMD",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_Breadboard_Power_Supply-5v_3V_SMD.sch",
+            "sha256": "1aa594257eaf5bf7d79f094c950aca45f1ebc7a68ac03f2b8e64a361f31a8cfa",
+            "url": "https://github.com/sparkfun/Breadboard_Power_Supply_Stick_5V-3.3V/blob/61db9993900f6341ecfdf4ad78172a0a0ff155b8/Hardware/SparkFun_Breadboard_Power_Supply-5v_3V_SMD.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_Breadboard_Power_Supply-5v_3V_SMD.brd",
+            "sha256": "3f2b692b18f62be937900cbe56e51cb079645673557a58d07d9cabd276810a92",
+            "url": "https://github.com/sparkfun/Breadboard_Power_Supply_Stick_5V-3.3V/blob/61db9993900f6341ecfdf4ad78172a0a0ff155b8/Hardware/SparkFun_Breadboard_Power_Supply-5v_3V_SMD.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      {
+        "repo": "sparkfun/SSOP-DIP_Adapter_20-Pin",
+        "commit": "10d497e779b9cb2b34d0840e5bcddeb4a442b8f2",
+        "stem": "Hardware/SparkFun_Adapter-SSOP20-v10",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Fidget_Spinners",
+        "commit": "99d73b1b0443ae2071463c8ad48a79ebe53fa739",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SparkLib",
+        "commit": "6019e589518335edd39cf0fa5c89933e71470c99",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Touch_Screen_Connector_Breakout-Nintendo_DS",
+        "commit": "e1e3cbc2954337ed44a33cc2e592c595836bea5f",
+        "stem": "Hardware/SparkFun_Touch_Screen_Connector_Breakout_DS",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SFE_Eagle_Bundle_Files",
+        "commit": "b769e378cae0ef3cfba7067570c279ac58abfb4d",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/vexMotor",
+        "commit": "40450f03f17cd4eaf1d7ce9eaa2cdd8ee923abc3",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Secure-DIY-garage-door-opener",
+        "commit": "fa6d13834882612e31b69d008f4f7e0e5686260f",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Spooky_Sketches",
+        "commit": "e551519866b32644bb6401e1c4e5c04f6f9169fb",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/sfe-datalogger",
+        "commit": "d7c29bf2b4bf8b61b868c5dc278f2746f005e87c",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/FreddySpark-Regular",
+        "commit": "6da8f0b84394c2e5ca9aa728e7e152d0d6766743",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/gator_starter",
+        "commit": "c1a92d4fe3b1a7b029928e6a1587b316a36a6657",
+        "stem": "Hardware/gatorBytes_Sensor_board",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Qwiic_RTC_Module",
+        "commit": "7a591ec26134ed17d743fb25d70210e18e025673",
+        "stem": "Hardware/RTC-Module",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-soil",
+        "commit": "aeb51e930c56da6a2c97ec26b10b8f50ac6638a2",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Cyber_Monday_IoT_Hobby_Kit",
+        "commit": "4eca2064b59130c0c33a087367f5e5f76cf318c3",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/DocsTesting",
+        "commit": "dd4b7e0957f4528340aa58f7595edab4bf8e05be",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/IoT_Connected_Chess_Boards",
+        "commit": "96b3eadae1ba135b27ba41f686f7e187cf4d6add",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Pi_Wedge_40-Pin_PreAssembled",
+        "commit": "6d93ad550771dc4c304dc220aea1f0c69fdad907",
+        "stem": "hardware/SparkFun_Pi_Wedge_40-Pin_PreAssembled",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/FTDI_SmartBasic",
+        "commit": "184af79f42584e430efd2c4980002d0b40b2a9af",
+        "stem": "Hardware/FTDI_SmartBasic",
+        "files": {
+          "sch": {
+            "path": "Hardware/FTDI_SmartBasic.sch",
+            "sha256": "65ad175c0a8c8c16312e3fcea58f84583ae224228b73ee86bd8e2e96b744d9d8",
+            "url": "https://github.com/sparkfun/FTDI_SmartBasic/blob/184af79f42584e430efd2c4980002d0b40b2a9af/Hardware/FTDI_SmartBasic.sch"
+          },
+          "brd": {
+            "path": "Hardware/FTDI_SmartBasic.brd",
+            "sha256": "4bfae8021b9996a249f3c84f2ab8638d48e736ea72f1c20759a4d036682056a2",
+            "url": "https://github.com/sparkfun/FTDI_SmartBasic/blob/184af79f42584e430efd2c4980002d0b40b2a9af/Hardware/FTDI_SmartBasic.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/TopHat",
+        "commit": "69e0c73bc9f4a27c08011ed0169c4282a17ec05a",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/RedBot_Whisker_Bumper",
+        "commit": "cc1fc86c51b3821c30e3b5c4da95f6e54fea2459",
+        "stem": "Hardware/RedBot Whisker Bumper",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Adapter",
+        "commit": "3c810f09ea89ea3e10fd5907076c6cccff8b224a",
+        "stem": "Hardware/SparkFun Qwiic Adapter",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/H2O_pH_Probe",
+        "commit": "75aea0e4a582272cd272a6ac0e38155ff4c28d2f",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-environment",
+        "commit": "99cca7ae490f18df311281757fd65b8bc93e93df",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Qwiic-Kit-for-Pi",
+        "commit": "f89c21117f9cc7dbc44df1f4d4a68bcb09ed2217",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/LilyPad_USB_Plus_Standalone",
+        "commit": "9c99aa852badf7ce4c059c6bbcd5f786e49774ed",
+        "stem": "Hardware/LilyPad_USB_Plus_Standalone",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/gator_rtc",
+        "commit": "9c38f83285469dc08de33d3cf699717f76fd073c",
+        "stem": "Hardware/Gator_rtc",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/RedBot_Line_Sensor",
+        "commit": "81f44b0843601dd5127585ba34b0852fb47d67b0",
+        "stem": "Hardware/RedBot_Line_Sensor",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Teensy_Ethernet_Adapter",
+        "commit": "5cfca1f4c286c33a236d1e1ab1c125c45e6b0728",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Raspberry-Pi-Safe-Reboot-and-Shutdown-Button",
+        "commit": "604bbf82005c364f98848b41c4c28e21e1ef162d",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/.github",
+        "commit": "a333439a0699336da2f4a7814ec654be54f19931",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/gator_control",
+        "commit": "35ac4ebdee4532a95218e3788cb6b28eebfdd878",
+        "stem": "Hardware/gatorBytes_button_board",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LilyPad_XBee",
+        "commit": "d39ccc048cc7f3c6b9f1faae1b7d5af2d1dca5e1",
+        "stem": "Hardware/LilyPad_XBee",
+        "files": {
+          "sch": {
+            "path": "Hardware/LilyPad_XBee.sch",
+            "sha256": "0e5b47ccab7533e431071d64b7d7000ead39e724a196a7bbeb6c3650ce7d7f1f",
+            "url": "https://github.com/sparkfun/LilyPad_XBee/blob/d39ccc048cc7f3c6b9f1faae1b7d5af2d1dca5e1/Hardware/LilyPad_XBee.sch"
+          },
+          "brd": {
+            "path": "Hardware/LilyPad_XBee.brd",
+            "sha256": "45a61b964aa55801c66d703fe057932c5f81b95ea5de26202560f566eaf20c7b",
+            "url": "https://github.com/sparkfun/LilyPad_XBee/blob/d39ccc048cc7f3c6b9f1faae1b7d5af2d1dca5e1/Hardware/LilyPad_XBee.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/DE2120_Py",
+        "commit": "abcdae7e6cbbdbe1112eb843b4a39140c17ac1b9",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/YouTube_Captions",
+        "commit": "e2fcf1af17bef5ae5dbcb9b7ab398a3179f5c96f",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Structural_Tab",
+        "commit": "a40b2767dec265871df5555caac04629d7a989d4",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Lumini_8x8",
+        "commit": "5316d4b1ee78ac3a0364e977a90faf2a1bb33a8b",
+        "stem": "Hardware/LuMini_8X8",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/GeekAmmo_Legacy_Products",
+        "commit": "f3f7ecb64c2e41a1e8996f12c46c1b94bf0d33e4",
+        "stem": "GMO-00001/GMO-00001",
+        "reason": "not well-formed (invalid token): line 1,"
+      },
+      {
+        "repo": "sparkfun/MiP_Proto-Pack",
+        "commit": "b3cd9a4de7b67ea7e9a937004f8314edac76938c",
+        "stem": "Hardware/MiP_Proto-Pack",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/IoT_Airlock",
+        "commit": "d1a8fe8ceb7fd7e94d4245cbccc33263fc9a2d10",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/qwiic_stc3x_py",
+        "commit": "7ee618e5cffe4669382f75f58ce839446972ff77",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Spectacle_Audio_Output_Board",
+        "commit": "f2aa9f375dde69a05c8d48ce1ed324dc3ddb7100",
+        "stem": "Hardware/Spectacle_Audio_Output_Board",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/ProtoBoard_Wombat-PTH",
+        "commit": "a073c31a93d18efa4350e417ba7ffaaf2ffe0175",
+        "stem": "Hardware/SparkFun_Protoboard-PTH-v14",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/FreeSoC2_Keysynth",
+        "commit": "66fae29fb0bef05b9b5db65dd9630196e7a24667",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SSOP-DIP_Adapter_28-Pin",
+        "commit": "aa7da5aee40eaa443f9eec398302200262ddd6c2",
+        "stem": "Hardware/SparkFun_SSOP28-DIP-Adapter-v12",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/gator_soil",
+        "commit": "318951ce4718d819b8f0ac6048b86e80543f80da",
+        "stem": "Hardware/SparkFun_Soil_Moisture_Sensor",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Wake_on_shake",
+        "commit": "9c799010b82c0b1b83de27bc0d8b451f91ff98d4",
+        "stem": "Hardware/ADXL362WakeOnShake",
+        "files": {
+          "sch": {
+            "path": "Hardware/ADXL362WakeOnShake.sch",
+            "sha256": "feafa7d3054a5df8f01f46005c0b0846be8d9731fb45ea2ea9712ead7059e8cb",
+            "url": "https://github.com/sparkfun/Wake_on_shake/blob/9c799010b82c0b1b83de27bc0d8b451f91ff98d4/Hardware/ADXL362WakeOnShake.sch"
+          },
+          "brd": {
+            "path": "Hardware/ADXL362WakeOnShake.brd",
+            "sha256": "c4afd0938d0f84ccb5b51b06c4b4a721c9c1cd623c63a9c20d578314c07a6d47",
+            "url": "https://github.com/sparkfun/Wake_on_shake/blob/9c799010b82c0b1b83de27bc0d8b451f91ff98d4/Hardware/ADXL362WakeOnShake.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/Adjustable_Lipo_Charger",
+        "commit": "868eacc48301330d7427ae267d21163763f37c5c",
+        "stem": "Hardware/Sparkfun_Adjustable_LiPo_Charger",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LiPower_Boost_Converter",
+        "commit": "5e7cd12443b3bc1273141299cddf84745ea4047c",
+        "stem": "HARDWARE/Li_Power_Boost_Converter",
+        "files": {
+          "sch": {
+            "path": "HARDWARE/Li_Power_Boost_Converter.sch",
+            "sha256": "8ccd75061853a8d00c684c2d5ab37c5222ca4777d8a25e9127b0c3f79618294d",
+            "url": "https://github.com/sparkfun/LiPower_Boost_Converter/blob/5e7cd12443b3bc1273141299cddf84745ea4047c/HARDWARE/Li_Power_Boost_Converter.sch"
+          },
+          "brd": {
+            "path": "HARDWARE/Li_Power_Boost_Converter.brd",
+            "sha256": "4dd1229b3abc3e182655800993843575e3a547306adc46233bc029d94125b599",
+            "url": "https://github.com/sparkfun/LiPower_Boost_Converter/blob/5e7cd12443b3bc1273141299cddf84745ea4047c/HARDWARE/Li_Power_Boost_Converter.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 3,
+        "noClass": 3
+      },
+      {
+        "repo": "sparkfun/Proto_Pedal",
+        "commit": "58509b527873e9f9651018c51c56cbf8a217a117",
+        "stem": "Hardware/Proto_Pedal",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/KickScraper",
+        "commit": "5e9a560e6d5ca1e5745014fcbc0f15e8dd0220b6",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Breadboard_Power_Supply_Stick_3.3V-1.8V",
+        "commit": "e20de092731a95e48035bd819808cd0199bded37",
+        "stem": "Hardware/SparkFun_Breadboard_Power_Supply-3.3-1.8SMD",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_Breadboard_Power_Supply-3.3-1.8SMD.sch",
+            "sha256": "542f5bdf5ddfeecbd2a60dd5814d9cb27edd4df2cd628b79d1b3b5cff07990cf",
+            "url": "https://github.com/sparkfun/Breadboard_Power_Supply_Stick_3.3V-1.8V/blob/e20de092731a95e48035bd819808cd0199bded37/Hardware/SparkFun_Breadboard_Power_Supply-3.3-1.8SMD.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_Breadboard_Power_Supply-3.3-1.8SMD.brd",
+            "sha256": "33e0704592b8350c3c47be48dc9e145b0f04903a2950b5b5fbf975c218838069",
+            "url": "https://github.com/sparkfun/Breadboard_Power_Supply_Stick_3.3V-1.8V/blob/e20de092731a95e48035bd819808cd0199bded37/Hardware/SparkFun_Breadboard_Power_Supply-3.3-1.8SMD.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/MiniGen",
+        "commit": "526e02d6797b4772be25d8a9909f19bacea3c6c9",
+        "stem": "Hardware/SparkFun_MiniGen",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_MiniGen.sch",
+            "sha256": "9bc84ba87726a2a81f4bd2fe247e4f7338bd7371a89523decddd3185070efff9",
+            "url": "https://github.com/sparkfun/MiniGen/blob/526e02d6797b4772be25d8a9909f19bacea3c6c9/Hardware/SparkFun_MiniGen.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_MiniGen.brd",
+            "sha256": "67f13a6c46d9d3559aa57f39d66cbfffff263fda58f861b44bb5f4d2d78602f6",
+            "url": "https://github.com/sparkfun/MiniGen/blob/526e02d6797b4772be25d8a9909f19bacea3c6c9/Hardware/SparkFun_MiniGen.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 1,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/USB-C-Breakout",
+        "commit": "c37b0849e0db8a6f9a3df06f9301f303fe85cd8f",
+        "stem": "Hardware/USB-C-Breakout",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/MicroMod_DA16200_Function",
+        "commit": "32c1eef54e9f28ddad6e60a04e238d7b3aca8912",
+        "stem": "Hardware/SparkFun_MicroMod_DA16200_Function",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Beefcake_Relay_Control_Kit",
+        "commit": "7d54739ed93566b63e2caecabdd65577c932c0df",
+        "stem": "Hardware/SparkFun_Beefcake_Relay_Control_Kit",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SF32u4_boards",
+        "commit": "83c07b92667547d3fbfef2c005aeecc571e959c4",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/APDS-9960_RGB_and_Gesture_Sensor",
+        "commit": "a7f08275b6e7ac03d1b88dd20fd5c58063f0e6b7",
+        "stem": "Hardware/SparkFun_APDS-9960_RGB_and_Gesture_Sensor",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_APDS-9960_RGB_and_Gesture_Sensor.sch",
+            "sha256": "72200d26958763fed67613549530c821849aecd16beb49f2fce056f6739049d0",
+            "url": "https://github.com/sparkfun/APDS-9960_RGB_and_Gesture_Sensor/blob/a7f08275b6e7ac03d1b88dd20fd5c58063f0e6b7/Hardware/SparkFun_APDS-9960_RGB_and_Gesture_Sensor.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_APDS-9960_RGB_and_Gesture_Sensor.brd",
+            "sha256": "38c4e21b21ae176b6319ce505f42ec3f502771d57404a8b5c68ad6c071a107fa",
+            "url": "https://github.com/sparkfun/APDS-9960_RGB_and_Gesture_Sensor/blob/a7f08275b6e7ac03d1b88dd20fd5c58063f0e6b7/Hardware/SparkFun_APDS-9960_RGB_and_Gesture_Sensor.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/Speed_Trap",
+        "commit": "5b5479ac940183309d3369464be7430a10adbcd0",
+        "stem": "hardware/Large Digit Shield",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Sparkfun_GPS_Speedometer",
+        "commit": "115a8a34b04c063b056c84417eb21e7f85502317",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/sysadmin-application",
+        "commit": "df7ebd1cffb68d63c17aeb125bd9e03cc53b60f6",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Ambient_Sensor_VEML6030",
+        "commit": "3bd26752ab454b0edc459a4ec24953aff38f9807",
+        "stem": "Hardware/SparkFun_Ambient_Light_Sensor_VEML6030",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LilyTwinkle_ProtoSnap",
+        "commit": "6f0c7cd06de1d2503b73fe746841a854c271ddce",
+        "stem": "Hardware/SparkFun_ProtoSnap-LilyTwinkle",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_ProtoSnap-LilyTwinkle.sch",
+            "sha256": "d2c821f6d9d4d84ed6caec303553797c74ab75acab5566fb74d4265424255259",
+            "url": "https://github.com/sparkfun/LilyTwinkle_ProtoSnap/blob/6f0c7cd06de1d2503b73fe746841a854c271ddce/Hardware/SparkFun_ProtoSnap-LilyTwinkle.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_ProtoSnap-LilyTwinkle.brd",
+            "sha256": "ff6f22d9d0a128c5bd94c133eb63991b1c7e99fa48ed42d5c3426c8a7812c738",
+            "url": "https://github.com/sparkfun/LilyTwinkle_ProtoSnap/blob/6f0c7cd06de1d2503b73fe746841a854c271ddce/Hardware/SparkFun_ProtoSnap-LilyTwinkle.brd"
+          }
+        },
+        "strictPeer": 2,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      {
+        "repo": "sparkfun/Keyword_File_Generator",
+        "commit": "35668ec52f2362b2af4ae24e6e9b757cdb38c95a",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Beehive_WiFi",
+        "commit": "c917e62cefe14c87ec274e21a570b7b13e399e7b",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/XBee_Explorer_Regulated",
+        "commit": "eac83216d9f6b8921fe2813fc3e6d34e357090aa",
+        "stem": "Hardware/XBee-Regulated",
+        "files": {
+          "sch": {
+            "path": "Hardware/XBee-Regulated.sch",
+            "sha256": "fe0dd0a16ee99b1db993f9c04c7f3eb41aa25e0e1ec0e2e9d3eddb0cc2bf9a11",
+            "url": "https://github.com/sparkfun/XBee_Explorer_Regulated/blob/eac83216d9f6b8921fe2813fc3e6d34e357090aa/Hardware/XBee-Regulated.sch"
+          },
+          "brd": {
+            "path": "Hardware/XBee-Regulated.brd",
+            "sha256": "dd9b04aa79df784bdf93b1a8f40103dfecadf6765a406474ee27095def53e2b8",
+            "url": "https://github.com/sparkfun/XBee_Explorer_Regulated/blob/eac83216d9f6b8921fe2813fc3e6d34e357090aa/Hardware/XBee-Regulated.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 1,
+        "noClass": 1
+      },
+      {
+        "repo": "sparkfun/SparkFun_LG290P_Flash_Tool",
+        "commit": "400248795f912675a5ea7cd40aaa95f71518232e",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Vox_Imperium",
+        "commit": "863d1c68c67958c133433e10509325c3f2af296b",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/EL_Sequencer",
+        "commit": "e62f6e45307829861dc867829b1005f063d0d9ab",
+        "stem": "Hardware/EL_Sequencer",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-rtc",
+        "commit": "8671a2182e1c1788ef19732ffcd193a6699e9ea3",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/OBD-II_UART",
+        "commit": "c35ae778350c3c9f5c8568319e0dbf106518fd76",
+        "stem": "Hardware/OBD-II-UART",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/gator_color",
+        "commit": "96664cc9a2115d9be42cf786412e6fc97a4c0dac",
+        "stem": "Hardware/gatorBytes_LED_board",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Tri-Color_LED",
+        "commit": "7d99c6ef56f90eda5652b2e4085bcd60218321a4",
+        "stem": "Hardware/SparkFun_LilyPad_Tricolor-LED",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Cryptographic_Co-Processor_Breakout_ATECC508A_Qwiic",
+        "commit": "da869f8ba6f81d4b27afae658ca783c68a12dfaa",
+        "stem": "Hardware/SparkFun_Cryptographic_Co-processor_ATECC508A",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Spectacle_Director_Board",
+        "commit": "34ab748e968cc0cec4bd4b4dc0ccf6d8d91e9f73",
+        "stem": "Hardware/Spectacle_Director_Board",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Touch_Potentiometer",
+        "commit": "c10aedca16c7a781e12ac266ee421bb1562972fe",
+        "stem": "Hardware/touch_pot",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Serial_USB_Adapter-Nike_iPod",
+        "commit": "ce1af54ab930902a1e1a923ab740f4521640a796",
+        "stem": "Hardware/SparkFun_Serial_USB_Adapter-iPodNike",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_Serial_USB_Adapter-iPodNike.sch",
+            "sha256": "e9c0628dc9698b34841ac44cee507e7117ee1f17ba7c2f7296eccd3d637b6ee1",
+            "url": "https://github.com/sparkfun/Serial_USB_Adapter-Nike_iPod/blob/ce1af54ab930902a1e1a923ab740f4521640a796/Hardware/SparkFun_Serial_USB_Adapter-iPodNike.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_Serial_USB_Adapter-iPodNike.brd",
+            "sha256": "41cc474f107de9f6b1b171279d0c4c83f544bf1f654ead220d4d72f496a4c0bf",
+            "url": "https://github.com/sparkfun/Serial_USB_Adapter-Nike_iPod/blob/ce1af54ab930902a1e1a923ab740f4521640a796/Hardware/SparkFun_Serial_USB_Adapter-iPodNike.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/SFE_Reel_Dispenser",
+        "commit": "38aaaed2055e8bb6d8ce02e90037526c49417b24",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Qwiic_GPS_Clock_Project",
+        "commit": "bfb9b468e3c88eb5258ca3257ebae2b8113cebef",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Copernicus_II_DIP_Module",
+        "commit": "c756306e9f97ceefd6b658c9a223a3a111e93475",
+        "stem": "Hardware/Copernicus-DIP-Breakout",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SFE_SHOVEL",
+        "commit": "dfc0df7699708343b916c81ab3eca1b729725c65",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/RFM69HCW_Breakout",
+        "commit": "bbdeb90abd7d484141efe302b7735fe7d42c3550",
+        "stem": "hardware/RFM69HCW_BOB",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Soil_Moisture_Sensor",
+        "commit": "f4d72d965d0a72b6b031ec2d08d87dd4d307cd76",
+        "stem": "Hardware/SparkFun_Soil_Moisture_Sensor",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/AVR_Stick",
+        "commit": "5f0a0920c481ede91f8a67329802e4de57344b51",
+        "stem": "Hardware/SparkFun_AVR_Stick",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_AVR_Stick.sch",
+            "sha256": "aa737495e046f1bf0b776162c6451c7ebbaf4818865f3a2971459a9aa727deae",
+            "url": "https://github.com/sparkfun/AVR_Stick/blob/5f0a0920c481ede91f8a67329802e4de57344b51/Hardware/SparkFun_AVR_Stick.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_AVR_Stick.brd",
+            "sha256": "8a79b46390968614ba1a3df4eba3e2176dc8afa01212fd822da0a66a48d43ff1",
+            "url": "https://github.com/sparkfun/AVR_Stick/blob/5f0a0920c481ede91f8a67329802e4de57344b51/Hardware/SparkFun_AVR_Stick.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 1,
+        "noClass": 1
+      },
+      {
+        "repo": "sparkfun/Lumenati_8-Stick",
+        "commit": "8c03af864436f72b5dc840d408fc9ade7fc2567c",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Solder-able_Breadboard",
+        "commit": "d2f918f4d67f5cb8e67c62c3cb7ca51790675b15",
+        "stem": "hardware/SIK-DIP-board",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/TeensyView",
+        "commit": "554030f362fefbcea2b13a9b1d0f41d9dc946607",
+        "stem": "Hardware/TeensyView",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Artemis_Thing_Plus",
+        "commit": "fc9612da34b751c9c8a5c7f041443c914a42a65d",
+        "stem": "Hardware/Artemis Thing Plus",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Lipo_Charger_Basic-microUSB",
+        "commit": "73710c1269a31963b9878e43a2877c6df5e5454a",
+        "stem": "Hardware/SparkFun_Lipo_Charger_Basic-microUSB",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_Lipo_Charger_Basic-microUSB.sch",
+            "sha256": "a8d64e9962fcc57188b1699be663272f8b38fe3dd6cca08c6a438915ece82165",
+            "url": "https://github.com/sparkfun/Lipo_Charger_Basic-microUSB/blob/73710c1269a31963b9878e43a2877c6df5e5454a/Hardware/SparkFun_Lipo_Charger_Basic-microUSB.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_Lipo_Charger_Basic-microUSB.brd",
+            "sha256": "637f853c79a6d959e20d70d7893093e8a89d1185536f8c03c84c43dc80201c31",
+            "url": "https://github.com/sparkfun/Lipo_Charger_Basic-microUSB/blob/73710c1269a31963b9878e43a2877c6df5e5454a/Hardware/SparkFun_Lipo_Charger_Basic-microUSB.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/Polar_Heart_Rate_Monitor_Interface",
+        "commit": "ca41acd0e0e383fd8523fa623438379c5f085907",
+        "stem": "Hardware/SparkFun_Polar-HeartRate",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_Polar-HeartRate.sch",
+            "sha256": "de69774a216069b1400b0ef38f10da5a6f45deca3458d4fe5fc857ea1ed2f445",
+            "url": "https://github.com/sparkfun/Polar_Heart_Rate_Monitor_Interface/blob/ca41acd0e0e383fd8523fa623438379c5f085907/Hardware/SparkFun_Polar-HeartRate.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_Polar-HeartRate.brd",
+            "sha256": "ea0b4e24efc5d9212a30ec93c3a78e3b50cc54006f9dc91f284955c50c3e7ee3",
+            "url": "https://github.com/sparkfun/Polar_Heart_Rate_Monitor_Interface/blob/ca41acd0e0e383fd8523fa623438379c5f085907/Hardware/SparkFun_Polar-HeartRate.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 1,
+        "noClass": 1
+      },
+      {
+        "repo": "sparkfun/OpenLog_Artemis_Serial_Logger",
+        "commit": "b5ad699c859dd6d0d3eb646475907e5a7cd9fef0",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/MicroMod_Environmental_Sensor_Function_Board",
+        "commit": "c6f51f267769d986756010689eedf3f9f950f0a3",
+        "stem": "Hardware/MicroMod_Environmental",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Coin_Cell_Battery_Holder-Switched",
+        "commit": "2eb96459db5d7af141e6b869d2ec3626e7bd617e",
+        "stem": "Hardware/Sparkfun_LilyPad-Switched-Battery",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-microphone",
+        "commit": "3d66082ea8f88ee4523d21fd3968c46c9427958b",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/XBee_Explorer_USB",
+        "commit": "1c268163f47bea2f6d020cf3382618237049e284",
+        "stem": "Hardware/XBee-Explorer",
+        "files": {
+          "sch": {
+            "path": "Hardware/XBee-Explorer.sch",
+            "sha256": "a20c2e5ff41f2497cb6f51d79124d4889c32ee72395c0697f8689470c8e3820a",
+            "url": "https://github.com/sparkfun/XBee_Explorer_USB/blob/1c268163f47bea2f6d020cf3382618237049e284/Hardware/XBee-Explorer.sch"
+          },
+          "brd": {
+            "path": "Hardware/XBee-Explorer.brd",
+            "sha256": "539c232b151f170fb9ea7d2d71211ba955a54b6648c09764ce57cadfeb4b46a1",
+            "url": "https://github.com/sparkfun/XBee_Explorer_USB/blob/1c268163f47bea2f6d020cf3382618237049e284/Hardware/XBee-Explorer.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 0,
+        "noClass": 0
+      },
+      {
+        "repo": "sparkfun/WAV_Trigger",
+        "commit": "03150391b21e3de057cc98d092aebfae6bb0e943",
+        "stem": "hardware/wavtrigger",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Extensible_Message_Parser",
+        "commit": "27f22352a7409ee7e49392af768c7ce389ad6ff5",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/UBW32",
+        "commit": "aed39433bf49bd65d48589b81ae09b74638d2df2",
+        "stem": "Hardware/UBW32_MX460_v262",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/FutabaSBUS_SAMD21",
+        "commit": "8638fd77802250ec26469df8e215e8d519629de3",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Spectacle_LED_Output_Board",
+        "commit": "abb044b2b966994952f280dd1dccf164aecf4632",
+        "stem": "Hardware/Spectacle_LED_Control_Board",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Power_Supply",
+        "commit": "8229561355fba68cc2524950453c7e5dedb31304",
+        "stem": "Hardware/Lilypad_Power_Supply",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/RN-52",
+        "commit": "49f849c6b5fd7928e28cc8451e0e31808c362c51",
+        "stem": "Hardware/SparkFun_RN-52_Breakout",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/RTC-Module",
+        "commit": "7de6956e0ed24ea4eaa02b05e6d552378c5bd8bd",
+        "stem": "hardware/RTC-Module",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Mic_Preamp",
+        "commit": "35a2f3b91d0ef73dbeb08c55ef1cf29cb72843e2",
+        "stem": "Hardware/SparkFun_Mic-Preamp-v12",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Simon_Tilts",
+        "commit": "1a253165e400803a2babc3595611e328419cc62b",
+        "stem": "Hardware/Simon_Tilts",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Toolkit",
+        "commit": "b65201164e14c67255de1a07965f035420181db4",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SD_Sniffer",
+        "commit": "5f08751556b7f49f61d63a87b705286d28fd291d",
+        "stem": "hardware/SD_Sniffer",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SOIC20-DIP_Adapter",
+        "commit": "497d77286f9ed648a4d0e7012a4249d7699c4daa",
+        "stem": "Hardware/SparkFun_SOIC20_Adapter_v10",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Edison_Battery_Block",
+        "commit": "7f123c3883c4510620ad29da9a627db0399efa7c",
+        "stem": "Hardware/Battery_Block",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/sparkfun_autonomous_kit",
+        "commit": "2d3339167240ff061c50b79215e555aa96dd7170",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Micro_Bit_Weather_Bit",
+        "commit": "7c11fc6f1685c92a7b45d4cf2ae8ae3dfafb80d1",
+        "stem": "Hardware/weather-bit",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Dual_Solid_State_Relay",
+        "commit": "f9fa87f14ecabf325691b4dac59270415eae224c",
+        "stem": "Hardware/Qwiic Solid State Relay",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Load_Sensor_Combinator",
+        "commit": "0d4a6e7613700354c3f411075c97f24c24c4080a",
+        "stem": "Hardware/SparkFun Load Sensor Combinator",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/RS-485_Breakout",
+        "commit": "08f1d60e6739cf89f001febbcf19147ea7988cf7",
+        "stem": "Hardware/RS485_Breakout",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/HaterMatic",
+        "commit": "bb08cd5ee309f4f652027030ea31921a6f516f87",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/nRF2401A_Transceiver-Chip_Antenna",
+        "commit": "2759a7ae40724f2c3bff0a5f2ffea3a8a22e56be",
+        "stem": "Hardware/nRF2401A-Chip-v11",
+        "files": {
+          "sch": {
+            "path": "Hardware/nRF2401A-Chip-v11.sch",
+            "sha256": "e4747bf78341715b04c1e44e658a2470ef324538bf88d2c0c4c0684f60413bda",
+            "url": "https://github.com/sparkfun/nRF2401A_Transceiver-Chip_Antenna/blob/2759a7ae40724f2c3bff0a5f2ffea3a8a22e56be/Hardware/nRF2401A-Chip-v11.sch"
+          },
+          "brd": {
+            "path": "Hardware/nRF2401A-Chip-v11.brd",
+            "sha256": "f576936e092d03c4cad2c982001a19e47326a00578e18e7b3cf81051a81bb678",
+            "url": "https://github.com/sparkfun/nRF2401A_Transceiver-Chip_Antenna/blob/2759a7ae40724f2c3bff0a5f2ffea3a8a22e56be/Hardware/nRF2401A-Chip-v11.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 3,
+        "noClass": 3
+      },
+      {
+        "repo": "sparkfun/SparkFun_SAMD_Register_Debug_Tools",
+        "commit": "2231c1c4be98e1c288b473670fbc630efc894318",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/PicoBoard",
+        "commit": "9ceb9c847795955ed3d3f1af5551619e99b3ba8c",
+        "stem": "hardware/PicoBoard",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/ProtoSnap-LilyPad_Dev_Simple",
+        "commit": "0e2dbdce40ab3acda0616fb00ab9a5aa8d59b57a",
+        "stem": "Hardware/LilyPad-Dev-Simple-v12",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/gator_microphone",
+        "commit": "1ed9d5d6f62dccd1b06fb29b8494f272b08f3d13",
+        "stem": "hardware/gatormicrophone",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SparkFun_KiCad_CAMmer",
+        "commit": "8a4e3cb8509870be8056bf61430bf9ba21c68ef0",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Sparkfun_Blocks_Template",
+        "commit": "2624d22e74e68588d33d3a39d715e043feb3de5d",
+        "stem": "Hardware/Block_Template",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Decade_Resistance_Box",
+        "commit": "830fc1bb2708a124464ff85549bb774824e311c9",
+        "stem": "Hardware/SparkFun_decade_resistance_box",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/TSH82_Configurable_Op_Amp_Board",
+        "commit": "140869e3373096efd444a4886dbbbb3ac305d367",
+        "stem": "Hardware/TSH82_Configurable_Op_Amp_Board",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Wireless_Kill_Switch",
+        "commit": "3f462a2b510c69a3ef80ee0db5a303a30482b958",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Edison_UART_Block",
+        "commit": "1ccd50c0ecbe2c3ab83c7970174aadbecdbcbe8d",
+        "stem": "Hardware/UART_Block",
+        "files": {
+          "sch": {
+            "path": "Hardware/UART_Block.sch",
+            "sha256": "f5482b87f3fa147ff2c2d597951ef676734371b672d16579ba3ce06b66b2476d",
+            "url": "https://github.com/sparkfun/Edison_UART_Block/blob/1ccd50c0ecbe2c3ab83c7970174aadbecdbcbe8d/Hardware/UART_Block.sch"
+          },
+          "brd": {
+            "path": "Hardware/UART_Block.brd",
+            "sha256": "96075d21510f6bbaef70190725b825e53bf01b5ce534fbf6f96670cba467cdf1",
+            "url": "https://github.com/sparkfun/Edison_UART_Block/blob/1ccd50c0ecbe2c3ab83c7970174aadbecdbcbe8d/Hardware/UART_Block.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 1
+      },
+      {
+        "repo": "sparkfun/Wireless_Joystick",
+        "commit": "aaafe18e2fd21098b576121405320827130dc504",
+        "stem": "Hardware/SparkFun_Wireless_JoyStick",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Fabrickit_LED_Brick",
+        "commit": "0a6406fcf469ee935eb90a83bb3dbbdddfc835d0",
+        "stem": "Hardware/Fabrickit-Bare-Brick",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Flick",
+        "commit": "bc1ddf5d04f3a33aec41a7aa41fe11798c26b11b",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/LilyPad_E-Sewing_Kit",
+        "commit": "06f04327a3a88e9dfb2d3aeb67a83aeb1cb8bfb5",
+        "stem": "Hardware/LilyPad-E-Sewing-Kit_v15",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Buzzer",
+        "commit": "820d0404b5aca845f227a99fea8d648246d053ae",
+        "stem": "Hardware/SparkFun_LilyPad_Buzzer",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/gator_environment",
+        "commit": "45a72f95c5a61c0071dc3e4b4b0352f73ae93114",
+        "stem": "Hardware/Gator_Environment",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Sourdough_Gas_Analyzer",
+        "commit": "cdda13e5c7d841d952a6c6ff64bc2a726b8e3270",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Big_GPS_Clock",
+        "commit": "1c30491823d4b860d2753a20b06d125c1a250369",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/LilyPad_MP3_Player",
+        "commit": "b48ac4ff34490c0d627419782a6566a18fc58f6e",
+        "stem": "hardware/LilyPad-MP3-v15a",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Solderable_Breadboard_Mini",
+        "commit": "21c9c0a8cc5894bf99ae2274c6585e3ec3654982",
+        "stem": "hardware/solderable_breadboard_mini",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Shifting_microSD",
+        "commit": "805f7ea82e15699bff82da9536cf72ba25ca70c9",
+        "stem": "Hardware/Shifting_microSD",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Thermocouple_Amplifer",
+        "commit": "17363932880175787ef9ed4d1c1540a5647180c7",
+        "stem": "Hardware/SparkFun_Qwiic_Thermocouple_Amplifier_PCC/SparkFun_Qwiic_Thermocouple_Amplifier_PCC",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Run-SPOT-Run",
+        "commit": "804215b00528abcca12376858d56c2cd9215904a",
+        "stem": "Hardware/SatUplink",
+        "files": {
+          "sch": {
+            "path": "Hardware/SatUplink.sch",
+            "sha256": "61ff94cab0bab3cba057f6da1fe36b210ecedbecb3b2d09fab3497f57187fc68",
+            "url": "https://github.com/sparkfun/Run-SPOT-Run/blob/804215b00528abcca12376858d56c2cd9215904a/Hardware/SatUplink.sch"
+          },
+          "brd": {
+            "path": "Hardware/SatUplink.brd",
+            "sha256": "b2acf62c140972bb1c457baba559f400e941b70e8bb7a1cb90c154ed8c0f3d84",
+            "url": "https://github.com/sparkfun/Run-SPOT-Run/blob/804215b00528abcca12376858d56c2cd9215904a/Hardware/SatUplink.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      {
+        "repo": "sparkfun/Red_V",
+        "commit": "5a6ec4cebf5964b0f90b9e00a935603ce863242e",
+        "stem": "Hardware/RedFive",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Lumenati_90L",
+        "commit": "ef5dddc4e1c84b8cc1fac6350173901c796a175a",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Simon-Says",
+        "commit": "32c7ea04ac092437789a491e4db02f834e090411",
+        "stem": "Hardware/Simon-PTH",
+        "reason": "not well-formed (invalid token): line 1,"
+      },
+      {
+        "repo": "sparkfun/Transceiver_Breakout-nRF24LU1_RP-SMA",
+        "commit": "ef7a05fa6bd9c1bdc6ef9befa1c8ac1afaebbe74",
+        "stem": "Hardware/SparkFun_Transceiver_Breakout_NRF24LU1",
+        "files": {
+          "sch": {
+            "path": "Hardware/SparkFun_Transceiver_Breakout_NRF24LU1.sch",
+            "sha256": "a924062dc0dae8b2e964f88a5e8ea65000b5ece35c3544b330738ddb93161084",
+            "url": "https://github.com/sparkfun/Transceiver_Breakout-nRF24LU1_RP-SMA/blob/ef7a05fa6bd9c1bdc6ef9befa1c8ac1afaebbe74/Hardware/SparkFun_Transceiver_Breakout_NRF24LU1.sch"
+          },
+          "brd": {
+            "path": "Hardware/SparkFun_Transceiver_Breakout_NRF24LU1.brd",
+            "sha256": "42e7ae6b015c588421b15117e98c15bcf3c583af63653977364e17f8f168bb46",
+            "url": "https://github.com/sparkfun/Transceiver_Breakout-nRF24LU1_RP-SMA/blob/ef7a05fa6bd9c1bdc6ef9befa1c8ac1afaebbe74/Hardware/SparkFun_Transceiver_Breakout_NRF24LU1.brd"
+          }
+        },
+        "strictPeer": 0,
+        "noPeer": 1,
+        "noClass": 1
+      },
+      {
+        "repo": "sparkfun/LilyPad_ProtoSnap_Development_Board_Activity_Guide",
+        "commit": "934bb8cbd24fcd6cae9007551ed99136d8a63d68",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SparkFun_AS3935_Lightning_Detector",
+        "commit": "e5c68988694d06dc4b19c65a573f02f4260eb706",
+        "stem": "Hardware/SparkFun_AS3935_Lightning_Detector",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/LilyPad_LilyMini_ProtoSnap",
+        "commit": "d58a1454d6ec1be27ce5fefaf011278843393fc9",
+        "stem": "Hardware/LilyMini_Protosnap",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/UDB5",
+        "commit": "6a79d11b6f4aa30cd1d92b6068eebd105329c794",
+        "stem": "hardware/UDB5",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Haptic_Motor_Driver",
+        "commit": "a300e3885810ff5475729ed6713678cf1b613451",
+        "stem": "Hardware/Haptic_Motor_Driver_DRV2605L_v20",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SparkFun_GNSS_HLA",
+        "commit": "beceac86165bc674edeca322b25fa05af056e867",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/LilyPad_ProtoSnap_Plus_Activity_Guide",
+        "commit": "58e8fa2d7b3fb724b15ba98bd5453c01c52ec4bd",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/SSOP-DIP_Adapter_8-Pin",
+        "commit": "822fa04f6ebe44bd928ebb99cc8289563b7671d1",
+        "stem": "Hardware/SparkFun_adapter-ssop8-v10",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Qwiic_SHIM_Kit",
+        "commit": "45127cd6057e02276ac52b30489f9f47080a5058",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/MiP_ProMini-Pack",
+        "commit": "9b857adc5ec6498025385ac96764d7c608a36932",
+        "stem": "Hardware/Sparkfun_MiP_ProMini-Pack",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Sound_Page_Kit",
+        "commit": "d4c91fb9554a8fe93fc7b70ecfbc87695387186f",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/Adapter_Board-ICD_ICD2",
+        "commit": "fd771b4c17ac38ceecd4d229110e5bf8906d5cc4",
+        "stem": "Hardware/SparkFun_ICD-ICD2",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Top_pHat",
+        "commit": "7440165185b2f49ad5e44e9d5c7bfd2126410dc7",
+        "stem": "Hardware/Top pHAT",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/USB_Bit_Whacker-18F2553",
+        "commit": "c37d8adba1e667ef2577aa34b315bb6a84b352db",
+        "stem": "Hardware/USB_Bit_Whacker-18F2553",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-particle",
+        "commit": "2668b8dc0d69d7de43df384e633e13ae340bbca1",
+        "reason": "no EAGLE pair"
+      },
+      {
+        "repo": "sparkfun/IoT_CloudCloud",
+        "commit": "ef85e8d9b63e5d9b71dbe0b71f9ccfa44d5c2037",
+        "reason": "no EAGLE pair"
+      }
+    ]
+  },
+  "selectionSHA256": "f0f24b8f8df05228a209e6954d4202b6ee630a502095fa2a2e9eeb37b7dd1467",
+  "projects": [
+    {
+      "repo": "sparkfun/LilyTwinkle_ProtoSnap",
+      "commit": "6f0c7cd06de1d2503b73fe746841a854c271ddce",
+      "stem": "Hardware/SparkFun_ProtoSnap-LilyTwinkle",
+      "structure": {
+        "connectedRefs": 31,
+        "rcRefs": 6,
+        "icRefs": 1,
+        "signals": 19,
+        "eligible": 6,
+        "unique": 6,
+        "isolated": 2,
+        "packageAlone": 2,
+        "isolatedPackageAlone": 2,
+        "strictPeer": 2,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      "files": {
+        "sch": {
+          "path": "Hardware/SparkFun_ProtoSnap-LilyTwinkle.sch",
+          "sha256": "d2c821f6d9d4d84ed6caec303553797c74ab75acab5566fb74d4265424255259",
+          "url": "https://github.com/sparkfun/LilyTwinkle_ProtoSnap/blob/6f0c7cd06de1d2503b73fe746841a854c271ddce/Hardware/SparkFun_ProtoSnap-LilyTwinkle.sch"
+        },
+        "brd": {
+          "path": "Hardware/SparkFun_ProtoSnap-LilyTwinkle.brd",
+          "sha256": "ff6f22d9d0a128c5bd94c133eb63991b1c7e99fa48ed42d5c3426c8a7812c738",
+          "url": "https://github.com/sparkfun/LilyTwinkle_ProtoSnap/blob/6f0c7cd06de1d2503b73fe746841a854c271ddce/Hardware/SparkFun_ProtoSnap-LilyTwinkle.brd"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "README.md",
+          "sha256": "c41f0d4d222f310ff051ec92a36ae800f693a4264e15b66dcf3826c3b54a0873",
+          "url": "https://github.com/sparkfun/LilyTwinkle_ProtoSnap/blob/6f0c7cd06de1d2503b73fe746841a854c271ddce/README.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "c41f0d4d222f310ff051ec92a36ae800f693a4264e15b66dcf3826c3b54a0873",
+          "url": "https://github.com/sparkfun/LilyTwinkle_ProtoSnap/blob/6f0c7cd06de1d2503b73fe746841a854c271ddce/README.md"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "id": "p01"
+    },
+    {
+      "repo": "sparkfun/AD8232_Heart_Rate_Monitor",
+      "commit": "ab0cd10c3778c69e92ea8688af58af6d9db29e8a",
+      "stem": "Hardware/AD8232_Heart_Rate_Monitor",
+      "structure": {
+        "connectedRefs": 33,
+        "rcRefs": 27,
+        "icRefs": 1,
+        "signals": 27,
+        "eligible": 22,
+        "unique": 22,
+        "isolated": 5,
+        "packageAlone": 0,
+        "isolatedPackageAlone": 0,
+        "strictPeer": 0,
+        "noPeer": 4,
+        "noClass": 1
+      },
+      "files": {
+        "sch": {
+          "path": "Hardware/AD8232_Heart_Rate_Monitor.sch",
+          "sha256": "9c48a198432c0007dd06dd94a9ef7a58f0b1bffbeb83b88c644d9da4b2f16aad",
+          "url": "https://github.com/sparkfun/AD8232_Heart_Rate_Monitor/blob/ab0cd10c3778c69e92ea8688af58af6d9db29e8a/Hardware/AD8232_Heart_Rate_Monitor.sch"
+        },
+        "brd": {
+          "path": "Hardware/AD8232_Heart_Rate_Monitor.brd",
+          "sha256": "1d562046c53a735c0c2e647393af2aff8d5aff4fab66636e9b49448fbac835ea",
+          "url": "https://github.com/sparkfun/AD8232_Heart_Rate_Monitor/blob/ab0cd10c3778c69e92ea8688af58af6d9db29e8a/Hardware/AD8232_Heart_Rate_Monitor.brd"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "README.md",
+          "sha256": "d549ea084a56724c5cf3f20b0f7ff411471297e541284d08ead33838b00e7c27",
+          "url": "https://github.com/sparkfun/AD8232_Heart_Rate_Monitor/blob/ab0cd10c3778c69e92ea8688af58af6d9db29e8a/README.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "d549ea084a56724c5cf3f20b0f7ff411471297e541284d08ead33838b00e7c27",
+          "url": "https://github.com/sparkfun/AD8232_Heart_Rate_Monitor/blob/ab0cd10c3778c69e92ea8688af58af6d9db29e8a/README.md"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "id": "p02"
+    },
+    {
+      "repo": "sparkfun/Transceiver_Breakout-nRF24L01",
+      "commit": "0c6c96582be98cf78d87e75cad7a73154ec408ce",
+      "stem": "Hardware/SparkFun_Tranceiver_Breakout-nRF24L01",
+      "structure": {
+        "connectedRefs": 23,
+        "rcRefs": 12,
+        "icRefs": 2,
+        "signals": 18,
+        "eligible": 12,
+        "unique": 7,
+        "isolated": 3,
+        "packageAlone": 1,
+        "isolatedPackageAlone": 0,
+        "strictPeer": 0,
+        "noPeer": 3,
+        "noClass": 3
+      },
+      "files": {
+        "sch": {
+          "path": "Hardware/SparkFun_Tranceiver_Breakout-nRF24L01.sch",
+          "sha256": "03a97fcf39858d5b5b60f6f0f2cefae83d724081e6221872aeebbb88221abe53",
+          "url": "https://github.com/sparkfun/Transceiver_Breakout-nRF24L01/blob/0c6c96582be98cf78d87e75cad7a73154ec408ce/Hardware/SparkFun_Tranceiver_Breakout-nRF24L01.sch"
+        },
+        "brd": {
+          "path": "Hardware/SparkFun_Tranceiver_Breakout-nRF24L01.brd",
+          "sha256": "6c55361b4716ec419180cf122956d4dd9e2fb28d6e7b45977d5cbc97ccd6e9ce",
+          "url": "https://github.com/sparkfun/Transceiver_Breakout-nRF24L01/blob/0c6c96582be98cf78d87e75cad7a73154ec408ce/Hardware/SparkFun_Tranceiver_Breakout-nRF24L01.brd"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "README.md",
+          "sha256": "2bbddcd59f654e2e78ed3f4552dcb338885c8328ae530ed3398cd10603318183",
+          "url": "https://github.com/sparkfun/Transceiver_Breakout-nRF24L01/blob/0c6c96582be98cf78d87e75cad7a73154ec408ce/README.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "2bbddcd59f654e2e78ed3f4552dcb338885c8328ae530ed3398cd10603318183",
+          "url": "https://github.com/sparkfun/Transceiver_Breakout-nRF24L01/blob/0c6c96582be98cf78d87e75cad7a73154ec408ce/README.md"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "id": "p03"
+    },
+    {
+      "repo": "sparkfun/SPI_Shortcut",
+      "commit": "5f7b38c394fce858102454b0229c626adcd4bccc",
+      "stem": "Hardware/SPIShortcut",
+      "structure": {
+        "connectedRefs": 14,
+        "rcRefs": 6,
+        "icRefs": 2,
+        "signals": 28,
+        "eligible": 6,
+        "unique": 4,
+        "isolated": 3,
+        "packageAlone": 1,
+        "isolatedPackageAlone": 0,
+        "strictPeer": 0,
+        "noPeer": 3,
+        "noClass": 3
+      },
+      "files": {
+        "sch": {
+          "path": "Hardware/SPIShortcut.sch",
+          "sha256": "5a0cad5216ee23c5bd23c660e2fed36b9b9ebcecd4cc7e94f27bd6551951e4ea",
+          "url": "https://github.com/sparkfun/SPI_Shortcut/blob/5f7b38c394fce858102454b0229c626adcd4bccc/Hardware/SPIShortcut.sch"
+        },
+        "brd": {
+          "path": "Hardware/SPIShortcut.brd",
+          "sha256": "c39855790a5e3e3e45e259d1083c5ab0c4c7a7da1ad8adcab55f77ec8069d6e1",
+          "url": "https://github.com/sparkfun/SPI_Shortcut/blob/5f7b38c394fce858102454b0229c626adcd4bccc/Hardware/SPIShortcut.brd"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "README.md",
+          "sha256": "ba59a4f62441192f5c78b34d0a097acb4201132078c23a847c6e02752869df8d",
+          "url": "https://github.com/sparkfun/SPI_Shortcut/blob/5f7b38c394fce858102454b0229c626adcd4bccc/README.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "ba59a4f62441192f5c78b34d0a097acb4201132078c23a847c6e02752869df8d",
+          "url": "https://github.com/sparkfun/SPI_Shortcut/blob/5f7b38c394fce858102454b0229c626adcd4bccc/README.md"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "id": "p04"
+    },
+    {
+      "repo": "sparkfun/LiPower_Boost_Converter",
+      "commit": "5e7cd12443b3bc1273141299cddf84745ea4047c",
+      "stem": "HARDWARE/Li_Power_Boost_Converter",
+      "structure": {
+        "connectedRefs": 15,
+        "rcRefs": 9,
+        "icRefs": 1,
+        "signals": 9,
+        "eligible": 9,
+        "unique": 9,
+        "isolated": 3,
+        "packageAlone": 2,
+        "isolatedPackageAlone": 0,
+        "strictPeer": 0,
+        "noPeer": 3,
+        "noClass": 3
+      },
+      "files": {
+        "sch": {
+          "path": "HARDWARE/Li_Power_Boost_Converter.sch",
+          "sha256": "8ccd75061853a8d00c684c2d5ab37c5222ca4777d8a25e9127b0c3f79618294d",
+          "url": "https://github.com/sparkfun/LiPower_Boost_Converter/blob/5e7cd12443b3bc1273141299cddf84745ea4047c/HARDWARE/Li_Power_Boost_Converter.sch"
+        },
+        "brd": {
+          "path": "HARDWARE/Li_Power_Boost_Converter.brd",
+          "sha256": "4dd1229b3abc3e182655800993843575e3a547306adc46233bc029d94125b599",
+          "url": "https://github.com/sparkfun/LiPower_Boost_Converter/blob/5e7cd12443b3bc1273141299cddf84745ea4047c/HARDWARE/Li_Power_Boost_Converter.brd"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "README.md",
+          "sha256": "81fd2dea3b7a4c89c2ad445752e7cd4ee8ef3abacef5aa9e32b3eebf4db8063b",
+          "url": "https://github.com/sparkfun/LiPower_Boost_Converter/blob/5e7cd12443b3bc1273141299cddf84745ea4047c/README.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "81fd2dea3b7a4c89c2ad445752e7cd4ee8ef3abacef5aa9e32b3eebf4db8063b",
+          "url": "https://github.com/sparkfun/LiPower_Boost_Converter/blob/5e7cd12443b3bc1273141299cddf84745ea4047c/README.md"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "id": "p05"
+    },
+    {
+      "repo": "sparkfun/RaspiRobot",
+      "commit": "0f42b3c1cadf59943eb3cd9217b978da90cc6aea",
+      "stem": "hardware/RaspiRobot_Board",
+      "structure": {
+        "connectedRefs": 26,
+        "rcRefs": 11,
+        "icRefs": 3,
+        "signals": 31,
+        "eligible": 11,
+        "unique": 9,
+        "isolated": 2,
+        "packageAlone": 1,
+        "isolatedPackageAlone": 0,
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      "files": {
+        "sch": {
+          "path": "hardware/RaspiRobot_Board.sch",
+          "sha256": "b4f7c28d93f05389a8684e39c6b4b43b093a3b187fde7253891cf2c6acff2828",
+          "url": "https://github.com/sparkfun/RaspiRobot/blob/0f42b3c1cadf59943eb3cd9217b978da90cc6aea/hardware/RaspiRobot_Board.sch"
+        },
+        "brd": {
+          "path": "hardware/RaspiRobot_Board.brd",
+          "sha256": "4b7d7dd643043062d2637ea9df32fa342e8bb5005eb273169a636440a8d90607",
+          "url": "https://github.com/sparkfun/RaspiRobot/blob/0f42b3c1cadf59943eb3cd9217b978da90cc6aea/hardware/RaspiRobot_Board.brd"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "README.md",
+          "sha256": "797709a0e48a5a4c925b1044b9a51539dd11daac044ed345581473b9716782be",
+          "url": "https://github.com/sparkfun/RaspiRobot/blob/0f42b3c1cadf59943eb3cd9217b978da90cc6aea/README.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "797709a0e48a5a4c925b1044b9a51539dd11daac044ed345581473b9716782be",
+          "url": "https://github.com/sparkfun/RaspiRobot/blob/0f42b3c1cadf59943eb3cd9217b978da90cc6aea/README.md"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "id": "p06"
+    },
+    {
+      "repo": "sparkfun/OpenSegment",
+      "commit": "ad36ec250b4b8f2ed147187e00e6092aab4048ca",
+      "stem": "Hardware/OpenSegment",
+      "structure": {
+        "connectedRefs": 42,
+        "rcRefs": 16,
+        "icRefs": 3,
+        "signals": 51,
+        "eligible": 8,
+        "unique": 5,
+        "isolated": 2,
+        "packageAlone": 0,
+        "isolatedPackageAlone": 0,
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      "files": {
+        "sch": {
+          "path": "Hardware/OpenSegment.sch",
+          "sha256": "b51482eedf615b3dde82439b7941c733eff5eeab16f18960253a4e3d070d9136",
+          "url": "https://github.com/sparkfun/OpenSegment/blob/ad36ec250b4b8f2ed147187e00e6092aab4048ca/Hardware/OpenSegment.sch"
+        },
+        "brd": {
+          "path": "Hardware/OpenSegment.brd",
+          "sha256": "8659973b2f3ed9aca290aee2b616bc22171c1e62352eaa50b9ec9cfd315f136e",
+          "url": "https://github.com/sparkfun/OpenSegment/blob/ad36ec250b4b8f2ed147187e00e6092aab4048ca/Hardware/OpenSegment.brd"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "README.md",
+          "sha256": "08eb2174d1bbae0ffd6ce1486b8856e21453243ff673101f0e263c30bb1b1397",
+          "url": "https://github.com/sparkfun/OpenSegment/blob/ad36ec250b4b8f2ed147187e00e6092aab4048ca/README.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "08eb2174d1bbae0ffd6ce1486b8856e21453243ff673101f0e263c30bb1b1397",
+          "url": "https://github.com/sparkfun/OpenSegment/blob/ad36ec250b4b8f2ed147187e00e6092aab4048ca/README.md"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "id": "p07"
+    },
+    {
+      "repo": "sparkfun/RooTooth",
+      "commit": "40bc9089a81fb809cf0a39fa9cd6bba28ae6a114",
+      "stem": "Hardware/RN41_Rootooth",
+      "structure": {
+        "connectedRefs": 18,
+        "rcRefs": 12,
+        "icRefs": 3,
+        "signals": 11,
+        "eligible": 12,
+        "unique": 8,
+        "isolated": 2,
+        "packageAlone": 1,
+        "isolatedPackageAlone": 0,
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      "files": {
+        "sch": {
+          "path": "Hardware/RN41_Rootooth.sch",
+          "sha256": "17e333f7735a165325ff55aa6e44c045dba6c2818f76981cb7cc2156636357f9",
+          "url": "https://github.com/sparkfun/RooTooth/blob/40bc9089a81fb809cf0a39fa9cd6bba28ae6a114/Hardware/RN41_Rootooth.sch"
+        },
+        "brd": {
+          "path": "Hardware/RN41_Rootooth.brd",
+          "sha256": "3ec4aa2253c742d4d7bb36f0979af2b4cf21f95ac4b0c9e14af38339ee326cfe",
+          "url": "https://github.com/sparkfun/RooTooth/blob/40bc9089a81fb809cf0a39fa9cd6bba28ae6a114/Hardware/RN41_Rootooth.brd"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "README.md",
+          "sha256": "a17023fea16dee07ec25b18d88128e6280e1beeccf39c3d5a9d8bb5976371d7f",
+          "url": "https://github.com/sparkfun/RooTooth/blob/40bc9089a81fb809cf0a39fa9cd6bba28ae6a114/README.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "a17023fea16dee07ec25b18d88128e6280e1beeccf39c3d5a9d8bb5976371d7f",
+          "url": "https://github.com/sparkfun/RooTooth/blob/40bc9089a81fb809cf0a39fa9cd6bba28ae6a114/README.md"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "id": "p08"
+    },
+    {
+      "repo": "sparkfun/Breadboard_Power_Supply_5V_3.3V",
+      "commit": "6e4b69f6b8ca4871a802177e6a615fdfc8e82f1b",
+      "stem": "Hardware/SparkFun_Breadboard_Power_Supply_5_3.3V",
+      "structure": {
+        "connectedRefs": 17,
+        "rcRefs": 7,
+        "icRefs": 1,
+        "signals": 9,
+        "eligible": 7,
+        "unique": 5,
+        "isolated": 2,
+        "packageAlone": 3,
+        "isolatedPackageAlone": 0,
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      "files": {
+        "sch": {
+          "path": "Hardware/SparkFun_Breadboard_Power_Supply_5_3.3V.sch",
+          "sha256": "6aea6c5d52b33f08593508c36ae94e8350f44f8053687a1fd13d1abc9570a0a9",
+          "url": "https://github.com/sparkfun/Breadboard_Power_Supply_5V_3.3V/blob/6e4b69f6b8ca4871a802177e6a615fdfc8e82f1b/Hardware/SparkFun_Breadboard_Power_Supply_5_3.3V.sch"
+        },
+        "brd": {
+          "path": "Hardware/SparkFun_Breadboard_Power_Supply_5_3.3V.brd",
+          "sha256": "7113735be2ee2cd6b031ff80bb022d8af5c9a106ce92d892bb73e90d0872cd67",
+          "url": "https://github.com/sparkfun/Breadboard_Power_Supply_5V_3.3V/blob/6e4b69f6b8ca4871a802177e6a615fdfc8e82f1b/Hardware/SparkFun_Breadboard_Power_Supply_5_3.3V.brd"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "README.md",
+          "sha256": "2a1338ba009914dda745102d31924941b6ae4de4815efb82a70eafbd87f0a92a",
+          "url": "https://github.com/sparkfun/Breadboard_Power_Supply_5V_3.3V/blob/6e4b69f6b8ca4871a802177e6a615fdfc8e82f1b/README.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "2a1338ba009914dda745102d31924941b6ae4de4815efb82a70eafbd87f0a92a",
+          "url": "https://github.com/sparkfun/Breadboard_Power_Supply_5V_3.3V/blob/6e4b69f6b8ca4871a802177e6a615fdfc8e82f1b/README.md"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "id": "p09"
+    },
+    {
+      "repo": "sparkfun/Breadboard_Power_Supply_Stick_5V-3.3V",
+      "commit": "61db9993900f6341ecfdf4ad78172a0a0ff155b8",
+      "stem": "Hardware/SparkFun_Breadboard_Power_Supply-5v_3V_SMD",
+      "structure": {
+        "connectedRefs": 23,
+        "rcRefs": 7,
+        "icRefs": 1,
+        "signals": 9,
+        "eligible": 7,
+        "unique": 5,
+        "isolated": 2,
+        "packageAlone": 3,
+        "isolatedPackageAlone": 0,
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      "files": {
+        "sch": {
+          "path": "Hardware/SparkFun_Breadboard_Power_Supply-5v_3V_SMD.sch",
+          "sha256": "1aa594257eaf5bf7d79f094c950aca45f1ebc7a68ac03f2b8e64a361f31a8cfa",
+          "url": "https://github.com/sparkfun/Breadboard_Power_Supply_Stick_5V-3.3V/blob/61db9993900f6341ecfdf4ad78172a0a0ff155b8/Hardware/SparkFun_Breadboard_Power_Supply-5v_3V_SMD.sch"
+        },
+        "brd": {
+          "path": "Hardware/SparkFun_Breadboard_Power_Supply-5v_3V_SMD.brd",
+          "sha256": "3f2b692b18f62be937900cbe56e51cb079645673557a58d07d9cabd276810a92",
+          "url": "https://github.com/sparkfun/Breadboard_Power_Supply_Stick_5V-3.3V/blob/61db9993900f6341ecfdf4ad78172a0a0ff155b8/Hardware/SparkFun_Breadboard_Power_Supply-5v_3V_SMD.brd"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "README.md",
+          "sha256": "afae2e95638df40878d35ce61255f08002ef9427872fdd69483a2083872d91e4",
+          "url": "https://github.com/sparkfun/Breadboard_Power_Supply_Stick_5V-3.3V/blob/61db9993900f6341ecfdf4ad78172a0a0ff155b8/README.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "afae2e95638df40878d35ce61255f08002ef9427872fdd69483a2083872d91e4",
+          "url": "https://github.com/sparkfun/Breadboard_Power_Supply_Stick_5V-3.3V/blob/61db9993900f6341ecfdf4ad78172a0a0ff155b8/README.md"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "id": "p10"
+    },
+    {
+      "repo": "sparkfun/Run-SPOT-Run",
+      "commit": "804215b00528abcca12376858d56c2cd9215904a",
+      "stem": "Hardware/SatUplink",
+      "structure": {
+        "connectedRefs": 34,
+        "rcRefs": 20,
+        "icRefs": 7,
+        "signals": 22,
+        "eligible": 20,
+        "unique": 8,
+        "isolated": 2,
+        "packageAlone": 0,
+        "isolatedPackageAlone": 0,
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 2
+      },
+      "files": {
+        "sch": {
+          "path": "Hardware/SatUplink.sch",
+          "sha256": "61ff94cab0bab3cba057f6da1fe36b210ecedbecb3b2d09fab3497f57187fc68",
+          "url": "https://github.com/sparkfun/Run-SPOT-Run/blob/804215b00528abcca12376858d56c2cd9215904a/Hardware/SatUplink.sch"
+        },
+        "brd": {
+          "path": "Hardware/SatUplink.brd",
+          "sha256": "b2acf62c140972bb1c457baba559f400e941b70e8bb7a1cb90c154ed8c0f3d84",
+          "url": "https://github.com/sparkfun/Run-SPOT-Run/blob/804215b00528abcca12376858d56c2cd9215904a/Hardware/SatUplink.brd"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "README.md",
+          "sha256": "0f224c10b6575d066166e71bec7fa8a531005a063618300ae178aa41b7fe1ee8",
+          "url": "https://github.com/sparkfun/Run-SPOT-Run/blob/804215b00528abcca12376858d56c2cd9215904a/README.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "0f224c10b6575d066166e71bec7fa8a531005a063618300ae178aa41b7fe1ee8",
+          "url": "https://github.com/sparkfun/Run-SPOT-Run/blob/804215b00528abcca12376858d56c2cd9215904a/README.md"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "id": "p11"
+    },
+    {
+      "repo": "sparkfun/Edison_UART_Block",
+      "commit": "1ccd50c0ecbe2c3ab83c7970174aadbecdbcbe8d",
+      "stem": "Hardware/UART_Block",
+      "structure": {
+        "connectedRefs": 22,
+        "rcRefs": 11,
+        "icRefs": 2,
+        "signals": 71,
+        "eligible": 11,
+        "unique": 9,
+        "isolated": 8,
+        "packageAlone": 1,
+        "isolatedPackageAlone": 1,
+        "strictPeer": 0,
+        "noPeer": 2,
+        "noClass": 1
+      },
+      "files": {
+        "sch": {
+          "path": "Hardware/UART_Block.sch",
+          "sha256": "f5482b87f3fa147ff2c2d597951ef676734371b672d16579ba3ce06b66b2476d",
+          "url": "https://github.com/sparkfun/Edison_UART_Block/blob/1ccd50c0ecbe2c3ab83c7970174aadbecdbcbe8d/Hardware/UART_Block.sch"
+        },
+        "brd": {
+          "path": "Hardware/UART_Block.brd",
+          "sha256": "96075d21510f6bbaef70190725b825e53bf01b5ce534fbf6f96670cba467cdf1",
+          "url": "https://github.com/sparkfun/Edison_UART_Block/blob/1ccd50c0ecbe2c3ab83c7970174aadbecdbcbe8d/Hardware/UART_Block.brd"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "README.md",
+          "sha256": "0160ad4d9483032ef50033ddbfd54738535a34d7b31cd59286cd143193986003",
+          "url": "https://github.com/sparkfun/Edison_UART_Block/blob/1ccd50c0ecbe2c3ab83c7970174aadbecdbcbe8d/README.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "0160ad4d9483032ef50033ddbfd54738535a34d7b31cd59286cd143193986003",
+          "url": "https://github.com/sparkfun/Edison_UART_Block/blob/1ccd50c0ecbe2c3ab83c7970174aadbecdbcbe8d/README.md"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "id": "p12"
+    }
+  ]
+}

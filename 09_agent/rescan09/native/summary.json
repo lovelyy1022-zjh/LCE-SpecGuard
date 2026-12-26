@@ -1,0 +1,346 @@
+{
+  "scope": "development",
+  "cases": [
+    {
+      "case": "paired",
+      "index": 3,
+      "normalAlert": false,
+      "injectionVerified": true,
+      "templatePeers": 2,
+      "samePackage": 4,
+      "missingAlert": true,
+      "missingExact": true,
+      "flagPair": false,
+      "terminalPair": true,
+      "array": false,
+      "numbering": true,
+      "valueExact": true,
+      "openExact": true,
+      "exactSites": 3,
+      "sites": 3,
+      "originalChecks": [
+        1,
+        1
+      ],
+      "damageChecks": [
+        6,
+        1
+      ],
+      "pads": [
+        83,
+        81
+      ],
+      "tracks": [
+        98,
+        98
+      ],
+      "probe": false,
+      "written": true,
+      "verified": false,
+      "rollback": true,
+      "release": false,
+      "unselected": true,
+      "gate": false,
+      "editorFailure": true,
+      "correctionVerified": true,
+      "residualAlert": true,
+      "residualExact": true,
+      "firstChecks": [
+        2,
+        1
+      ],
+      "saveChecks": [
+        2,
+        1
+      ],
+      "reopenChecks": [
+        2,
+        1
+      ],
+      "finalPads": 81,
+      "finalTracks": 98
+    },
+    {
+      "case": "isolated",
+      "index": 3,
+      "normalAlert": false,
+      "injectionVerified": true,
+      "templatePeers": 0,
+      "samePackage": 2,
+      "missingAlert": true,
+      "missingExact": true,
+      "flagPair": false,
+      "terminalPair": true,
+      "array": false,
+      "numbering": true,
+      "valueExact": true,
+      "openExact": true,
+      "exactSites": 3,
+      "sites": 3,
+      "originalChecks": [
+        1,
+        1
+      ],
+      "damageChecks": [
+        2,
+        2
+      ],
+      "pads": [
+        83,
+        81
+      ],
+      "tracks": [
+        98,
+        98
+      ],
+      "probe": false,
+      "written": false,
+      "verified": false,
+      "rollback": false,
+      "release": false
+    },
+    {
+      "case": "polar",
+      "index": 3,
+      "normalAlert": false,
+      "injectionVerified": true,
+      "templatePeers": 0,
+      "samePackage": 2,
+      "missingAlert": true,
+      "missingExact": true,
+      "flagPair": true,
+      "terminalPair": false,
+      "array": false,
+      "numbering": true,
+      "valueExact": true,
+      "openExact": true,
+      "exactSites": 3,
+      "sites": 3,
+      "originalChecks": [
+        1,
+        1
+      ],
+      "damageChecks": [
+        4,
+        1
+      ],
+      "pads": [
+        83,
+        81
+      ],
+      "tracks": [
+        98,
+        98
+      ],
+      "probe": false,
+      "written": false,
+      "verified": false,
+      "rollback": false,
+      "release": false
+    },
+    {
+      "case": "resistor",
+      "index": 3,
+      "normalAlert": false,
+      "injectionVerified": true,
+      "templatePeers": 0,
+      "samePackage": 0,
+      "missingAlert": true,
+      "missingExact": false,
+      "flagPair": false,
+      "terminalPair": true,
+      "array": false,
+      "numbering": false,
+      "valueExact": true,
+      "openExact": true,
+      "exactSites": 2,
+      "sites": 3,
+      "originalChecks": [
+        1,
+        1
+      ],
+      "damageChecks": [
+        4,
+        1
+      ],
+      "pads": [
+        83,
+        81
+      ],
+      "tracks": [
+        98,
+        98
+      ],
+      "probe": false,
+      "written": false,
+      "verified": false,
+      "rollback": false,
+      "release": false
+    },
+    {
+      "case": "connector",
+      "index": 1,
+      "normalAlert": false,
+      "injectionVerified": true,
+      "templatePeers": 1,
+      "samePackage": 1,
+      "missingAlert": true,
+      "missingExact": false,
+      "flagPair": false,
+      "terminalPair": false,
+      "array": true,
+      "numbering": false,
+      "valueExact": null,
+      "openExact": null,
+      "exactSites": 0,
+      "sites": 1,
+      "originalChecks": [
+        38,
+        1
+      ],
+      "damageChecks": [
+        19,
+        17
+      ],
+      "pads": [
+        36,
+        18
+      ],
+      "tracks": [
+        16,
+        16
+      ],
+      "probe": false,
+      "written": false,
+      "verified": false,
+      "rollback": false,
+      "release": false
+    }
+  ],
+  "distinctSources": 2,
+  "controlAlerts": 0,
+  "reopened": 5,
+  "triples": 4,
+  "triplePass": 0,
+  "exactSites": 11,
+  "sites": 13,
+  "release": false,
+  "residualProbe": {
+    "case": "isolated",
+    "index": 3,
+    "normalAlert": false,
+    "injectionVerified": true,
+    "templatePeers": 0,
+    "samePackage": 2,
+    "missingAlert": true,
+    "missingExact": true,
+    "flagPair": false,
+    "terminalPair": true,
+    "array": false,
+    "numbering": true,
+    "valueExact": true,
+    "openExact": true,
+    "exactSites": 3,
+    "sites": 3,
+    "originalChecks": [
+      1,
+      1
+    ],
+    "damageChecks": [
+      2,
+      2
+    ],
+    "pads": [
+      83,
+      81
+    ],
+    "tracks": [
+      98,
+      98
+    ],
+    "probe": true,
+    "written": true,
+    "verified": false,
+    "rollback": true,
+    "release": false,
+    "unselected": true,
+    "gate": false,
+    "editorFailure": false,
+    "correctionVerified": true,
+    "residualAlert": true,
+    "residualExact": true,
+    "firstChecks": [
+      1,
+      2
+    ],
+    "saveChecks": [
+      1,
+      2
+    ],
+    "reopenChecks": [
+      1,
+      2
+    ],
+    "finalPads": 81,
+    "finalTracks": 98
+  },
+  "continuation": {
+    "case": "paired",
+    "index": 3,
+    "normalAlert": false,
+    "injectionVerified": true,
+    "templatePeers": 2,
+    "samePackage": 4,
+    "missingAlert": true,
+    "missingExact": true,
+    "flagPair": false,
+    "terminalPair": true,
+    "array": false,
+    "numbering": true,
+    "valueExact": true,
+    "openExact": true,
+    "exactSites": 3,
+    "sites": 3,
+    "originalChecks": [
+      1,
+      1
+    ],
+    "damageChecks": [
+      6,
+      1
+    ],
+    "pads": [
+      83,
+      81
+    ],
+    "tracks": [
+      98,
+      98
+    ],
+    "probe": false,
+    "written": true,
+    "verified": true,
+    "rollback": false,
+    "release": false,
+    "unselected": true,
+    "gate": true,
+    "editorFailure": false,
+    "correctionVerified": true,
+    "residualAlert": false,
+    "residualExact": false,
+    "firstChecks": [
+      3,
+      1
+    ],
+    "saveChecks": [
+      1,
+      1
+    ],
+    "reopenChecks": [
+      1,
+      1
+    ],
+    "finalPads": 83,
+    "finalTracks": 98
+  }
+}
