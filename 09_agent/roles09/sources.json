@@ -1,0 +1,2999 @@
+{
+  "version": 1,
+  "selection": {
+    "method": "Rank by SHA-256 of roles09/v1/ and the lower-case full repo. Alternate SparkFun then Adafruit in rank order, continuing the remaining list after exhaustion. Inspect the first 112, expanding by 112 if fewer than twelve eligible. Stable priority by >=2, 1, then 0 double-unique eligible parts, skipping repeated files and model families. Use the first twelve in that order. No inferred values or performance data used.",
+    "criteria": "First lexicographic .sch/.brd pair per archive. EAGLE XML, 8-50 connected designators, >=5 R/C, >=1 IC/U, >=3 signals and >=4 field09.blind.eligible passives. Double uniqueness requires both subtype plus exact net multiset and subtype plus deviceset plus functional net class multiset to be unique. Package uniqueness counted separately.",
+    "metadata": "Public non-fork non-archived GitHub org repos sorted by full_name ascending, 100 per page, SparkFun pages 1-16, Adafruit pages 1-11, size 5-5200 KiB. Adafruit PCB in name. SparkFun excludes library|firmware|examples|tutorial|arduino|python|support|code|libraries|micropython|software|education|demo. Both exclude display|tft|matrix|shield|feather|qt.py|watch|keyboard|itsy|trinket|esp32|rp2040|esp8266|rp2350|lcd, previous discovery names, prior product series, commit and file-hash matches.",
+    "checked": 112,
+    "candidates": [
+      {
+        "repo": "sparkfun/LilyPad_Simple_Power",
+        "commit": "c18e03df42092d8ff437a62149fa94b33d80927f",
+        "stem": "Hardware/LilyPad_Simple_Power",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "adafruit/Adafruit-MONSTER-M4SK-PCB",
+        "commit": "ac886c5792dd29ff6c0f1a263ab7c3f77ccaebf3",
+        "stem": "Adafruit MONSTER M4SK",
+        "reason": "oversize"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Protoboard_Small",
+        "commit": "24782f048a7a7b2bca25f557da86fbf45c940d5d",
+        "stem": "Hardware/LilyPad_Protoboard_Small",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "adafruit/Adafruit-USB-Type-C-Power-Delivery-Dummy-Breakout-PCB",
+        "commit": "53c602e97d82ec5722f49521e3dbe6c71da10422",
+        "stem": "Adafruit HUSB238 USB-C PD Breakout",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Lumenati_90R",
+        "commit": "a6feea0020a168ff8686f5dd5cdf0f7a252b982b",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-SCD-4x-PCB",
+        "commit": "c83995482b4c830a835caef158e6196a507025b3",
+        "stem": "Adafruit SCD-41",
+        "isolated": 1
+      },
+      {
+        "repo": "sparkfun/SparkFun_u-blox_GNSS_v3",
+        "commit": "51f2d1a6633f3626a86952b0f7dd4badd72b1b6b",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-WCH-CH9102F-Friend-PCB",
+        "commit": "eb022866b738f738971172c8725546e7b221369f",
+        "stem": "Adafruit CH9102F",
+        "isolated": 1
+      },
+      {
+        "repo": "sparkfun/Sound_Detector",
+        "commit": "5ab91c0ff1096f7e9ddcd28940336250b9781375",
+        "stem": "hardware/sound-detector",
+        "isolated": 11
+      },
+      {
+        "repo": "adafruit/Adafruit-Pi-Cobber-PCBs",
+        "commit": "8a30864c6cfe7dfd3faf86a2778dadc0db75f96f",
+        "stem": "Adafruit Cobbler",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Spectacle_Motion_Board",
+        "commit": "7f440f31f34d1a5276297e4d6c9a606be63007f1",
+        "stem": "Hardware/Spectacle_Motion_Board",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-Voice-Bonnet-PCB",
+        "commit": "9a0927aa41c9a2b6cb3f4e198425ffd6a30149b2",
+        "stem": "Adafruit Voice Bonnet",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Fingerprint_Scanner-TTL",
+        "commit": "0636188ddf8206d166b9859e9f18d2bb62e65999",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-Mini-Sparkle-Motion-PCB",
+        "commit": "2c29150d79a7e4539b1e595055df8d9086d79dda",
+        "stem": "Adafruit Mini Sparkle Motion",
+        "isolated": 1
+      },
+      {
+        "repo": "sparkfun/OpenPIR",
+        "commit": "41862c355b6d1bd3bc0f65fd0f7e4933e05276d7",
+        "stem": "Hardware/SparkFun-OpenPIR-NCS36000",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-SHT4x-Trinkey-PCB",
+        "commit": "56dc3b26c14a202ee8db53184b9ac5c2ba787e03",
+        "stem": "Adafruit SHT4x Trinkey",
+        "isolated": 1
+      },
+      {
+        "repo": "sparkfun/BadgerArray",
+        "commit": "b4f7d71c2f54b84703f9b98c9acad8d709c038a9",
+        "stem": "Hardware/SparkFun_BadgerArray",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "adafruit/Adafruit-PyPortal-PCB",
+        "commit": "90d9aa7ba3f892fd4adb31815c99ede26c10757c",
+        "stem": "Adafruit PyPortal",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/OpenLog_Artemis_GNSS_Logger",
+        "commit": "eb07a285443c74bfb7e7bbe090d0e37670ce668c",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-LTR-329-LTR-303-PCB",
+        "commit": "618d2124daa9b3865b55c9bf389d3fd9157ee4d7",
+        "stem": "Adafruit LTR-303",
+        "isolated": 2
+      },
+      {
+        "repo": "sparkfun/SIK_Projects",
+        "commit": "402b17139da4c5e3deb3798019e2605ae2bca9cb",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-Pixel-Trinkey-PCB",
+        "commit": "3331f2f048f8ea2769698f96f35f18969f4f3619",
+        "stem": "Adafruit Pixel Trinkey",
+        "isolated": 3
+      },
+      {
+        "repo": "sparkfun/MOSFET_Power_Controller",
+        "commit": "d20f59094c1d7a4e9a1747663bc88a6df2e4bed8",
+        "stem": "Hardware/SparkFun_MOSFET_Power_Controller",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "adafruit/Adafruit_Breadboard_NeoPixel_PCB",
+        "commit": "fcb0f12bb62142336634dfb3a8a8ffc5c15bb90e",
+        "stem": "Adafruit_Breadboard_NeoPixel",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Micro_Bit_Controller_Bit",
+        "commit": "0e8a1d9b82942bcf10b9ec4fde3e242e3356fb82",
+        "stem": "Hardware/Micro_Bit_Controller_Bit",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-USB-Type-C-PD-Switchable-PCB",
+        "commit": "d10701c22751842250420a06cf4d39d50d58c750",
+        "stem": "Adafruit USB Type C PD Switchable",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Reaction_Timer",
+        "commit": "9e0dd5c585f4a20fd82b898cd68c0f9895eb8213",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-Qwiic-Stemma-QT-Breakout-Board-PCB",
+        "commit": "da06d4686b1067d85027d88b1607fdd3d8d6a381",
+        "stem": "Adafruit Qwiic Stemma QT Breakout",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Qwiic_Universal_Auto-Detect",
+        "commit": "39b20cc3a9a1b1163f14fdfb8812c754926734c8",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-Grand-Central-PCB",
+        "commit": "9e59fe3cd1ea37aa6caaf5780fa80956e6ccd74b",
+        "stem": "Adafruit Grand Central M4 Express rev B",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/gator_particle",
+        "commit": "87c032da2dbf014200a70f7aa7501fbecdf4b4a9",
+        "stem": "Hardware/GatorParticle",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-PiGRRL-PCB",
+        "commit": "2d2e6ea5e7ed23f049389dab598643fbaf242440",
+        "stem": "PiGRRL-ButtonPCB",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/author_application",
+        "commit": "a6fd6571e2b2e369c09d09684e76d13113633360",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-Sparkle-Motion-Stick-PCB",
+        "commit": "5a2fd7a7e1ae0e15677335af38f3ba7fcb5a308f",
+        "stem": "Adafruit Sparkle Motion Stick",
+        "isolated": 1
+      },
+      {
+        "repo": "sparkfun/GlitchBooth",
+        "commit": "225d54ede9570e090363a8ec88a6815e68536534",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-EyeLights-LED-Glasses-and-Driver-PCB",
+        "commit": "413ce0dd8db9915a982eab83b68ea9a01c70db77",
+        "stem": "Adafruit EyeLights LED Glasses",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-light",
+        "commit": "e31cd4a8048c4d7944a3c22ecb4a60748d708710",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-VL53L7CX-Time-of-Flight-PCB",
+        "commit": "4be9e408b1b06ce0b12df49f8929009d31ac610c",
+        "stem": "Adafruit VL53L7CX rev B",
+        "isolated": 0
+      },
+      {
+        "repo": "sparkfun/Tiny-AVR-Programmer",
+        "commit": "8169e041d0f3bd5092280e82d616e418fb652053",
+        "stem": "Hardware/Tiny_Programmer",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-PCF8591-PCB",
+        "commit": "618da56679c56b97583774e2c2f724c453e78396",
+        "stem": "Adafruit_PCF8591",
+        "reason": "too few eligible references"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Micro_OLED_Py",
+        "commit": "c8e28313e50278649ba308fe26abd6c183416fc1",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-VL53L4CX-PCB",
+        "commit": "8e287e0d06293984a3c2b4e14180830dda2e3acc",
+        "stem": "Adafruit VL53L4CX",
+        "isolated": 1
+      },
+      {
+        "repo": "sparkfun/Sparkpunk_Sequencer",
+        "commit": "236d6e79ec916e1cd56b950b063ad0fda0d06765",
+        "stem": "hardware/sparkpunk_sequencer",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "adafruit/Adafruit-Circuit-Playground-Express-PCB",
+        "commit": "2962c0cb972e031d070303bbeda3ed95a2098951",
+        "stem": "Adafruit Circuit Playground Express",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/MIDI-BLE-Adapter",
+        "commit": "eadcc30132b2f58532b5c2f24138491a75bc0b61",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-Sparkle-Motion-PCB",
+        "commit": "7a45f900d6ce0c1d60d67a9efbbba6dbd55ef31a",
+        "stem": "Adafruit Sparkle Motion WLED Friend",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Edison_OLED_Block",
+        "commit": "5491d5a190750d4ebae4b6f5b79faff9a4ab0354",
+        "stem": "Hardware/oled_block",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-Wii-Nunchuck-Breakout-Adapter-PCB",
+        "commit": "d3f2e25c4f9211553e32b36ffce03212f414ead3",
+        "stem": "Adafruit Wii Nunchuck Breakout Adapter",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/LTC4150_Coulomb_Counter_BOB",
+        "commit": "4646af3c08884bc62905b49d4bd7e6d80f458d17",
+        "stem": "Hardware/LTC4150_BOB",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-VL53L1X-PCB",
+        "commit": "e2a85759d3b85907b3c2422f3c140d6bb45390d7",
+        "stem": "Adafruit VL53L1X",
+        "isolated": 1
+      },
+      {
+        "repo": "sparkfun/SparkFun_DE9_Breakout",
+        "commit": "3dd5bc58994a4b06040c9c644359ef22d374ceac",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-Hallowing-M4-PCB",
+        "commit": "24076afe1a14927e0a7cc2fb2cabb8cb0a7cdd27",
+        "stem": "Adafruit Hallowing M4",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/LilyPad_LED_5pcs",
+        "commit": "5eaf87daa95ed151774027371fe393a3ec79ccf4",
+        "stem": "Hardware/LilyPad_LED_5pcs",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-USB-Type-C-CC-Resistor-Fixer-PCB",
+        "commit": "7ab085193a5180f3ebc9a4a0971910ae7ee4553b",
+        "stem": "Adafruit USB Type-C CC Resistor Fixer",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Digital_Temperature_Sensor_Breakout_AS6212_Qwiic",
+        "commit": "31cb105d70fa07023cc52af5751763bbcf8a5098",
+        "stem": "Hardware/Sparkfun_AS6212_Qwiic",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-QSPI-DIP-Breakout-PCB",
+        "commit": "f9be7ef988d5ae79ad58d0e5105dabf0bacab807",
+        "stem": "Adafruit QSPI DIP Breakout",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/BAC_Lager",
+        "commit": "105617bf7da24f9790540381e3de1b5d53ef76ba",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-Verter-PCB",
+        "commit": "47ff9d8588a4b841b6d0a1efa42fc9275463c16e",
+        "stem": "Adafruit Verter TPS63060 2A BoostBuck",
+        "isolated": 1
+      },
+      {
+        "repo": "sparkfun/Teensy_3_1_XBee_Adapter",
+        "commit": "a3a78504780ae9dec4596f87e519a06a8837155f",
+        "stem": "Hardware/Teensy_3_1 XBee _Adapter",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "adafruit/Adafruit-CLUE-PCB",
+        "commit": "ce323d9f40e63fbe0ae231c9287abce5d2070663",
+        "stem": "Adafruit CLUE nRF52840 Express",
+        "reason": "overlap: model series"
+      },
+      {
+        "repo": "sparkfun/ZX_Gesture_Sensor_SMD",
+        "commit": "410f330652adf6d18da32f48d73485ba5d7a322d",
+        "stem": "Hardware/ZX_Gesture_Sensor_SMD",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-MicroLipo-PCB",
+        "commit": "d8ab4b0f00c69a9f337a8d697bd15e0b9bae2e25",
+        "stem": "Adafruit MicroLipo",
+        "isolated": 0
+      },
+      {
+        "repo": "sparkfun/BLE_Mate2",
+        "commit": "e3e69ded94b6a887e2ac5441627ae324a3e148bd",
+        "stem": "Hardware/SparkFun_BLEMate2",
+        "isolated": 6
+      },
+      {
+        "repo": "adafruit/Adafruit-Perma-Proto-PCB",
+        "commit": "2c7f1ba8791a65e9b3886cb34356d6ec1abe54de",
+        "stem": "adafruit minty permaproto",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Tomatoless_Boots",
+        "commit": "2d5b88014a0d647c443909ca47dbe41caa7e8dc0",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-PyRuler-PCB",
+        "commit": "6d30eb9de72a43302919d690a2e7d5d0ac07bcf0",
+        "stem": "Adafruit_PyRuler",
+        "isolated": 2
+      },
+      {
+        "repo": "sparkfun/Micro_Bit_Moto_Bit",
+        "commit": "f14cd3a1d9eeb3a06cc89ea6326e031a7a247cff",
+        "stem": "Hardware/SparkFun_Micro_Bit_Moto_Bit",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-VL53L4CD-PCB",
+        "commit": "de475b8aede92ff30e66671ded9ec015fc0df6ba",
+        "stem": "Adafruit VL53L4CD",
+        "isolated": 1
+      },
+      {
+        "repo": "sparkfun/SparkFun_Real_Time_Clock_Module_RV-8803",
+        "commit": "3e7ea152fc18804519abb0774bacf88edacfb60f",
+        "stem": "Hardware/Qwiic_RTC_RV8803",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-USB-Type-C-Vertical-Breakout-PCB",
+        "commit": "412fb33dba25c7b84994b1aa90161a8e67a379b2",
+        "stem": "Adafruit USB Type C Vertical Breakout",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/LilyPad_LED_Rainbow",
+        "commit": "d0cf768c2c68bdfbf9bea673901089f8ac2cae7c",
+        "stem": "Hardware/LilyPad_Rainbow_LED_v02",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-VL53L5CX-Time-of-Flight-PCB",
+        "commit": "9f45d921dc178d5d2cd3043407f033deef9ccc1a",
+        "stem": "Adafruit VL53L5CX Time of Flight rev B",
+        "isolated": 0
+      },
+      {
+        "repo": "sparkfun/CryptoCape",
+        "commit": "b7652cdb17b08a799611b5dc0b8a0750b4f047c8",
+        "stem": "Hardware/cryptocape",
+        "isolated": 1
+      },
+      {
+        "repo": "adafruit/Adafruit-Circuit-Playground-Bluefruit-PCB",
+        "commit": "87ab89a043b8c01b602eeaf1bcf08474abe0336d",
+        "stem": "Adafruit Circuit Playground Bluefruit",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-UV",
+        "commit": "40c4e91795fd0ff51ad8a57d3bb4a0057dd15d5c",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-USB-Serial-RGB-Character-Backpack-PCB",
+        "commit": "7b570b683977344c6326c91de085fa2087e38a5d",
+        "stem": "Adafruit USB Serial Char LCD",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/EiBotBoard",
+        "commit": "5634f095a19d343cd917d203350731da6121af2e",
+        "stem": "Hardware/EiBotBoard-v23",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-CYBERDECK-PCB",
+        "commit": "c884788284c1347c56e08148a6f87db115c484a8",
+        "stem": "Adafruit CyberDeck Bonnet",
+        "reason": "oversize"
+      },
+      {
+        "repo": "sparkfun/Bugzilla-Extension-SparkFun",
+        "commit": "8c86130b12cc9c24c73f9aff11e31f6c2832ffec",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-FunHouse-PCB",
+        "commit": "4d8cb249c480c1fc4cf6891359cfbdf1c264d2a9",
+        "stem": "Adafruit FunHouse",
+        "reason": "oversize"
+      },
+      {
+        "repo": "sparkfun/nRF2401A_Transceiver-Trace_Antenna",
+        "commit": "6ff8320a7a7ee6db94fa60809b415f70009c8b32",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-Qualia-S3-RGB666-PCB",
+        "commit": "789d986f34e7949f0477ffd4a9567d1a4c07b310",
+        "stem": "Adafruit Qualia S3 RGB666",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Septentrio_GNSS",
+        "commit": "f44971c3259ce05d7f92f7632f8ebb7c27dbceff",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-USB-Power-Gauge-PCB",
+        "commit": "0dc263aaff419a6f150e74e4a9b6e94b6b4057be",
+        "stem": "Adafruit USB Power Gauge",
+        "isolated": 1
+      },
+      {
+        "repo": "sparkfun/Edison_Pi_Block",
+        "commit": "ff682d3ec628a3553b9e54831d7d3ba879f8f8e5",
+        "stem": "Hardware/Pi_Block",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-METRO-328-PCB",
+        "commit": "1d635d70533c446c925ec77240370cfee4fba7ad",
+        "stem": "Metro Mini 328 V2 - STEMMA QT",
+        "isolated": 2
+      },
+      {
+        "repo": "sparkfun/SparkFun_KiCad_Panelizer",
+        "commit": "e8e6d4089a779768a5bfdd3a061ab0e80a5e6830",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-Fruit-Jam-PCB",
+        "commit": "252dc09456ee447b3d7eeb4fa99877898503e81a",
+        "stem": "Adafruit Fruit Jam",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/Power_Delivery_Board-USB-C",
+        "commit": "42134985243912d4803d1ff985458e44d11f1ee0",
+        "stem": "Hardware/SparkFun_STUSB4500_USB-PD",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "adafruit/Adafruit-Push-Button-Power-Switch-PCB",
+        "commit": "6013b8b9aa67f74778996c69ec765875c787ff53",
+        "stem": "Adafruit Power Switch",
+        "reason": "overlap: names"
+      },
+      {
+        "repo": "sparkfun/Transceiver_Breakout-nRF24L01_RP-SMA",
+        "commit": "7ea6ecc46f438929c2e8800ec35fe250c6015ec1",
+        "stem": "Hardware/SparkFun_Transceiver_Breakout_RPSMA",
+        "isolated": 3
+      },
+      {
+        "repo": "adafruit/Adafruit-LPS2X-PCB",
+        "commit": "5d8dc248b63ff39d1ca1ddbf29ea7fc30e9d4278",
+        "stem": "Adafruit-LPS22-Rev-A",
+        "isolated": 0
+      },
+      {
+        "repo": "sparkfun/LilyPad_Vibe_Board",
+        "commit": "49ab70ed5c93c14472054126c281255f1f6c6c38",
+        "stem": "Hardware/SparkFun_LilyPad_Vibe_Board",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "adafruit/Adafruit-USB-Type-C-Plug-Breakout-PCB",
+        "commit": "11a5d518bac2d73989a15c8c9e2dcd97611ef6ab",
+        "stem": "Adafruit USB Type C Plug Breakout",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/JST_Connector_Removal_Tool",
+        "commit": "c335489f6235bf754d7062424aaa388694e7af6d",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "adafruit/Adafruit-BMP3xx-PCB",
+        "commit": "e99a964dda0d6deb42314f8d9a376e4dd714fe59",
+        "stem": "Adafruit BMP388",
+        "isolated": 0
+      },
+      {
+        "repo": "sparkfun/tetrixMotor",
+        "commit": "29e43b944ee301bb40fc6b1186318d224451363f",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "sparkfun/pxt-moto-bit",
+        "commit": "a7151bd5491db792afc4dab141a30d357086d816",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "sparkfun/Electrocute_ETextile_Projects",
+        "commit": "5f531c04c5f4cf12e2f0e8c0cade637fe23c591b",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Protoboard_Large",
+        "commit": "c28a63a0ea526e857aea5e4e3e1889ede669275d",
+        "stem": "Hardware/LilyPad_Protoboard_Large",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/EL_Escudo_Dos",
+        "commit": "840dd9a8fd8b55499abd1aee8c2c1400536fc49d",
+        "stem": "Hardware/SparkFun_EL_Escudo_Dos",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/SparkFun-Live-Analog-Audio",
+        "commit": "d0a09ec3911a96ee79e2ae4074cf84989fd338f9",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Buzzer_Py",
+        "commit": "09248dcfb81ee6ed241ffa9d6cb2a6793885dbf3",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "sparkfun/Qwiic_FM_Transceiver_Si4721",
+        "commit": "2b7bdbd08b28164e3bf4c40216db85fcfae36f89",
+        "stem": "Hardware/Qwiic_FM_Transceiver_Si4721",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/SparkBowl_9DOF_RazorIMU",
+        "commit": "a47410f6282bd6afe806039041cf7a4f79a1440a",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "sparkfun/gator_bit",
+        "commit": "301d58877bb213064f1f0844298729e8a024c850",
+        "stem": "Hardware/gator-bit",
+        "reason": "hardware license not confirmed"
+      },
+      {
+        "repo": "sparkfun/Tensorflow_AIOT2019",
+        "commit": "9f63021b093c43259278f662b7fab0de2a7c1ffc",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Temperature_Sensor",
+        "commit": "c58c948ae9ebcf335d19d785b63d085f71195fe9",
+        "stem": "Hardware/LilyPad_Temperature_Sensor",
+        "reason": "structural limits"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-temp",
+        "commit": "f3bfdeeae2f5d27df6bd22550256a9f3381993dc",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "sparkfun/SX1509_IO-Expander",
+        "commit": "cc235c16a1f2104c928b55bb81e4c9e06d7613f7",
+        "stem": "Hardware/SparkFun-SX1509-Breakout",
+        "isolated": 1
+      },
+      {
+        "repo": "sparkfun/RF_Links",
+        "commit": "1b2f68585281418a1cb2661713ab41a19623bc92",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Red_Vision_Camera_Board_HM01B0",
+        "commit": "8aaf35d75f856d1722d795cc57673f4490c52867",
+        "reason": "no paired EAGLE stem"
+      },
+      {
+        "repo": "sparkfun/9DOF_Sensor_Stick"
+      },
+      {
+        "repo": "sparkfun/PCA9306_Level_Translator_Breakout"
+      },
+      {
+        "repo": "sparkfun/Nerf-Atrium-Defense-System"
+      },
+      {
+        "repo": "sparkfun/Spectacle_Button_Input_Board"
+      },
+      {
+        "repo": "sparkfun/gator_UV"
+      },
+      {
+        "repo": "sparkfun/RaspiRobot"
+      },
+      {
+        "repo": "sparkfun/BMPtoArray"
+      },
+      {
+        "repo": "sparkfun/Large_Digit_Driver"
+      },
+      {
+        "repo": "sparkfun/LSM6DS3_Breakout"
+      },
+      {
+        "repo": "sparkfun/SOT23_DIP_Adapter"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Light_Sensor"
+      },
+      {
+        "repo": "sparkfun/Flexible_Grayscale_OLED"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Transparent_OLED_HUD"
+      },
+      {
+        "repo": "sparkfun/ProtoSnap-Pro_Mini"
+      },
+      {
+        "repo": "sparkfun/Edison_ADC_Block"
+      },
+      {
+        "repo": "sparkfun/Qwiic_MultiStar_Board_Promo_Constellation"
+      },
+      {
+        "repo": "sparkfun/Big_Easy_Driver"
+      },
+      {
+        "repo": "sparkfun/ClockIt"
+      },
+      {
+        "repo": "sparkfun/Inventors_Kit_For_Photon_Experiments"
+      },
+      {
+        "repo": "sparkfun/Digital_Sandbox"
+      },
+      {
+        "repo": "sparkfun/Qwiic_ADXL313_Py"
+      },
+      {
+        "repo": "sparkfun/RPi_PanTilt_Camera_Kit"
+      },
+      {
+        "repo": "sparkfun/Servo_Trigger"
+      },
+      {
+        "repo": "sparkfun/jenkhub"
+      },
+      {
+        "repo": "sparkfun/Edison_PWM_Block"
+      },
+      {
+        "repo": "sparkfun/samd_windows7_installer"
+      },
+      {
+        "repo": "sparkfun/Qtechknow_ArduSensor_Learning_Kit"
+      },
+      {
+        "repo": "sparkfun/IoT_FridgeCam"
+      },
+      {
+        "repo": "sparkfun/Edison_H-Bridge_Block"
+      },
+      {
+        "repo": "sparkfun/XBee_Explorer_Serial"
+      },
+      {
+        "repo": "sparkfun/OpenSegment"
+      },
+      {
+        "repo": "sparkfun/MicroView_USB_Programmer"
+      },
+      {
+        "repo": "sparkfun/SparkFun_u-blox_UBX_HLA"
+      },
+      {
+        "repo": "sparkfun/gator_log"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Large_OLED_Py"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Qwiic_RFID_ID-XXLA"
+      },
+      {
+        "repo": "sparkfun/SOIC8-DIP_Adapter"
+      },
+      {
+        "repo": "sparkfun/MiP_Proto-Back"
+      },
+      {
+        "repo": "sparkfun/XBee_Explorer_Dongle"
+      },
+      {
+        "repo": "sparkfun/Qwiic_EEPROM_Py"
+      },
+      {
+        "repo": "sparkfun/sparkfun-pico"
+      },
+      {
+        "repo": "sparkfun/xbeeconfigure"
+      },
+      {
+        "repo": "sparkfun/Toaster_Oven_Reflow_Hack"
+      },
+      {
+        "repo": "sparkfun/Snappable_P-Board"
+      },
+      {
+        "repo": "sparkfun/IoT_Weight_Logging_Scale"
+      },
+      {
+        "repo": "sparkfun/Dino_Eggs"
+      },
+      {
+        "repo": "sparkfun/RedBot_Accelerometer"
+      },
+      {
+        "repo": "sparkfun/VReg_Temp_Mobile_App"
+      },
+      {
+        "repo": "sparkfun/USB_RS-485_Converter"
+      },
+      {
+        "repo": "sparkfun/SIM_Card_Breakout"
+      },
+      {
+        "repo": "sparkfun/Wimp_Weather_Station"
+      },
+      {
+        "repo": "sparkfun/Qwiic_AS6212_Py"
+      },
+      {
+        "repo": "sparkfun/Rotary_Switch_Potentiometer"
+      },
+      {
+        "repo": "sparkfun/Lumenati_8-pack"
+      },
+      {
+        "repo": "sparkfun/according-to-pete"
+      },
+      {
+        "repo": "sparkfun/Elevator_TARDIS"
+      },
+      {
+        "repo": "sparkfun/SSOP-DIP_Adapter_16-Pin"
+      },
+      {
+        "repo": "sparkfun/LiPo_Charger_Plus"
+      },
+      {
+        "repo": "sparkfun/Battery_Babysitter"
+      },
+      {
+        "repo": "sparkfun/SparkFun_UV_Sensor"
+      },
+      {
+        "repo": "sparkfun/Edison_9DOF_Block"
+      },
+      {
+        "repo": "sparkfun/Benchtop_Power_Board_Kit"
+      },
+      {
+        "repo": "sparkfun/Single_Supply_Logic_Level_Converter"
+      },
+      {
+        "repo": "sparkfun/SevSeg"
+      },
+      {
+        "repo": "sparkfun/Binary_Blaster"
+      },
+      {
+        "repo": "sparkfun/RedBoard_Edge"
+      },
+      {
+        "repo": "sparkfun/MicroPressure_Sensor"
+      },
+      {
+        "repo": "sparkfun/usb-scale"
+      },
+      {
+        "repo": "sparkfun/SparkFun_u-blox_SAM-M8Q"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Button_Board"
+      },
+      {
+        "repo": "sparkfun/CherryMX-Chord-Keyer"
+      },
+      {
+        "repo": "sparkfun/Inventors_Kit_For_Edison_Experiments"
+      },
+      {
+        "repo": "sparkfun/SparkFun_WebSerialPlotter"
+      },
+      {
+        "repo": "sparkfun/Interactive_Badges"
+      },
+      {
+        "repo": "sparkfun/eng_application"
+      },
+      {
+        "repo": "sparkfun/MicroSD_Sniffer"
+      },
+      {
+        "repo": "sparkfun/RooTooth"
+      },
+      {
+        "repo": "sparkfun/Simblee-LilyPad-Fitness-Bracer"
+      },
+      {
+        "repo": "sparkfun/Papa_Soundie_Audio_Player"
+      },
+      {
+        "repo": "sparkfun/AT407_Tilt_Sensor"
+      },
+      {
+        "repo": "sparkfun/SparkFun_u-blox_ZOE-M8Q"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Ublox_Gps_Py"
+      },
+      {
+        "repo": "sparkfun/Conference_Room_Signs"
+      },
+      {
+        "repo": "sparkfun/ISP_Pogo_Board"
+      },
+      {
+        "repo": "sparkfun/IMU_Digital_Combo_Board"
+      },
+      {
+        "repo": "sparkfun/SillyString_Shooter"
+      },
+      {
+        "repo": "sparkfun/SparkFun_RGB_CBI"
+      },
+      {
+        "repo": "sparkfun/RedBot_Buzzer"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Triple_Axis_Acclerometer-LIS3DH"
+      },
+      {
+        "repo": "sparkfun/Lipo_Charger_Basic-miniUSB"
+      },
+      {
+        "repo": "sparkfun/LuMini_1_Inch"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Slide_Switch"
+      },
+      {
+        "repo": "sparkfun/Sparkpunk"
+      },
+      {
+        "repo": "sparkfun/Alphabet_Boards"
+      },
+      {
+        "repo": "sparkfun/LilyTiny_LilyTwinkle"
+      },
+      {
+        "repo": "sparkfun/LuMini_2_Inch"
+      },
+      {
+        "repo": "sparkfun/MP3_Trigger"
+      },
+      {
+        "repo": "sparkfun/QwiicBus_EndPoint"
+      },
+      {
+        "repo": "sparkfun/MOSFET_Power_Control_Kit"
+      },
+      {
+        "repo": "sparkfun/SOIC28-DIP_Adapter"
+      },
+      {
+        "repo": "sparkfun/Resistance_Combinator_Calculator"
+      },
+      {
+        "repo": "sparkfun/HC-SR04_UltrasonicSensor"
+      },
+      {
+        "repo": "sparkfun/LuMini_3_Inch"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Qwiic_pHAT_Extension"
+      },
+      {
+        "repo": "sparkfun/Scratchr"
+      },
+      {
+        "repo": "sparkfun/Audio_Amplifier_Kit-STA540"
+      },
+      {
+        "repo": "sparkfun/DeadOn_RTC"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Bad_Breath_Showdown"
+      },
+      {
+        "repo": "sparkfun/IR-Control-Kit"
+      },
+      {
+        "repo": "sparkfun/Bus_Pirate"
+      },
+      {
+        "repo": "sparkfun/Fio_v3"
+      },
+      {
+        "repo": "sparkfun/SunnyBuddy"
+      },
+      {
+        "repo": "sparkfun/SparkFun_KiCad_BOM_Generator"
+      },
+      {
+        "repo": "sparkfun/AD_Stereo_Converter-PCM1803A"
+      },
+      {
+        "repo": "sparkfun/IoT_Power_Relay"
+      },
+      {
+        "repo": "sparkfun/Arudino_Release_Form.io"
+      },
+      {
+        "repo": "sparkfun/Edison_GPIO_Block"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Red-V_Thing_Plus"
+      },
+      {
+        "repo": "sparkfun/IoT_SmartMirror"
+      },
+      {
+        "repo": "sparkfun/Color_Light_Sensor_Evaluation_Board"
+      },
+      {
+        "repo": "sparkfun/ProtoSnap-LilyPad_Development_Board"
+      },
+      {
+        "repo": "sparkfun/Lumenati_3x3"
+      },
+      {
+        "repo": "sparkfun/Solderable_Breadboard_Large"
+      },
+      {
+        "repo": "sparkfun/Edison_Console_Block"
+      },
+      {
+        "repo": "sparkfun/PicoBuck"
+      },
+      {
+        "repo": "sparkfun/Lumenati_4-pack"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-log"
+      },
+      {
+        "repo": "sparkfun/SparkFun_SMD_LED_Light_Pipe"
+      },
+      {
+        "repo": "sparkfun/Spectacle_Accelerometer_Input_Board"
+      },
+      {
+        "repo": "sparkfun/LilyPad_LiPower"
+      },
+      {
+        "repo": "sparkfun/AD8232_Heart_Rate_Monitor"
+      },
+      {
+        "repo": "sparkfun/Electric_Imp_Breakout"
+      },
+      {
+        "repo": "sparkfun/LogicBlocks"
+      },
+      {
+        "repo": "sparkfun/Mr.Roboto"
+      },
+      {
+        "repo": "sparkfun/BadgerStick"
+      },
+      {
+        "repo": "sparkfun/LED_Gumball_Machine"
+      },
+      {
+        "repo": "sparkfun/BeagleBone_Black_Proto_Cape"
+      },
+      {
+        "repo": "sparkfun/Line_Follower_Array"
+      },
+      {
+        "repo": "sparkfun/Alphanumeric_GPS_Clock"
+      },
+      {
+        "repo": "sparkfun/Pokedex"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Pi_SHIM"
+      },
+      {
+        "repo": "sparkfun/GitHub_API_Scripts"
+      },
+      {
+        "repo": "sparkfun/USB_LiPolyCharger_SingleCell"
+      },
+      {
+        "repo": "sparkfun/Pi_Servo_Hat"
+      },
+      {
+        "repo": "sparkfun/SparkFunDMX"
+      },
+      {
+        "repo": "sparkfun/SparkFun_UM980_Galileo_HAS_E6_Convergence_Test"
+      },
+      {
+        "repo": "sparkfun/Top_pHAT_Button_Py"
+      },
+      {
+        "repo": "sparkfun/Variable_Load"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Swarm_M138_GUI"
+      },
+      {
+        "repo": "sparkfun/Rogue_Router"
+      },
+      {
+        "repo": "sparkfun/XBee3_Thing_Plus"
+      },
+      {
+        "repo": "sparkfun/Gainer_PSoC_Development_Board"
+      },
+      {
+        "repo": "sparkfun/SparkFun_TouchInput_Driver_FT5xx6"
+      },
+      {
+        "repo": "sparkfun/RF_Transceiver_Breakout-RFM22B"
+      },
+      {
+        "repo": "sparkfun/Papilio_Button_LED_Wing"
+      },
+      {
+        "repo": "sparkfun/IoT_Weight_for_Treats"
+      },
+      {
+        "repo": "sparkfun/SparkFun_u-blox_GNSS_v4"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Default_KiCad_Setup"
+      },
+      {
+        "repo": "sparkfun/IMU_Fusion_Board"
+      },
+      {
+        "repo": "sparkfun/Addressable-LED-Neon-Flex-Rope"
+      },
+      {
+        "repo": "sparkfun/Easy_Driver"
+      },
+      {
+        "repo": "sparkfun/BigTime"
+      },
+      {
+        "repo": "sparkfun/Sparkfun_Big_Red_Box_Proto_Board"
+      },
+      {
+        "repo": "sparkfun/Digital_Handpan"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Proximity_Py"
+      },
+      {
+        "repo": "sparkfun/Quadstepper_Motor_Driver"
+      },
+      {
+        "repo": "sparkfun/LilyPixel"
+      },
+      {
+        "repo": "sparkfun/The_Flying_Jalapeno"
+      },
+      {
+        "repo": "sparkfun/Lil_Soundie_Audio_Player"
+      },
+      {
+        "repo": "sparkfun/RedBot"
+      },
+      {
+        "repo": "sparkfun/LilyPad_SimpleSnap_Protoboard"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Stepoko"
+      },
+      {
+        "repo": "sparkfun/Digital_Load"
+      },
+      {
+        "repo": "sparkfun/Breadboard_Power_Supply_5V_3.3V"
+      },
+      {
+        "repo": "sparkfun/Beefy_3"
+      },
+      {
+        "repo": "sparkfun/Bluetooth_Mate"
+      },
+      {
+        "repo": "sparkfun/QuickLogic_Thing_Plus"
+      },
+      {
+        "repo": "sparkfun/artemis_dev_platform"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Distance_RFD77402"
+      },
+      {
+        "repo": "sparkfun/SIK_Case_Inserts"
+      },
+      {
+        "repo": "sparkfun/Qwiic_I2C_Py"
+      },
+      {
+        "repo": "sparkfun/Random_PickUp_Line_Generator"
+      },
+      {
+        "repo": "sparkfun/LED_Array_8x7"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Flex_Glove_Controller"
+      },
+      {
+        "repo": "sparkfun/SAMD21_Dev_Breakout"
+      },
+      {
+        "repo": "sparkfun/Buck-Boost"
+      },
+      {
+        "repo": "sparkfun/L6470-AutoDriver"
+      },
+      {
+        "repo": "sparkfun/Transceiver_Breakout-nRF24L01"
+      },
+      {
+        "repo": "sparkfun/Flashlight"
+      },
+      {
+        "repo": "sparkfun/Papilio_VGA_Wing"
+      },
+      {
+        "repo": "sparkfun/red_vision"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Reed_Switch"
+      },
+      {
+        "repo": "sparkfun/hacker-application"
+      },
+      {
+        "repo": "sparkfun/Qwiic_PIR_Py"
+      },
+      {
+        "repo": "sparkfun/Edison_Base_Block"
+      },
+      {
+        "repo": "sparkfun/TRRS_3.5mm_Jack_Breakout"
+      },
+      {
+        "repo": "sparkfun/LumiDrive"
+      },
+      {
+        "repo": "sparkfun/Eagle_Class_Tools"
+      },
+      {
+        "repo": "sparkfun/SPI_Shortcut"
+      },
+      {
+        "repo": "sparkfun/Edison_Micro_SD_Block"
+      },
+      {
+        "repo": "sparkfun/spectacleapp_livetest"
+      },
+      {
+        "repo": "sparkfun/Purpletooth_Jamboree"
+      },
+      {
+        "repo": "sparkfun/RedStick"
+      },
+      {
+        "repo": "sparkfun/pxt-gamer-bit"
+      },
+      {
+        "repo": "sparkfun/FemtoBuck"
+      },
+      {
+        "repo": "sparkfun/Thermal_Printer"
+      },
+      {
+        "repo": "sparkfun/Breadboard_Power_Supply_Stick_5V-3.3V"
+      },
+      {
+        "repo": "sparkfun/SSOP-DIP_Adapter_20-Pin"
+      },
+      {
+        "repo": "sparkfun/Fidget_Spinners"
+      },
+      {
+        "repo": "sparkfun/SparkLib"
+      },
+      {
+        "repo": "sparkfun/Touch_Screen_Connector_Breakout-Nintendo_DS"
+      },
+      {
+        "repo": "sparkfun/SFE_Eagle_Bundle_Files"
+      },
+      {
+        "repo": "sparkfun/vexMotor"
+      },
+      {
+        "repo": "sparkfun/Secure-DIY-garage-door-opener"
+      },
+      {
+        "repo": "sparkfun/Spooky_Sketches"
+      },
+      {
+        "repo": "sparkfun/sfe-datalogger"
+      },
+      {
+        "repo": "sparkfun/FreddySpark-Regular"
+      },
+      {
+        "repo": "sparkfun/gator_starter"
+      },
+      {
+        "repo": "sparkfun/Qwiic_RTC_Module"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-soil"
+      },
+      {
+        "repo": "sparkfun/Cyber_Monday_IoT_Hobby_Kit"
+      },
+      {
+        "repo": "sparkfun/DocsTesting"
+      },
+      {
+        "repo": "sparkfun/IoT_Connected_Chess_Boards"
+      },
+      {
+        "repo": "sparkfun/Pi_Wedge_40-Pin_PreAssembled"
+      },
+      {
+        "repo": "sparkfun/FTDI_SmartBasic"
+      },
+      {
+        "repo": "sparkfun/TopHat"
+      },
+      {
+        "repo": "sparkfun/RedBot_Whisker_Bumper"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Adapter"
+      },
+      {
+        "repo": "sparkfun/H2O_pH_Probe"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-environment"
+      },
+      {
+        "repo": "sparkfun/Qwiic-Kit-for-Pi"
+      },
+      {
+        "repo": "sparkfun/LilyPad_USB_Plus_Standalone"
+      },
+      {
+        "repo": "sparkfun/gator_rtc"
+      },
+      {
+        "repo": "sparkfun/RedBot_Line_Sensor"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Teensy_Ethernet_Adapter"
+      },
+      {
+        "repo": "sparkfun/Raspberry-Pi-Safe-Reboot-and-Shutdown-Button"
+      },
+      {
+        "repo": "sparkfun/.github"
+      },
+      {
+        "repo": "sparkfun/gator_control"
+      },
+      {
+        "repo": "sparkfun/LilyPad_XBee"
+      },
+      {
+        "repo": "sparkfun/DE2120_Py"
+      },
+      {
+        "repo": "sparkfun/YouTube_Captions"
+      },
+      {
+        "repo": "sparkfun/Structural_Tab"
+      },
+      {
+        "repo": "sparkfun/Lumini_8x8"
+      },
+      {
+        "repo": "sparkfun/GeekAmmo_Legacy_Products"
+      },
+      {
+        "repo": "sparkfun/MiP_Proto-Pack"
+      },
+      {
+        "repo": "sparkfun/IoT_Airlock"
+      },
+      {
+        "repo": "sparkfun/qwiic_stc3x_py"
+      },
+      {
+        "repo": "sparkfun/Spectacle_Audio_Output_Board"
+      },
+      {
+        "repo": "sparkfun/ProtoBoard_Wombat-PTH"
+      },
+      {
+        "repo": "sparkfun/FreeSoC2_Keysynth"
+      },
+      {
+        "repo": "sparkfun/SSOP-DIP_Adapter_28-Pin"
+      },
+      {
+        "repo": "sparkfun/gator_soil"
+      },
+      {
+        "repo": "sparkfun/Wake_on_shake"
+      },
+      {
+        "repo": "sparkfun/Adjustable_Lipo_Charger"
+      },
+      {
+        "repo": "sparkfun/LiPower_Boost_Converter"
+      },
+      {
+        "repo": "sparkfun/Proto_Pedal"
+      },
+      {
+        "repo": "sparkfun/KickScraper"
+      },
+      {
+        "repo": "sparkfun/Breadboard_Power_Supply_Stick_3.3V-1.8V"
+      },
+      {
+        "repo": "sparkfun/MiniGen"
+      },
+      {
+        "repo": "sparkfun/USB-C-Breakout"
+      },
+      {
+        "repo": "sparkfun/MicroMod_DA16200_Function"
+      },
+      {
+        "repo": "sparkfun/Beefcake_Relay_Control_Kit"
+      },
+      {
+        "repo": "sparkfun/SF32u4_boards"
+      },
+      {
+        "repo": "sparkfun/APDS-9960_RGB_and_Gesture_Sensor"
+      },
+      {
+        "repo": "sparkfun/Speed_Trap"
+      },
+      {
+        "repo": "sparkfun/Sparkfun_GPS_Speedometer"
+      },
+      {
+        "repo": "sparkfun/sysadmin-application"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Ambient_Sensor_VEML6030"
+      },
+      {
+        "repo": "sparkfun/LilyTwinkle_ProtoSnap"
+      },
+      {
+        "repo": "sparkfun/Keyword_File_Generator"
+      },
+      {
+        "repo": "sparkfun/Beehive_WiFi"
+      },
+      {
+        "repo": "sparkfun/XBee_Explorer_Regulated"
+      },
+      {
+        "repo": "sparkfun/SparkFun_LG290P_Flash_Tool"
+      },
+      {
+        "repo": "sparkfun/Vox_Imperium"
+      },
+      {
+        "repo": "sparkfun/EL_Sequencer"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-rtc"
+      },
+      {
+        "repo": "sparkfun/OBD-II_UART"
+      },
+      {
+        "repo": "sparkfun/gator_color"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Tri-Color_LED"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Cryptographic_Co-Processor_Breakout_ATECC508A_Qwiic"
+      },
+      {
+        "repo": "sparkfun/Spectacle_Director_Board"
+      },
+      {
+        "repo": "sparkfun/Touch_Potentiometer"
+      },
+      {
+        "repo": "sparkfun/Serial_USB_Adapter-Nike_iPod"
+      },
+      {
+        "repo": "sparkfun/SFE_Reel_Dispenser"
+      },
+      {
+        "repo": "sparkfun/Qwiic_GPS_Clock_Project"
+      },
+      {
+        "repo": "sparkfun/Copernicus_II_DIP_Module"
+      },
+      {
+        "repo": "sparkfun/SFE_SHOVEL"
+      },
+      {
+        "repo": "sparkfun/RFM69HCW_Breakout"
+      },
+      {
+        "repo": "sparkfun/Soil_Moisture_Sensor"
+      },
+      {
+        "repo": "sparkfun/AVR_Stick"
+      },
+      {
+        "repo": "sparkfun/Lumenati_8-Stick"
+      },
+      {
+        "repo": "sparkfun/Solder-able_Breadboard"
+      },
+      {
+        "repo": "sparkfun/TeensyView"
+      },
+      {
+        "repo": "sparkfun/Artemis_Thing_Plus"
+      },
+      {
+        "repo": "sparkfun/Lipo_Charger_Basic-microUSB"
+      },
+      {
+        "repo": "sparkfun/Polar_Heart_Rate_Monitor_Interface"
+      },
+      {
+        "repo": "sparkfun/OpenLog_Artemis_Serial_Logger"
+      },
+      {
+        "repo": "sparkfun/MicroMod_Environmental_Sensor_Function_Board"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Coin_Cell_Battery_Holder-Switched"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-microphone"
+      },
+      {
+        "repo": "sparkfun/XBee_Explorer_USB"
+      },
+      {
+        "repo": "sparkfun/WAV_Trigger"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Extensible_Message_Parser"
+      },
+      {
+        "repo": "sparkfun/UBW32"
+      },
+      {
+        "repo": "sparkfun/FutabaSBUS_SAMD21"
+      },
+      {
+        "repo": "sparkfun/Spectacle_LED_Output_Board"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Power_Supply"
+      },
+      {
+        "repo": "sparkfun/RN-52"
+      },
+      {
+        "repo": "sparkfun/RTC-Module"
+      },
+      {
+        "repo": "sparkfun/Mic_Preamp"
+      },
+      {
+        "repo": "sparkfun/Simon_Tilts"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Toolkit"
+      },
+      {
+        "repo": "sparkfun/SD_Sniffer"
+      },
+      {
+        "repo": "sparkfun/SOIC20-DIP_Adapter"
+      },
+      {
+        "repo": "sparkfun/Edison_Battery_Block"
+      },
+      {
+        "repo": "sparkfun/sparkfun_autonomous_kit"
+      },
+      {
+        "repo": "sparkfun/Micro_Bit_Weather_Bit"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Dual_Solid_State_Relay"
+      },
+      {
+        "repo": "sparkfun/Load_Sensor_Combinator"
+      },
+      {
+        "repo": "sparkfun/RS-485_Breakout"
+      },
+      {
+        "repo": "sparkfun/HaterMatic"
+      },
+      {
+        "repo": "sparkfun/nRF2401A_Transceiver-Chip_Antenna"
+      },
+      {
+        "repo": "sparkfun/SparkFun_SAMD_Register_Debug_Tools"
+      },
+      {
+        "repo": "sparkfun/PicoBoard"
+      },
+      {
+        "repo": "sparkfun/ProtoSnap-LilyPad_Dev_Simple"
+      },
+      {
+        "repo": "sparkfun/gator_microphone"
+      },
+      {
+        "repo": "sparkfun/SparkFun_KiCad_CAMmer"
+      },
+      {
+        "repo": "sparkfun/Sparkfun_Blocks_Template"
+      },
+      {
+        "repo": "sparkfun/Decade_Resistance_Box"
+      },
+      {
+        "repo": "sparkfun/TSH82_Configurable_Op_Amp_Board"
+      },
+      {
+        "repo": "sparkfun/Wireless_Kill_Switch"
+      },
+      {
+        "repo": "sparkfun/Edison_UART_Block"
+      },
+      {
+        "repo": "sparkfun/Wireless_Joystick"
+      },
+      {
+        "repo": "sparkfun/Fabrickit_LED_Brick"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Flick"
+      },
+      {
+        "repo": "sparkfun/LilyPad_E-Sewing_Kit"
+      },
+      {
+        "repo": "sparkfun/LilyPad_Buzzer"
+      },
+      {
+        "repo": "sparkfun/gator_environment"
+      },
+      {
+        "repo": "sparkfun/Sourdough_Gas_Analyzer"
+      },
+      {
+        "repo": "sparkfun/Big_GPS_Clock"
+      },
+      {
+        "repo": "sparkfun/LilyPad_MP3_Player"
+      },
+      {
+        "repo": "sparkfun/Solderable_Breadboard_Mini"
+      },
+      {
+        "repo": "sparkfun/Shifting_microSD"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Thermocouple_Amplifer"
+      },
+      {
+        "repo": "sparkfun/Run-SPOT-Run"
+      },
+      {
+        "repo": "sparkfun/Red_V"
+      },
+      {
+        "repo": "sparkfun/Lumenati_90L"
+      },
+      {
+        "repo": "sparkfun/Simon-Says"
+      },
+      {
+        "repo": "sparkfun/Transceiver_Breakout-nRF24LU1_RP-SMA"
+      },
+      {
+        "repo": "sparkfun/LilyPad_ProtoSnap_Development_Board_Activity_Guide"
+      },
+      {
+        "repo": "sparkfun/SparkFun_AS3935_Lightning_Detector"
+      },
+      {
+        "repo": "sparkfun/LilyPad_LilyMini_ProtoSnap"
+      },
+      {
+        "repo": "sparkfun/UDB5"
+      },
+      {
+        "repo": "sparkfun/Haptic_Motor_Driver"
+      },
+      {
+        "repo": "sparkfun/SparkFun_GNSS_HLA"
+      },
+      {
+        "repo": "sparkfun/LilyPad_ProtoSnap_Plus_Activity_Guide"
+      },
+      {
+        "repo": "sparkfun/SSOP-DIP_Adapter_8-Pin"
+      },
+      {
+        "repo": "sparkfun/Qwiic_SHIM_Kit"
+      },
+      {
+        "repo": "sparkfun/MiP_ProMini-Pack"
+      },
+      {
+        "repo": "sparkfun/Sound_Page_Kit"
+      },
+      {
+        "repo": "sparkfun/Adapter_Board-ICD_ICD2"
+      },
+      {
+        "repo": "sparkfun/Top_pHat"
+      },
+      {
+        "repo": "sparkfun/USB_Bit_Whacker-18F2553"
+      },
+      {
+        "repo": "sparkfun/pxt-gator-particle"
+      },
+      {
+        "repo": "sparkfun/IoT_CloudCloud"
+      }
+    ]
+  },
+  "selectionSHA256": "8882e091d6fdad584f7d4e83c1a5ace062a3e9873849ec0a4fb9fe0bbcc2bf98",
+  "history": {
+    "exclusionSHA256": "3a44cb602d783c32ff6ce29fcd24b264c814c17f9a1c8932f51291184b99e67f",
+    "inventory": {
+      "pool": [
+        "adafruit/2.8-TFT-Breakout-PCB",
+        "adafruit/3.5inch-TFT-Breakout-PCB",
+        "adafruit/4-Channel-Level-Shifter-PCB",
+        "adafruit/Adafruit-0.96-160x80-TFT-Display-Breakout-PCB",
+        "adafruit/Adafruit-1.12in-128x128-OLED-PCB",
+        "adafruit/Adafruit-1.14-inch-240x135-TFT-PCB",
+        "adafruit/Adafruit-1.27inch-Color-OLED-Breakout-PCB",
+        "adafruit/Adafruit-1.28-240x240-Round-Display-PCB",
+        "adafruit/Adafruit-1.3-inch-240x240-TFT-PCB",
+        "adafruit/Adafruit-1.3in-Color-TFT-Bonnet-PCB",
+        "adafruit/Adafruit-1.3inch-128x64-Mono-OLED-PCB",
+        "adafruit/Adafruit-1.44-TFT-Breakout-PCB",
+        "adafruit/Adafruit-1.47in-320x172-Round-Rectangle-TFT-PCB",
+        "adafruit/Adafruit-1.54-inch-240x240-TFT-PCB",
+        "adafruit/Adafruit-1.5inch-Color-OLED-PCB",
+        "adafruit/Adafruit-1.69in-280x240-Round-Rectangle-TFT-PCB",
+        "adafruit/Adafruit-1.8-TFT-Shield-PCB",
+        "adafruit/Adafruit-1.9in-320x170-Color-IPS-TFT-PCB",
+        "adafruit/Adafruit-128x32-I2C-OLED-Breakout-PCB",
+        "adafruit/Adafruit-128x32-SPI-OLED-breakout-board-PCB",
+        "adafruit/Adafruit-128x64-OLED-Bonnet-for-Raspberry-Pi-PCB",
+        "adafruit/Adafruit-16-Channel-PWM-Servo-Driver-PCB",
+        "adafruit/Adafruit-2-13in-eInk-Bonnet-PCB",
+        "adafruit/Adafruit-2.0-inch-240x320-TFT-PCB",
+        "adafruit/Adafruit-2.23-inch-Monochrome-OLED-Bonnet-PCB",
+        "adafruit/Adafruit-2.4-TFT-Breakout-PCB",
+        "adafruit/Adafruit-2.4-TFT-FeatherWing-PCB",
+        "adafruit/Adafruit-2.8-TFT-Shield-v2-PCB",
+        "adafruit/Adafruit-2.8-TFT-with-Capacitive-Touch-PCB",
+        "adafruit/Adafruit-24LC32-PCB",
+        "adafruit/Adafruit-3.2-TFT-Breakout-PCB",
+        "adafruit/Adafruit-3.5in-Capacitive-Touch-TFT-FeatherWing-PCB",
+        "adafruit/Adafruit-3.5in-TFT-Featherwing-PCB",
+        "adafruit/Adafruit-5-HDMI-Backpack-PCB",
+        "adafruit/Adafruit-50pin-to-40pin-TFT-with-AR1100-Adapter-PCB",
+        "adafruit/Adafruit-555-PWM-Output-STEMMA-PCB",
+        "adafruit/Adafruit-5x5-NeoPixel-Grid-BFF-PCB",
+        "adafruit/Adafruit-7-HDMI-Backpack-PCB",
+        "adafruit/Adafruit-9-DOF-and-10-DOF-PCBs",
+        "adafruit/Adafruit-96x64-RGB-OLED-Breakout-PCB",
+        "adafruit/Adafruit-A4988-Breakout-PCB",
+        "adafruit/Adafruit-AD5693R-Breakout-Board-PCB",
+        "adafruit/Adafruit-AD8495-Breakout-PCB",
+        "adafruit/Adafruit-ADG728-1-to-8-Analog-Matrix-Switch-PCB",
+        "adafruit/Adafruit-ADG729-Dual-1-to-4-Analog-Matrix-Switch-PCB",
+        "adafruit/Adafruit-ADS122C04-24-Bit-ADC-PCB",
+        "adafruit/Adafruit-ADS7128-8-Channel-ADC-and-GPIO-Expander-PCB",
+        "adafruit/Adafruit-ADS7830-PCB",
+        "adafruit/Adafruit-ADT7410-PCB",
+        "adafruit/Adafruit-ADXL343-ADT7410-Featherwing-PCB",
+        "adafruit/Adafruit-ADXL343-ADT7410-Sensor-FeatherWing-PCB",
+        "adafruit/Adafruit-AHT20-PCB",
+        "adafruit/Adafruit-ALS-PT19-Sensor-Breakout-PCB",
+        "adafruit/Adafruit-AMG8833-Breakout-PCB",
+        "adafruit/Adafruit-ANO-Rotary-Navigation-Encoder-Breakout-PCB",
+        "adafruit/Adafruit-AP3429A-PCB",
+        "adafruit/Adafruit-AP3602A-PCB",
+        "adafruit/Adafruit-APDS9960-Breakout-PCB",
+        "adafruit/Adafruit-APDS9999-Proximity-Light-and-Color-Sensor-PCB",
+        "adafruit/Adafruit-AR1100-Resistive-Touch-Controller-PCB",
+        "adafruit/Adafruit-AS5600-Magnetic-Angle-Sensor-PCB",
+        "adafruit/Adafruit-AS7262-Breakout-PCB",
+        "adafruit/Adafruit-AS7331-UV-UVA-UVB-UVC-Sensor-PCB",
+        "adafruit/Adafruit-AS7341-PCB",
+        "adafruit/Adafruit-AS7343-14-Channel-Light-Color-Sensor-PCB",
+        "adafruit/Adafruit-ATECC608-PCB",
+        "adafruit/Adafruit-ATWINC1500-WiFi-Breakout-PCB",
+        "adafruit/Adafruit-ATtiny8x7-Breakout-PCB",
+        "adafruit/Adafruit-ATtinyx16-Breakouts-PCB",
+        "adafruit/Adafruit-AW9523-PCB",
+        "adafruit/Adafruit-Adalogger-FeatherWing-PCB",
+        "adafruit/Adafruit-AirLift-Breakout-PCB",
+        "adafruit/Adafruit-AirLift-FeatherWing-PCB",
+        "adafruit/Adafruit-Airlift-Bitsy-Add-On-PCB",
+        "adafruit/Adafruit-Airlift-Shield-PCB",
+        "adafruit/Adafruit-Analog-Accelerometers-PCBs",
+        "adafruit/Adafruit-Animated-Eyes-Bonnet-PCB",
+        "adafruit/Adafruit-Arcade-Bonnet-PCB",
+        "adafruit/Adafruit-Audio-BFF-PCB",
+        "adafruit/Adafruit-Audio-FX-Sound-Board-PCBs",
+        "adafruit/Adafruit-BH1750-PCB",
+        "adafruit/Adafruit-BME280-Breakout-PCB",
+        "adafruit/Adafruit-BMP085-PCB",
+        "adafruit/Adafruit-BMP180-PCB",
+        "adafruit/Adafruit-BMP183-Breakout-PCB",
+        "adafruit/Adafruit-BMP5xx-Temperature-and-Pressure-Sensor-PCB",
+        "adafruit/Adafruit-BNO055-BMP280-BFF-PCB",
+        "adafruit/Adafruit-BNO08x-PCB",
+        "adafruit/Adafruit-BQ24074-PCB",
+        "adafruit/Adafruit-BeagleBone-ProtoBoard-PCB",
+        "adafruit/Adafruit-Bluefruit-Classic-PCBs",
+        "adafruit/Adafruit-Bluefruit-EZ-Key-PCB",
+        "adafruit/Adafruit-Bluefruit-EZ-Link-Shield-PCB",
+        "adafruit/Adafruit-Bluefruit-LE-Micro-PCB",
+        "adafruit/Adafruit-Bluefruit-LE-SPI-Friend-PCB",
+        "adafruit/Adafruit-Bluefruit-LE-Shield-PCB",
+        "adafruit/Adafruit-Bluefruit-LE-UART-Friend-PCB",
+        "adafruit/Adafruit-Bluefruit-LE-USB-Friend-and-Sniffer-PCB",
+        "adafruit/Adafruit-Bluefruit-LE-nRF8001-PCB",
+        "adafruit/Adafruit-Bonsai-Buckaroo-PCB",
+        "adafruit/Adafruit-BrainCraft-HAT-PCB",
+        "adafruit/Adafruit-CAN-Bus-BFF-PCB",
+        "adafruit/Adafruit-CAN-Bus-FeatherWing-PCB",
+        "adafruit/Adafruit-CAN-Pal-PCB",
+        "adafruit/Adafruit-CAP1188-PCB",
+        "adafruit/Adafruit-CC3000-Breakout-PCB",
+        "adafruit/Adafruit-CH334F-Breakout-PCB",
+        "adafruit/Adafruit-CH9328-Breakout-PCB",
+        "adafruit/Adafruit-CP2102N-Friend-PCB",
+        "adafruit/Adafruit-CP2104-Friend-PCB",
+        "adafruit/Adafruit-CP2105-Friend-PCB",
+        "adafruit/Adafruit-CSI-or-DSI-Cable-Adapter-Thingy-PCB",
+        "adafruit/Adafruit-Capacitive-Touch-HAT-PCB",
+        "adafruit/Adafruit-Chainable-DS18B20-Extender-Breakout-PCB",
+        "adafruit/Adafruit-Charger-BFF-PCB",
+        "adafruit/Adafruit-CharliePlex-Bonnet-PCBs",
+        "adafruit/Adafruit-Circuit-Playground-PCB",
+        "adafruit/Adafruit-Circuit-Playground-Tri-Color-E-Ink-Gizmo-PCB",
+        "adafruit/Adafruit-Color-Newxie-TFT-Display-PCB",
+        "adafruit/Adafruit-Cupcade-Adapter-PCB",
+        "adafruit/Adafruit-DAC7578-Breakout-PCB",
+        "adafruit/Adafruit-DC-Power-BFF-PCB",
+        "adafruit/Adafruit-DC-Stepper-Motor-FeatherWing-PCB",
+        "adafruit/Adafruit-DC-Stepper-Motor-HAT-PCB",
+        "adafruit/Adafruit-DPI-Kippah-PCB",
+        "adafruit/Adafruit-DPS310-PCB",
+        "adafruit/Adafruit-DRV2605-PCB",
+        "adafruit/Adafruit-DRV8833-Motor-Driver-Breakout-PCB",
+        "adafruit/Adafruit-DRV8871-Breakout-PCB",
+        "adafruit/Adafruit-DS1841-PCB",
+        "adafruit/Adafruit-DS2413-PCB",
+        "adafruit/Adafruit-DS2482S-800-Breakout-PCB",
+        "adafruit/Adafruit-DS2484-I2C-to-1-Wire-Bus-Adapter-Breakout-PCB",
+        "adafruit/Adafruit-DS3231-Precision-RTC-FeatherWing-PCB",
+        "adafruit/Adafruit-DS3502-PCB",
+        "adafruit/Adafruit-DVI-Breakout-Board-PCB",
+        "adafruit/Adafruit-DVI-Sock-for-Pico-PCB",
+        "adafruit/Adafruit-Digital-Audio-Bit-PCB",
+        "adafruit/Adafruit-DotStar-FeatherWing-PCB",
+        "adafruit/Adafruit-DragonTail-for-micro-bit-PCB",
+        "adafruit/Adafruit-E-Ink-Bonnet-for-Raspberry-Pi-PCB",
+        "adafruit/Adafruit-E-Paper-Display-Breakout-PCBs",
+        "adafruit/Adafruit-EMC2101-PCB",
+        "adafruit/Adafruit-ENS160-PCB",
+        "adafruit/Adafruit-ENS161-MOX-Gas-Sensor-PCB",
+        "adafruit/Adafruit-ESP32-Feather-V2-PCB",
+        "adafruit/Adafruit-ESP32-HUZZAH-Breakout-PCB",
+        "adafruit/Adafruit-ESP32-S3-Reverse-TFT-Feather-PCB",
+        "adafruit/Adafruit-EYESPI-BFF-PCB",
+        "adafruit/Adafruit-EYESPI-PCB",
+        "adafruit/Adafruit-EYESPI-Pi-Beret-PCB",
+        "adafruit/Adafruit-Ethernet-FeatherWing-PCB",
+        "adafruit/Adafruit-FONA-800-GSM-Breakout-PCB",
+        "adafruit/Adafruit-FONA-800-Shield-PCB",
+        "adafruit/Adafruit-FONA-808-Breakout-PCB",
+        "adafruit/Adafruit-FONA-SIMCOM-3G-Breakout-PCB",
+        "adafruit/Adafruit-FONA808-Shield-PCB",
+        "adafruit/Adafruit-FPC-Breakout-PCB",
+        "adafruit/Adafruit-FPC-SMT-Adapter-PCBs",
+        "adafruit/Adafruit-FRAM-Breakout-PCB",
+        "adafruit/Adafruit-FXOS8700-FXAS21002-9-DoF-Breakout-PCB",
+        "adafruit/Adafruit-Feather-328P-PCB",
+        "adafruit/Adafruit-Feather-32u4-Adalogger-PCB",
+        "adafruit/Adafruit-Feather-32u4-Basic-Proto-PCB",
+        "adafruit/Adafruit-Feather-32u4-Bluefruit-LE-PCB",
+        "adafruit/Adafruit-Feather-32u4-FONA-PCB",
+        "adafruit/Adafruit-Feather-32u4-RFM-LoRa-PCB",
+        "adafruit/Adafruit-Feather-ESP8266-HUZZAH-PCB",
+        "adafruit/Adafruit-Feather-M0-Adalogger-PCB",
+        "adafruit/Adafruit-Feather-M0-Basic-Proto-PCB",
+        "adafruit/Adafruit-Feather-M0-Bluefruit-LE-PCB",
+        "adafruit/Adafruit-Feather-M0-Express-PCB",
+        "adafruit/Adafruit-Feather-M0-WiFi-WINC1500-PCB",
+        "adafruit/Adafruit-Feather-M4-CAN-PCB",
+        "adafruit/Adafruit-Feather-M4-Express-PCB",
+        "adafruit/Adafruit-Feather-RP2040-DVI-PCB",
+        "adafruit/Adafruit-Feather-RP2040-PCB",
+        "adafruit/Adafruit-Feather-RP2040-SCORPIO-PCB",
+        "adafruit/Adafruit-Feather-STM32F405-Express-PCB",
+        "adafruit/Adafruit-Feather-nRF52840-Sense-PCB",
+        "adafruit/Adafruit-Flora-Bluefruit-LE-PCB",
+        "adafruit/Adafruit-Flora-LSM303-PCB",
+        "adafruit/Adafruit-Flora-LSM9DS0-9DOF-PCB",
+        "adafruit/Adafruit-Flora-Sewable-3-Pin-JST-Wiring-Adapter-PCB",
+        "adafruit/Adafruit-Flora-Si1145-Light-Sensor-PCB",
+        "adafruit/Adafruit-Flora-TCS34725-Color-Sensor-PCB",
+        "adafruit/Adafruit-Flora-TSL2561-Lux-Sensor-PCB",
+        "adafruit/Adafruit-Fruit-Jam-Touch-Deck-PCB",
+        "adafruit/Adafruit-GA1A1S202WP-Breakout-PCB",
+        "adafruit/Adafruit-GP8403-Breakout-Board-PCB",
+        "adafruit/Adafruit-GPIO-Expander-Bonnet-PCBs",
+        "adafruit/Adafruit-GPS-Logger-Shield-PCB",
+        "adafruit/Adafruit-GUVA-Analog-UV-Sensor-Breakout-PCB",
+        "adafruit/Adafruit-Gemma-M0-PCB",
+        "adafruit/Adafruit-Gemma-PCB",
+        "adafruit/Adafruit-Grayscale-1.5-inch-128x128-OLED-PCB",
+        "adafruit/Adafruit-Grove-and-Stemma-QT-FeatherWing-PCB",
+        "adafruit/Adafruit-HDC1008-Breakout-PCB",
+        "adafruit/Adafruit-HDC3021-Precision-Temperature-Humidity-Sensor-PCB",
+        "adafruit/Adafruit-HMC5883-Mag-Compass-Sensor-PCB",
+        "adafruit/Adafruit-HTS221-PCB",
+        "adafruit/Adafruit-HTU31-PCB",
+        "adafruit/Adafruit-HX711-24-bit-ADC-PCB",
+        "adafruit/Adafruit-Hallowing-M0-PCB",
+        "adafruit/Adafruit-High-Power-Infrared-LED-Emitter-PCB",
+        "adafruit/Adafruit-High-Voltage-UPDI-Friend-PCB",
+        "adafruit/Adafruit-Huzzah-ESP8266-Basic-Breakout-PCB",
+        "adafruit/Adafruit-I2C-QT-Rotary-Encoder-PCB",
+        "adafruit/Adafruit-I2C-Quad-Rotary-Encoder-Breakout-PCB",
+        "adafruit/Adafruit-I2C-SPI-LCD-Backpack-PCB",
+        "adafruit/Adafruit-I2C-to-8-Channel-Solenoid-Driver-PCB",
+        "adafruit/Adafruit-I2S-Amplifier-BFF-PCB",
+        "adafruit/Adafruit-I2S-Audio-Bonnet-for-Raspberry-Pi-PCB",
+        "adafruit/Adafruit-I2S-MEMS-Microphone-Breakout-PCB",
+        "adafruit/Adafruit-I2S-Microphone-Breakout-PCB",
+        "adafruit/Adafruit-ICM20649-PCB",
+        "adafruit/Adafruit-INA169-Breakout-PCB",
+        "adafruit/Adafruit-INA228-PCB",
+        "adafruit/Adafruit-INA237-Power-Monitor-PCB",
+        "adafruit/Adafruit-INA260-PCB",
+        "adafruit/Adafruit-INA3221-Breakout-PCB",
+        "adafruit/Adafruit-IS31FL3731-CharliePlex-LED-Breakout-PCB",
+        "adafruit/Adafruit-IS31FL3741-PCB",
+        "adafruit/Adafruit-ISM330DHCX-LIS3MDL-FeatherWing-PCB",
+        "adafruit/Adafruit-ISO1540-PCB",
+        "adafruit/Adafruit-ISP-SWD-and-JTAG-Breakout-PCBs",
+        "adafruit/Adafruit-Infineon-Trust-M-PCB",
+        "adafruit/Adafruit-Infrared-IR-Remote-Receiver-PCB",
+        "adafruit/Adafruit-IoT-Button-with-NeoPixel-BFF-PCB",
+        "adafruit/Adafruit-ItsyBitsy-ESP32-PCB",
+        "adafruit/Adafruit-Joy-Bonnet-PCB",
+        "adafruit/Adafruit-Joy-Featherwing-PCB",
+        "adafruit/Adafruit-KB2040-PCB",
+        "adafruit/Adafruit-L3GD20-Breakout-PCB",
+        "adafruit/Adafruit-LC709203F-PCB",
+        "adafruit/Adafruit-LED-Arcade-Button-1x4-PCB",
+        "adafruit/Adafruit-LED-Sequin-PCB",
+        "adafruit/Adafruit-LIS2MDL-PCB",
+        "adafruit/Adafruit-LIS331-PCB",
+        "adafruit/Adafruit-LIS3DH-Breakout-PCB",
+        "adafruit/Adafruit-LIS3MDL-PCB",
+        "adafruit/Adafruit-LM3671-Buck-Converter-PCB",
+        "adafruit/Adafruit-LM4040-Voltage-Reference-PCB",
+        "adafruit/Adafruit-LM66200-PCB",
+        "adafruit/Adafruit-LM73100-Ideal-Diode-Breakout-PCB",
+        "adafruit/Adafruit-LPS28-Pressure-Sensor-PCB",
+        "adafruit/Adafruit-LPS3X-PCB",
+        "adafruit/Adafruit-LSM303-PCB",
+        "adafruit/Adafruit-LSM303AGR-PCB",
+        "adafruit/Adafruit-LSM6DS33-LIS3MDL-PCB",
+        "adafruit/Adafruit-LSM6DS33-PCB",
+        "adafruit/Adafruit-LSM6DS3TR-C-LIS3MDL-PCB",
+        "adafruit/Adafruit-LSM6DS3TR-C-PCB",
+        "adafruit/Adafruit-LSM6DSOX-LIS3MDL-PCB",
+        "adafruit/Adafruit-LSM6DSOX-PCB",
+        "adafruit/Adafruit-LSM9DS0-PCB",
+        "adafruit/Adafruit-LSM9DS1-Breakout-PCB",
+        "adafruit/Adafruit-LT8912B-DSI-to-DVI-Converter-PCB",
+        "adafruit/Adafruit-LTC4311-PCB",
+        "adafruit/Adafruit-LTC4316-PCB",
+        "adafruit/Adafruit-LTR390-PCB",
+        "adafruit/Adafruit-Low-profile-microSD-to-SD-Adapter-PCB",
+        "adafruit/Adafruit-MAX17048-PCB",
+        "adafruit/Adafruit-MAX31856-PCB",
+        "adafruit/Adafruit-MAX31865-PCB",
+        "adafruit/Adafruit-MAX44009-Lux-Light-Sensor-PCB",
+        "adafruit/Adafruit-MAX4466-Electret-Mic-Amplifier-PCBs",
+        "adafruit/Adafruit-MAX6675-Breakout-Board-PCB",
+        "adafruit/Adafruit-MAX9744-Amplifier-PCB",
+        "adafruit/Adafruit-MAX9814-AGC-Microphone-PCB",
+        "adafruit/Adafruit-MAX98306-Class-D-Amp-PCB",
+        "adafruit/Adafruit-MCP2221-PCB",
+        "adafruit/Adafruit-MCP2222-Breakout-PCB",
+        "adafruit/Adafruit-MCP23017-PCB",
+        "adafruit/Adafruit-MCP3421-18-Bit-ADC-PCB",
+        "adafruit/Adafruit-MCP4725-PCB",
+        "adafruit/Adafruit-MCP4728-PCB",
+        "adafruit/Adafruit-MCP9600-PCB",
+        "adafruit/Adafruit-MCP9601-PCB",
+        "adafruit/Adafruit-MCP9808-Breakout-PCB",
+        "adafruit/Adafruit-MEMENTO-PCB",
+        "adafruit/Adafruit-MIDI-FeatherWing-PCB",
+        "adafruit/Adafruit-MLX90632-FIR-Remote-Thermal-Temperature-Sensor-PCB",
+        "adafruit/Adafruit-MLX90640-PCB",
+        "adafruit/Adafruit-MMA8451-Breakout-PCB",
+        "adafruit/Adafruit-MMC5603-PCB",
+        "adafruit/Adafruit-MOSFET-Driver-STEMMA-PCB",
+        "adafruit/Adafruit-MPL115A2-Breakout-PCB",
+        "adafruit/Adafruit-MPL3115A2-PCB",
+        "adafruit/Adafruit-MPM3610-PCB",
+        "adafruit/Adafruit-MPR121-Capacitive-Touch-Shield-PCB",
+        "adafruit/Adafruit-MPRLS-Pressure-Sensor-Breakout-PCB",
+        "adafruit/Adafruit-MPU6050-PCB",
+        "adafruit/Adafruit-MS8607-PCB",
+        "adafruit/Adafruit-MSA301-PCB",
+        "adafruit/Adafruit-MatrixPortal-M4-PCB",
+        "adafruit/Adafruit-Menta-PCB",
+        "adafruit/Adafruit-Metro-M0-Express-PCB",
+        "adafruit/Adafruit-Metro-M4-Express-AirLift-PCB",
+        "adafruit/Adafruit-Metro-M4-Express-PCB",
+        "adafruit/Adafruit-Metro-M7-with-AirLift-PCB",
+        "adafruit/Adafruit-Metro-M7-with-microSD-PCB",
+        "adafruit/Adafruit-MiCS-5524-Gas-Sensor-Breakout-PCB",
+        "adafruit/Adafruit-MicroSD-SPI-or-SDIO-card-breakout-PCB",
+        "adafruit/Adafruit-Mini-Analog-Thumbstick-Breakout-PCB",
+        "adafruit/Adafruit-Mini-I2C-Gamepad-PCB",
+        "adafruit/Adafruit-Mini-PiTFT-240x135-TFT-PCB",
+        "adafruit/Adafruit-Mini-TFT-with-Joystick-Featherwing-PCB",
+        "adafruit/Adafruit-Motor-Shield-V2-PCB",
+        "adafruit/Adafruit-Music-Maker-MP3-Shield-PCB",
+        "adafruit/Adafruit-NAU7802-PCB",
+        "adafruit/Adafruit-Neo-Trinkey-PCB",
+        "adafruit/Adafruit-NeoDriver-STEMMA-QT-PCB",
+        "adafruit/Adafruit-NeoKey-1x4-PCB",
+        "adafruit/Adafruit-NeoKey-BFF-PCB",
+        "adafruit/Adafruit-NeoKey-Breakout-PCB",
+        "adafruit/Adafruit-NeoKey-CHOC-Breakout-PCB",
+        "adafruit/Adafruit-NeoKey-FeatherWing-PCB",
+        "adafruit/Adafruit-NeoKey-Snap-Apart-PCB",
+        "adafruit/Adafruit-NeoKey-Trinkey-PCB",
+        "adafruit/Adafruit-NeoPXL8-PCBs",
+        "adafruit/Adafruit-NeoPixel-Breakout-PCB",
+        "adafruit/Adafruit-NeoPixel-Driver-BFF-PCB",
+        "adafruit/Adafruit-NeoPixel-FeatherWing-PCB",
+        "adafruit/Adafruit-NeoPixel-Shield-PCB",
+        "adafruit/Adafruit-NeoPot-PCB",
+        "adafruit/Adafruit-NeoRGB-Stemma-PCB",
+        "adafruit/Adafruit-NeoSlider-PCB",
+        "adafruit/Adafruit-NeoTrellis-4x4-PCB",
+        "adafruit/Adafruit-NeoTrellis-M4-PCB-and-Enclosure",
+        "adafruit/Adafruit-Newxie-Nine-Controller-Board-PCB",
+        "adafruit/Adafruit-OPT4048-XYZ-Color-Sensor-PCB",
+        "adafruit/Adafruit-OV5640-Camera-Breakout-PCB",
+        "adafruit/Adafruit-PA1010D-Mini-GPS-PCB",
+        "adafruit/Adafruit-PAM8302-Mono-Amplifier-PCB",
+        "adafruit/Adafruit-PB86-Breakout-PCB",
+        "adafruit/Adafruit-PC-Joystick-to-seesaw-PCB",
+        "adafruit/Adafruit-PCA9548-PCB",
+        "adafruit/Adafruit-PCB-Ruler",
+        "adafruit/Adafruit-PCF8574-PCB",
+        "adafruit/Adafruit-PCF8575-PCB",
+        "adafruit/Adafruit-PCM510x-I2S-DAC-PCB",
+        "adafruit/Adafruit-PCM5122-I2S-DAC-PCB",
+        "adafruit/Adafruit-PCT2075-PCB",
+        "adafruit/Adafruit-PMSA003I-PCB",
+        "adafruit/Adafruit-PWM-Servo-FeatherWing-PCB",
+        "adafruit/Adafruit-Particle-Spark-Neopixel-Ring-PCB",
+        "adafruit/Adafruit-Perma-Proto-Bonnet-PCB",
+        "adafruit/Adafruit-Perma-Proto-HAT-PCB",
+        "adafruit/Adafruit-Perma-Proto-Pi-PCBs",
+        "adafruit/Adafruit-Pi-Stemma-QT-Breakout-PCB",
+        "adafruit/Adafruit-PiCowBell-HSTX-DVI-Output-PCB",
+        "adafruit/Adafruit-PiCowbell-Adalogger-PCB",
+        "adafruit/Adafruit-PiCowbell-CAN-Bus-PCB",
+        "adafruit/Adafruit-PiCowbell-Camera-Breakout-PCB",
+        "adafruit/Adafruit-PiOLED-128x32-PCB",
+        "adafruit/Adafruit-PiRTC-DS3231-PCB",
+        "adafruit/Adafruit-PiRTC-RTC-for-Raspberry-Pi-PCB",
+        "adafruit/Adafruit-PiTFT-2.2-Inch-HAT-PCB",
+        "adafruit/Adafruit-PiTFT-2.4-Inch-HAT-PCB",
+        "adafruit/Adafruit-PiTFT-2.8-inch-Display-PCB",
+        "adafruit/Adafruit-PiTFT-3.5-Plus-PCB",
+        "adafruit/Adafruit-PiTFT-Plus-2.8-PCB",
+        "adafruit/Adafruit-PiTFT-Plus-3.2-PCB",
+        "adafruit/Adafruit-PiUART-PCB",
+        "adafruit/Adafruit-Pixel-Shifter-PCB",
+        "adafruit/Adafruit-Power-Relay-FeatherWing-PCB",
+        "adafruit/Adafruit-PowerBoost-1000-PCB",
+        "adafruit/Adafruit-PowerBoost-500-Basic-PCB",
+        "adafruit/Adafruit-PowerBoost-500-Charger-PCB",
+        "adafruit/Adafruit-PowerBoost-500-Shield-PCB",
+        "adafruit/Adafruit-Pro-Trinket-PCBs",
+        "adafruit/Adafruit-Prop-Maker-FeatherWing-PCB",
+        "adafruit/Adafruit-Proto-Doubler-PiCowbell-PCB",
+        "adafruit/Adafruit-Proto-PiCowbell-PCB",
+        "adafruit/Adafruit-Proto-Plate-for-Beagle-Bone-PCB",
+        "adafruit/Adafruit-Proto-Screwshield-PCB",
+        "adafruit/Adafruit-Proto-Shield-PCB",
+        "adafruit/Adafruit-Proto-Tripler-PiCowbell-PCB",
+        "adafruit/Adafruit-Proto-Under-Plate-PiCowBell-PCB",
+        "adafruit/Adafruit-Prototyping-Pi-Plate-PCB",
+        "adafruit/Adafruit-Proximity-Trinkey-PCB",
+        "adafruit/Adafruit-PyBadge-PCB",
+        "adafruit/Adafruit-PyGamer-PCB",
+        "adafruit/Adafruit-QMC5883P-Triple-Axis-Magnetometer-PCB",
+        "adafruit/Adafruit-QT-3V-to-5V-Level-Booster-PCB",
+        "adafruit/Adafruit-QT-5-3V-Shifter-PCB",
+        "adafruit/Adafruit-QT-Py-ESP32-C3-PCB",
+        "adafruit/Adafruit-QT-Py-PCB",
+        "adafruit/Adafruit-QT-Py-RP2040-PCB",
+        "adafruit/Adafruit-Qualia-Driver-PCB",
+        "adafruit/Adafruit-Qwiic-Stemma-QT-5-Port-Hub-PCB",
+        "adafruit/Adafruit-RA8875-Breakout-Board-PCB",
+        "adafruit/Adafruit-RFM-LoRa-Radio-Breakout-PCB",
+        "adafruit/Adafruit-RGB-LCD-shield-PCB",
+        "adafruit/Adafruit-RGB-Matrix-Bonnet-PCB",
+        "adafruit/Adafruit-RGB-Matrix-FeatherWing-PCB",
+        "adafruit/Adafruit-RGB-Matrix-HAT-PCB",
+        "adafruit/Adafruit-RGB-Matrix-Shield-PCB",
+        "adafruit/Adafruit-RP2350-HSTX-to-DVI-Adapter-PCB",
+        "adafruit/Adafruit-RS-232-Level-Shifter-Breakout-PCB",
+        "adafruit/Adafruit-RS232-Pal-PCB",
+        "adafruit/Adafruit-RV-8803-High-Accuracy-Real-Time-Clock-PCB",
+        "adafruit/Adafruit-Radio-Bonnet-PCB",
+        "adafruit/Adafruit-Radio-FeatherWing-PCB",
+        "adafruit/Adafruit-Relay-FeatherWing-PCBs",
+        "adafruit/Adafruit-Reversible-USB-Type-A-Plug-Connector-Breakout-PCB",
+        "adafruit/Adafruit-Rotary-Trinkey-PCB",
+        "adafruit/Adafruit-S-35710-Breakout-PCB",
+        "adafruit/Adafruit-SAMD09-Breakout-PCB",
+        "adafruit/Adafruit-SEN5x-Adapter-Breakout-PCB",
+        "adafruit/Adafruit-SEN6x-Breakout-PCB",
+        "adafruit/Adafruit-SGP30-PCB",
+        "adafruit/Adafruit-SGP40-PCB",
+        "adafruit/Adafruit-SGP41-Gas-Sensor-Breakout-PCB",
+        "adafruit/Adafruit-SHT40-PCB",
+        "adafruit/Adafruit-SHTC3-PCB",
+        "adafruit/Adafruit-SMT-Breakout-PCBs",
+        "adafruit/Adafruit-SPA06-003-Temperature-and-Pressure-Sensor-PCB",
+        "adafruit/Adafruit-SPI-Flash-Breakout-PCB",
+        "adafruit/Adafruit-SPI-Flash-SD-Card-PCB",
+        "adafruit/Adafruit-SPW2430-PCB",
+        "adafruit/Adafruit-ST25DV16-PCB",
+        "adafruit/Adafruit-STCC4-and-SHT41-CO2-Temperature-and-Humidity-Sensor-PCB",
+        "adafruit/Adafruit-STEMMA-Analog-SPDT-Switch-PCB",
+        "adafruit/Adafruit-STEMMA-Audio-Amp-PCB",
+        "adafruit/Adafruit-STEMMA-Non-Latching-Mini-Relay-PCB",
+        "adafruit/Adafruit-STEMMA-Piezo-Driver-Amp-PCB",
+        "adafruit/Adafruit-STEMMA-Reflective-Photo-Interrupt-Sensor-PCB",
+        "adafruit/Adafruit-STEMMA-Soil-Sensor-PCB",
+        "adafruit/Adafruit-STEMMA-Speaker-PCB",
+        "adafruit/Adafruit-STHS34PF80-IR-Presence-Sensor-PCB",
+        "adafruit/Adafruit-STMPE610-Breakout-PCB",
+        "adafruit/Adafruit-STSPIN220-Stepper-Motor-Driver-Breakout-Board-PCB",
+        "adafruit/Adafruit-Servo-HAT-Bonnet-PCB",
+        "adafruit/Adafruit-Sharp-Memory-Display-PCBs",
+        "adafruit/Adafruit-Si1145-Light-Sensor-PCB",
+        "adafruit/Adafruit-Si4713-PCB",
+        "adafruit/Adafruit-Si5351A-Clock-Generator-Breakout-PCB",
+        "adafruit/Adafruit-Si5351A-Clock-Generator-with-STEMMA-QT-PCB",
+        "adafruit/Adafruit-Si5351C-8-Channel-TCXO-Clock-Generator-PCB",
+        "adafruit/Adafruit-Simple-Soil-Moisture-Sensor-PCB",
+        "adafruit/Adafruit-Slider-Trinkey-PCB",
+        "adafruit/Adafruit-Standalone-Capacitive-Sensor-PCB",
+        "adafruit/Adafruit-Stereo-Speaker-Bonnet-PCB",
+        "adafruit/Adafruit-Sunken-USB-Type-C-Breakout-PCB",
+        "adafruit/Adafruit-Swirly-Grid-PCB",
+        "adafruit/Adafruit-Switchable-USB-Type-A-to-C-Breakout-Board-PCB",
+        "adafruit/Adafruit-TB6612-Motor-Driver-Breakout-PCB",
+        "adafruit/Adafruit-TCA4307-PCB",
+        "adafruit/Adafruit-TCA8418-PCB",
+        "adafruit/Adafruit-TCA9548A-I2C-Multiplexer-PCB",
+        "adafruit/Adafruit-TCS3430-Ambient-Tri-Stimulus-Color-Sensor-PCB",
+        "adafruit/Adafruit-TCS3448-14-Channel-Light-Color-Sensor-Breakout-PCB",
+        "adafruit/Adafruit-TCS34725-Color-Sensor-Breakout-PCB",
+        "adafruit/Adafruit-TFP401-HDMI-To-40Pin-TFT-PCB",
+        "adafruit/Adafruit-TFT-Gizmo-PCB",
+        "adafruit/Adafruit-TLC5947-PCB",
+        "adafruit/Adafruit-TLC59711-Breakout-PCB",
+        "adafruit/Adafruit-TLV320DAC3100-I2S-DAC-PCB",
+        "adafruit/Adafruit-TLV493D-PCB",
+        "adafruit/Adafruit-TMAG5273-3D-Hall-Effect-Magnetometer-Breakout-PCB",
+        "adafruit/Adafruit-TMC2209-Breakout-PCB",
+        "adafruit/Adafruit-TMF8801-Time-of-Flight-Distance-Sensor-PCB",
+        "adafruit/Adafruit-TMF8806-Time-of-Flight-Distance-Sensor-PCB",
+        "adafruit/Adafruit-TMP006-and-TMP007-PCB",
+        "adafruit/Adafruit-TMP117-PCB",
+        "adafruit/Adafruit-TMP119-Temperature-Sensor-PCB",
+        "adafruit/Adafruit-TMP235-PCB",
+        "adafruit/Adafruit-TPA2012-or-TS2012-Breakout-PCB",
+        "adafruit/Adafruit-TPA2016-PCB",
+        "adafruit/Adafruit-TPL5110-Power-Timer-Breakout-PCB",
+        "adafruit/Adafruit-TPL5111-Reset-Enable-Timer-PCB",
+        "adafruit/Adafruit-TPS61023-PCB",
+        "adafruit/Adafruit-TPS61040-PCB",
+        "adafruit/Adafruit-TPS61169-Constant-Current-Boost-Converter-PCB",
+        "adafruit/Adafruit-TPS62827-PCB",
+        "adafruit/Adafruit-TPS65131-Split-Power-Supply-PCB",
+        "adafruit/Adafruit-TRRS-Jack-Breakout-PCB",
+        "adafruit/Adafruit-TRRS-Trinkey-PCB",
+        "adafruit/Adafruit-TS3USB30-PCB",
+        "adafruit/Adafruit-TSC2007-PCB",
+        "adafruit/Adafruit-TSC2046-PCB",
+        "adafruit/Adafruit-TSL2585-Digital-UVA-and-Ambient-Light-Sensor-PCB",
+        "adafruit/Adafruit-TSMP96000-Breakout-PCB",
+        "adafruit/Adafruit-TSSP77038-IR-Demodulator-Breakout-PCB",
+        "adafruit/Adafruit-TXB0104-Level-Shifter-Breakout-PCB",
+        "adafruit/Adafruit-TXB0108-PCB",
+        "adafruit/Adafruit-Teensy-3.x-Feather-Adapter-PCB",
+        "adafruit/Adafruit-Terminal-Block-BFF-PCB",
+        "adafruit/Adafruit-Terminal-Block-FeatherWing-PCB",
+        "adafruit/Adafruit-Trinket-M0-PCB",
+        "adafruit/Adafruit-Trinket-PCB",
+        "adafruit/Adafruit-Trinkey-QT2040-PCB",
+        "adafruit/Adafruit-Triple-LED-Matrix-Bonnet-PCB",
+        "adafruit/Adafruit-UDA1334A-I2S-Stereo-DAC-PCB",
+        "adafruit/Adafruit-UPDI-Friend-PCB",
+        "adafruit/Adafruit-USB-Host-BFF-PCB",
+        "adafruit/Adafruit-USB-Host-FeatherWing-PCB",
+        "adafruit/Adafruit-USB-Isolator-PCB",
+        "adafruit/Adafruit-USB-LiIon-LiPoly-Charger-PCB",
+        "adafruit/Adafruit-Ultimate-GPS-FeatherWing-PCB",
+        "adafruit/Adafruit-Ultimate-GPS-HAT-PCB",
+        "adafruit/Adafruit-VCNL4200-Breakout-PCB",
+        "adafruit/Adafruit-VEML7700-PCB",
+        "adafruit/Adafruit-bq25185-Charger-Breakout-PCB",
+        "adafruit/Adafruit-bq25185-with-3.3V-Buck-PCB",
+        "adafruit/Adafruit-bq25185-with-5V-Boost-PCB",
+        "adafruit/Adafruit-microSD-Card-BFF-PCB",
+        "adafruit/Adafruit-nRF52-Bluefruit-Feather-PCB",
+        "adafruit/Adafruit-pIRKey-PCB",
+        "adafruit/Adafruit_ADXL375_PCB",
+        "adafruit/Adafruit_MSA311_PCB",
+        "sparkfun/32U4_Breakout_Board",
+        "sparkfun/5-Way_Tactile_Switch_Breakout",
+        "sparkfun/74HC4051_8-Channel_Mux_Breakout",
+        "sparkfun/AD5330_Breakout",
+        "sparkfun/ADXL335_Breakout",
+        "sparkfun/ADXL337_Breakout",
+        "sparkfun/ADXL345_Breakout",
+        "sparkfun/ADXL362_Breakout",
+        "sparkfun/ADXL377_Breakout",
+        "sparkfun/APDS-9301_Breakout",
+        "sparkfun/AT42QT1010_Capacitive_Touch_Breakout",
+        "sparkfun/ATX_Power_Connector_Breakout",
+        "sparkfun/Ambient_Light_Sensor_Breakout-TEMT6000",
+        "sparkfun/Analog_Digital_MUX_Breakout",
+        "sparkfun/Audio_Jack_Breakout",
+        "sparkfun/BC127_Breakout_Board",
+        "sparkfun/Bar_Graph_Breakout_Kit",
+        "sparkfun/Barometric_Pressure_Sensor_Breakout-MPL115A1",
+        "sparkfun/Bluetooth_Module_Breakout",
+        "sparkfun/CP2102_Breakout",
+        "sparkfun/Cherry_MX_Switch_Breakout",
+        "sparkfun/Current_Sensor_Breakout-ACS723",
+        "sparkfun/Current_Sensor_Breakout-ACS723-Low_Current",
+        "sparkfun/DC-DC_Converter_Breakout",
+        "sparkfun/DS1077_Breakout",
+        "sparkfun/Digital_Temperature_Sensor_Breakout_-_TMP102",
+        "sparkfun/Edison_I2C_Breakout_Block",
+        "sparkfun/Electret_Microphone_Breakout",
+        "sparkfun/Electric_Imp_imp002_Breakout",
+        "sparkfun/Energy_Harvester_Breakout-LTC3588",
+        "sparkfun/FM_Tuner_Basic_Breakout-Si4703",
+        "sparkfun/FT231X_Breakout",
+        "sparkfun/FT232RL_USB_Breakout",
+        "sparkfun/FT245RL_Breakout",
+        "sparkfun/FTDI_Basic_Breakout-3.3V",
+        "sparkfun/FTDI_Basic_Breakout-5V",
+        "sparkfun/Full_Bridge_Motor_Driver_Breakout-L298N",
+        "sparkfun/GPS_Breakout",
+        "sparkfun/Gyro_Breakout-LPY503AL",
+        "sparkfun/HIH6130_Breakout",
+        "sparkfun/HMC6343_Breakout",
+        "sparkfun/Hall-Effect_Current_Sensor_Breakout-ACS712",
+        "sparkfun/Humidity_Sensor_Breakout-HIH-4030",
+        "sparkfun/I2C_Expander_Breakout-PCF8575",
+        "sparkfun/I2S_Audio_Breakout",
+        "sparkfun/INA169_Breakout",
+        "sparkfun/ISL29125_Breakout",
+        "sparkfun/ITG-3200_Breakout",
+        "sparkfun/LED_Driver_Breakout-TLC5940",
+        "sparkfun/LED_Tactile_Button_Breakout",
+        "sparkfun/LIS3DH_Breakout",
+        "sparkfun/LMD1820x_Breakout",
+        "sparkfun/LP55231_Breakout",
+        "sparkfun/LSM303C_6_DOF_IMU_Breakout",
+        "sparkfun/LSM9DS0_Breakout",
+        "sparkfun/MAX30105_Particle_Sensor_Breakout",
+        "sparkfun/MAX3232_Breakout",
+        "sparkfun/MIDI_Breakout",
+        "sparkfun/ML8511_Breakout",
+        "sparkfun/MP3_Breakout-VS1033D",
+        "sparkfun/MP3_Breakout-VS1063",
+        "sparkfun/MPL3115A2_Breakout",
+        "sparkfun/MPU-6050_Breakout",
+        "sparkfun/MPU-9150_Breakout",
+        "sparkfun/MPU-9250_Breakout",
+        "sparkfun/MS5803-14BA_Breakout",
+        "sparkfun/MagJack_Breakout",
+        "sparkfun/Micro_Bit_Breakout",
+        "sparkfun/Micro_OLED_Breakout",
+        "sparkfun/Mono_Audio_Amp_Breakout-TPA2005D1",
+        "sparkfun/NCP1402-5V_Breakout",
+        "sparkfun/Navigation_Switch_Breakout",
+        "sparkfun/Noisy_Cricket-1.5W_Stereo_Amplifier_Breakout",
+        "sparkfun/On_Screen_Display_Breakout-MAX7456",
+        "sparkfun/OpAmp_Breakout-LMV358",
+        "sparkfun/Opto_Isolator_Breakout",
+        "sparkfun/P8X32A_Breakout",
+        "sparkfun/Photo_Interrupter_Breakout",
+        "sparkfun/QRE1113_Line_Sensor_Breakout-Digital",
+        "sparkfun/Qwiic_Atmospheric_Sensor_Breakout_BME280",
+        "sparkfun/Qwiic_Human_Presence_Sensor_Breakout_AK9753",
+        "sparkfun/SC16IS750_Breakout",
+        "sparkfun/Serial_Basic_Breakout-CH340G",
+        "sparkfun/Shift_Register_Breakout-74HC595",
+        "sparkfun/Si4707_Breakout",
+        "sparkfun/Si7021_Breakout",
+        "sparkfun/SparkFun_Differential_I2C_Breakout_PCA9615_Qwiic",
+        "sparkfun/SparkFun_GPS_Breakout_XA1110_Qwiic",
+        "sparkfun/SparkFun_ISL29125_Breakout_Arduino_Library",
+        "sparkfun/SparkFun_LSM303C_6_DOF_IMU_Breakout_Arduino_Library",
+        "sparkfun/SparkFun_MAG3110_Breakout_Board_Arduino_Library",
+        "sparkfun/SparkFun_MPL3115A2_Breakout_Arduino_Library",
+        "sparkfun/SparkFun_MS5803-14BA_Breakout_Arduino_Library",
+        "sparkfun/WS2812_Breakout",
+        "sparkfun/microSD_Transflash_Breakout",
+        "sparkfun/nRF52832_Breakout_Demo"
+      ],
+      "archives": {
+        "04f6f23f995a4a0c8b944c07b2d74d602898c528": {
+          "Adafruit MAX4466 Mic Amp.brd": "227be8cd74544c4b2c4ab8508931ec2b849cdebf56dfcb59ea1f73af5f2268c9",
+          "Adafruit MAX4466 Mic Amp.sch": "70ae137d59d8a0ed4c7fba35df5549f882f9fdc4a5460ace345c0b8b7bceea20"
+        },
+        "07d4cb6a19e65be56da4a96736c2335b714ff82b": {
+          "Adafruit IS31FL3741 Matrix.brd": "2e2d6821b4e157d6a6725c70ff019c5fb55605eaea5eff173b8e027174b90c32",
+          "Adafruit IS31FL3741 Matrix.sch": "a54da0186e3bdbc681588dc681ab99bf9e5a1411660ff896c1aa3770ee8cc9ba"
+        },
+        "1535820f36fb71b8a76cebc654b934e32a760c9c": {
+          "Adafruit ATECC608.brd": "c5a659de27955bac4b43d88a8565db2b9b2365348cb1633b3f08acc821ef830b",
+          "Adafruit ATECC608.sch": "1a49e85351f617e9050bc425570bd378447361d3790166d3a1c84be67b721f77"
+        },
+        "227f79e2cda77b99653316692f8ec1975f58c6af": {
+          "Adafruit TMC2209 Stepper Motor Driver.brd": "f8a2ecc77d44b62e8cba84cd3d71dd8687c66b013cdde7c47c1fa578e9d2685b",
+          "Adafruit TMC2209 Stepper Motor Driver.sch": "d16f9ce31349847d3f0f521ac99bbc7c3aab1e9166bc33b5c627018de2707e43"
+        },
+        "2450d66eef51807f25f6ce598fa7aa9f95d588aa": {
+          "Adafruit_TLV493D.brd": "2746bb3b5c85538c2fca187f6f086cd1b9419cfe95706e36d528a1f53cfa62fb",
+          "Adafruit_TLV493D.sch": "869ab980f3132b24d2bda798748b8a397cb85621f1d9107bf7467c14f5ee6449"
+        },
+        "25bc3d14b749be647ccd8de34559358394d4d6e7": {
+          "Production Files/ML8511_Breakout_Panel_v10.brd": "2a47b0eaa5e490dee58a225761b4372293952ba71ef2ea0f1d3d30afacc6aee5",
+          "hardware/ML8511_Breakout.brd": "3e6ec283a8beb98fbcba92b7a97bf0aecfcbdab53a5765fb1926d7f9d0fb2fda",
+          "hardware/ML8511_Breakout.sch": "c9a3416f16f8a3352855887480026b42f3c6543fec29ab5ba5effd0867b40803"
+        },
+        "3037fb9364ec7dbc29817c3254bda21e8217cbe5": {
+          "Adafruit MCP3421 ADC.brd": "700ec37266b2d0b979bf80869bb8c452f1f8d4b8a8a14278db8f5bc4a4cea963",
+          "Adafruit MCP3421 ADC.sch": "05b46337f87d7611258c5af048efb40cb6e6d9fb83a79e107b3eb4da85fafbb0"
+        },
+        "333b46787981af4b0e9b28c46165f292fdfa80b6": {
+          "Hardware/AT42QT1010_Capacitive_Touch_Breakout.brd": "920fd56cd362af6937b759443145304b1f7d672f41a0ae65608be4ab020328de",
+          "Hardware/AT42QT1010_Capacitive_Touch_Breakout.sch": "cecc28de1b59ddb7130a3d9ea6d15ac48db5f7689b597089ca104239b5d9c63e",
+          "Production Files/13809-AT42QT1010_Capacitive_Touch_Breakout-Panel.v20.brd": "3165f1c79ea9705840739b42f4794a2db52c479ce720fa16ddfcb71290c8db27",
+          "Production Files/AT42QT1010_Capacitive_Touch_Breakout-Panel-v10.brd": "0d8d10f477a6d430c742d424cfdcacfd8a11dd9a57e2aaf5b69e3b1b224b6ad2"
+        },
+        "3d1c2ca4c2ecfb430e67ed098780de451e5c5c6b": {
+          "Adafruit_EMC2101.brd": "9f910ca3a298bd84e6464e9490750d2a011dfa7849094adff64c65b0d56e5f05",
+          "Adafruit_EMC2101.sch": "770d5658d981e726047ab978627882f411d5d10382b8138df1cf3f53851345a3"
+        },
+        "3e5dd5f7bc0ed9e6ca07226eaa56b04bbe408489": {
+          "AMG8833_REV-B.brd": "37ca1e735694f0545ac6b836a7aa5bf15d6dc7d1785bc7a3e7b77a349c7d1073",
+          "AMG8833_REV-B.sch": "4c77de51c4bd215bb10099ed74f0b9a76d50c57e0fbee7c52332e0487fda70f0",
+          "Adafruit AMG8833 FeatherWing.brd": "0b0215431ed88ce1ce408ea99e4b2bf9109f467690b4fd00f8d7b6ede3fd5c06",
+          "Adafruit AMG8833 FeatherWing.sch": "1d32209c4173ec7002987cd1ff1e472630a0e9815094804dac9234a7146b2d41",
+          "Adafruit AMG8833.brd": "dffa6669ebfa6874341fb2ac6a0d853bc5e335ce38b1fcacc14fc56217aa8493",
+          "Adafruit AMG8833.sch": "6d7ebd31513628504f40738cf3e79df7ca96d2264014ea6d09c486e9acdd5bc0"
+        },
+        "6eba49749bf953b8e4c8abfd61bd996d184dc0c7": {
+          "Adafruit OV5640 Breakout.brd": "4d9974648d7d674d63789c9f418c59c443f8a9c8ebef095125e72552883bb24c",
+          "Adafruit OV5640 Breakout.sch": "86d35aa255a6dc652c45c96332cf8db559b559ca77f2cac6e9d25fd48de3c1e2"
+        },
+        "6fd7751ab149341ddc0e2d8655ea350c98f764eb": {
+          "Adafruit MSA301.brd": "c173f9ea4ce6ed7790ddc067721d05e3dcfb75b1ef9c9d0905a2f92700bc034a",
+          "Adafruit MSA301.sch": "318ef6ed9344ada1b94d6c5ce434fa8d475b6ad0e3f1b90b208c16c3439e3344"
+        },
+        "70109a844d554d955433ffba0b05acc497bd77d5": {
+          "Adafruit ENS160.brd": "7d25dd033c86e786d2ebbef0de3d52451e0bb83af755d8f0e9fe386403492ace",
+          "Adafruit ENS160.sch": "0cdd843ff52ebd411a2ebc346bf4506feb04d319c8259ea8f72ce8fab4af8381"
+        },
+        "7635cfe1f15899a86acc20f0ee553fb4e0e780c7": {
+          "Adafruit LM3671 Buck.brd": "3523a897b9278e8527dbab25d62bab4783d457c19c0fe15a6da4173a89e4e47d",
+          "Adafruit LM3671 Buck.sch": "dd43ccb3bc645034fe048ca12c293e7c5e7686cba6e553971f6bcb90ca871108"
+        },
+        "874b3a5b27792d4d166547bab075cb963e1bdb32": {
+          "Adafruit_TMP117.brd": "a91de3882d9278d157ef3526270b1798f74daa4b8450b1aaf1b60809dfb68cbb",
+          "Adafruit_TMP117.sch": "d6596edd16e09f383f30368340c19743fb794363b8ffb615773b3d2093d2f8d3"
+        },
+        "8cf4f3cc9aaa31c6f5b90e661fa7ba99559052bb": {
+          "Adafruit STMPE610.brd": "1803910a380b6bfc1524213f584b8655d033f69b824f71a057ddbc7c586a4ada",
+          "Adafruit STMPE610.sch": "345815802bcdb2b61a55bc69b1fadbb33e7ca4fb24c7300e3c54635f6ad0f877"
+        },
+        "8d182929dfc27dcdb407a2769cf416f9f63b4a16": {
+          "Adafruit TSC2007.brd": "fc117b69fee0f38ff22c5cb08cfc226244586f3847bd2c43a5a9286bb40f5227",
+          "Adafruit TSC2007.sch": "d1269ed73db9e5c6404754869bcf3c8da73625cbff40382c9d8638ece942d9de"
+        },
+        "997a197ad04c62881c347f31e6c0324c6d831bb9": {
+          "Adafruit HDC1008.brd": "16798e63ca9cfd9de7905dc2c1f30d97d720262843095cd6608135976f4c2fa2",
+          "Adafruit HDC1008.sch": "9470a1feeba99ea5f3199222e69c6ba1d41f05981d9f483b21bdc2bbca0eddcc"
+        },
+        "af029f1447d85573ee78fc2c6ac3f4fef360cd97": {
+          "Adafruit Si1145 Breakout.brd": "0e843c035734b15b4adb254e0db142be69132870b3adbc3b9c8b7c0ac0cf3897",
+          "Adafruit Si1145 Breakout.sch": "be1a83921acfc004dcca9acd1658e13df5af432bdd17331331df2ad382f9fb38"
+        },
+        "b92d9f493ad4e8e46801357139381ce7a25af8ce": {
+          "Hardware/SparkFun_MP3_Breakout-VS1063.brd": "831cdc93fa8b64056a00b4f07fc07192039a73e9481766f40b98d5531e83a661",
+          "Hardware/SparkFun_MP3_Breakout-VS1063.sch": "213facc32c8b23f00ade72ed8543f71f49f8c2ff5f6e3406b8a27066ff4404c2"
+        },
+        "c19db414e4e80d9613fda8acdfface82af903001": {
+          "Adafruit HDC3021 Precision Temperature Humidity Sensor.brd": "edc0b1103b2e4c2cc25e2ff2ad9395ca18a39dc7b00cc8a1add5903b27955dd7",
+          "Adafruit HDC3021 Precision Temperature Humidity Sensor.sch": "72ce3c02dbbfa707d5e39178db7f0d94607ea72694138b637c1d52b0dad984e2"
+        },
+        "e64ed84dd0fe144759e9d8ceb556d54c9df4e8c0": {
+          "Adafruit TCA8418.brd": "f232ca55fad6d9bfb669ae39d04d351f0d8bf8046246ceb837100f746841a7eb",
+          "Adafruit TCA8418.sch": "f597df58487a0f98d8e17dd11d9b7742868e70143e0fa2cafe63c270d8a23cd0"
+        },
+        "ecc6fd2b2e97ae7e0e1799c3c15e738a79b1287c": {
+          "Adafruit ADS7128 8-Channel ADC and GPIO Expander.brd": "0e7b207298b736df652413b06d7e31a9bd38918d05259275ef048e20d1747e0d",
+          "Adafruit ADS7128 8-Channel ADC and GPIO Expander.sch": "0caafc5f2a82accec1ddcd789be2f3abe3d52394fa2d407b59039248398b1ff3"
+        },
+        "fb9a564eb11939578643054a859481408a64a868": {
+          "MMC56x3 rev A.brd": "6bc97e261a0cf86b269a742102c7f62b7f9105b3a2d4fc062a88819f66f162e8",
+          "MMC56x3 rev A.sch": "b4a8d90aed47eee37a4c001f66bc3fa3363f1cb45666218007004da0cb42453b"
+        }
+      }
+    }
+  },
+  "projects": [
+    {
+      "repo": "sparkfun/Sound_Detector",
+      "stem": "hardware/sound-detector",
+      "commit": "5ab91c0ff1096f7e9ddcd28940336250b9781375",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "c38c223e5f5fd1ebfe75b20c26569b7ef65fe73313139d588390f454ae191293",
+          "url": "https://github.com/sparkfun/Sound_Detector/blob/5ab91c0ff1096f7e9ddcd28940336250b9781375/README.md"
+        },
+        "notice": {
+          "path": "README.md",
+          "sha256": "c38c223e5f5fd1ebfe75b20c26569b7ef65fe73313139d588390f454ae191293",
+          "url": "https://github.com/sparkfun/Sound_Detector/blob/5ab91c0ff1096f7e9ddcd28940336250b9781375/README.md"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "hardware/sound-detector.sch",
+          "sha256": "677ec57dd5ea4e0dcfd7a768e3bad2a0fa954a5087b82cc4cfb47571222db9ff",
+          "url": "https://github.com/sparkfun/Sound_Detector/blob/5ab91c0ff1096f7e9ddcd28940336250b9781375/hardware/sound-detector.sch"
+        },
+        "brd": {
+          "path": "hardware/sound-detector.brd",
+          "sha256": "4e55c1eb8f4926172e6493d8e51c73fcc45fe2fc3f70dd429b2d2bf414efb34b",
+          "url": "https://github.com/sparkfun/Sound_Detector/blob/5ab91c0ff1096f7e9ddcd28940336250b9781375/hardware/sound-detector.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 30,
+        "rcRefs": 23,
+        "icRefs": 1,
+        "signals": 22,
+        "eligible": 22,
+        "unique": 21,
+        "isolated": 11,
+        "packageAlone": 0,
+        "isolatedPackageAlone": 0
+      },
+      "id": "p01"
+    },
+    {
+      "repo": "adafruit/Adafruit-LTR-329-LTR-303-PCB",
+      "stem": "Adafruit LTR-303",
+      "commit": "618d2124daa9b3865b55c9bf389d3fd9157ee4d7",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "e5b54cdad6e515c92f9ad63eba12f6529fc540775119d8457ea7910958df56a9",
+          "url": "https://github.com/adafruit/Adafruit-LTR-329-LTR-303-PCB/blob/618d2124daa9b3865b55c9bf389d3fd9157ee4d7/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89",
+          "url": "https://github.com/adafruit/Adafruit-LTR-329-LTR-303-PCB/blob/618d2124daa9b3865b55c9bf389d3fd9157ee4d7/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit LTR-303.sch",
+          "sha256": "3adcfcea84c946fcf0738f660e6a027a0e482f3be52ff1a6d90a81fd04f5fefb",
+          "url": "https://github.com/adafruit/Adafruit-LTR-329-LTR-303-PCB/blob/618d2124daa9b3865b55c9bf389d3fd9157ee4d7/Adafruit%20LTR-303.sch"
+        },
+        "brd": {
+          "path": "Adafruit LTR-303.brd",
+          "sha256": "e1b7a6d39451373cacb3d20734b3d0fc5455b35a56122f5a090a27b28a59fd6b",
+          "url": "https://github.com/adafruit/Adafruit-LTR-329-LTR-303-PCB/blob/618d2124daa9b3865b55c9bf389d3fd9157ee4d7/Adafruit%20LTR-303.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 14,
+        "rcRefs": 6,
+        "icRefs": 2,
+        "signals": 10,
+        "eligible": 5,
+        "unique": 3,
+        "isolated": 2,
+        "packageAlone": 1,
+        "isolatedPackageAlone": 0
+      },
+      "id": "p02"
+    },
+    {
+      "repo": "adafruit/Adafruit-Pixel-Trinkey-PCB",
+      "stem": "Adafruit Pixel Trinkey",
+      "commit": "3331f2f048f8ea2769698f96f35f18969f4f3619",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "57a088959c42aa85052494321c3cc5fbe45c3566283f21bc1a2375710828da03",
+          "url": "https://github.com/adafruit/Adafruit-Pixel-Trinkey-PCB/blob/3331f2f048f8ea2769698f96f35f18969f4f3619/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-Pixel-Trinkey-PCB/blob/3331f2f048f8ea2769698f96f35f18969f4f3619/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit Pixel Trinkey.sch",
+          "sha256": "b545080d1f27950100e2b81c3694656443e4561b2eef2f29a97594b7c9f96ca8",
+          "url": "https://github.com/adafruit/Adafruit-Pixel-Trinkey-PCB/blob/3331f2f048f8ea2769698f96f35f18969f4f3619/Adafruit%20Pixel%20Trinkey.sch"
+        },
+        "brd": {
+          "path": "Adafruit Pixel Trinkey.brd",
+          "sha256": "699fc219b5ce445228eb371b6e0d5a1b1bb74d61632bfa188492399e7ca6816c",
+          "url": "https://github.com/adafruit/Adafruit-Pixel-Trinkey-PCB/blob/3331f2f048f8ea2769698f96f35f18969f4f3619/Adafruit%20Pixel%20Trinkey.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 19,
+        "rcRefs": 8,
+        "icRefs": 3,
+        "signals": 18,
+        "eligible": 8,
+        "unique": 6,
+        "isolated": 3,
+        "packageAlone": 0,
+        "isolatedPackageAlone": 0
+      },
+      "id": "p03"
+    },
+    {
+      "repo": "sparkfun/BLE_Mate2",
+      "stem": "Hardware/SparkFun_BLEMate2",
+      "commit": "e3e69ded94b6a887e2ac5441627ae324a3e148bd",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "786625cb2ee7ff2cd7601ea332285bbfe334773f8556ee4b2eb9f9c88fd16e85",
+          "url": "https://github.com/sparkfun/BLE_Mate2/blob/e3e69ded94b6a887e2ac5441627ae324a3e148bd/README.md"
+        },
+        "notice": {
+          "path": "README.md",
+          "sha256": "786625cb2ee7ff2cd7601ea332285bbfe334773f8556ee4b2eb9f9c88fd16e85",
+          "url": "https://github.com/sparkfun/BLE_Mate2/blob/e3e69ded94b6a887e2ac5441627ae324a3e148bd/README.md"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Hardware/SparkFun_BLEMate2.sch",
+          "sha256": "796e67808f8c397eaaae52a10ef05894191bf9df4a5b45126c43d773b9f52e6c",
+          "url": "https://github.com/sparkfun/BLE_Mate2/blob/e3e69ded94b6a887e2ac5441627ae324a3e148bd/Hardware/SparkFun_BLEMate2.sch"
+        },
+        "brd": {
+          "path": "Hardware/SparkFun_BLEMate2.brd",
+          "sha256": "d42be887d9c030b0cd9462639f0925d1af55bd3e1f472633baec7637be079b48",
+          "url": "https://github.com/sparkfun/BLE_Mate2/blob/e3e69ded94b6a887e2ac5441627ae324a3e148bd/Hardware/SparkFun_BLEMate2.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 23,
+        "rcRefs": 11,
+        "icRefs": 2,
+        "signals": 30,
+        "eligible": 11,
+        "unique": 11,
+        "isolated": 6,
+        "packageAlone": 0,
+        "isolatedPackageAlone": 0
+      },
+      "id": "p04"
+    },
+    {
+      "repo": "adafruit/Adafruit-PyRuler-PCB",
+      "stem": "Adafruit_PyRuler",
+      "commit": "6d30eb9de72a43302919d690a2e7d5d0ac07bcf0",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "4ad215146c4c98e97cbca396467af29ac385901ca353c4a79c0e0778abac7a73",
+          "url": "https://github.com/adafruit/Adafruit-PyRuler-PCB/blob/6d30eb9de72a43302919d690a2e7d5d0ac07bcf0/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-PyRuler-PCB/blob/6d30eb9de72a43302919d690a2e7d5d0ac07bcf0/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit_PyRuler.sch",
+          "sha256": "28b9c33fe5f431d7e15c6db007135cc8f1a1c6b70114c2fd03a33c6ad5f5ce4e",
+          "url": "https://github.com/adafruit/Adafruit-PyRuler-PCB/blob/6d30eb9de72a43302919d690a2e7d5d0ac07bcf0/Adafruit_PyRuler.sch"
+        },
+        "brd": {
+          "path": "Adafruit_PyRuler.brd",
+          "sha256": "1041a180ef7db11a184fd84de21485a416f88517f06a0fa597e3e5a09d8671e5",
+          "url": "https://github.com/adafruit/Adafruit-PyRuler-PCB/blob/6d30eb9de72a43302919d690a2e7d5d0ac07bcf0/Adafruit_PyRuler.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 28,
+        "rcRefs": 11,
+        "icRefs": 2,
+        "signals": 37,
+        "eligible": 11,
+        "unique": 9,
+        "isolated": 2,
+        "packageAlone": 0,
+        "isolatedPackageAlone": 0
+      },
+      "id": "p05"
+    },
+    {
+      "repo": "adafruit/Adafruit-METRO-328-PCB",
+      "stem": "Metro Mini 328 V2 - STEMMA QT",
+      "commit": "1d635d70533c446c925ec77240370cfee4fba7ad",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "974e6f5ec879dee580ecad7c585c00ba5adceaed37d237430353de50918acb14",
+          "url": "https://github.com/adafruit/Adafruit-METRO-328-PCB/blob/1d635d70533c446c925ec77240370cfee4fba7ad/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89",
+          "url": "https://github.com/adafruit/Adafruit-METRO-328-PCB/blob/1d635d70533c446c925ec77240370cfee4fba7ad/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Metro Mini 328 V2 - STEMMA QT.sch",
+          "sha256": "76a054aa8fd03c079976590528368323e2a5d7f8b0d112c3d2663054424eb3fc",
+          "url": "https://github.com/adafruit/Adafruit-METRO-328-PCB/blob/1d635d70533c446c925ec77240370cfee4fba7ad/Metro%20Mini%20328%20V2%20-%20STEMMA%20QT.sch"
+        },
+        "brd": {
+          "path": "Metro Mini 328 V2 - STEMMA QT.brd",
+          "sha256": "ca07cb15e82b465354b43ed4b78f29fe992ec81fdf850f2518d7823699516e2c",
+          "url": "https://github.com/adafruit/Adafruit-METRO-328-PCB/blob/1d635d70533c446c925ec77240370cfee4fba7ad/Metro%20Mini%20328%20V2%20-%20STEMMA%20QT.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 34,
+        "rcRefs": 16,
+        "icRefs": 4,
+        "signals": 45,
+        "eligible": 15,
+        "unique": 11,
+        "isolated": 2,
+        "packageAlone": 0,
+        "isolatedPackageAlone": 0
+      },
+      "id": "p06"
+    },
+    {
+      "repo": "sparkfun/Transceiver_Breakout-nRF24L01_RP-SMA",
+      "stem": "Hardware/SparkFun_Transceiver_Breakout_RPSMA",
+      "commit": "7ea6ecc46f438929c2e8800ec35fe250c6015ec1",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "6e40b025f5eb8e263669ef300ea5cd8a921f918337e06ab4ced1f70298c98b63",
+          "url": "https://github.com/sparkfun/Transceiver_Breakout-nRF24L01_RP-SMA/blob/7ea6ecc46f438929c2e8800ec35fe250c6015ec1/README.md"
+        },
+        "notice": {
+          "path": "LICENSE.md",
+          "sha256": "69758c8b51593c541983f57836ec76a92193b7b452343b89dfa560a1f54196d9",
+          "url": "https://github.com/sparkfun/Transceiver_Breakout-nRF24L01_RP-SMA/blob/7ea6ecc46f438929c2e8800ec35fe250c6015ec1/LICENSE.md"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Hardware/SparkFun_Transceiver_Breakout_RPSMA.sch",
+          "sha256": "0e6dd8c05516b6a142c9f7f86df841f31820204a64143a4ffdbd63f6a343d1dc",
+          "url": "https://github.com/sparkfun/Transceiver_Breakout-nRF24L01_RP-SMA/blob/7ea6ecc46f438929c2e8800ec35fe250c6015ec1/Hardware/SparkFun_Transceiver_Breakout_RPSMA.sch"
+        },
+        "brd": {
+          "path": "Hardware/SparkFun_Transceiver_Breakout_RPSMA.brd",
+          "sha256": "722558ea59e9266e480e13e2349e6ba8baea4d81a7d7a3370c9fa6f497cee517",
+          "url": "https://github.com/sparkfun/Transceiver_Breakout-nRF24L01_RP-SMA/blob/7ea6ecc46f438929c2e8800ec35fe250c6015ec1/Hardware/SparkFun_Transceiver_Breakout_RPSMA.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 20,
+        "rcRefs": 12,
+        "icRefs": 2,
+        "signals": 18,
+        "eligible": 12,
+        "unique": 7,
+        "isolated": 3,
+        "packageAlone": 1,
+        "isolatedPackageAlone": 0
+      },
+      "id": "p07"
+    },
+    {
+      "repo": "adafruit/Adafruit-SCD-4x-PCB",
+      "stem": "Adafruit SCD-41",
+      "commit": "c83995482b4c830a835caef158e6196a507025b3",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "0a554d52acde7ace9fadf164d631aac9611fb2c0fd036f9c54dcf6850b1f6d28",
+          "url": "https://github.com/adafruit/Adafruit-SCD-4x-PCB/blob/c83995482b4c830a835caef158e6196a507025b3/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-SCD-4x-PCB/blob/c83995482b4c830a835caef158e6196a507025b3/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit SCD-41.sch",
+          "sha256": "59101ea20d5b37776fa443fbcab116a5ad97d42766aed2d6c70cdef376103a18",
+          "url": "https://github.com/adafruit/Adafruit-SCD-4x-PCB/blob/c83995482b4c830a835caef158e6196a507025b3/Adafruit%20SCD-41.sch"
+        },
+        "brd": {
+          "path": "Adafruit SCD-41.brd",
+          "sha256": "ff2209c94618f266f03a1f8fcde63c90703752aaea600e6d5fa7c5a4af365881",
+          "url": "https://github.com/adafruit/Adafruit-SCD-4x-PCB/blob/c83995482b4c830a835caef158e6196a507025b3/Adafruit%20SCD-41.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 17,
+        "rcRefs": 7,
+        "icRefs": 1,
+        "signals": 13,
+        "eligible": 6,
+        "unique": 2,
+        "isolated": 1,
+        "packageAlone": 1,
+        "isolatedPackageAlone": 1
+      },
+      "id": "p08"
+    },
+    {
+      "repo": "adafruit/Adafruit-WCH-CH9102F-Friend-PCB",
+      "stem": "Adafruit CH9102F",
+      "commit": "eb022866b738f738971172c8725546e7b221369f",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "8d41cd62ff69adc9d84ccbb5ae146064540d7e121bbb2b6c375e398ffe07bc0f",
+          "url": "https://github.com/adafruit/Adafruit-WCH-CH9102F-Friend-PCB/blob/eb022866b738f738971172c8725546e7b221369f/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-WCH-CH9102F-Friend-PCB/blob/eb022866b738f738971172c8725546e7b221369f/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit CH9102F.sch",
+          "sha256": "9508a2b89bbb403e43e1b850dfa9a986e75b5c08f419f2885610413d509e1821",
+          "url": "https://github.com/adafruit/Adafruit-WCH-CH9102F-Friend-PCB/blob/eb022866b738f738971172c8725546e7b221369f/Adafruit%20CH9102F.sch"
+        },
+        "brd": {
+          "path": "Adafruit CH9102F.brd",
+          "sha256": "210bf179614c7d111edf135b1b49dba4d0d21fad38688f27133298880928af13",
+          "url": "https://github.com/adafruit/Adafruit-WCH-CH9102F-Friend-PCB/blob/eb022866b738f738971172c8725546e7b221369f/Adafruit%20CH9102F.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 19,
+        "rcRefs": 11,
+        "icRefs": 1,
+        "signals": 28,
+        "eligible": 11,
+        "unique": 7,
+        "isolated": 1,
+        "packageAlone": 0,
+        "isolatedPackageAlone": 0
+      },
+      "id": "p09"
+    },
+    {
+      "repo": "adafruit/Adafruit-Mini-Sparkle-Motion-PCB",
+      "stem": "Adafruit Mini Sparkle Motion",
+      "commit": "2c29150d79a7e4539b1e595055df8d9086d79dda",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "8ba6e368b4c8f91d88cf0c95fcc7a75c88fa1532dc8bffad267739165019e2b2",
+          "url": "https://github.com/adafruit/Adafruit-Mini-Sparkle-Motion-PCB/blob/2c29150d79a7e4539b1e595055df8d9086d79dda/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-Mini-Sparkle-Motion-PCB/blob/2c29150d79a7e4539b1e595055df8d9086d79dda/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit Mini Sparkle Motion.sch",
+          "sha256": "a2a88ba81f76f8a1daf122fa411153b3b1091f4d591b7d197f1bcfd45c4157e4",
+          "url": "https://github.com/adafruit/Adafruit-Mini-Sparkle-Motion-PCB/blob/2c29150d79a7e4539b1e595055df8d9086d79dda/Adafruit%20Mini%20Sparkle%20Motion.sch"
+        },
+        "brd": {
+          "path": "Adafruit Mini Sparkle Motion.brd",
+          "sha256": "b892a4ef001136b97081193ae3bb08cc24894ade7887780fa9827c29a2026d09",
+          "url": "https://github.com/adafruit/Adafruit-Mini-Sparkle-Motion-PCB/blob/2c29150d79a7e4539b1e595055df8d9086d79dda/Adafruit%20Mini%20Sparkle%20Motion.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 38,
+        "rcRefs": 21,
+        "icRefs": 4,
+        "signals": 36,
+        "eligible": 21,
+        "unique": 13,
+        "isolated": 1,
+        "packageAlone": 0,
+        "isolatedPackageAlone": 0
+      },
+      "id": "p10"
+    },
+    {
+      "repo": "adafruit/Adafruit-SHT4x-Trinkey-PCB",
+      "stem": "Adafruit SHT4x Trinkey",
+      "commit": "56dc3b26c14a202ee8db53184b9ac5c2ba787e03",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "d28e8aa5ceb25467671c220bce85d0061264f58dcbf2fab7cae0236212a6920a",
+          "url": "https://github.com/adafruit/Adafruit-SHT4x-Trinkey-PCB/blob/56dc3b26c14a202ee8db53184b9ac5c2ba787e03/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-SHT4x-Trinkey-PCB/blob/56dc3b26c14a202ee8db53184b9ac5c2ba787e03/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit SHT4x Trinkey.sch",
+          "sha256": "b04262783803ebb565f3adcdc5e312418473f006c6219bcf9f8a465c664b38aa",
+          "url": "https://github.com/adafruit/Adafruit-SHT4x-Trinkey-PCB/blob/56dc3b26c14a202ee8db53184b9ac5c2ba787e03/Adafruit%20SHT4x%20Trinkey.sch"
+        },
+        "brd": {
+          "path": "Adafruit SHT4x Trinkey.brd",
+          "sha256": "44a683b77c8f0ddedba67233d9971b72323b304ef40731590fea13f5c659395c",
+          "url": "https://github.com/adafruit/Adafruit-SHT4x-Trinkey-PCB/blob/56dc3b26c14a202ee8db53184b9ac5c2ba787e03/Adafruit%20SHT4x%20Trinkey.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 16,
+        "rcRefs": 6,
+        "icRefs": 2,
+        "signals": 13,
+        "eligible": 6,
+        "unique": 4,
+        "isolated": 1,
+        "packageAlone": 2,
+        "isolatedPackageAlone": 1
+      },
+      "id": "p11"
+    },
+    {
+      "repo": "adafruit/Adafruit-Sparkle-Motion-Stick-PCB",
+      "stem": "Adafruit Sparkle Motion Stick",
+      "commit": "5a2fd7a7e1ae0e15677335af38f3ba7fcb5a308f",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "f93bf7e99a2f766d106e324e1de52d2d17a321ff944cfde034951326571048da",
+          "url": "https://github.com/adafruit/Adafruit-Sparkle-Motion-Stick-PCB/blob/5a2fd7a7e1ae0e15677335af38f3ba7fcb5a308f/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-Sparkle-Motion-Stick-PCB/blob/5a2fd7a7e1ae0e15677335af38f3ba7fcb5a308f/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit Sparkle Motion Stick.sch",
+          "sha256": "b537124d85e35431283ca437753a4a15d7a4cf60cdf8e7a1c69067509dfa948f",
+          "url": "https://github.com/adafruit/Adafruit-Sparkle-Motion-Stick-PCB/blob/5a2fd7a7e1ae0e15677335af38f3ba7fcb5a308f/Adafruit%20Sparkle%20Motion%20Stick.sch"
+        },
+        "brd": {
+          "path": "Adafruit Sparkle Motion Stick.brd",
+          "sha256": "352b9ba368154d800b5963f8127d364d227564cfca578719cc7beaea9aad8819",
+          "url": "https://github.com/adafruit/Adafruit-Sparkle-Motion-Stick-PCB/blob/5a2fd7a7e1ae0e15677335af38f3ba7fcb5a308f/Adafruit%20Sparkle%20Motion%20Stick.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 31,
+        "rcRefs": 17,
+        "icRefs": 4,
+        "signals": 28,
+        "eligible": 17,
+        "unique": 9,
+        "isolated": 1,
+        "packageAlone": 0,
+        "isolatedPackageAlone": 0
+      },
+      "id": "p12"
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "phase": "developmentReplay",
+  "reusedProjects": 2,
+  "newHoldoutProjects": 0,
+  "firstPass": {
+    "groups": 3,
+    "complete": 0,
+    "faults": 6,
+    "verified": 1,
+    "noPeer": 4,
+    "noPeerVerified": 0,
+    "otherProposals": 0
+  },
+  "cases": {
+    "ground": {
+      "faults": [
+        {
+          "kind": "C",
+          "pins": 2,
+          "remainingPeers": 0,
+          "numberingHint": true,
+          "proposed": false,
+          "verified": false
+        },
+        {
+          "kind": "R",
+          "pins": 2,
+          "remainingPeers": 1,
+          "numberingHint": true,
+          "proposed": false,
+          "verified": false
+        }
+      ],
+      "groupResolved": false,
+      "policy": "no_proposal",
+      "unexpectedProposals": 0,
+      "recoveryConfirmed": false,
+      "injectedAndReopened": true,
+      "stagedAndReopened": false,
+      "unselectedAndChecks": true,
+      "archiveAndInputUnchanged": true,
+      "sessionsClosed": true,
+      "components": [
+        [
+          34,
+          33
+        ],
+        [
+          32,
+          31
+        ],
+        [
+          32,
+          31
+        ]
+      ],
+      "trackSegments": [
+        98,
+        98,
+        98
+      ],
+      "pads": [
+        83,
+        79,
+        79
+      ],
+      "drc": [
+        1,
+        1,
+        1
+      ],
+      "erc": [
+        1,
+        2,
+        2
+      ],
+      "releaseReady": false
+    },
+    "pair": {
+      "faults": [
+        {
+          "kind": "C",
+          "pins": 2,
+          "remainingPeers": 2,
+          "numberingHint": true,
+          "proposed": true,
+          "verified": true
+        },
+        {
+          "kind": "R",
+          "pins": 2,
+          "remainingPeers": 0,
+          "numberingHint": true,
+          "proposed": false,
+          "verified": false
+        }
+      ],
+      "groupResolved": false,
+      "policy": "staged",
+      "unexpectedProposals": 0,
+      "recoveryConfirmed": true,
+      "injectedAndReopened": true,
+      "stagedAndReopened": true,
+      "unselectedAndChecks": true,
+      "archiveAndInputUnchanged": true,
+      "sessionsClosed": true,
+      "components": [
+        [
+          34,
+          33
+        ],
+        [
+          32,
+          31
+        ],
+        [
+          32,
+          31
+        ],
+        [
+          33,
+          32
+        ],
+        [
+          33,
+          32
+        ]
+      ],
+      "trackSegments": [
+        98,
+        98,
+        98,
+        98,
+        98
+      ],
+      "pads": [
+        83,
+        79,
+        79,
+        81,
+        81
+      ],
+      "drc": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "erc": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "releaseReady": false
+    },
+    "connector": {
+      "faults": [
+        {
+          "kind": "U",
+          "pins": 18,
+          "remainingPeers": 0,
+          "numberingHint": false,
+          "proposed": false,
+          "verified": false
+        },
+        {
+          "kind": "U",
+          "pins": 18,
+          "remainingPeers": 0,
+          "numberingHint": false,
+          "proposed": false,
+          "verified": false
+        }
+      ],
+      "groupResolved": false,
+      "policy": "no_proposal",
+      "unexpectedProposals": 0,
+      "recoveryConfirmed": false,
+      "injectedAndReopened": true,
+      "stagedAndReopened": false,
+      "unselectedAndChecks": true,
+      "archiveAndInputUnchanged": true,
+      "sessionsClosed": true,
+      "components": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "trackSegments": [
+        16,
+        16,
+        16
+      ],
+      "pads": [
+        36,
+        0,
+        0
+      ],
+      "drc": [
+        38,
+        16,
+        16
+      ],
+      "erc": [
+        1,
+        16,
+        16
+      ],
+      "releaseReady": false
+    }
+  },
+  "checkpointDRC": 3,
+  "releaseReady": false,
+  "postHocGround": {
+    "evidence": {
+      "directionHypotheses": 1,
+      "status": "geometry_supported",
+      "writeAuthorized": false,
+      "solidReturn": true,
+      "arcSteps": 3,
+      "boundsComplete": true,
+      "componentCollisions": 0,
+      "nearbyPadsOrVias": 0,
+      "returnTrackConflicts": 0
+    },
+    "trial": {
+      "faults": [
+        {
+          "kind": "C",
+          "pins": 2,
+          "remainingPeers": 0,
+          "numberingHint": true,
+          "proposed": false,
+          "verified": false
+        },
+        {
+          "kind": "R",
+          "pins": 2,
+          "remainingPeers": 1,
+          "numberingHint": true,
+          "proposed": true,
+          "verified": true
+        }
+      ],
+      "groupResolved": false,
+      "policy": "staged",
+      "unexpectedProposals": 0,
+      "recoveryConfirmed": false,
+      "injectedAndReopened": true,
+      "stagedAndReopened": true,
+      "unselectedAndChecks": true,
+      "archiveAndInputUnchanged": true,
+      "sessionsClosed": true,
+      "components": [
+        [
+          34,
+          33
+        ],
+        [
+          32,
+          31
+        ],
+        [
+          32,
+          31
+        ],
+        [
+          33,
+          32
+        ],
+        [
+          33,
+          32
+        ]
+      ],
+      "trackSegments": [
+        98,
+        98,
+        98,
+        98,
+        98
+      ],
+      "pads": [
+        83,
+        79,
+        79,
+        81,
+        81
+      ],
+      "drc": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "erc": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "releaseReady": false
+    },
+    "contact": {
+      "originallyConnected": 18,
+      "beforeCount": 18,
+      "finalCount": 19,
+      "finallyConnected": 19,
+      "registered": true,
+      "targetConnected": true,
+      "unselectedPadsSame": true,
+      "pourBoundaryAndRulesSame": true,
+      "passed": true
+    },
+    "checkpointDRC": 2
+  },
+  "sameThreeCasesWithExtension": {
+    "groups": 3,
+    "complete": 0,
+    "faults": 6,
+    "verified": 2,
+    "noPeer": 4,
+    "noPeerVerified": 0,
+    "otherProposals": 0
+  }
+}
