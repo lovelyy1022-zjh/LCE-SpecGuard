@@ -1,0 +1,110 @@
+[
+  {
+    "commit": "e92cf5549d43c5c17ab04d6ee2899a7783cc19f4",
+    "files": {
+      "brd": "145b889c336df7ca2c1600e5fefbcfdaba4fea14e94434b61e5dc4cb890a5964",
+      "sch": "aa270ce7c06e9349dced5e0cfcf75c237c41aad73d9c740ea11deaf0e8544620"
+    },
+    "repo": "adafruit/Adafruit-24LC32-PCB",
+    "stem": "Adafruit 24LC32 I2C EEPROM"
+  },
+  {
+    "commit": "9562216c105b017f94334ad31ba957679788fddb",
+    "files": {
+      "brd": "48220d85920070cad5d833987e4f9d938a69156e4fab43100a0d4cd3a270322e",
+      "sch": "86c390bf8dfc95e52f5af95c9af5bc86d061ff195df8320527400bcdf092ff52"
+    },
+    "repo": "adafruit/Adafruit-DS3502-PCB",
+    "stem": "Adafruit DS3502"
+  },
+  {
+    "commit": "e32c12659a54739f9700e8706e82f13b841f2f86",
+    "files": {
+      "brd": "f2f4c9396f9121db9b2cd270bf4fb471b7f1d205e144599573de0e17e7b17abf",
+      "sch": "d349755152d1a42da4744e856bd4f7d565e9673cacd0c8c474e20d6864be161f"
+    },
+    "repo": "adafruit/Adafruit-HTS221-PCB",
+    "stem": "Adafruit_HTS221"
+  },
+  {
+    "commit": "61b0d990f8e5f2e6df1ee5d270c501d17f53242d",
+    "files": {
+      "brd": "e59bb5abc4fc6c6ccabb35757e24e5e2642fd812210468ee798deaf9143bba97",
+      "sch": "6c7b2fc20bd76c625ed2baba31768c375dedf84773201805be8ce34e1984ffc2"
+    },
+    "repo": "adafruit/Adafruit-INA228-PCB",
+    "stem": "Adafruit INA228 I2C Power Monitor"
+  },
+  {
+    "commit": "0f4656c2b2c2da7860b5a74977b89a8c39999581",
+    "files": {
+      "brd": "4921eb471e06bf0dd4f280b84e1d7253ec15e1702759466929fdff3443cbe945",
+      "sch": "6a0514076a5e25c8ce7725451c9c6749a2d49055d8c16f5ff335c3bdbd2da8e2"
+    },
+    "repo": "adafruit/Adafruit-LTR390-PCB",
+    "stem": "Adafruit_LTR390"
+  },
+  {
+    "commit": "9f80ea91d459f9cde468b5c6894c44e99444f0c3",
+    "files": {
+      "brd": "85a77e1b2e5afe0ce2199d97a58ab34869716a4d8209709e8006c975a8110832",
+      "sch": "6b6d10439b36009d0e0d160dbdb5d9af33a5fb9177b910b4578ae48c81b045b2"
+    },
+    "repo": "adafruit/Adafruit-PCT2075-PCB",
+    "stem": "Adafruit_PCT2075"
+  },
+  {
+    "commit": "22be4c7b8d53155dacedc18f3373ba8dbf95dc23",
+    "files": {
+      "brd": "901af5730a37a347b04a6eeafeb2bc920e42c9416b4d6039e4feb474906d81ff",
+      "sch": "30350ca991df3c415fc84e9f3bef4bfab7f7add85e27b672f6081ad49f91f3bb"
+    },
+    "repo": "adafruit/Adafruit-TSL2591-Breakout-PCB",
+    "stem": "Adafruit TSL2591"
+  },
+  {
+    "commit": "c405a84aeb072193aa568cc4ae3a939b994d3244",
+    "files": {
+      "brd": "a461e864643e0cef0294be8e2975600b4aa0c383bdbc2f83addd88fca8282c97",
+      "sch": "5a5be024b3c0a8fb2d48acbec06a1fd66c3764fe654cb702e1e919a6759720df"
+    },
+    "repo": "sparkfun/Qwiic_Air_Quality_Sensor_SGP40",
+    "stem": "Hardware/SGP40 Breakout"
+  },
+  {
+    "commit": "a78a8703b50e08f269f0508067d410e7a0a8674c",
+    "files": {
+      "brd": "15262e3d813b0fd5c8b52b554235d212625cce067e075e71738d9ddaa3ed8f58",
+      "sch": "14e3b5e9572416c84b1c3f2c7cb4b125a3a05c359f17e196cabc9dc55008b49d"
+    },
+    "repo": "sparkfun/Qwiic_Capacitive_Touch_Slider_CAP1203",
+    "stem": "Hardware/CAP1203"
+  },
+  {
+    "commit": "f80f04f1061224f3cf482133ea2c13ca03d3e08d",
+    "files": {
+      "brd": "2cc4ba91e3bab3a26fcf3ca7b49429ac64676053a21dd6a17140597b2c0c34b5",
+      "sch": "93671493baafbbfc39ab6fede5a66f2d6373ca118901d80233178ddb74b4c494"
+    },
+    "repo": "sparkfun/Qwiic_Haptic_Driver_DA7280",
+    "stem": "Hardware/Qwiic_Haptic_Driver_DA7280"
+  },
+  {
+    "commit": "4ee98aac48f8d30d6c53dfdcd220d1536cd5a5a3",
+    "files": {
+      "brd": "5f088e5e6dbf7c2e1aa28fc3f9a9b60b71e758c36afc7bbd266d5a83f730a49b",
+      "sch": "b3862841f3b0fb023dac50b238737318841870b1247c8a069ce3e617ab5bc49a"
+    },
+    "repo": "sparkfun/Qwiic_Motor_Driver",
+    "stem": "Hardware/SparkFun_Qwiic_Motor_Driver"
+  },
+  {
+    "commit": "6b0caeb5bf695d0aafa4904d23b4a3ab86315871",
+    "files": {
+      "brd": "a2ed84a73f7cf3ef0825b6fb685809bc988b4e7004c752028c289b05e474846c",
+      "sch": "68ccbbecf5444dbad2694f17f2c0cbb9aff5fa4da27b3907aec660b82ec81402"
+    },
+    "repo": "sparkfun/Qwiic_Shield_for_Arduino",
+    "stem": "Hardware/Qwiic Shield for Arduino"
+  }
+]
