@@ -1,0 +1,161 @@
+{
+  "editor": "4.1.128",
+  "protocol": "local_rule_development",
+  "sourceProjects": 2,
+  "documents": 4,
+  "independentRoutingLayouts": 3,
+  "distinctSites": 9,
+  "executedSites": 11,
+  "strictDocumentPasses": 4,
+  "projects": [
+    {
+      "documents": [
+        {
+          "counts": {
+            "components": 140,
+            "pads": 828,
+            "lines": 3366,
+            "arcs": 35,
+            "vias": 703,
+            "nets": 186
+          },
+          "cuts": 4,
+          "layers": [
+            1,
+            2,
+            15,
+            16
+          ],
+          "drc": [
+            0,
+            8,
+            8,
+            0,
+            0
+          ],
+          "opensWithTrackEvidence": 4,
+          "fillCalls": [
+            7,
+            7
+          ],
+          "geometry": true,
+          "sameSegments": true,
+          "unselectedUnchanged": true,
+          "reopened": true,
+          "releaseReady": false
+        },
+        {
+          "counts": {
+            "components": 42,
+            "pads": 145,
+            "lines": 239,
+            "arcs": 0,
+            "vias": 24,
+            "nets": 28
+          },
+          "cuts": 3,
+          "layers": [
+            1,
+            1,
+            1
+          ],
+          "drc": [
+            0,
+            6,
+            6,
+            0,
+            0
+          ],
+          "opensWithTrackEvidence": 3,
+          "fillCalls": [
+            2,
+            2
+          ],
+          "geometry": true,
+          "sameSegments": true,
+          "unselectedUnchanged": true,
+          "reopened": true,
+          "releaseReady": false
+        }
+      ],
+      "distinctRoutingLayouts": 2,
+      "archiveUnchanged": true,
+      "damagedUnchanged": true,
+      "sessionsClosed": true,
+      "schematicAvailable": false
+    },
+    {
+      "documents": [
+        {
+          "counts": {
+            "components": 2,
+            "pads": 11,
+            "lines": 11,
+            "arcs": 0,
+            "vias": 2,
+            "nets": 4
+          },
+          "cuts": 2,
+          "layers": [
+            2,
+            2
+          ],
+          "drc": [
+            2,
+            6,
+            6,
+            2,
+            2
+          ],
+          "opensWithTrackEvidence": 2,
+          "fillCalls": [
+            0,
+            0
+          ],
+          "geometry": true,
+          "sameSegments": true,
+          "unselectedUnchanged": true,
+          "reopened": true,
+          "releaseReady": false
+        },
+        {
+          "counts": {
+            "components": 2,
+            "pads": 11,
+            "lines": 11,
+            "arcs": 0,
+            "vias": 2,
+            "nets": 4
+          },
+          "cuts": 2,
+          "layers": [
+            2,
+            2
+          ],
+          "drc": [
+            2,
+            6,
+            6,
+            2,
+            2
+          ],
+          "opensWithTrackEvidence": 2,
+          "fillCalls": [
+            0,
+            0
+          ],
+          "geometry": true,
+          "sameSegments": true,
+          "unselectedUnchanged": true,
+          "reopened": true,
+          "releaseReady": false
+        }
+      ],
+      "distinctRoutingLayouts": 1,
+      "archiveUnchanged": true,
+      "damagedUnchanged": true,
+      "sessionsClosed": true,
+      "schematicAvailable": false
+    }
+  ]
+}

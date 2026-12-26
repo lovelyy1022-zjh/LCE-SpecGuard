@@ -1,0 +1,463 @@
+{
+  "version": 1,
+  "selection": {
+    "method": "First eight eligible pairs in the order below, fixed from repository metadata before downloading EAGLE files. Each candidate uses the first matching .sch/.brd stem in lexicographic order. Public non-fork projects only. No scoring, intervention labels or circuit behavior used.",
+    "criteria": "8-50 connected designators shared by schematic and PCB, at least 5 R/C, at least 1 IC/U, at least 3 signals, at least 3 two-terminal candidates under field09.blind.eligible.",
+    "exclusions": "Excluded prior repositories, prior field09 candidates including non-selected ones, normalized product names, matching family tokens, commits or any raw file digest from all 90 prior projects and their recorded revisions. Undeclared upstream ancestry may remain undetectable.",
+    "candidates": [
+      {
+        "repo": "adafruit/Adafruit-TPA2016-PCB",
+        "commit": "cad449b53378a89066d524a24f085207d74faf06",
+        "stem": "Adafruit TPA2016D2"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Audio_Codec_Breakout_WM8960",
+        "commit": "7a624913d21c33e32feeaeb15aba9b7b12687618",
+        "stem": "Hardware/Stereo_Audio_Codec_Breakout_WM8960"
+      },
+      {
+        "repo": "adafruit/Adafruit-MCP2221-PCB",
+        "commit": "53e780f92007ff5cd0de8680872af6d316c64847",
+        "stem": "Adafruit MCP2221"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Qwiic_RFID_Tag_ST25DV64KC",
+        "commit": "3769d5a44c71c0aa3b8b94126b3d8e426dc7eeb4",
+        "stem": "Hardware/Qwiic_RFID_Tag"
+      },
+      {
+        "repo": "adafruit/Adafruit-UDA1334A-I2S-Stereo-DAC-PCB",
+        "commit": "e836025c26c8dcfa3fab3e9aa7756542770f4849",
+        "stem": "Adafruit UDA1334 I2S DAC"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Qwiic_Buzzer",
+        "commit": "c6be60f1dea6db2bfb4b55cf7b543160fb68c8b6",
+        "stem": "Hardware/SparkFun_Qwiic_Buzzer"
+      },
+      {
+        "repo": "adafruit/Adafruit-TPS62827-PCB",
+        "commit": "441e9beed498f62705ee2df458a903a010eae4a2",
+        "stem": "TPS62827 3.3V Buck Converter"
+      },
+      {
+        "repo": "sparkfun/SparkFun_GPS_Breakout_XA1110_Qwiic",
+        "commit": "7087523171f5af561265c4c265e2ac88ed164452",
+        "stem": "Hardware/Qwiic GPS - Titan X1"
+      },
+      {
+        "repo": "adafruit/Adafruit-AD5693R-Breakout-Board-PCB",
+        "commit": "5eaa6eb797945a917ff46a1db228a3c6ca9b0e8d",
+        "stem": "Adafruit AD5693R Breakout Board"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Qwiic_Power_Switch",
+        "commit": "53923a22dddca15f32a1b240cad53cb96e67f99f",
+        "stem": "Hardware/Qwiic Power Switch"
+      },
+      {
+        "repo": "adafruit/Adafruit-AW9523-PCB",
+        "commit": "080a15c70db83a9091bdfd03ee7e85ae38b694a5",
+        "stem": "Adafruit AW9523"
+      },
+      {
+        "repo": "adafruit/Adafruit-TPS61040-PCB",
+        "commit": "07958c909f40c45c5aea5cdd2cc96ca19461ec96",
+        "stem": "Adafruit TPS61040 Boost Converter"
+      },
+      {
+        "repo": "adafruit/Adafruit-TLC5947-PCB",
+        "commit": "696070c55d4fe90aaf5a990e6bc00d1e15d8fa9a",
+        "stem": "Adafruit TLC5947"
+      },
+      {
+        "repo": "adafruit/Adafruit-LC709203F-PCB",
+        "commit": "65d60917fbe771308a387132dc943800a52f1380",
+        "stem": "Adafruit LC709203F LiPoly LiIon Fuel Gauge and Battery Monitor"
+      },
+      {
+        "repo": "adafruit/Adafruit-CH334F-Breakout-PCB",
+        "commit": "a29ea7705f029962ebec1947eac3fb4d641f63bb",
+        "stem": "Adafruit CH334F Mini 2-Port USB Hub Breakout"
+      },
+      {
+        "repo": "adafruit/Adafruit-SHT31-Sensor-Breakout-PCB",
+        "commit": "00cb07abd32b2a1bcfb4534cd69d71cc91630a36",
+        "stem": "Adafruit SHT31 Breakout"
+      },
+      {
+        "repo": "adafruit/Adafruit-TCS34725-Color-Sensor-Breakout-PCB",
+        "commit": "a430372ce3aa9ca0184bd7354f9417ea0dc518a6",
+        "stem": "Adafruit Flora TCS34725"
+      },
+      {
+        "repo": "sparkfun/SparkFun_Qwiic_Hall_Effect_Sensor_TMAG5273",
+        "commit": "d07050cddc7b813a3a273d384f90ada5aa5a642f",
+        "stem": "Hardware/1x1/Qwiic_Hall_Effect_Sensor_TMAG5273"
+      },
+      {
+        "repo": "adafruit/Adafruit-PCF8523-RTC-Breakout-PCB",
+        "commit": "4ec7e14d667a2d075430da0980c35c4f049e860b",
+        "stem": "Adafrruit PCF8523 QT"
+      },
+      {
+        "repo": "adafruit/Adafruit-VCNL40X0-PCB",
+        "commit": "13e0c0867b66ae15eb1331880ccea30b83713467",
+        "stem": "Adafruit VCNL4010"
+      },
+      {
+        "repo": "adafruit/Adafruit-FT232H-Breakout-PCB",
+        "commit": "78919715d58046e883cc4fe47f90c6634582adf7",
+        "stem": "Adafruit FT232H"
+      },
+      {
+        "repo": "adafruit/Adafruit-MicroSD-SPI-or-SDIO-card-breakout-PCB",
+        "commit": "959792478854acec21fb862650427ffaa32b07f1",
+        "stem": "Adafruit SDIO microSD"
+      }
+    ]
+  },
+  "selectionSHA256": "bee7213069fdd030a39b6fadd5b066d1ed59197f885779abd2c318607cf1505d",
+  "history": {
+    "manifests": {
+      "analog09/boards.json": "e310add2c7865052e7edff9f3453ce168bdaa4789a71c797ebedcc42006df09c",
+      "spice09/boards.json": "6fcecf2decf983a11a62ee9907e68f7cfd4ba47969dccd88214c53f412f48f39",
+      "intent09/boards.json": "09d5b393690528cb7d80a870df89630b17c873fe6815b6dd359a8d89c74e6feb",
+      "power09/boards.json": "c3504fbaf35c1bf36dbf512c1631c9a70dbec367a4609c90c7501ce689d832b3",
+      "recover09/boards.json": "c70fb4d0039ed82f7f0c1958682ed73545358aa43341182b261ef1782bfdca29",
+      "recover09/confirm_boards.json": "7da8e23e1000ea0db8b52d094ebcef8b00f651fc3317d93c142b3147464af97c",
+      "function09/boards.json": "045a4ee37655fb103c950f31ca40e2edba0357f48ce3a4fc3041a7be70a1fdfe",
+      "equiv09/boards.json": "d12b8c14a78b1b427b547b06bacbdc6f29b20168aab10b4e7ea3d8a209d89a20",
+      "net09/boards.json": "647f81445992d573d5644901cbd1c06233be49d135c68b5a19bec8820997c175",
+      "witness09/boards.json": "ee83226659ec1757aca55a14c98cf895a09897eb8d0a171f9a8bad290747c04b",
+      "witness09/confirm_boards.json": "50b8aac593100d09169ec2f3957980216b2123ffc93ed5a20a5f95ed51c232b2",
+      "field09/sources.json": "6556f4caaa15fd5429694e9fdbec4d9485b055edccf54bf6faf63f30e84c6417"
+    },
+    "uniqueCounts": {
+      "repositories": 90,
+      "revisions": 96,
+      "files": 191,
+      "names": 136,
+      "families": 57
+    },
+    "additionalReposExcluded": [
+      "adafruit/adafruit-bq24074-pcb",
+      "sparkfun/low_current_sensor_breakout-acs712",
+      "sparkfun/nrf52832_breakout",
+      "sparkfun/serial_basic_breakout-ch340g"
+    ],
+    "exclusionSHA256": "0ea28c55329e44f7213e1337a8659617e82fec0d0e28da1be7cb170608ec398d"
+  },
+  "rejected": [
+    {
+      "repo": "sparkfun/SparkFun_Audio_Codec_Breakout_WM8960",
+      "reason": "structural limits"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "adafruit/Adafruit-TPA2016-PCB",
+      "commit": "cad449b53378a89066d524a24f085207d74faf06",
+      "stem": "Adafruit TPA2016D2",
+      "files": {
+        "sch": {
+          "path": "Adafruit TPA2016D2.sch",
+          "sha256": "4074e4440da19e4926db94fda7a135198fbad2d5ed6dc3b987f2bae6b04c39b5"
+        },
+        "brd": {
+          "path": "Adafruit TPA2016D2.brd",
+          "sha256": "68d39419e03c79cebe00a257c52ff096fbe560558f07d7df9f5416c007a8bf6b"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "structure": {
+        "connectedRefs": 18,
+        "rcRefs": 12,
+        "icRefs": 1,
+        "signals": 20,
+        "eligible": 12
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "license.txt",
+          "sha256": "1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89",
+          "url": "https://github.com/adafruit/Adafruit-TPA2016-PCB/blob/cad449b53378a89066d524a24f085207d74faf06/license.txt"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "b1419c91cfa0b6e0acb3f8103ecb816f4f7d18c1d517cf8f26413c1d7526381d",
+          "url": "https://github.com/adafruit/Adafruit-TPA2016-PCB/blob/cad449b53378a89066d524a24f085207d74faf06/README.md"
+        }
+      },
+      "id": "p01"
+    },
+    {
+      "repo": "adafruit/Adafruit-MCP2221-PCB",
+      "commit": "53e780f92007ff5cd0de8680872af6d316c64847",
+      "stem": "Adafruit MCP2221",
+      "files": {
+        "sch": {
+          "path": "Adafruit MCP2221.sch",
+          "sha256": "4c892f50bce5b288c4a0daa9be6879f12b730438d0a9ff33385d6e8c32954a45"
+        },
+        "brd": {
+          "path": "Adafruit MCP2221.brd",
+          "sha256": "c9026eacca08a10107ca632f6669152a12457a2e55ef9dd2d64b3d7c67f2b5e1"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "structure": {
+        "connectedRefs": 17,
+        "rcRefs": 7,
+        "icRefs": 2,
+        "signals": 20,
+        "eligible": 6
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-MCP2221-PCB/blob/53e780f92007ff5cd0de8680872af6d316c64847/license.txt"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "1cd9f0f1a129527ed39aff7cbf7ceb7ec4b717519d61517829e2078a132778c6",
+          "url": "https://github.com/adafruit/Adafruit-MCP2221-PCB/blob/53e780f92007ff5cd0de8680872af6d316c64847/README.md"
+        }
+      },
+      "id": "p02"
+    },
+    {
+      "repo": "sparkfun/SparkFun_Qwiic_RFID_Tag_ST25DV64KC",
+      "commit": "3769d5a44c71c0aa3b8b94126b3d8e426dc7eeb4",
+      "stem": "Hardware/Qwiic_RFID_Tag",
+      "files": {
+        "sch": {
+          "path": "Hardware/Qwiic_RFID_Tag.sch",
+          "sha256": "029ec2fe927d961be8405c6ca92075dbaac2e925c0cee77b28e50da3a22cf27f"
+        },
+        "brd": {
+          "path": "Hardware/Qwiic_RFID_Tag.brd",
+          "sha256": "889fd91327942b6e0bd784552fd7c0a3030f953a99b3fc61ee673819a7073a3c"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "structure": {
+        "connectedRefs": 15,
+        "rcRefs": 6,
+        "icRefs": 1,
+        "signals": 13,
+        "eligible": 6
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "LICENSE.md",
+          "sha256": "60350b68666a0d4903a7197114c723fc6d398d72218b785cc074013e39db374d",
+          "url": "https://github.com/sparkfun/SparkFun_Qwiic_RFID_Tag_ST25DV64KC/blob/3769d5a44c71c0aa3b8b94126b3d8e426dc7eeb4/LICENSE.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "9b793558a8b28ab367c792a2a03941c0e5926b4d270caac2a08dbe25dd278b05",
+          "url": "https://github.com/sparkfun/SparkFun_Qwiic_RFID_Tag_ST25DV64KC/blob/3769d5a44c71c0aa3b8b94126b3d8e426dc7eeb4/README.md"
+        }
+      },
+      "id": "p03"
+    },
+    {
+      "repo": "adafruit/Adafruit-UDA1334A-I2S-Stereo-DAC-PCB",
+      "commit": "e836025c26c8dcfa3fab3e9aa7756542770f4849",
+      "stem": "Adafruit UDA1334 I2S DAC",
+      "files": {
+        "sch": {
+          "path": "Adafruit UDA1334 I2S DAC.sch",
+          "sha256": "ed5f22fd2b645d797d97316cc02a8872d747e7b37163ff7cb2b6bfcdabc89327"
+        },
+        "brd": {
+          "path": "Adafruit UDA1334 I2S DAC.brd",
+          "sha256": "daf2f1a5a666db2157278f0fcc65eecf0efde9dd12f131d7b8b86c8fc0a740d6"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "structure": {
+        "connectedRefs": 29,
+        "rcRefs": 22,
+        "icRefs": 2,
+        "signals": 21,
+        "eligible": 22
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "license.txt",
+          "sha256": "1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89",
+          "url": "https://github.com/adafruit/Adafruit-UDA1334A-I2S-Stereo-DAC-PCB/blob/e836025c26c8dcfa3fab3e9aa7756542770f4849/license.txt"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "02272df32d3d5060974b4649f14434975c3e9f11214ff3206fb388e80a6028e0",
+          "url": "https://github.com/adafruit/Adafruit-UDA1334A-I2S-Stereo-DAC-PCB/blob/e836025c26c8dcfa3fab3e9aa7756542770f4849/README.md"
+        }
+      },
+      "id": "p04"
+    },
+    {
+      "repo": "sparkfun/SparkFun_Qwiic_Buzzer",
+      "commit": "c6be60f1dea6db2bfb4b55cf7b543160fb68c8b6",
+      "stem": "Hardware/SparkFun_Qwiic_Buzzer",
+      "files": {
+        "sch": {
+          "path": "Hardware/SparkFun_Qwiic_Buzzer.sch",
+          "sha256": "55d225fa059b45c984131e5133b1d04e57d596d58f6437e116ebb83d9fa704ec"
+        },
+        "brd": {
+          "path": "Hardware/SparkFun_Qwiic_Buzzer.brd",
+          "sha256": "e5e46c245674914d3f59f238a9e397f25eeeccbdb441b10d31dbbcb325a3dd10"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "structure": {
+        "connectedRefs": 32,
+        "rcRefs": 16,
+        "icRefs": 1,
+        "signals": 32,
+        "eligible": 15
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "LICENSE.md",
+          "sha256": "6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da",
+          "url": "https://github.com/sparkfun/SparkFun_Qwiic_Buzzer/blob/c6be60f1dea6db2bfb4b55cf7b543160fb68c8b6/LICENSE.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "32b5ebed240837f622d9c5b9e0dd6904bb1fe8f17dd476124d922a6edfd4737d",
+          "url": "https://github.com/sparkfun/SparkFun_Qwiic_Buzzer/blob/c6be60f1dea6db2bfb4b55cf7b543160fb68c8b6/README.md"
+        }
+      },
+      "id": "p05"
+    },
+    {
+      "repo": "adafruit/Adafruit-TPS62827-PCB",
+      "commit": "441e9beed498f62705ee2df458a903a010eae4a2",
+      "stem": "TPS62827 3.3V Buck Converter",
+      "files": {
+        "sch": {
+          "path": "TPS62827 3.3V Buck Converter.sch",
+          "sha256": "73f9c23e79715fe56eefbf548d16cb91f7dc4884c57322fa010df602b2b2b42b"
+        },
+        "brd": {
+          "path": "TPS62827 3.3V Buck Converter.brd",
+          "sha256": "02d33cb3b7cb6fcc3c3f78a1762702c69e3c59abb5ec072020e31ebd0a9a2b41"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "structure": {
+        "connectedRefs": 12,
+        "rcRefs": 8,
+        "icRefs": 1,
+        "signals": 7,
+        "eligible": 8
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-TPS62827-PCB/blob/441e9beed498f62705ee2df458a903a010eae4a2/license.txt"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "f447e117b06c4dfbaaf6dc9f8b17385d6ff125e93e764beee5af59abb3e207af",
+          "url": "https://github.com/adafruit/Adafruit-TPS62827-PCB/blob/441e9beed498f62705ee2df458a903a010eae4a2/README.md"
+        }
+      },
+      "id": "p06"
+    },
+    {
+      "repo": "sparkfun/SparkFun_GPS_Breakout_XA1110_Qwiic",
+      "commit": "7087523171f5af561265c4c265e2ac88ed164452",
+      "stem": "Hardware/Qwiic GPS - Titan X1",
+      "files": {
+        "sch": {
+          "path": "Hardware/Qwiic GPS - Titan X1.sch",
+          "sha256": "154919f01d9d4d0fbc2bd7733c17f331ba146d558ba300710de0c0c54bb600c8"
+        },
+        "brd": {
+          "path": "Hardware/Qwiic GPS - Titan X1.brd",
+          "sha256": "3753c16fd7129f6125843b9f9582aeee52ef8de1bdaa4cb00a30df06a130bd72"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "structure": {
+        "connectedRefs": 26,
+        "rcRefs": 12,
+        "icRefs": 1,
+        "signals": 20,
+        "eligible": 12
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "LICENSE.md",
+          "sha256": "6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da",
+          "url": "https://github.com/sparkfun/SparkFun_GPS_Breakout_XA1110_Qwiic/blob/7087523171f5af561265c4c265e2ac88ed164452/LICENSE.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "75a40c8aea5d124adc8ac9d5b394c189e55b518c3a9e99880ec7f540c86f35c4",
+          "url": "https://github.com/sparkfun/SparkFun_GPS_Breakout_XA1110_Qwiic/blob/7087523171f5af561265c4c265e2ac88ed164452/README.md"
+        }
+      },
+      "id": "p07"
+    },
+    {
+      "repo": "adafruit/Adafruit-AD5693R-Breakout-Board-PCB",
+      "commit": "5eaa6eb797945a917ff46a1db228a3c6ca9b0e8d",
+      "stem": "Adafruit AD5693R Breakout Board",
+      "files": {
+        "sch": {
+          "path": "Adafruit AD5693R Breakout Board.sch",
+          "sha256": "25b7925b153a9bb7736fa5dc7daffb5aad885fd6a269b2b8faa0f5f9b4f91b3c"
+        },
+        "brd": {
+          "path": "Adafruit AD5693R Breakout Board.brd",
+          "sha256": "b42bfb60aa77b7814b588b8c4f8d763d977d338203f4366ab394a55cf8aaa905"
+        }
+      },
+      "public": true,
+      "fork": false,
+      "structure": {
+        "connectedRefs": 14,
+        "rcRefs": 5,
+        "icRefs": 1,
+        "signals": 9,
+        "eligible": 4
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-AD5693R-Breakout-Board-PCB/blob/5eaa6eb797945a917ff46a1db228a3c6ca9b0e8d/license.txt"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "749692be8d197c1f981746ba018d21fda5c9357ae92bfce9a79e18d5374df4c4",
+          "url": "https://github.com/adafruit/Adafruit-AD5693R-Breakout-Board-PCB/blob/5eaa6eb797945a917ff46a1db228a3c6ca9b0e8d/README.md"
+        }
+      },
+      "id": "p08"
+    }
+  ]
+}
