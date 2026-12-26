@@ -1,0 +1,56 @@
+[
+  {
+    "commit": "a3fdedb61db3047458d89393f1c8f4b93204df81",
+    "files": {
+      "brd": "11e4ca0a5b930beea8dfde966011b3f31bde4294356393df36b7fc6739883e81",
+      "sch": "691307910b7d8dee288a2ca64105dcf0e63d560d6bfc3a3ceac4369c113ee202"
+    },
+    "repo": "adafruit/Adafruit-AS7341-PCB",
+    "stem": "Adafruit_AS7341"
+  },
+  {
+    "commit": "f7d4afa22ddd562f52c557e2e8f003611515b4f4",
+    "files": {
+      "brd": "5b1f3d761b525adf69dad0457708bbc4a2f44c9484cddc3eb237a37bafeb067b",
+      "sch": "aae071fc2878faa12d67968b409d4e4a644eaf19180859095465be87cad14ad3"
+    },
+    "repo": "adafruit/Adafruit-FRAM-Breakout-PCB",
+    "stem": "Adafruit I2C FRAM"
+  },
+  {
+    "commit": "de820cb677414d3e05c9b1a9fd5cef539fc06165",
+    "files": {
+      "brd": "fa20db26e814bd4eeeaa472c7ab4dbab07813bc972d08e79fb1a4bd4f79f92de",
+      "sch": "59146c3d73edf98c8f815363595062be0d6af5a414275fe33ec121afac54b0e7"
+    },
+    "repo": "adafruit/Adafruit-ICM20948-PCB",
+    "stem": "Adafruit ICM20948"
+  },
+  {
+    "commit": "96bd97b32a5378517301185de4905cf5070b363f",
+    "files": {
+      "brd": "0f4d3918b70b92574e25a7539a521718f188e42f9cfb584ca04dbff8aa2db830",
+      "sch": "0ea1b8939d4760f075f874c454c2b29557f562bf081a776231d39005467d6512"
+    },
+    "repo": "adafruit/Adafruit-MAX9814-AGC-Microphone-PCB",
+    "stem": "Adafruit MAX9814"
+  },
+  {
+    "commit": "d1e18d5ea07d596006c414746e8c1ac4c8230e1f",
+    "files": {
+      "brd": "b70b2a76a1d7586432416076a10a1e9223405b2782a9965d1931c51d277f8cd5",
+      "sch": "957554b07247ce6c8478179f3005ee49a53135b01857d12a0a4e9079b21a9229"
+    },
+    "repo": "adafruit/Adafruit-MPR121-PCB",
+    "stem": "Adafruit MPR121 Breakout"
+  },
+  {
+    "commit": "7158d89fb3f02c66a11a58ae016f29490d770d93",
+    "files": {
+      "brd": "2eca3567d03ae5cff840d511415049840be8f25184811bfd1c2ccdb69cf835c8",
+      "sch": "f9d0515ad7abb345f690007beb38886ee34b8c311c03923efe23ba95c0169d0c"
+    },
+    "repo": "adafruit/Adafruit-MPU6050-PCB",
+    "stem": "Adafruit MPU6050"
+  }
+]
