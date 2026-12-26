@@ -1,0 +1,280 @@
+{
+  "developmentReplay": true,
+  "distinctSampleBoards": 1,
+  "newHoldoutBoards": 0,
+  "faultSets": 1,
+  "missingBoth": 2,
+  "targetLabelsInView": 0,
+  "sameVisibleDecision": true,
+  "currentTemplates": 14,
+  "openWireContacts": 9,
+  "matchingTemplates": {
+    "paired_capacitors": 2,
+    "supply_divider": 1
+  },
+  "ablation": {
+    "original": 2,
+    "permutationStable": true,
+    "translationStable": true,
+    "anonymizedNetworks": {
+      "status": "proposed",
+      "proposals": 1
+    },
+    "sparseReferences": {
+      "status": "review",
+      "proposals": 0
+    },
+    "noTemplates": {
+      "status": "no_action",
+      "proposals": 0
+    }
+  },
+  "trials": {
+    "sameSession": {
+      "accepted": false,
+      "abstained": false,
+      "targets": 2,
+      "inferred": 2,
+      "correctReferences": 2,
+      "submitted": 2,
+      "restored": 2,
+      "residualCandidates": 0,
+      "reasons": [
+        "changed lines",
+        "native DRC changed",
+        "unselected drift"
+      ],
+      "recoveryConfirmed": true,
+      "fillCounts": [
+        1,
+        1
+      ],
+      "intermediateDrc": null,
+      "unselectedUnchanged": false,
+      "archiveUnchanged": true,
+      "damagedUnchanged": true,
+      "sessionsClosed": true,
+      "schematic": [
+        34,
+        32,
+        32,
+        34,
+        34
+      ],
+      "pcb": [
+        33,
+        31,
+        31,
+        33,
+        33
+      ],
+      "pads": [
+        83,
+        79,
+        79,
+        83,
+        83
+      ],
+      "drc": [
+        1,
+        1,
+        1,
+        5,
+        5
+      ],
+      "erc": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "releaseReady": false,
+      "gatePassed": false,
+      "lines": [
+        98,
+        99,
+        99
+      ]
+    },
+    "withheldAction": {
+      "accepted": false,
+      "abstained": false,
+      "targets": 2,
+      "inferred": 2,
+      "correctReferences": 2,
+      "submitted": 1,
+      "restored": 1,
+      "residualCandidates": 1,
+      "reasons": [
+        "incomplete plan",
+        "native DRC changed",
+        "residual",
+        "whole schematic connectivity"
+      ],
+      "recoveryConfirmed": true,
+      "fillCounts": [
+        1
+      ],
+      "intermediateDrc": null,
+      "unselectedUnchanged": true,
+      "archiveUnchanged": true,
+      "damagedUnchanged": true,
+      "sessionsClosed": true,
+      "schematic": [
+        34,
+        32,
+        32,
+        33,
+        33
+      ],
+      "pcb": [
+        33,
+        31,
+        31,
+        32,
+        32
+      ],
+      "pads": [
+        83,
+        79,
+        79,
+        81,
+        81
+      ],
+      "drc": [
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "erc": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "releaseReady": false,
+      "gatePassed": false,
+      "lines": [
+        98,
+        98,
+        98
+      ],
+      "identifiedWithheldAction": true
+    },
+    "separateSessions": {
+      "accepted": true,
+      "abstained": false,
+      "targets": 2,
+      "inferred": 2,
+      "correctReferences": 2,
+      "submitted": 2,
+      "restored": 2,
+      "residualCandidates": 0,
+      "reasons": [],
+      "recoveryConfirmed": false,
+      "fillCounts": [
+        1,
+        1,
+        1
+      ],
+      "intermediateDrc": 5,
+      "unselectedUnchanged": true,
+      "archiveUnchanged": true,
+      "damagedUnchanged": true,
+      "sessionsClosed": true,
+      "schematic": [
+        34,
+        32,
+        32,
+        34,
+        34
+      ],
+      "pcb": [
+        33,
+        31,
+        31,
+        33,
+        33
+      ],
+      "pads": [
+        83,
+        79,
+        79,
+        83,
+        83
+      ],
+      "drc": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "erc": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "releaseReady": false,
+      "gatePassed": true,
+      "lines": [
+        98,
+        98,
+        98
+      ]
+    }
+  },
+  "physical": {
+    "targetPads": 4,
+    "samePadProperties": true,
+    "otherPadsSame": true,
+    "registered": true,
+    "throughHole": true,
+    "stackEqual": true,
+    "signalLayers": [
+      1,
+      2
+    ],
+    "samePourRules": true,
+    "sameFillCommands": false,
+    "drc": [
+      1,
+      1
+    ],
+    "otherPads": 79,
+    "fill": [
+      {
+        "stepDegrees": 1,
+        "baseMm2": 3921.732,
+        "finalMm2": 3922.733755,
+        "differenceMm2": 1.002026,
+        "percent": 0.0255506,
+        "outside100MilMm2": 0.0
+      },
+      {
+        "stepDegrees": 0.5,
+        "baseMm2": 3921.7211,
+        "finalMm2": 3922.72272,
+        "differenceMm2": 1.001654,
+        "percent": 0.0255412,
+        "outside100MilMm2": 0.0
+      },
+      {
+        "stepDegrees": 0.25,
+        "baseMm2": 3921.718368,
+        "finalMm2": 3922.719955,
+        "differenceMm2": 1.001599,
+        "percent": 0.0255398,
+        "outside100MilMm2": 0.0
+      }
+    ],
+    "physicalVerified": true
+  },
+  "releaseReady": false
+}

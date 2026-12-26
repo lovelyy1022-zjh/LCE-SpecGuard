@@ -1,0 +1,1382 @@
+{
+  "version": 1,
+  "selection": {
+    "method": "First twelve eligible pairs, ordered before archive retrieval by ascending SHA-256 of operating09/v1/ plus lower-case full repository name. First lexicographically matching .brd and .sch stem per GitHub archive. Only metadata, public hardware license, duplicate screening and structural eligibility were used.",
+    "criteria": "8..50 connected references in both domains, at least 5 R/C, 1 IC/U, 3 signals and 4 field09.blind.eligible passives.",
+    "metadata": "GitHub public orgs/{owner}/repos?type=public&sort=full_name&direction=asc&per_page=100, pages 1..7 each. Public, nonarchived, nonfork repositories size 5..1600 KiB, adafruit PCB or sparkfun breakout in name. Require two letters followed by three digits, exclude display|tft|matrix|shield|feather|qt.py|watch|keyboard|itsy|trinket|esp32|rp2040|esp8266|rp2350|lcd. Exclude all previous candidates plus inverse09 search pool, normalized names, model families, revisions and design file digests.",
+    "candidates": [
+      {
+        "repo": "adafruit/Adafruit-HDC1008-Breakout-PCB",
+        "commit": "997a197ad04c62881c347f31e6c0324c6d831bb9",
+        "stem": "Adafruit HDC1008"
+      },
+      {
+        "repo": "sparkfun/MP3_Breakout-VS1063",
+        "commit": "b92d9f493ad4e8e46801357139381ce7a25af8ce",
+        "stem": "Hardware/SparkFun_MP3_Breakout-VS1063"
+      },
+      {
+        "repo": "adafruit/Adafruit-ENS160-PCB",
+        "commit": "70109a844d554d955433ffba0b05acc497bd77d5",
+        "stem": "Adafruit ENS160"
+      },
+      {
+        "repo": "adafruit/Adafruit-OV5640-Camera-Breakout-PCB",
+        "commit": "6eba49749bf953b8e4c8abfd61bd996d184dc0c7",
+        "stem": "Adafruit OV5640 Breakout"
+      },
+      {
+        "repo": "adafruit/Adafruit-TMC2209-Breakout-PCB",
+        "commit": "227f79e2cda77b99653316692f8ec1975f58c6af",
+        "stem": "Adafruit TMC2209 Stepper Motor Driver"
+      },
+      {
+        "repo": "adafruit/Adafruit-STMPE610-Breakout-PCB",
+        "commit": "8cf4f3cc9aaa31c6f5b90e661fa7ba99559052bb",
+        "stem": "Adafruit STMPE610"
+      },
+      {
+        "repo": "adafruit/Adafruit-IS31FL3741-PCB",
+        "commit": "07d4cb6a19e65be56da4a96736c2335b714ff82b",
+        "stem": "Adafruit IS31FL3741 Matrix"
+      },
+      {
+        "repo": "adafruit/Adafruit-HDC3021-Precision-Temperature-Humidity-Sensor-PCB",
+        "commit": "c19db414e4e80d9613fda8acdfface82af903001",
+        "stem": "Adafruit HDC3021 Precision Temperature Humidity Sensor"
+      },
+      {
+        "repo": "adafruit/Adafruit-MMC5603-PCB",
+        "commit": "fb9a564eb11939578643054a859481408a64a868",
+        "stem": "MMC56x3 rev A"
+      },
+      {
+        "repo": "adafruit/Adafruit-Si1145-Light-Sensor-PCB",
+        "commit": "af029f1447d85573ee78fc2c6ac3f4fef360cd97",
+        "stem": "Adafruit Si1145 Breakout"
+      },
+      {
+        "repo": "adafruit/Adafruit-MAX4466-Electret-Mic-Amplifier-PCBs",
+        "commit": "04f6f23f995a4a0c8b944c07b2d74d602898c528",
+        "stem": "Adafruit MAX4466 Mic Amp"
+      },
+      {
+        "repo": "adafruit/Adafruit-EMC2101-PCB",
+        "commit": "3d1c2ca4c2ecfb430e67ed098780de451e5c5c6b",
+        "stem": "Adafruit_EMC2101"
+      },
+      {
+        "repo": "adafruit/Adafruit-ADS7128-8-Channel-ADC-and-GPIO-Expander-PCB",
+        "commit": "ecc6fd2b2e97ae7e0e1799c3c15e738a79b1287c",
+        "stem": "Adafruit ADS7128 8-Channel ADC and GPIO Expander"
+      },
+      {
+        "repo": "adafruit/Adafruit-MSA301-PCB",
+        "commit": "6fd7751ab149341ddc0e2d8655ea350c98f764eb",
+        "stem": "Adafruit MSA301"
+      },
+      {
+        "repo": "adafruit/Adafruit-TMP117-PCB",
+        "commit": "874b3a5b27792d4d166547bab075cb963e1bdb32",
+        "stem": "Adafruit_TMP117"
+      },
+      {
+        "repo": "adafruit/Adafruit-MCP3421-18-Bit-ADC-PCB",
+        "commit": "3037fb9364ec7dbc29817c3254bda21e8217cbe5",
+        "stem": "Adafruit MCP3421 ADC"
+      },
+      {
+        "repo": "adafruit/Adafruit-AMG8833-Breakout-PCB",
+        "commit": "3e5dd5f7bc0ed9e6ca07226eaa56b04bbe408489",
+        "stem": "AMG8833_REV-B"
+      },
+      {
+        "repo": "sparkfun/ML8511_Breakout",
+        "commit": "25bc3d14b749be647ccd8de34559358394d4d6e7",
+        "stem": "hardware/ML8511_Breakout"
+      },
+      {
+        "repo": "adafruit/Adafruit-TLV493D-PCB",
+        "commit": "2450d66eef51807f25f6ce598fa7aa9f95d588aa",
+        "stem": "Adafruit_TLV493D"
+      },
+      {
+        "repo": "adafruit/Adafruit-ATECC608-PCB",
+        "commit": "1535820f36fb71b8a76cebc654b934e32a760c9c",
+        "stem": "Adafruit ATECC608"
+      },
+      {
+        "repo": "sparkfun/AT42QT1010_Capacitive_Touch_Breakout",
+        "commit": "333b46787981af4b0e9b28c46165f292fdfa80b6",
+        "stem": "Hardware/AT42QT1010_Capacitive_Touch_Breakout"
+      },
+      {
+        "repo": "adafruit/Adafruit-TCA8418-PCB",
+        "commit": "e64ed84dd0fe144759e9d8ceb556d54c9df4e8c0",
+        "stem": "Adafruit TCA8418"
+      },
+      {
+        "repo": "adafruit/Adafruit-LM3671-Buck-Converter-PCB",
+        "commit": "7635cfe1f15899a86acc20f0ee553fb4e0e780c7",
+        "stem": "Adafruit LM3671 Buck"
+      },
+      {
+        "repo": "adafruit/Adafruit-TSC2007-PCB",
+        "commit": "8d182929dfc27dcdb407a2769cf416f9f63b4a16",
+        "stem": "Adafruit TSC2007"
+      },
+      {
+        "repo": "adafruit/Adafruit-TSC2046-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-Si4713-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-ATWINC1500-WiFi-Breakout-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-INA3221-Breakout-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-AR1100-Resistive-Touch-Controller-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-PA1010D-Mini-GPS-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-TCA4307-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-MPL115A2-Breakout-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-IS31FL3731-CharliePlex-LED-Breakout-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-TCS3448-14-Channel-Light-Color-Sensor-Breakout-PCB"
+      },
+      {
+        "repo": "sparkfun/Barometric_Pressure_Sensor_Breakout-MPL115A1"
+      },
+      {
+        "repo": "sparkfun/Qwiic_Human_Presence_Sensor_Breakout_AK9753"
+      },
+      {
+        "repo": "adafruit/Adafruit-BMP183-Breakout-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-PCM510x-I2S-DAC-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-bq25185-with-5V-Boost-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-Bluefruit-LE-nRF8001-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-BMP180-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-AP3602A-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-Flora-Si1145-Light-Sensor-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-TLC59711-Breakout-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-PCF8575-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-ISO1540-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-LM4040-Voltage-Reference-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-bq25185-with-3.3V-Buck-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-PMSA003I-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-bq25185-Charger-Breakout-PCB"
+      },
+      {
+        "repo": "sparkfun/Energy_Harvester_Breakout-LTC3588"
+      },
+      {
+        "repo": "adafruit/Adafruit-SPW2430-PCB"
+      },
+      {
+        "repo": "sparkfun/OpAmp_Breakout-LMV358"
+      },
+      {
+        "repo": "adafruit/Adafruit-CAP1188-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-CH9328-Breakout-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-PCF8574-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-DRV8833-Motor-Driver-Breakout-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-MAX98306-Class-D-Amp-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-Flora-TSL2561-Lux-Sensor-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-MAX6675-Breakout-Board-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-MS8607-PCB"
+      },
+      {
+        "repo": "sparkfun/I2C_Expander_Breakout-PCF8575"
+      },
+      {
+        "repo": "adafruit/Adafruit-PCA9548-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-TPS65131-Split-Power-Supply-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-RA8875-Breakout-Board-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-FXOS8700-FXAS21002-9-DoF-Breakout-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-LM66200-PCB"
+      },
+      {
+        "repo": "sparkfun/MAX3232_Breakout"
+      },
+      {
+        "repo": "sparkfun/MS5803-14BA_Breakout"
+      },
+      {
+        "repo": "adafruit/Adafruit-DPS310-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-TSL2585-Digital-UVA-and-Ambient-Light-Sensor-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-BH1750-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-DRV8871-Breakout-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-Trinkey-QT2040-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-DS2413-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-HMC5883-Mag-Compass-Sensor-PCB"
+      },
+      {
+        "repo": "adafruit/Adafruit-TB6612-Motor-Driver-Breakout-PCB"
+      },
+      {
+        "repo": "sparkfun/74HC4051_8-Channel_Mux_Breakout"
+      }
+    ]
+  },
+  "selectionSHA256": "02f444302d50e6b32dc84a315cf4c2f69dd67672361e8e4362230583681243d6",
+  "history": {
+    "exclusionSHA256": "e3cb9d592679e52056c91d907a7d728a4e0602702738cc705b6937e7862c6062",
+    "inventory": {
+      "pool": [
+        "adafruit/Adafruit-24LC32-PCB",
+        "adafruit/Adafruit-3.2-TFT-Breakout-PCB",
+        "adafruit/Adafruit-3.5in-Capacitive-Touch-TFT-FeatherWing-PCB",
+        "adafruit/Adafruit-555-PWM-Output-STEMMA-PCB",
+        "adafruit/Adafruit-ADG728-1-to-8-Analog-Matrix-Switch-PCB",
+        "adafruit/Adafruit-ADS122C04-24-Bit-ADC-PCB",
+        "adafruit/Adafruit-ADS7830-PCB",
+        "adafruit/Adafruit-ADT7410-PCB",
+        "adafruit/Adafruit-ADXL343-ADT7410-Featherwing-PCB",
+        "adafruit/Adafruit-ADXL343-ADT7410-Sensor-FeatherWing-PCB",
+        "adafruit/Adafruit-AP3429A-PCB",
+        "adafruit/Adafruit-APDS9960-Breakout-PCB",
+        "adafruit/Adafruit-APDS9999-Proximity-Light-and-Color-Sensor-PCB",
+        "adafruit/Adafruit-AS5600-Magnetic-Angle-Sensor-PCB",
+        "adafruit/Adafruit-AS7331-UV-UVA-UVB-UVC-Sensor-PCB",
+        "adafruit/Adafruit-AS7343-14-Channel-Light-Color-Sensor-PCB",
+        "adafruit/Adafruit-BNO055-BMP280-BFF-PCB",
+        "adafruit/Adafruit-Bonsai-Buckaroo-PCB",
+        "adafruit/Adafruit-CSI-or-DSI-Cable-Adapter-Thingy-PCB",
+        "adafruit/Adafruit-Circuit-Playground-Tri-Color-E-Ink-Gizmo-PCB",
+        "adafruit/Adafruit-DAC7578-Breakout-PCB",
+        "adafruit/Adafruit-DS1841-PCB",
+        "adafruit/Adafruit-DS2482S-800-Breakout-PCB",
+        "adafruit/Adafruit-E-Ink-Bonnet-for-Raspberry-Pi-PCB",
+        "adafruit/Adafruit-ENS161-MOX-Gas-Sensor-PCB",
+        "adafruit/Adafruit-EYESPI-BFF-PCB",
+        "adafruit/Adafruit-FPC-Breakout-PCB",
+        "adafruit/Adafruit-Fruit-Jam-Touch-Deck-PCB",
+        "adafruit/Adafruit-GP8403-Breakout-Board-PCB",
+        "adafruit/Adafruit-Grove-and-Stemma-QT-FeatherWing-PCB",
+        "adafruit/Adafruit-HTS221-PCB",
+        "adafruit/Adafruit-HTU31-PCB",
+        "adafruit/Adafruit-HX711-24-bit-ADC-PCB",
+        "adafruit/Adafruit-ICM20649-PCB",
+        "adafruit/Adafruit-INA237-Power-Monitor-PCB",
+        "adafruit/Adafruit-Infrared-IR-Remote-Receiver-PCB",
+        "adafruit/Adafruit-Joy-Featherwing-PCB",
+        "adafruit/Adafruit-LM73100-Ideal-Diode-Breakout-PCB",
+        "adafruit/Adafruit-LPS28-Pressure-Sensor-PCB",
+        "adafruit/Adafruit-LPS3X-PCB",
+        "adafruit/Adafruit-LSM303AGR-PCB",
+        "adafruit/Adafruit-LSM6DS33-LIS3MDL-PCB",
+        "adafruit/Adafruit-LSM6DS33-PCB",
+        "adafruit/Adafruit-LT8912B-DSI-to-DVI-Converter-PCB",
+        "adafruit/Adafruit-LTC4316-PCB",
+        "adafruit/Adafruit-MAX44009-Lux-Light-Sensor-PCB",
+        "adafruit/Adafruit-MCP9601-PCB",
+        "adafruit/Adafruit-MLX90632-FIR-Remote-Thermal-Temperature-Sensor-PCB",
+        "adafruit/Adafruit-Mini-TFT-with-Joystick-Featherwing-PCB",
+        "adafruit/Adafruit-NAU7802-PCB",
+        "adafruit/Adafruit-NeoDriver-STEMMA-QT-PCB",
+        "adafruit/Adafruit-NeoKey-BFF-PCB",
+        "adafruit/Adafruit-NeoPixel-Breakout-PCB",
+        "adafruit/Adafruit-NeoPot-PCB",
+        "adafruit/Adafruit-NeoSlider-PCB",
+        "adafruit/Adafruit-OPT4048-XYZ-Color-Sensor-PCB",
+        "adafruit/Adafruit-PC-Joystick-to-seesaw-PCB",
+        "adafruit/Adafruit-PCM5122-I2S-DAC-PCB",
+        "adafruit/Adafruit-PCT2075-PCB",
+        "adafruit/Adafruit-Pi-Stemma-QT-Breakout-PCB",
+        "adafruit/Adafruit-PiCowBell-HSTX-DVI-Output-PCB",
+        "adafruit/Adafruit-Proto-Doubler-PiCowbell-PCB",
+        "adafruit/Adafruit-Proto-PiCowbell-PCB",
+        "adafruit/Adafruit-Proto-Under-Plate-PiCowBell-PCB",
+        "adafruit/Adafruit-QMC5883P-Triple-Axis-Magnetometer-PCB",
+        "adafruit/Adafruit-RS232-Pal-PCB",
+        "adafruit/Adafruit-RV-8803-High-Accuracy-Real-Time-Clock-PCB",
+        "adafruit/Adafruit-Reversible-USB-Type-A-Plug-Connector-Breakout-PCB",
+        "adafruit/Adafruit-S-35710-Breakout-PCB",
+        "adafruit/Adafruit-SEN5x-Adapter-Breakout-PCB",
+        "adafruit/Adafruit-SGP40-PCB",
+        "adafruit/Adafruit-SHTC3-PCB",
+        "adafruit/Adafruit-SPA06-003-Temperature-and-Pressure-Sensor-PCB",
+        "adafruit/Adafruit-STEMMA-Analog-SPDT-Switch-PCB",
+        "adafruit/Adafruit-STEMMA-Audio-Amp-PCB",
+        "adafruit/Adafruit-STEMMA-Non-Latching-Mini-Relay-PCB",
+        "adafruit/Adafruit-STEMMA-Reflective-Photo-Interrupt-Sensor-PCB",
+        "adafruit/Adafruit-STEMMA-Speaker-PCB",
+        "adafruit/Adafruit-STHS34PF80-IR-Presence-Sensor-PCB",
+        "adafruit/Adafruit-STSPIN220-Stepper-Motor-Driver-Breakout-Board-PCB",
+        "adafruit/Adafruit-Si5351C-8-Channel-TCXO-Clock-Generator-PCB",
+        "adafruit/Adafruit-TCS3430-Ambient-Tri-Stimulus-Color-Sensor-PCB",
+        "adafruit/Adafruit-TFT-Gizmo-PCB",
+        "adafruit/Adafruit-TLV320DAC3100-I2S-DAC-PCB",
+        "adafruit/Adafruit-TMAG5273-3D-Hall-Effect-Magnetometer-Breakout-PCB",
+        "adafruit/Adafruit-TMF8801-Time-of-Flight-Distance-Sensor-PCB",
+        "adafruit/Adafruit-TMP119-Temperature-Sensor-PCB",
+        "adafruit/Adafruit-TMP235-PCB",
+        "adafruit/Adafruit-TPL5111-Reset-Enable-Timer-PCB",
+        "adafruit/Adafruit-TPS61169-Constant-Current-Boost-Converter-PCB",
+        "adafruit/Adafruit-TSMP96000-Breakout-PCB",
+        "adafruit/Adafruit-TSSP77038-IR-Demodulator-Breakout-PCB",
+        "adafruit/Adafruit-Terminal-Block-BFF-PCB",
+        "adafruit/Adafruit-USB-Host-FeatherWing-PCB",
+        "adafruit/Adafruit-VCNL4020-Proximity-and-Light-Sensor-PCB",
+        "adafruit/Adafruit-VCNL4030-Proximity-and-Lux-Sensor-PCB",
+        "adafruit/Adafruit-VCNL4040-PCB",
+        "adafruit/Adafruit-VEML6075-UV-Sensor-PCB",
+        "adafruit/Adafruit-Wiz5500-Ethernet-Co-Processor-Breakout-Board-PCB",
+        "adafruit/Adafruit_ADXL343_PCB",
+        "sparkfun/5-Way_Tactile_Switch_Breakout",
+        "sparkfun/AD5330_Breakout",
+        "sparkfun/ADXL335_Breakout",
+        "sparkfun/ADXL337_Breakout",
+        "sparkfun/ADXL362_Breakout",
+        "sparkfun/ADXL377_Breakout",
+        "sparkfun/APDS-9301_Breakout",
+        "sparkfun/ATX_Power_Connector_Breakout",
+        "sparkfun/Ambient_Light_Sensor_Breakout-TEMT6000",
+        "sparkfun/Audio-Sound_Breakout-WTV020SD",
+        "sparkfun/Audio_Jack_Breakout",
+        "sparkfun/BC127_Breakout_Board",
+        "sparkfun/BMP085_Breakout",
+        "sparkfun/Bar_Graph_Breakout_Kit",
+        "sparkfun/Bluetooth_Module_Breakout",
+        "sparkfun/CC3000_WiFi_Breakout",
+        "sparkfun/CP2102_Breakout",
+        "sparkfun/Coin_Cell_Battery_Holder_Breakout-24.5mm",
+        "sparkfun/Current_Sensor_Breakout-ACS723",
+        "sparkfun/DC-DC_Converter_Breakout",
+        "sparkfun/DS1077_Breakout",
+        "sparkfun/Edison_I2C_Breakout_Block",
+        "sparkfun/Electret_Microphone_Breakout",
+        "sparkfun/Electric_Imp_imp002_Breakout",
+        "sparkfun/FM_Tuner_Basic_Breakout-Si4703",
+        "sparkfun/FT231X_Breakout",
+        "sparkfun/FT245RL_Breakout",
+        "sparkfun/FTDI_Basic_Breakout-3.3V",
+        "sparkfun/Full_Bridge_Motor_Driver_Breakout-L298N",
+        "sparkfun/GP-2106_Breakout",
+        "sparkfun/GPS_Breakout",
+        "sparkfun/Gyro_Breakout-LPY503AL",
+        "sparkfun/HIH6130_Breakout",
+        "sparkfun/HMC6343_Breakout",
+        "sparkfun/Hall-Effect_Current_Sensor_Breakout-ACS712",
+        "sparkfun/Humidity_Sensor_Breakout-HIH-4030",
+        "sparkfun/I2S_Audio_Breakout",
+        "sparkfun/INA169_Breakout",
+        "sparkfun/IR_Receiver_Breakout",
+        "sparkfun/ISL29125_Breakout",
+        "sparkfun/Infrared_Proximity_Breakout-VCNL4000",
+        "sparkfun/LED_Tactile_Button_Breakout",
+        "sparkfun/LIS3DH_Breakout",
+        "sparkfun/LMD1820x_Breakout",
+        "sparkfun/LP55231_Breakout",
+        "sparkfun/LS20126_GPS_Breakout",
+        "sparkfun/LSM303C_6_DOF_IMU_Breakout",
+        "sparkfun/LSM303_Breakout",
+        "sparkfun/MAG3110_Breakout_Board",
+        "sparkfun/MIDI_Breakout",
+        "sparkfun/MP3_Breakout-VS1033D",
+        "sparkfun/MagJack_Breakout",
+        "sparkfun/Micro_Bit_Breakout",
+        "sparkfun/Mono_Audio_Amp_Breakout-TPA2005D1",
+        "sparkfun/NCP1402-5V_Breakout",
+        "sparkfun/Navigation_Switch_Breakout",
+        "sparkfun/Noisy_Cricket-1.5W_Stereo_Amplifier_Breakout",
+        "sparkfun/P8X32A_Breakout",
+        "sparkfun/Photo_Interrupter_Breakout",
+        "sparkfun/QRE1113_Line_Sensor_Breakout-Digital",
+        "sparkfun/Qwiic_Atmospheric_Sensor_Breakout_BME280",
+        "sparkfun/RFID_Reader_Breakout",
+        "sparkfun/RJ11_Breakout",
+        "sparkfun/RJ45_Breakout",
+        "sparkfun/Rotary_Switch_Breakout",
+        "sparkfun/SD-MMC_Breakout",
+        "sparkfun/SI4735_Breakout",
+        "sparkfun/SN74HC165-Shift-In-Breakout",
+        "sparkfun/Serial_DB9_Breakout",
+        "sparkfun/SparkFun-Fuse-Breakout-Board",
+        "sparkfun/SparkFun_AD5330_Breakout_Arduino_Library",
+        "sparkfun/SparkFun_Bar_Graph_Breakout_Arduino_Library",
+        "sparkfun/SparkFun_HSTX_PTH_Breakout",
+        "sparkfun/SparkFun_HSTX_to_DVI_Breakout",
+        "sparkfun/SparkFun_MAX31855K_Thermocouple_Breakout_Arduino_Library",
+        "sparkfun/SparkFun_Roller_Encoder_Breakout",
+        "sparkfun/SparkFun_Simblee_Breakout_Board",
+        "sparkfun/SparkFun_T5403_Barometric_Breakout",
+        "sparkfun/THAT_1206_Breakout",
+        "sparkfun/THAT_1646_Breakout",
+        "sparkfun/TMP006-Temp_Sensor_Breakout",
+        "sparkfun/TRS_Jack_Breakout",
+        "sparkfun/TXB0104_breakout",
+        "sparkfun/Thumb_Joystick_Breakout",
+        "sparkfun/Tilt-a-Whirl_Breakout",
+        "sparkfun/ToF_Range_Finder_Breakout-VL6180",
+        "sparkfun/Tri-Axis_Gyro_Breakout-L3G4200D",
+        "sparkfun/Tri-Color_Breakout",
+        "sparkfun/Triple_Axis_Accelerometer_Breakout-H3LIS331DL",
+        "sparkfun/Triple_Axis_Accelerometer_Breakout-LIS331",
+        "sparkfun/USB_Serial_GPIO_Breakout-CP2103",
+        "sparkfun/USB_Type_A_Female_Breakout",
+        "sparkfun/USB_UART_Serial_Breakout-CY7C65213",
+        "sparkfun/USB_microB_Breakout_Board",
+        "sparkfun/USB_microB_Plug_Breakout",
+        "sparkfun/USB_miniB_Breakout",
+        "sparkfun/WiFly_GSX_Breakout",
+        "sparkfun/XBee_Module_Breakout_Board",
+        "sparkfun/XMega100_Breakout",
+        "sparkfun/nRF52832_Breakout_Demo"
+      ],
+      "archives": {
+        "a6bd15dc1c323079e7c0a6c2453a8c9bb4c61abb": {
+          "Hardware/ADXL335_Breakout.brd": "8e0987ccbae9df81317d1b221de2d5590153391457542fdc88e6347270fb739e",
+          "Hardware/ADXL335_Breakout.sch": "7cd8bea17f3135075f3308b630ac80a09b08f6d00c2d84b423d863ae29309c2c",
+          "Production Files/ADXL335_Breakout-Panel-v14.brd": "3ff766a351a4e4333b7560b9ce1d287f8ad4b8cdfbd71760f425703142761692"
+        },
+        "aba5eb65f3f6f1eac8cb696c6a763ea10c792710": {
+          "Hardware/DS1077_breakout.brd": "250ab82ce563aba19f1483fe53fa0188dc01c793e63fdb53d107e747aa1d9ae2",
+          "Hardware/DS1077_breakout.sch": "40f634642012a8fe284ba6d0d4f572624c7decdd1634d8e1394460fe0770f992",
+          "Production Files/DS1077_breakout-Panel-v10.brd": "8a8dadaf4919ef148ab9c220d92b9bd8d42207f7baacd1235e99ddf1ea9bdfbc"
+        },
+        "bb60e307305d48648d0d77d3edcdef25bee5c94a": {
+          "Adafruit ADS122C04 24-Bit ADC.brd": "34b8736670da2cbc1154a81d4d6d4439c209634117e73bf0feff3ea2ba02c4d9",
+          "Adafruit ADS122C04 24-Bit ADC.sch": "8dce9e76453cc44c063c45fef3a46b894ce89512bbfbe69693a1d28c5282840f"
+        },
+        "e1326df4fb03b1c9efe779644eaa711c6aadbcd8": {
+          "Adafruit GP8403 Breakout Board rev B.brd": "4e7fcc3098182dfa155d00224cb4a088911280e6c1dfa19ee7577d6582f2b53f",
+          "Adafruit GP8403 Breakout Board rev B.sch": "025b4716cb41d87f998a08645f6b8047b99195eded91a17ddf7585acd19ddfca"
+        },
+        "5ce8729798cefc4174524ae678db3958ad0b8113": {
+          "Adafruit PCM5122 I2S DAC.brd": "7f24c73f30ccfe31a1d2a66e51fe6a3d84efa4a6b2b04a689efced174e830643",
+          "Adafruit PCM5122 I2S DAC.sch": "58c36b598f01dab74b1e14ac710668a57b331a75d3c70471e37f3fdd0987b1a4"
+        },
+        "fe8ae26b0f8362aa93a8074374984c1da7bf01aa": {
+          "Adafruit TMP119 Temperature Sensor.brd": "0eba7c02e03f31863515e873f8d7b7faaf2c8ec209477e63a34599e5658eda1b",
+          "Adafruit TMP119 Temperature Sensor.sch": "438e19d1be9c30f7d8a4c94127d4679559369abfe0f5af59968014672e2d6a1f"
+        },
+        "c8bf609f801a894d4af649a7134cd0ecddab8fa3": {
+          "Hardware/TXB0104_breakout.brd": "cbc95b9d58535050ba95fbf71247c9ef8e59da89155d0a8bb25222447943315c",
+          "Hardware/TXB0104_breakout.sch": "64561a82349fdc8f3883cc50b5d7b982e2ff647535f4f69753a7dbad38d506ac",
+          "Production/TXB0104_breakout_Panel_v10.brd": "f4fcb8a3f8959a7080e611cf3efce6b0b3d24c95e640b52ff86247f8ba4436fd"
+        },
+        "1175ad5cbb5fd221f295f9503a112befbde60392": {
+          "Hardware/LSM303 breakout board-v12.brd": "6c395af532a69bfd6a384d89ac81d4329133d59acdff7b5b4252beb242315f0b",
+          "Hardware/LSM303 breakout board-v12.sch": "e77ffde3e7c754cd3676ce7ca175a1768d92488aa1c75991af4fc55196d11fe5"
+        },
+        "9f94d42719b5c597c6faf039b30d8ded9644d6db": {
+          "Hardware/SparkFun_Tri_Axis_Accel_Breakout-LIS331.brd": "185ae6ad6e0c155da0c4c1a43315b3e84b19faa19316018c395dc8e0c49b2fc2",
+          "Hardware/SparkFun_Tri_Axis_Accel_Breakout-LIS331.sch": "e73ad248b0a9f91bc22ffbd1b7bdfd9b6bcf0493f88fedae61d1c1f55a08e90e",
+          "Production/SparkFun_Tri_Axis_Accel_Breakout-LIS331_Panel_v12.brd": "62c0037f897add4f8412bde88f59e426db7bcb611005638f17fd56adcfe66a6c"
+        },
+        "a5f587671d761e775864aad88fc55bd919d203dc": {
+          "Hardware/SparkFun_LMD1820x-Breakout-V12.brd": "f4624dc796093138e7db56c0f49e9950b625f0219e64372758bfcff53a25d43f",
+          "Hardware/SparkFun_LMD1820x-Breakout-V12.sch": "f70659040a9afc448eee859af6a831b6564257011d348697b06af8293ccec7e4"
+        },
+        "21aa99546be079bc995c9084e1b8947276985397": {},
+        "05afa047f2324ed06268ded1c27b741c86acedc8": {
+          "TMP235 Rev A.brd": "1e6c22e7232cb343ae791e5fcdcbff80cc1ec298814779c7314a055a181b6c2a",
+          "TMP235 Rev A.sch": "2faec9d78e0fb9e17ddf831c67ab98c63b1715b545c07d78e5f5d264ce0792a8"
+        },
+        "d2e1c4d47918c22910eefd6794f0705f62567c08": {
+          "hardware/ft231x-breakout.brd": "a8063ec9f59ba611bcd13b87be75ab35540a87692c0efb51767d5a75a6515ce5",
+          "hardware/ft231x-breakout.sch": "e6e54fe6948afbe3ac15ea59def583ffbda3234a9fb7884da9362dd565640cd1"
+        },
+        "16f4d8d3e788323f11749103c2cf7a24ee3c521c": {
+          "Adafruit LTC4316.brd": "aca805aebdde98960103a5ab0f78d427623c5aa6fbed71ab9221ea813459fcae",
+          "Adafruit LTC4316.sch": "593d72b5e48225a9fe2e18e60f664272688745d6009a47c1b9a2327fda78d701"
+        },
+        "96068b25fe532944ca196f969728943467d40714": {
+          "Hardware/MAG3110_Breakout.brd": "f979c79878122fa92eec8f20e5cf5574aaa8ca989795838b6103deed7db1d637",
+          "Hardware/MAG3110_Breakout.sch": "fb76e7a2663d338663f7fcc439ee30bbefb48873252a538bf9476932dd6d85c5",
+          "Production/MAG3110_Breakout-Panel-v12.brd": "77072c3f3932a902af3d56ca93fedb5aa1fabd3bdb49722aab2067198e312fad"
+        },
+        "3e07d4ead4e060f03129066e03426ed243d007ec": {
+          "Adafruit AS7331 UV UVA UVB UVC Sensor.brd": "85111a2e5b38dd525c2ca1120bb0c5db8601c585e89964eb28e707acf009b916",
+          "Adafruit AS7331 UV UVA UVB UVC Sensor.sch": "fcb43ea936078a70a6caef44bcb2a8a0208ba84a3834da84e0aef6c99f9ba726"
+        },
+        "3e7a821ad41f3319da72491d1e887c099c428376": {
+          "Hardware/Si4735 Breakout-v10.brd": "a766f28085692c8e6b65fac53e76f5cfc8bb26b6fe25617e813f809a7548f948",
+          "Hardware/Si4735 Breakout-v10.sch": "6ec2ffb5577ff8899ee35f2cb4a82c77f981ee72bfdf13f0083d1815d27bc941"
+        },
+        "520f5e8de72928ab3b5517cc8db37e8aedb6133c": {
+          "Adafruit DS2482S-800 Breakout.brd": "43b3e638e3cf0111551c3bc069cb2bca6e2851b93cf5e2f3f932b47a10139893",
+          "Adafruit DS2482S-800 Breakout.sch": "a0dc4538b1dfae3d696594a4191037a9aa528199eb5d5737b3e3d155128a5df4"
+        },
+        "08b2b02d505451a9ebe4f61e9a3019d8fbb3001f": {
+          "Hardware/Electric_Imp_imp002_Breakout.brd": "770fd9e3d99093d88c937553495656375d351bb28306df9efbcbef67a0b00299",
+          "Hardware/Electric_Imp_imp002_Breakout.sch": "ccf59395544892ce6a0a8d00823a04b6e8a6ca1f16dbb3115cf1b62269fb8fd7",
+          "Production/Electric_Imp_imp002_Breakout-Panel-v10.brd": "f3e20afd9197201ec354633d477102da9a035733165c7ec4bbaf5238af9b18d0"
+        },
+        "fbf992ea2d4b75a3d542096c5980e1a0421aec73": {
+          "Hardware/SparkFun_HMC6343_Breakout.brd": "87e79e00a8f71ae02e3255256ca4000722a8a15b6d10e4f1c345897089e28f36",
+          "Hardware/SparkFun_HMC6343_Breakout.sch": "cc28528e9a158387ccbc73a1eb87aacca92fb5620cd0dd4b8f936caf5ef6262c",
+          "Production/HMC6343-Breakout-Panel-v10.brd": "a6e87596c54f61a486f5b6e2d0c4fb7a9fa141eae487463f353b2c7dfd851533"
+        },
+        "0a167ac8c499cfeb0fd5de0bce803c971a1cc8a9": {
+          "Production/Audio-Sound_Breakout-Panel-v10.brd": "59a2ae0c9925f2c2835595eb138a0018a9eae70b1b88d4424a57b13b178adc13",
+          "hardware/Audio-Sound_Breakout-v10.brd": "f0e1278e96a4db55361bff3bf4306030f15ba0efb199e7c28411266d954d0e54",
+          "hardware/Audio-Sound_Breakout-v10.sch": "561b1d1a6e27a461a764b1d743831d380353fd5a98812b7ad1c832f58b2e73d6"
+        },
+        "d5fc0fc928d6088a98b8ff0acc428731f978a110": {
+          "Adafruit Si5351C 8 Channel TCXO Clock Generator rev B.brd": "6f8b482b72c270a683dd079e0098b26132a76ea3576522d47dc4f2906bfee8af",
+          "Adafruit Si5351C 8 Channel TCXO Clock Generator rev B.sch": "9de96adc1b63f1bc0b182596b2c0c3b3f97e5c09d3ce49b144cc2eb451ecaf82"
+        },
+        "e86ce34b208d4d83c8f4cb945312f6c976704c81": {
+          "Adafruit ENS161 MOX Gas Sensor rev A.brd": "731db81bfcc5a915dea7606028366261cbf5855fd272a9a2fee70fd3790a2693",
+          "Adafruit ENS161 MOX Gas Sensor rev A.sch": "4b32769038e3bb080368273326939ce5ba45a39559d4698e8462c66192e183ce"
+        },
+        "7529ee828f35a16cb1b214a8d67e905764031d7a": {
+          "Adafruit ADT7410 I2C Temperature Sensor.brd": "8a74ebe0091b8dcc615719b59b72fa3c048e3f803d51ed0c014381b7573ccdf9",
+          "Adafruit ADT7410 I2C Temperature Sensor.sch": "91aea6dd05e9d2b6ef3b97419fa1220fd41a7e5d23f812a23fc946403ad3b122",
+          "Adafruit ADT7410 STEMMA QT.brd": "3fa4babad114012c85192eca093bd9ef1e02d62a2ba14b5de3e53bc25f0aaff9",
+          "Adafruit ADT7410 STEMMA QT.sch": "142b40f4fdf2ab0045caaef8e646af0e3c2eb5b3bee5a68093cc3222132d8c53"
+        },
+        "a9569a56fbfb380a23adae0f867d1da971801185": {
+          "Adafruit OPT4048 XYZ Color Sensor.brd": "4451d7faeef3f87acb4279c880263526038904294b3bb610001f894a672f0393",
+          "Adafruit OPT4048 XYZ Color Sensor.sch": "abaaff330e30b1dc0549bdccae679ee5de201ac7fed1a22b7877b2a5847329ad"
+        },
+        "13dce5a5963041d7d7f60492da459e00a96f4344": {
+          "ADXL343 Rev B.brd": "310944d488201c123f34ea9bbfcbbee083423bb093f2bb037cd3b59f3deee591",
+          "ADXL343 Rev B.sch": "8914b549208865182257a379bb148d10218440743f5c21a4919c52c02c5c5be2",
+          "Adafruit ADXL343 STEMMA QT.brd": "0fce811e81158ae6c9f459d94b686b647fe6a567f816b1072f3bb5b1a266ed80",
+          "Adafruit ADXL343 STEMMA QT.sch": "53910d8e8fbcd27c17fc5f9fdb247b112444cd59e477ef02f549b61b39db93d3"
+        },
+        "274138c355638a4b1282ef5aafc4cb650fb32329": {
+          "Adafruit TMF8801 Time of Flight Sensor rev B.brd": "03a182123b1c4fabec6705797fbd9f84c8e4fba6626dcc2b5e1e6b7facd0310f",
+          "Adafruit TMF8801 Time of Flight Sensor rev B.sch": "54d545cba32f032f4fd7b7d4925533efe978a2c667e7b91b84ae36881fd07850"
+        },
+        "653d1bb7c6cf2d9efe381b85ff275bf0feefdb17": {
+          "Adafruit RS232 Pal.brd": "8718489dc93e19944ca749e7599744b31d8354ba46740e002836b0aa80a73dea",
+          "Adafruit RS232 Pal.sch": "3656a7e88096c5e4c10c0bfc024fd4b5081ea9c92e13b0b301c743b44a78c82a"
+        },
+        "525a2aff1484aa23a424b656a5bf022d4b70a36e": {
+          "Adafruit VCNL4020 Proximity and Light Sensor.brd": "2adec0ef09bc9fb51684af79edb52c0a29f6821de56ab3addb574e6667c69aa8",
+          "Adafruit VCNL4020 Proximity and Light Sensor.sch": "fd060fb698a5b08d0f0968eb6eb3690decf055698a37ca82907d042038d604c7"
+        },
+        "2faa308fd111d75ad37b4861f93b4bca551254aa": {
+          "Hardware/SparkFun_VL6180_Breakout.brd": "cb42395e065042391444b8f1c4a75090208085f8474b0353ceeb04da37e1117c",
+          "Hardware/SparkFun_VL6180_Breakout.sch": "cf9509f246897631b536097b0e8244a02585f08baa3daa2a5df0a13f773915fd",
+          "Production/VL6180_Breakout-Panel-v10.brd": "de3456008fb4efeb2bbf8f8d7212452461e6d950424efdfc5b9b56dab7f5e9d0"
+        },
+        "6940d8885472e2e106bd6d25cc586e51ed969df5": {
+          "Hardware/SparkFun_Mono_Audio_Amp-TPA2005D1.brd": "c46ce4fd08a3166abb4d6c71819b26ce707c1d945ba1fe958564ca314f0aac41",
+          "Hardware/SparkFun_Mono_Audio_Amp-TPA2005D1.sch": "231fcb60ba1ffd6e3fb880035ec221ab5092ccd963ca9a2a0e3e25d616c3a981",
+          "Production/Mono_Audio_Amp-TPA2005D1_Panel_v11.brd": "b05fc05c3bf9b9f52f492116607b9264d857db343b4c066037122937c4c9bc12"
+        },
+        "6df204dc531804658d977a4f69bc873b863bb6ac": {
+          "Adafruit TSSP77038 IR Demodulator Breakout.brd": "b394196f82725e438ce3c1eb84dc3d854f4c270c149f974e0841f5642436a18d",
+          "Adafruit TSSP77038 IR Demodulator Breakout.sch": "a0f57d770559de2d949d328d2f27cf866584c56f7f30ef68af9bc27fd7380cd4"
+        },
+        "90fb053f9f53d68abcf899989816d925ec3182c6": {
+          "Hardware/HIH6130_Breakout.brd": "def54ac5577ac4d13d663534d78582328fb18b1928104b0c2606b3c882bd4fd3",
+          "Hardware/HIH6130_Breakout.sch": "57636435b6e26de511bd54646a0b5e76d5112a542cd87d34c3ecbaf4c73c9a8b",
+          "Production Files/HIH6130_Breakout-Panel-v11.brd": "09b5014381031344d3727502ca3d813995921be3d212138cfd120e78727b641c"
+        },
+        "5d475eace8eedf69f1152edd5dc347744d76609f": {
+          "DS1841 rev A.brd": "9b2da042da6ec18fccf489b9b19265b2207a46bdef36b72091cd63b751bf0ea4",
+          "DS1841 rev A.sch": "49ef1b7b79744a997e02e17064ede9eb0bc98f589a414e4ee3877727cf58e070"
+        },
+        "7a19d15939cb776f1931c3b4b38ac35509f06bd3": {
+          "Adafruit TPL5111 Reset Enable Timer.brd": "5469ffa16d557adc3fe37751d980e823c292b7ff933db4f5d915edfb25a39660",
+          "Adafruit TPL5111 Reset Enable Timer.sch": "6cb7b9e1497613ad642e3fa8c6de5f224031c9b3340bc8683559862c3333eebb"
+        },
+        "eb0e211b622dc2ae720daf087e3863146a3e3e17": {
+          "Hardware/CC3000_WiFi_Breakout.brd": "6aad7877de1e30b8f210112d545d3ca17d9cc909e43be0b6609cc9637e9773cf",
+          "Hardware/CC3000_WiFi_Breakout.sch": "87b2831d676dafd7ec3de94a5d5f201a69126ca36d65c7ebaedfd1d17d49a724",
+          "Production Files/CC3000_WiFi_Breakout_Panel_v10.brd": "07042a51e1f19ee3bf989df9450273764e12e480c9dec3a8f879d4511cf0ff53"
+        },
+        "8105e22700e71f254633c947bb89a1d9bafbcb18": {
+          "Adafruit MAX44009 Lux Light Sensor.brd": "8728dd81e6025b0883c0ba0f5dc484620c9cad1e6d269862be2fe970de09426e",
+          "Adafruit MAX44009 Lux Light Sensor.sch": "ab953b27aa7d7722ee0cca69f8d016f99f6aa74119f3ae2538a3c8b0d928bbdf"
+        },
+        "23880074d26df8524399f323e016680ad82dc69f": {
+          "APDS-9960 Rev B.brd": "376704a33485c3789b6c88f80210fb2901654046c8280dbac618343afadc8e0c",
+          "APDS-9960 Rev B.sch": "5b60400a8bbb874f31983f93498d7df232a5f56fa1e25c1a5272e2f8bf918cf6",
+          "Adafruit APDS9960 Proximity Sensor.brd": "0bd352be5b63c8ccb1265c7de0fc54c573801b6ce002e8e19aa5d8aa3a542677",
+          "Adafruit APDS9960 Proximity Sensor.sch": "befc837db03338818c97edc129086cd7fea38d2d1490d991ece4f1a2f11173ab"
+        },
+        "5d456214739128a6fc19903849618996ac3116b8": {
+          "Adafruit TSMP96000 Code Learning IR Breakout.brd": "cf7267f3f02773507de611d0d1ffe84165100fa153288bbe6e3af3811348ed14",
+          "Adafruit TSMP96000 Code Learning IR Breakout.sch": "33d756c16ba2ae29cde2c383421bebcbdc3036e47be6a36232b182aa4a21b3c8"
+        },
+        "e5b0f031b098ac7fdc023499a85d83a08b941e79": {
+          "Hardware/SparkFun_AD5330_Breakout.brd": "2d452e9b5026154783939190905e192e8cb0dca726ea1c263d6eb542733e1f3e",
+          "Hardware/SparkFun_AD5330_Breakout.sch": "ea019d91b894efac7cac6b2f424b75b1b4a9adcda74e736dcb8190ecaee9a704",
+          "Production/AD5330_Breakout-Panel-v12.brd": "4501ab2601f14221132233590cc44c33589c4c35fcff1acd75708890c02e5d65"
+        },
+        "fe518c2ceb334ce962f0a7261ef166f7fe41867d": {
+          "Hardware/BMP085 Breakout-v14.brd": "98a39c373e3c2c176a6503d315c18ffa4caadac9c3cabf12ff43c8f434c2d2c9",
+          "Hardware/BMP085 Breakout-v14.sch": "45205b772e0a65abe6d909b91560a8b9e00e34a688ed2f49ec3808979cd6730f"
+        },
+        "900c418203489887894b71debe1849a6df259c0f": {
+          "Adafruit STSPIN220 Stepper Motor Driver.brd": "bac1581475de057a90a278dbeadd7aba8cc0df6f396fbdecd09bd06c0928e38c",
+          "Adafruit STSPIN220 Stepper Motor Driver.sch": "415fae4356e662691903323861136033042e0f929cfd6e92052b20f645635bde"
+        },
+        "c9880cb4f6baa0265e30cb472d816f04ea348d86": {
+          "Hardware/SparkFun_QRE1113_Line_Sensor_Breakout_Digital.brd": "e0a672c7003eaba2524e3000f64ab2d30c478b346b7562f2aeae9f9cfaead6a6",
+          "Hardware/SparkFun_QRE1113_Line_Sensor_Breakout_Digital.sch": "a74a251ff3c08f7d54da7125fef54d9c06aafc950e0a837785403919334b4ad2",
+          "Production/SparkFun_QRE1113_Line_Sensor_Breakout_Digital_Panel_v12.brd": "1d17e1bf24540744c3a8d099982c40aa12e87e8178af0bd56a0f4349b5783c6b"
+        },
+        "66a56ff8cdb46158dbb87cbe5cc557d7ff14b6e1": {
+          "Adafruit TCS3430 Ambient Tri-Stimulus Color Sensor.brd": "e8b351e9de98ea5dc3c2edd9e5f25f013a4acfe05c3c24cff2eea0e5b7c4d56d",
+          "Adafruit TCS3430 Ambient Tri-Stimulus Color Sensor.sch": "ca5f1220478254f326c1d1b31f056ca0a2359252ca2916c12fb9103c8e7c49a3"
+        },
+        "eb584e823d1e506ff31bf8f8e76e6a0b5fa13176": {
+          "Adafruit LM73100 Ideal Diode Breakout.brd": "f3abf44de03a19922ef722be0eccb6d041af09243ae28b32da3063801916626f",
+          "Adafruit LM73100 Ideal Diode Breakout.sch": "05d297e1832c8f49479c06607cdd71ddbbff4b75332da0de2648fec578484410"
+        },
+        "e99e587a0e0e38b1deaf081639ec0116de6006aa": {
+          "Adafruit QMC5883P Magnetometer.brd": "14957ae9f24cdfc68335e8153988f2f4bd0bb7d16a7e178fe42ad35c8a057157",
+          "Adafruit QMC5883P Magnetometer.sch": "c61363f3be8eab70bfb56d0ae3731616d0baeac3c849fbee9cf8aa92f589a633"
+        },
+        "7ac4d376418c66b9cfffc7b09d1e085368788a7c": {
+          "Adafruit NAU7802 Breakout Rev C.brd": "6a2184d54e4e66ee468c2259fda43d8478590ce30b7daf12af279541ead456c2",
+          "Adafruit NAU7802 Breakout Rev C.sch": "44d65964630b9c15d0d48c5a2ce3f7c3a6f89a1d790c1238a70bc3aba631696c",
+          "Adafruit NAU7802 Breakout.brd": "a9053d169a7468f2fa2b32b4de8de809df42341d89bf639dd641d43fa460500d",
+          "Adafruit NAU7802 Breakout.sch": "1dfed8d2d8afec9fbd02187750a25986490bda36868ee355777726a91083091e"
+        },
+        "ce112ce8a2ad4f7fece2f17de90d2e1153a14a0d": {
+          "AP3429 3.3 Buck rev A.brd": "7bd8c9f0cf2b659eaef389baa376c14ebf2946f2efd8f8719b3a2f33fa3a909f",
+          "AP3429 3.3 Buck rev A.sch": "c5e960cb69c43c38fde7b29cc3c9b228f0caff1e19078048a4a51db7c0e62421"
+        },
+        "0f0fc27bab6c79a684ce17a6ab397f63f98f74bd": {
+          "Adafruit APDS9999 Proximity Light Color Sensor.brd": "b8d2acbc193f93cb42bdd25c8328625fbf937d71b19b83be31e2ba49e2ff4d01",
+          "Adafruit APDS9999 Proximity Light Color Sensor.sch": "0205c6a00ae18d0e41edb66bf95e868d15fa9d6c5699ba466559eb3196031a47"
+        },
+        "e0916a682387a72ec71d3ff626bfbd7ca9a9c0f5": {
+          "Adafruit LT8912B DSI to DVI Converter Rev B.brd": "4e7d043abeabf98992c0c562a823712b76aee07b62d2119a83aad46179db19ac",
+          "Adafruit LT8912B DSI to DVI Converter Rev B.sch": "98f6fd5e91f52f68dcf447bafb886221d55e3378e22deebd0df01a6f7894fd3d"
+        },
+        "d62a2a17f07157d492c9cd14a48fe0efc3f8dbbc": {
+          "Adafruit INA237 Power Monitor PCB.brd": "75561ca68143f5acc0e6eda7f3be92d3379fd70b83fbf4751a1bc05687c8f385",
+          "Adafruit INA237 Power Monitor PCB.sch": "b4fbe1bdc97fba448cce91941f8e4b7fb87f89da9d52844605fc85a9219860f3"
+        },
+        "3165308f9a23535ee0ace7843d7facc22f5181bb": {
+          "Adafruit VEML6075.brd": "89e63a955c76fb8194b100d72c93e0b71f040c348c5d8b1fd4c63b7109ff9a67",
+          "Adafruit VEML6075.sch": "71f24008e5ea7f217ebf5144f9fdcf027d615043246125d4d5cdaaeff487c82c"
+        },
+        "e3918fc6009971fbd5a586d0f3cc652f1a611760": {
+          "Hardware/SparkFun_MP3_Breakout-VS1033D.brd": "831cdc93fa8b64056a00b4f07fc07192039a73e9481766f40b98d5531e83a661",
+          "Hardware/SparkFun_MP3_Breakout-VS1033D.sch": "dc6c7b1da452efab3fb0090604608f651cb9ac469d0c4a053b73cb343c8a9707"
+        },
+        "590c1f0456ccbf6477d14c1ba242aed148eae6fb": {
+          "Hardware/SparkFun_Tri_Axis_Accel_Breakout-H3LIS331DL.brd": "ed5a26f535450658117d6c3b553f719c55aaff0245f0eb359bbd3ea23fb7ec72",
+          "Hardware/SparkFun_Tri_Axis_Accel_Breakout-H3LIS331DL.sch": "a4526b0449bbf0098625a84fdc6b49ce8934ac6e5eb9131e9af0df035b7e8a35",
+          "Production/13826-SparkFun_Tri_Axis_Accel_Breakout-H3LIS331DL_panel.v10.brd": "e937eec2020167ee13ca3893331f55d9c74d210ee091e8124ef924c5b58929cc"
+        },
+        "4456a62a418b1a25ce2500ce0335ab6fe1eceacf": {
+          "Adafruit TLV320DAC3100 I2S DAC.brd": "89eedc64efa6ae153ffb9bb82a75cc548a111cdaef5bed5cd7b74a2f3ae1834a",
+          "Adafruit TLV320DAC3100 I2S DAC.sch": "a2c674c71e6d4e79d8d08e8a2935f54dd02e1f58acd75078d13f6c436794db11"
+        },
+        "54439d5d8feb4152aea897af669a206f2c0a2fe1": {
+          "Hardware/BC127_Breakout.brd": "1eeb42bf96d916dfc71ec8480a8d911ac9d82b4d1c0e32f16e20a67515298488",
+          "Hardware/BC127_Breakout.sch": "78396a754cbf5809d7871b55808d827d47cd654e3cc52caf0ab9dca536e25d40",
+          "Production/BC127_Breakout-Panel-v11.brd": "2c2fe46ab194a64bff86c2551c97d12323d3e33be74b7e88e8869f14ac4a7a5b"
+        },
+        "f7faefb4fd304faa20f5977add138715da4b3f3c": {
+          "Adafruit-Wiz5500-Ethernet-Co-Processor-Breakout-Board.brd": "e70e7ec7cc22e710ca572ae74a829aef12a90c043e5b5b3a50d76e844e35cd3f",
+          "Adafruit-Wiz5500-Ethernet-Co-Processor-Breakout-Board.sch": "8c2cd7a921aa8fc0527500bbc786be74162b4ec272f1ceef578915fce0b138ac"
+        },
+        "3778a458eb5a48f8fab10be27c9621891a34d2aa": {
+          "Hardware/SparkFun_ACS723_Current_Sensor_Breakout.brd": "7b6dbc1ff9c5486d11f7dc5a98027bfcb775303da1d12674fc3fa6f4cec444ef",
+          "Hardware/SparkFun_ACS723_Current_Sensor_Breakout.sch": "9fa2b2a22ddb0509eab9eecf21a600b0838624a684791a86e3fbef8d91e2e678",
+          "Production/13095-SparkFun_ACS723_Current_Sensor_Breakout-panel.v10.brd": "d6449c6dafc06396c691a294dbd9ec83e076c8a0f604cd31a3fbec7d388d83c5"
+        },
+        "d9404e52b2aca0167a5b08b2ba3ddecd239aacb3": {
+          "Production Files/TMP006 Breakout-Panel-v11.brd": "5acd85d745fe1d49ba0894f99b0fc3570aa468d693d4a0ed30e01b3114212e42",
+          "hardware/TMP006 Breakout.brd": "045d947c558657336256e0857ad13476a90604b341483cb7d365f1904a9c978a",
+          "hardware/TMP006 Breakout.sch": "f60119dd8b7c31b5dc732e70ea3674ef42fcb49c7fd5a47aff26f28f52933fc2"
+        },
+        "6293e034e962cd9ccbc718bb12b840d01dd280fa": {
+          "Hardware/SparkFun_Gyro_Breakout-LPY503AL.brd": "092791a556fce67c5b92dbf981b82b2ae9cc7737012d89fcd86856bc9c0ee65b",
+          "Hardware/SparkFun_Gyro_Breakout-LPY503AL.sch": "cd91f7c73091537c021224ae7881ab877059897201d2a442b594361c2159b148"
+        },
+        "2b7efe3d6b5471b647aab0c5e617a2f1e484f903": {
+          "Hardware/SparkFun_Infrared_Proximity_Breakout-VCNL4000.brd": "ff67633ab2a8930d9353ccfd603f67ea2aa58cea41eb77e5daf156d9b3a66935",
+          "Hardware/SparkFun_Infrared_Proximity_Breakout-VCNL4000.sch": "e53b283b5377b77eaf8109cd4446e7013f4422523c2de594a071476575b7122c"
+        },
+        "00ff66e2fff0e07a9204559cc5cd3b0d5799028f": {
+          "Hardware/NCP1402-5V_Breakout.brd": "5fe80afd6ef4b6a2231a9bbbb53cbbaee50677dcc7a692977590c1c02abd0644",
+          "Hardware/NCP1402-5V_Breakout.sch": "81e4a6d4842a2cc67573ba02c7d74c3c6b38bc4ee72ae24c9c1c6cb61678e32c",
+          "Production Files/NCP1402-5V_Breakout-Panel-v10.brd": "37e3f2fede8eb8c316836d73e2329ecf721916fc7ff7a2615d66f2d54cb57142"
+        },
+        "7d9158c4c07b4d11d7ae7d85ccdbe5ac2e10c391": {
+          "Hardware/SparkFun_LS20126-Breakout-v11.brd": "3adcd5b1f72d9e47a0f0efab3fb43366b23113f11f2a8fc945c76236a985b530",
+          "Hardware/SparkFun_LS20126-Breakout-v11.sch": "90bf8c84ee97cfa3c80a0028fe03e08f29f0f013df7d5529c89a92f8c20e344c"
+        },
+        "97a4a9128a247f3f6526d20b2deab9c502e6d48e": {
+          "Hardware/SparkFun_ISL29125_Breakout.brd": "9c40d52b4345d2ebe63d2c04fa8d7a0840c9d0b24488638fa49be35ccec48b09",
+          "Hardware/SparkFun_ISL29125_Breakout.sch": "a5aeaa1cd7d073c1b7701e72ac0614f32e24ba424055140f30bc96d9f9244cb2",
+          "Production/ISL29125_Breakout-Panel-v10.brd": "77fa90c7a3d3d541796e50da8dd9221a62d83186132a9ede291fc8abadf3d9c3"
+        },
+        "4444b42fc47d665fcd6694097690cfbf6c609b43": {
+          "Adafruit HX711 ADC Breakout.brd": "158bde6f472703152b468b128c81ef813c23a9afd2334108cdf277de0651e963",
+          "Adafruit HX711 ADC Breakout.sch": "a7d9aa67ee9f71fd6b4c400d9c5c89b558ee6aa0b6c58107fd816fc4fca5bcc7"
+        },
+        "e146e77404551f1ae0619f6627bcc4435d81b0eb": {
+          "Adafruit AS5600 Magnetic Angle Sensor.brd": "75fb995ef95f4517ba3485d86535f43c094efd8466cd856a4a506356befb7c93",
+          "Adafruit AS5600 Magnetic Angle Sensor.sch": "3ecb9e72007979ec9a86d80a14cd2e71aa337d27c32d11f4262c1d72bf71496f"
+        },
+        "e330459795e7a05b63107fdf66340e42b33b1c33": {
+          "Hardware/SparkFun_TEMT6000_Breakout-v12.brd": "5f9db816deeb6b63a45ec8972c6280e5e6b5bbc061b9841241044e8b244ea745",
+          "Hardware/SparkFun_TEMT6000_Breakout-v12.sch": "3befb45e72d50824b2f8e9a28cb90c83904637b3ebb811f744622b9794754fd1",
+          "Production/SparkFun_TEMT6000_Breakout-Panel-v12.brd": "35922b4f6f402d55bfdaaa7fbd57da1da62145ae6aab94e1c362065c87b780df"
+        },
+        "413630bb6ecc897e58fd5c60a93d403bf603f7ce": {
+          "Production Files/ADXL377 Breakout-Panel-v10.brd": "aec7d30bfeced2ecce2f4f5c50ae3f499bbd778d2d0763bbe85ca3d5bd8831c8",
+          "hardware/ADXL377 Breakout.brd": "864a9f3941172d151b8a8651d6a7c3a008672c023a649dc88b8b2bf5259e8f9c",
+          "hardware/ADXL377 Breakout.sch": "7d85a3a6da5b0e99864c667b99cd9114ef6a027ba4a0dbae28cd508266e11957"
+        },
+        "2cb43e92b39950b2a3431f76c197c378cac2ba3e": {
+          "Adafruit VCNL4030 Proximity and Lux Breakout.brd": "c4d0248cd2608d44f18d6b12aac55ec99734d282d034b9a63e62cccb39893085",
+          "Adafruit VCNL4030 Proximity and Lux Breakout.sch": "53cdf58ff1535478227eec1dea11772df6bcdf3da6e5691dd4fda9a6cd2176ae"
+        },
+        "b9eeb74cd3d047db6354b2b9f4fa5676c20b3bc9": {
+          "Adafruit DAC7578P Breakout.brd": "922d65f912d8a4faff167ce5e1bc7184021036a1fc12ec07b3e3e4ffe8041e4c",
+          "Adafruit DAC7578P Breakout.sch": "3c7b91a2dee33cdd6741d6985938f9da00e8059459641689bf4ace4912a745f8"
+        },
+        "b796c6e98ecc7bddd24d97c2ce9e553dbf0edf7c": {
+          "Adafruit ADS7830 Breakout PCB.brd": "a5f2ada28d17e96535dd3feb708e814404966f7c631535775aff3d882636c35e",
+          "Adafruit ADS7830 Breakout PCB.sch": "d06332b5aa6e26908dedeeb5e807cdbb3efbda6c19f60d2f398c82f385654479"
+        },
+        "ac6d36b847c8deccd64395a4eedd6284745f79a2": {
+          "Hardware/SparkFun_XMega100_Breakout.brd": "9176739f61e5255b1a002d56c025616421a9731da82aa27a5f16590f79369946",
+          "Hardware/SparkFun_XMega100_Breakout.sch": "52312135b5a4d1ca7cd40df4cfb449d0c0c160228f6ad18a57c750d26ba29f40"
+        },
+        "3a099ee3de341bfaf089d7f314380e825b3ae35e": {
+          "Adafruit_LSM303AGR.brd": "9e4e8f4c25a8cdc2f8bb6cd137884f7ac3b3fc2137ef8bc276b28c3da9d1f2a2",
+          "Adafruit_LSM303AGR.sch": "ee5b49e3cde73fd1596dabeff17c934013b1c6f97a01f6675d17b238b02db7b8"
+        },
+        "22344d31a03233e4ea5ad2a805c65f5a140c4dda": {
+          "Hardware/LP55231_breakout.brd": "db51e5a97b85f7a35ce05a0a643947c9fce55d971f02a17c3887a7f39d8ca5dc",
+          "Hardware/LP55231_breakout.sch": "9d82f293acca684527aa6fe1bdd530d6672c6846242196f91b0c2c1a4d337c15"
+        },
+        "c538e5fd9950a652d65cf40744e51a227d458ab2": {
+          "Adafruit TPS61169 Constant Current Boost Converter LED Driver.brd": "22622f6e0128bcb354970bcd1f5d957a282319632c4b21763f3e3a8d3ad35095",
+          "Adafruit TPS61169 Constant Current Boost Converter LED Driver.sch": "ff47770a3707bab19912902bb9874639dac18628e6445128d2aaea7655066b89"
+        },
+        "59a85587537e4fc45d4ad3c78782bf165ba9caac": {
+          "Hardware/ADXL362_BOB.brd": "d09bcd9b3f5fb96fd6b279078b6b5690e303aea894f37246e88407defeeb6949",
+          "Hardware/ADXL362_BOB.sch": "262e1630e12ecce9eb104d25ffb46801346bfe350f72d1b9b5325698809ac5a1",
+          "Production Files/ADXL362_BOB_Panel_v10.brd": "3c137799163146664a04f5d01db349ed41b90f3d0114f4be8d10df326437d0c9"
+        },
+        "c60d22fcea9ab0bd4546568f17f86778c527f78b": {
+          "Hardware/SparkFun_FT245-Breakout.brd": "ad5c5191784e9dd33c83d5532bc53c4abeb86d5bcf97560dc7c0df12093fdc16",
+          "Hardware/SparkFun_FT245-Breakout.sch": "1e6b43ba2185f107e277f20714ecdd3ec7b2b1f3865f691bb5e59e750ebd08ec"
+        },
+        "2849d3f53a830cc519669ee8ff21a1bdaf5079ff": {
+          "Production/SN74HC165 Shift-In Breakout-Panel-v12.brd": "3f22ca957c50c0443864325f81cd792fd4fcc7693494f9d6c1f472a7aaffae6a",
+          "Production/SN74HC165_Shift-In_Breakout_Panel-v11b.brd": "41305a5c66d76d990038db29a1af45919b0181c4ca0449035a24a8c8aaddf097",
+          "hardware/SN74HC165 Shift-In Breakout-v12.brd": "d6c0bdde344144984c7dc893428ad5bc5a68858551f3656021ca07335ece55e0",
+          "hardware/SN74HC165 Shift-In Breakout-v12.sch": "372a18044817536685c488e90253e40c7c8aee18fde0a1c1fd1fa39642b8e2f4"
+        },
+        "b24cb0fffe4bd48439c44565f2e086876f0483c0": {
+          "Adaruit ICM20649.brd": "200a6b874a053303b54790ad2a4c2b3a2402fda018baa0e897463395be84f08a",
+          "Adaruit ICM20649.sch": "2940005838d5ad040fa4c1b775e60ec99318a60ac6e3b2b3fcc5120dc6de0eda"
+        },
+        "e5f5c9827493216cb48484b1215ecde2911bbd31": {
+          "Production Files/ADXL337 Breakout-Panel-v10.brd": "9508e3eec91f982a3a214c0623df3844d6f4e6e4dd0276fd3ed967135dcc88b9",
+          "hardware/ADXL337 Breakout.brd": "258b90cfefc592eaa967e42ac1a873e7dc8173c63f6460e9b2eb5e7de115b34a",
+          "hardware/ADXL337 Breakout.sch": "ea0099987c79220abd0f9758f6f115133e3ca1afe476ffbeb73a098decc4a109"
+        },
+        "5ab799b4d7e741a6ab517371b4636cf3197bda8c": {
+          "Hardware/SparkFun_LSM303C_6_DOF_IMU_Breakout.brd": "c724dbdc61d9428c73645dc5508a7ff979701efed505b6cd9e55683b5bbb8341",
+          "Hardware/SparkFun_LSM303C_6_DOF_IMU_Breakout.sch": "36debf8a94801dfc7501589d81bdc8fca798f4e998b3cd96e5d13f10c8de2748",
+          "Production/SparkFun_LSM303C_6_DOF_IMU_Breakout_Panel_v10.brd": "579c552f61a98ec145e259779b97c1ea3917c1cf055d0f02570e60b703df8061"
+        }
+      }
+    }
+  },
+  "rejected": [
+    {
+      "repo": "adafruit/Adafruit-HDC1008-Breakout-PCB",
+      "reason": "hardware license not confirmed"
+    },
+    {
+      "repo": "sparkfun/MP3_Breakout-VS1063",
+      "reason": "overlap: files"
+    },
+    {
+      "repo": "adafruit/Adafruit-TMC2209-Breakout-PCB",
+      "reason": "structural limits"
+    },
+    {
+      "repo": "adafruit/Adafruit-IS31FL3741-PCB",
+      "reason": "structural limits"
+    },
+    {
+      "repo": "adafruit/Adafruit-HDC3021-Precision-Temperature-Humidity-Sensor-PCB",
+      "reason": "structural limits"
+    },
+    {
+      "repo": "adafruit/Adafruit-TMP117-PCB",
+      "reason": "structural limits"
+    },
+    {
+      "repo": "adafruit/Adafruit-MCP3421-18-Bit-ADC-PCB",
+      "reason": "structural limits"
+    },
+    {
+      "repo": "sparkfun/ML8511_Breakout",
+      "reason": "structural limits"
+    },
+    {
+      "repo": "adafruit/Adafruit-ATECC608-PCB",
+      "reason": "structural limits"
+    },
+    {
+      "repo": "sparkfun/AT42QT1010_Capacitive_Touch_Breakout",
+      "reason": "hardware license not confirmed"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p01",
+      "repo": "adafruit/Adafruit-ENS160-PCB",
+      "stem": "Adafruit ENS160",
+      "commit": "70109a844d554d955433ffba0b05acc497bd77d5",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "319d91d23169d4943d5e9f14e89d431109d3f20a45e58386972056ade192207b",
+          "url": "https://github.com/adafruit/Adafruit-ENS160-PCB/blob/70109a844d554d955433ffba0b05acc497bd77d5/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-ENS160-PCB/blob/70109a844d554d955433ffba0b05acc497bd77d5/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit ENS160.sch",
+          "sha256": "0cdd843ff52ebd411a2ebc346bf4506feb04d319c8259ea8f72ce8fab4af8381",
+          "url": "https://github.com/adafruit/Adafruit-ENS160-PCB/blob/70109a844d554d955433ffba0b05acc497bd77d5/Adafruit%20ENS160.sch"
+        },
+        "brd": {
+          "path": "Adafruit ENS160.brd",
+          "sha256": "7d25dd033c86e786d2ebbef0de3d52451e0bb83af755d8f0e9fe386403492ace",
+          "url": "https://github.com/adafruit/Adafruit-ENS160-PCB/blob/70109a844d554d955433ffba0b05acc497bd77d5/Adafruit%20ENS160.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 17,
+        "rcRefs": 8,
+        "icRefs": 1,
+        "signals": 13,
+        "eligible": 7
+      }
+    },
+    {
+      "id": "p02",
+      "repo": "adafruit/Adafruit-OV5640-Camera-Breakout-PCB",
+      "stem": "Adafruit OV5640 Breakout",
+      "commit": "6eba49749bf953b8e4c8abfd61bd996d184dc0c7",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "6bac9767c8cb03dcc8561fad966432c3533e24bdfec812f8d59bec051a6b12bf",
+          "url": "https://github.com/adafruit/Adafruit-OV5640-Camera-Breakout-PCB/blob/6eba49749bf953b8e4c8abfd61bd996d184dc0c7/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-OV5640-Camera-Breakout-PCB/blob/6eba49749bf953b8e4c8abfd61bd996d184dc0c7/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit OV5640 Breakout.sch",
+          "sha256": "86d35aa255a6dc652c45c96332cf8db559b559ca77f2cac6e9d25fd48de3c1e2",
+          "url": "https://github.com/adafruit/Adafruit-OV5640-Camera-Breakout-PCB/blob/6eba49749bf953b8e4c8abfd61bd996d184dc0c7/Adafruit%20OV5640%20Breakout.sch"
+        },
+        "brd": {
+          "path": "Adafruit OV5640 Breakout.brd",
+          "sha256": "4d9974648d7d674d63789c9f418c59c443f8a9c8ebef095125e72552883bb24c",
+          "url": "https://github.com/adafruit/Adafruit-OV5640-Camera-Breakout-PCB/blob/6eba49749bf953b8e4c8abfd61bd996d184dc0c7/Adafruit%20OV5640%20Breakout.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 30,
+        "rcRefs": 18,
+        "icRefs": 2,
+        "signals": 29,
+        "eligible": 18
+      }
+    },
+    {
+      "id": "p03",
+      "repo": "adafruit/Adafruit-STMPE610-Breakout-PCB",
+      "stem": "Adafruit STMPE610",
+      "commit": "8cf4f3cc9aaa31c6f5b90e661fa7ba99559052bb",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "3827f67774829c494a3bbe34475131cc64fd991af0e94d3e7de42135fbfafd3f",
+          "url": "https://github.com/adafruit/Adafruit-STMPE610-Breakout-PCB/blob/8cf4f3cc9aaa31c6f5b90e661fa7ba99559052bb/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89",
+          "url": "https://github.com/adafruit/Adafruit-STMPE610-Breakout-PCB/blob/8cf4f3cc9aaa31c6f5b90e661fa7ba99559052bb/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit STMPE610.sch",
+          "sha256": "345815802bcdb2b61a55bc69b1fadbb33e7ca4fb24c7300e3c54635f6ad0f877",
+          "url": "https://github.com/adafruit/Adafruit-STMPE610-Breakout-PCB/blob/8cf4f3cc9aaa31c6f5b90e661fa7ba99559052bb/Adafruit%20STMPE610.sch"
+        },
+        "brd": {
+          "path": "Adafruit STMPE610.brd",
+          "sha256": "1803910a380b6bfc1524213f584b8655d033f69b824f71a057ddbc7c586a4ada",
+          "url": "https://github.com/adafruit/Adafruit-STMPE610-Breakout-PCB/blob/8cf4f3cc9aaa31c6f5b90e661fa7ba99559052bb/Adafruit%20STMPE610.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 17,
+        "rcRefs": 8,
+        "icRefs": 2,
+        "signals": 18,
+        "eligible": 8
+      }
+    },
+    {
+      "id": "p04",
+      "repo": "adafruit/Adafruit-MMC5603-PCB",
+      "stem": "MMC56x3 rev A",
+      "commit": "fb9a564eb11939578643054a859481408a64a868",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "219ec4332bfe86a64b72b70138923418c895b5a69b1f8ee9b72a0d0088c969de",
+          "url": "https://github.com/adafruit/Adafruit-MMC5603-PCB/blob/fb9a564eb11939578643054a859481408a64a868/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-MMC5603-PCB/blob/fb9a564eb11939578643054a859481408a64a868/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "MMC56x3 rev A.sch",
+          "sha256": "b4a8d90aed47eee37a4c001f66bc3fa3363f1cb45666218007004da0cb42453b",
+          "url": "https://github.com/adafruit/Adafruit-MMC5603-PCB/blob/fb9a564eb11939578643054a859481408a64a868/MMC56x3%20rev%20A.sch"
+        },
+        "brd": {
+          "path": "MMC56x3 rev A.brd",
+          "sha256": "6bc97e261a0cf86b269a742102c7f62b7f9105b3a2d4fc062a88819f66f162e8",
+          "url": "https://github.com/adafruit/Adafruit-MMC5603-PCB/blob/fb9a564eb11939578643054a859481408a64a868/MMC56x3%20rev%20A.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 13,
+        "rcRefs": 6,
+        "icRefs": 1,
+        "signals": 8,
+        "eligible": 5
+      }
+    },
+    {
+      "id": "p05",
+      "repo": "adafruit/Adafruit-Si1145-Light-Sensor-PCB",
+      "stem": "Adafruit Si1145 Breakout",
+      "commit": "af029f1447d85573ee78fc2c6ac3f4fef360cd97",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "d1f9d1402e0f7c1a66156511501290fade699ade95c4e18e53746df7753e25c6",
+          "url": "https://github.com/adafruit/Adafruit-Si1145-Light-Sensor-PCB/blob/af029f1447d85573ee78fc2c6ac3f4fef360cd97/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89",
+          "url": "https://github.com/adafruit/Adafruit-Si1145-Light-Sensor-PCB/blob/af029f1447d85573ee78fc2c6ac3f4fef360cd97/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit Si1145 Breakout.sch",
+          "sha256": "be1a83921acfc004dcca9acd1658e13df5af432bdd17331331df2ad382f9fb38",
+          "url": "https://github.com/adafruit/Adafruit-Si1145-Light-Sensor-PCB/blob/af029f1447d85573ee78fc2c6ac3f4fef360cd97/Adafruit%20Si1145%20Breakout.sch"
+        },
+        "brd": {
+          "path": "Adafruit Si1145 Breakout.brd",
+          "sha256": "0e843c035734b15b4adb254e0db142be69132870b3adbc3b9c8b7c0ac0cf3897",
+          "url": "https://github.com/adafruit/Adafruit-Si1145-Light-Sensor-PCB/blob/af029f1447d85573ee78fc2c6ac3f4fef360cd97/Adafruit%20Si1145%20Breakout.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 12,
+        "rcRefs": 7,
+        "icRefs": 2,
+        "signals": 9,
+        "eligible": 7
+      }
+    },
+    {
+      "id": "p06",
+      "repo": "adafruit/Adafruit-MAX4466-Electret-Mic-Amplifier-PCBs",
+      "stem": "Adafruit MAX4466 Mic Amp",
+      "commit": "04f6f23f995a4a0c8b944c07b2d74d602898c528",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "1df0b61dddff82068b11ca8c5d609b18189209e898eab1a3e599d9eee8bb2d57",
+          "url": "https://github.com/adafruit/Adafruit-MAX4466-Electret-Mic-Amplifier-PCBs/blob/04f6f23f995a4a0c8b944c07b2d74d602898c528/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89",
+          "url": "https://github.com/adafruit/Adafruit-MAX4466-Electret-Mic-Amplifier-PCBs/blob/04f6f23f995a4a0c8b944c07b2d74d602898c528/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit MAX4466 Mic Amp.sch",
+          "sha256": "70ae137d59d8a0ed4c7fba35df5549f882f9fdc4a5460ace345c0b8b7bceea20",
+          "url": "https://github.com/adafruit/Adafruit-MAX4466-Electret-Mic-Amplifier-PCBs/blob/04f6f23f995a4a0c8b944c07b2d74d602898c528/Adafruit%20MAX4466%20Mic%20Amp.sch"
+        },
+        "brd": {
+          "path": "Adafruit MAX4466 Mic Amp.brd",
+          "sha256": "227be8cd74544c4b2c4ab8508931ec2b849cdebf56dfcb59ea1f73af5f2268c9",
+          "url": "https://github.com/adafruit/Adafruit-MAX4466-Electret-Mic-Amplifier-PCBs/blob/04f6f23f995a4a0c8b944c07b2d74d602898c528/Adafruit%20MAX4466%20Mic%20Amp.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 16,
+        "rcRefs": 10,
+        "icRefs": 1,
+        "signals": 11,
+        "eligible": 10
+      }
+    },
+    {
+      "id": "p07",
+      "repo": "adafruit/Adafruit-EMC2101-PCB",
+      "stem": "Adafruit_EMC2101",
+      "commit": "3d1c2ca4c2ecfb430e67ed098780de451e5c5c6b",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "31ca27b87a1c694e710939d9d26a207c76424a81837ad0bb54b4b5b9a7824fa0",
+          "url": "https://github.com/adafruit/Adafruit-EMC2101-PCB/blob/3d1c2ca4c2ecfb430e67ed098780de451e5c5c6b/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-EMC2101-PCB/blob/3d1c2ca4c2ecfb430e67ed098780de451e5c5c6b/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit_EMC2101.sch",
+          "sha256": "770d5658d981e726047ab978627882f411d5d10382b8138df1cf3f53851345a3",
+          "url": "https://github.com/adafruit/Adafruit-EMC2101-PCB/blob/3d1c2ca4c2ecfb430e67ed098780de451e5c5c6b/Adafruit_EMC2101.sch"
+        },
+        "brd": {
+          "path": "Adafruit_EMC2101.brd",
+          "sha256": "9f910ca3a298bd84e6464e9490750d2a011dfa7849094adff64c65b0d56e5f05",
+          "url": "https://github.com/adafruit/Adafruit-EMC2101-PCB/blob/3d1c2ca4c2ecfb430e67ed098780de451e5c5c6b/Adafruit_EMC2101.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 14,
+        "rcRefs": 5,
+        "icRefs": 1,
+        "signals": 12,
+        "eligible": 4
+      }
+    },
+    {
+      "id": "p08",
+      "repo": "adafruit/Adafruit-ADS7128-8-Channel-ADC-and-GPIO-Expander-PCB",
+      "stem": "Adafruit ADS7128 8-Channel ADC and GPIO Expander",
+      "commit": "ecc6fd2b2e97ae7e0e1799c3c15e738a79b1287c",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "96cb5a1248c839725bba0a86e8ea9db8fec3c755716fc7cf22e861516a57f2c3",
+          "url": "https://github.com/adafruit/Adafruit-ADS7128-8-Channel-ADC-and-GPIO-Expander-PCB/blob/ecc6fd2b2e97ae7e0e1799c3c15e738a79b1287c/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-ADS7128-8-Channel-ADC-and-GPIO-Expander-PCB/blob/ecc6fd2b2e97ae7e0e1799c3c15e738a79b1287c/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit ADS7128 8-Channel ADC and GPIO Expander.sch",
+          "sha256": "0caafc5f2a82accec1ddcd789be2f3abe3d52394fa2d407b59039248398b1ff3",
+          "url": "https://github.com/adafruit/Adafruit-ADS7128-8-Channel-ADC-and-GPIO-Expander-PCB/blob/ecc6fd2b2e97ae7e0e1799c3c15e738a79b1287c/Adafruit%20ADS7128%208-Channel%20ADC%20and%20GPIO%20Expander.sch"
+        },
+        "brd": {
+          "path": "Adafruit ADS7128 8-Channel ADC and GPIO Expander.brd",
+          "sha256": "0e7b207298b736df652413b06d7e31a9bd38918d05259275ef048e20d1747e0d",
+          "url": "https://github.com/adafruit/Adafruit-ADS7128-8-Channel-ADC-and-GPIO-Expander-PCB/blob/ecc6fd2b2e97ae7e0e1799c3c15e738a79b1287c/Adafruit%20ADS7128%208-Channel%20ADC%20and%20GPIO%20Expander.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 19,
+        "rcRefs": 9,
+        "icRefs": 1,
+        "signals": 20,
+        "eligible": 8
+      }
+    },
+    {
+      "id": "p09",
+      "repo": "adafruit/Adafruit-MSA301-PCB",
+      "stem": "Adafruit MSA301",
+      "commit": "6fd7751ab149341ddc0e2d8655ea350c98f764eb",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "84659d1174ed9d63fd8d429bd582b11cec82bc55a593775379a86e177a431090",
+          "url": "https://github.com/adafruit/Adafruit-MSA301-PCB/blob/6fd7751ab149341ddc0e2d8655ea350c98f764eb/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-MSA301-PCB/blob/6fd7751ab149341ddc0e2d8655ea350c98f764eb/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit MSA301.sch",
+          "sha256": "318ef6ed9344ada1b94d6c5ce434fa8d475b6ad0e3f1b90b208c16c3439e3344",
+          "url": "https://github.com/adafruit/Adafruit-MSA301-PCB/blob/6fd7751ab149341ddc0e2d8655ea350c98f764eb/Adafruit%20MSA301.sch"
+        },
+        "brd": {
+          "path": "Adafruit MSA301.brd",
+          "sha256": "c173f9ea4ce6ed7790ddc067721d05e3dcfb75b1ef9c9d0905a2f92700bc034a",
+          "url": "https://github.com/adafruit/Adafruit-MSA301-PCB/blob/6fd7751ab149341ddc0e2d8655ea350c98f764eb/Adafruit%20MSA301.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 12,
+        "rcRefs": 5,
+        "icRefs": 2,
+        "signals": 9,
+        "eligible": 4
+      }
+    },
+    {
+      "id": "p10",
+      "repo": "adafruit/Adafruit-AMG8833-Breakout-PCB",
+      "stem": "AMG8833_REV-B",
+      "commit": "3e5dd5f7bc0ed9e6ca07226eaa56b04bbe408489",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "d2739b737165d79491c1d9141ab13096bf672838a37f1da88b9309f218ea6da5",
+          "url": "https://github.com/adafruit/Adafruit-AMG8833-Breakout-PCB/blob/3e5dd5f7bc0ed9e6ca07226eaa56b04bbe408489/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89",
+          "url": "https://github.com/adafruit/Adafruit-AMG8833-Breakout-PCB/blob/3e5dd5f7bc0ed9e6ca07226eaa56b04bbe408489/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "AMG8833_REV-B.sch",
+          "sha256": "4c77de51c4bd215bb10099ed74f0b9a76d50c57e0fbee7c52332e0487fda70f0",
+          "url": "https://github.com/adafruit/Adafruit-AMG8833-Breakout-PCB/blob/3e5dd5f7bc0ed9e6ca07226eaa56b04bbe408489/AMG8833_REV-B.sch"
+        },
+        "brd": {
+          "path": "AMG8833_REV-B.brd",
+          "sha256": "37ca1e735694f0545ac6b836a7aa5bf15d6dc7d1785bc7a3e7b77a349c7d1073",
+          "url": "https://github.com/adafruit/Adafruit-AMG8833-Breakout-PCB/blob/3e5dd5f7bc0ed9e6ca07226eaa56b04bbe408489/AMG8833_REV-B.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 19,
+        "rcRefs": 13,
+        "icRefs": 2,
+        "signals": 12,
+        "eligible": 13
+      }
+    },
+    {
+      "id": "p11",
+      "repo": "adafruit/Adafruit-TLV493D-PCB",
+      "stem": "Adafruit_TLV493D",
+      "commit": "2450d66eef51807f25f6ce598fa7aa9f95d588aa",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "7baec3ae21b1ab2c0558572c80f409588c47e44e24bd4e067cb025fd6c525ccd",
+          "url": "https://github.com/adafruit/Adafruit-TLV493D-PCB/blob/2450d66eef51807f25f6ce598fa7aa9f95d588aa/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-TLV493D-PCB/blob/2450d66eef51807f25f6ce598fa7aa9f95d588aa/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit_TLV493D.sch",
+          "sha256": "869ab980f3132b24d2bda798748b8a397cb85621f1d9107bf7467c14f5ee6449",
+          "url": "https://github.com/adafruit/Adafruit-TLV493D-PCB/blob/2450d66eef51807f25f6ce598fa7aa9f95d588aa/Adafruit_TLV493D.sch"
+        },
+        "brd": {
+          "path": "Adafruit_TLV493D.brd",
+          "sha256": "2746bb3b5c85538c2fca187f6f086cd1b9419cfe95706e36d528a1f53cfa62fb",
+          "url": "https://github.com/adafruit/Adafruit-TLV493D-PCB/blob/2450d66eef51807f25f6ce598fa7aa9f95d588aa/Adafruit_TLV493D.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 12,
+        "rcRefs": 5,
+        "icRefs": 2,
+        "signals": 8,
+        "eligible": 4
+      }
+    },
+    {
+      "id": "p12",
+      "repo": "adafruit/Adafruit-TCA8418-PCB",
+      "stem": "Adafruit TCA8418",
+      "commit": "e64ed84dd0fe144759e9d8ceb556d54c9df4e8c0",
+      "public": true,
+      "fork": false,
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "readme": {
+          "path": "README.md",
+          "sha256": "eced87b0ceee2ca655acf4d374c53c60d2467b5bde23b00095b4ac4c09a5b90c",
+          "url": "https://github.com/adafruit/Adafruit-TCA8418-PCB/blob/e64ed84dd0fe144759e9d8ceb556d54c9df4e8c0/README.md"
+        },
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-TCA8418-PCB/blob/e64ed84dd0fe144759e9d8ceb556d54c9df4e8c0/license.txt"
+        }
+      },
+      "files": {
+        "sch": {
+          "path": "Adafruit TCA8418.sch",
+          "sha256": "f597df58487a0f98d8e17dd11d9b7742868e70143e0fa2cafe63c270d8a23cd0",
+          "url": "https://github.com/adafruit/Adafruit-TCA8418-PCB/blob/e64ed84dd0fe144759e9d8ceb556d54c9df4e8c0/Adafruit%20TCA8418.sch"
+        },
+        "brd": {
+          "path": "Adafruit TCA8418.brd",
+          "sha256": "f232ca55fad6d9bfb669ae39d04d351f0d8bf8046246ceb837100f746841a7eb",
+          "url": "https://github.com/adafruit/Adafruit-TCA8418-PCB/blob/e64ed84dd0fe144759e9d8ceb556d54c9df4e8c0/Adafruit%20TCA8418.brd"
+        }
+      },
+      "structure": {
+        "connectedRefs": 16,
+        "rcRefs": 7,
+        "icRefs": 2,
+        "signals": 29,
+        "eligible": 6
+      }
+    }
+  ]
+}
