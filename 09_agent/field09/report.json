@@ -1,0 +1,8846 @@
+{
+ "version": 1,
+ "model": "gpt-6.2-sol",
+ "effort": "medium",
+ "plan": "83dcd34ea777b61279b037ee3727a0c1ebd29fbab25efca84a208a02c649cd95",
+ "predictions": "cc3355a831c84d9d8e15ed30349a7dc14081890e7da5a97a64d467702799fef3",
+ "freeze": {
+  "../../src/lce_specguard/branch_checks.py": "2a2e58d0fa9f08c0862fe05199b0dc201c6d28a1ad8c8f599f4f07cc96a34a1e",
+  "../../src/lce_specguard/field_constraints.py": "ed5b4db9b206996694d88e55ec7d6f45de971cad919bb0ca11123b6add55b895",
+  "../graph09/reason72.py": "72becb8bc93536ec63a899ce58469ac0ab3a047ab7d81984df08910daf85767d",
+  "blind.py": "65bf348e23bdcdc95be28cc3556a7970a2cf5c8c59667d972ae052f4e276065b",
+  "field_facts.py": "6c58a1fcdff8ff29888e12ce71e55dc9c53139d17e615370304829a8642c7572",
+  "field_repair.py": "63b0e907cb5b440fd0c7b6166ad1b1238ef4a808742db5229fa5e1bc61367dfe",
+  "field_request.py": "9764152f9b1f2a42e2a3addd776dc71a0120bc0a54d1c2feda4e83ecba7af1dc",
+  "field_run.py": "17b7f820cc052b5b1a254d8fbbdc5b781791e0978b76c4d7bfb98e5928567d8b",
+  "protocol.md": "b17ba3e5f8a4503b792e8a15100b1451fd7dbe7c61a3ee5fae9ac706a2542357",
+  "sources.json": "6556f4caaa15fd5429694e9fdbec4d9485b055edccf54bf6faf63f30e84c6417",
+  "sources.py": "1ca25a1832b5a01609fd862d11f9ad8feb40f15becda0983b51b001a4035c03c"
+ },
+ "rates": {
+  "input": "2",
+  "output": "10",
+  "cached": "0.10",
+  "write30m": "2.50"
+ },
+ "summary": {
+  "main": {
+   "raw": {
+    "n": 130,
+    "normal": 30,
+    "defects": 100,
+    "invalid": 0,
+    "correct": 117,
+    "hits": 91,
+    "falseAlerts": 4,
+    "sites": 140,
+    "reportedSites": 136,
+    "siteHits": 114,
+    "anyRight": 85,
+    "exactSets": 66
+   },
+   "final": {
+    "n": 130,
+    "normal": 30,
+    "defects": 100,
+    "invalid": 0,
+    "correct": 112,
+    "hits": 86,
+    "falseAlerts": 4,
+    "sites": 140,
+    "reportedSites": 127,
+    "siteHits": 110,
+    "anyRight": 82,
+    "exactSets": 64,
+    "written": 46,
+    "fullyRestored": 37,
+    "misrepair": 9,
+    "review": 50
+   }
+  },
+  "residual": {
+   "raw": {
+    "n": 30,
+    "normal": 10,
+    "defects": 20,
+    "invalid": 0,
+    "correct": 28,
+    "hits": 19,
+    "falseAlerts": 1,
+    "sites": 20,
+    "reportedSites": 22,
+    "siteHits": 19,
+    "anyRight": 19,
+    "exactSets": 17
+   },
+   "final": {
+    "n": 30,
+    "normal": 10,
+    "defects": 20,
+    "invalid": 0,
+    "correct": 28,
+    "hits": 19,
+    "falseAlerts": 1,
+    "sites": 20,
+    "reportedSites": 21,
+    "siteHits": 18,
+    "anyRight": 18,
+    "exactSets": 17,
+    "written": 12,
+    "fullyRestored": 12,
+    "misrepair": 0,
+    "review": 8
+   }
+  }
+ },
+ "details": {
+  "accuracy": 0.861538,
+  "byBoard": {
+   "p01": {
+    "accuracy": 0.846154,
+    "collateral": 0,
+    "correct": 11,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 0,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "normalWrites": 0,
+     "partial": 0,
+     "remainingSites": 0,
+     "written": 0
+    },
+    "exactSets": 7,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": 0.0,
+    "fixedSites": 11,
+    "fullyRestored": 7,
+    "hits": 8,
+    "invalidWrites": 0,
+    "misrepair": 1,
+    "n": 13,
+    "normal": 3,
+    "normalWrites": 0,
+    "partial": 1,
+    "recall": 0.8,
+    "remainingSites": 1,
+    "reportedSites": 11,
+    "restorationRate": 0.7,
+    "review": 1,
+    "siteHits": 11,
+    "sitePrecision": 1.0,
+    "siteRecall": 0.785714,
+    "sites": 14,
+    "written": 8
+   },
+   "p02": {
+    "accuracy": 0.846154,
+    "collateral": 0,
+    "correct": 11,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 4,
+     "fullyRestored": 1,
+     "invalidWrites": 0,
+     "misrepair": 3,
+     "normalWrites": 0,
+     "partial": 3,
+     "remainingSites": 3,
+     "written": 4
+    },
+    "exactSets": 4,
+    "failed": 0,
+    "falseAlerts": 2,
+    "falsePositiveRate": 0.666667,
+    "fixedSites": 3,
+    "fullyRestored": 2,
+    "hits": 10,
+    "invalidWrites": 0,
+    "misrepair": 0,
+    "n": 13,
+    "normal": 3,
+    "normalWrites": 0,
+    "partial": 0,
+    "recall": 1.0,
+    "remainingSites": 0,
+    "reportedSites": 18,
+    "restorationRate": 0.2,
+    "review": 10,
+    "siteHits": 10,
+    "sitePrecision": 0.555556,
+    "siteRecall": 0.714286,
+    "sites": 14,
+    "written": 2
+   },
+   "p03": {
+    "accuracy": 0.846154,
+    "collateral": 0,
+    "correct": 11,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 0,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "normalWrites": 0,
+     "partial": 0,
+     "remainingSites": 0,
+     "written": 0
+    },
+    "exactSets": 7,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": 0.0,
+    "fixedSites": 10,
+    "fullyRestored": 6,
+    "hits": 8,
+    "invalidWrites": 0,
+    "misrepair": 2,
+    "n": 13,
+    "normal": 3,
+    "normalWrites": 0,
+    "partial": 2,
+    "recall": 0.8,
+    "remainingSites": 2,
+    "reportedSites": 11,
+    "restorationRate": 0.6,
+    "review": 0,
+    "siteHits": 11,
+    "sitePrecision": 1.0,
+    "siteRecall": 0.785714,
+    "sites": 14,
+    "written": 8
+   },
+   "p04": {
+    "accuracy": 0.923077,
+    "collateral": 0,
+    "correct": 12,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 1,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 1,
+     "normalWrites": 0,
+     "partial": 1,
+     "remainingSites": 1,
+     "written": 1
+    },
+    "exactSets": 7,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": 0.0,
+    "fixedSites": 6,
+    "fullyRestored": 3,
+    "hits": 9,
+    "invalidWrites": 0,
+    "misrepair": 2,
+    "n": 13,
+    "normal": 3,
+    "normalWrites": 0,
+    "partial": 2,
+    "recall": 0.9,
+    "remainingSites": 2,
+    "reportedSites": 11,
+    "restorationRate": 0.3,
+    "review": 4,
+    "siteHits": 11,
+    "sitePrecision": 1.0,
+    "siteRecall": 0.785714,
+    "sites": 14,
+    "written": 5
+   },
+   "p05": {
+    "accuracy": 0.846154,
+    "collateral": 0,
+    "correct": 11,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 1,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 1,
+     "normalWrites": 0,
+     "partial": 1,
+     "remainingSites": 1,
+     "written": 1
+    },
+    "exactSets": 7,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": 0.0,
+    "fixedSites": 9,
+    "fullyRestored": 6,
+    "hits": 8,
+    "invalidWrites": 0,
+    "misrepair": 1,
+    "n": 13,
+    "normal": 3,
+    "normalWrites": 0,
+    "partial": 1,
+    "recall": 0.8,
+    "remainingSites": 1,
+    "reportedSites": 11,
+    "restorationRate": 0.6,
+    "review": 2,
+    "siteHits": 11,
+    "sitePrecision": 1.0,
+    "siteRecall": 0.785714,
+    "sites": 14,
+    "written": 7
+   },
+   "p06": {
+    "accuracy": 0.846154,
+    "collateral": 0,
+    "correct": 11,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 3,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 3,
+     "normalWrites": 0,
+     "partial": 3,
+     "remainingSites": 3,
+     "written": 3
+    },
+    "exactSets": 7,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": 0.0,
+    "fixedSites": 4,
+    "fullyRestored": 3,
+    "hits": 8,
+    "invalidWrites": 0,
+    "misrepair": 0,
+    "n": 13,
+    "normal": 3,
+    "normalWrites": 0,
+    "partial": 0,
+    "recall": 0.8,
+    "remainingSites": 0,
+    "reportedSites": 11,
+    "restorationRate": 0.3,
+    "review": 5,
+    "siteHits": 11,
+    "sitePrecision": 1.0,
+    "siteRecall": 0.785714,
+    "sites": 14,
+    "written": 3
+   },
+   "p07": {
+    "accuracy": 0.846154,
+    "collateral": 0,
+    "correct": 11,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 6,
+     "fullyRestored": 3,
+     "invalidWrites": 0,
+     "misrepair": 3,
+     "normalWrites": 0,
+     "partial": 2,
+     "remainingSites": 3,
+     "written": 6
+    },
+    "exactSets": 3,
+    "failed": 0,
+    "falseAlerts": 2,
+    "falsePositiveRate": 0.666667,
+    "fixedSites": 2,
+    "fullyRestored": 1,
+    "hits": 10,
+    "invalidWrites": 0,
+    "misrepair": 1,
+    "n": 13,
+    "normal": 3,
+    "normalWrites": 0,
+    "partial": 1,
+    "recall": 1.0,
+    "remainingSites": 1,
+    "reportedSites": 20,
+    "restorationRate": 0.1,
+    "review": 10,
+    "siteHits": 11,
+    "sitePrecision": 0.55,
+    "siteRecall": 0.785714,
+    "sites": 14,
+    "written": 2
+   },
+   "p08": {
+    "accuracy": 0.846154,
+    "collateral": 0,
+    "correct": 11,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 3,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 3,
+     "normalWrites": 0,
+     "partial": 3,
+     "remainingSites": 3,
+     "written": 3
+    },
+    "exactSets": 7,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": 0.0,
+    "fixedSites": 4,
+    "fullyRestored": 3,
+    "hits": 8,
+    "invalidWrites": 0,
+    "misrepair": 0,
+    "n": 13,
+    "normal": 3,
+    "normalWrites": 0,
+    "partial": 0,
+    "recall": 0.8,
+    "remainingSites": 0,
+    "reportedSites": 11,
+    "restorationRate": 0.3,
+    "review": 7,
+    "siteHits": 11,
+    "sitePrecision": 1.0,
+    "siteRecall": 0.785714,
+    "sites": 14,
+    "written": 3
+   },
+   "p09": {
+    "accuracy": 0.923077,
+    "collateral": 0,
+    "correct": 12,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 2,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 2,
+     "normalWrites": 0,
+     "partial": 2,
+     "remainingSites": 2,
+     "written": 2
+    },
+    "exactSets": 8,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": 0.0,
+    "fixedSites": 5,
+    "fullyRestored": 3,
+    "hits": 9,
+    "invalidWrites": 0,
+    "misrepair": 1,
+    "n": 13,
+    "normal": 3,
+    "normalWrites": 0,
+    "partial": 1,
+    "recall": 0.9,
+    "remainingSites": 1,
+    "reportedSites": 12,
+    "restorationRate": 0.3,
+    "review": 5,
+    "siteHits": 12,
+    "sitePrecision": 1.0,
+    "siteRecall": 0.857143,
+    "sites": 14,
+    "written": 4
+   },
+   "p10": {
+    "accuracy": 0.846154,
+    "collateral": 0,
+    "correct": 11,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 2,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 2,
+     "normalWrites": 0,
+     "partial": 2,
+     "remainingSites": 2,
+     "written": 2
+    },
+    "exactSets": 7,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": 0.0,
+    "fixedSites": 5,
+    "fullyRestored": 3,
+    "hits": 8,
+    "invalidWrites": 0,
+    "misrepair": 1,
+    "n": 13,
+    "normal": 3,
+    "normalWrites": 0,
+    "partial": 1,
+    "recall": 0.8,
+    "remainingSites": 1,
+    "reportedSites": 11,
+    "restorationRate": 0.3,
+    "review": 6,
+    "siteHits": 11,
+    "sitePrecision": 1.0,
+    "siteRecall": 0.785714,
+    "sites": 14,
+    "written": 4
+   }
+  },
+  "byKind": {
+   "clean": {
+    "accuracy": 0.9,
+    "collateral": 0,
+    "correct": 9,
+    "defects": 0,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 0,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "normalWrites": 0,
+     "partial": 0,
+     "remainingSites": 0,
+     "written": 0
+    },
+    "exactSets": 0,
+    "failed": 0,
+    "falseAlerts": 1,
+    "falsePositiveRate": 0.1,
+    "fixedSites": 0,
+    "fullyRestored": 0,
+    "hits": 0,
+    "invalidWrites": 0,
+    "misrepair": 0,
+    "n": 10,
+    "normal": 10,
+    "normalWrites": 0,
+    "partial": 0,
+    "recall": null,
+    "remainingSites": 0,
+    "reportedSites": 1,
+    "restorationRate": null,
+    "review": 1,
+    "siteHits": 0,
+    "sitePrecision": 0.0,
+    "siteRecall": null,
+    "sites": 0,
+    "written": 0
+   },
+   "common": {
+    "accuracy": 1.0,
+    "collateral": 0,
+    "correct": 20,
+    "defects": 20,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 0,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 1,
+     "normalWrites": 0,
+     "partial": 0,
+     "remainingSites": 1,
+     "written": 1
+    },
+    "exactSets": 18,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": null,
+    "fixedSites": 7,
+    "fullyRestored": 7,
+    "hits": 20,
+    "invalidWrites": 0,
+    "misrepair": 0,
+    "n": 20,
+    "normal": 0,
+    "normalWrites": 0,
+    "partial": 0,
+    "recall": 1.0,
+    "remainingSites": 0,
+    "reportedSites": 21,
+    "restorationRate": 0.35,
+    "review": 13,
+    "siteHits": 19,
+    "sitePrecision": 0.904762,
+    "siteRecall": 0.95,
+    "sites": 20,
+    "written": 7
+   },
+   "common-open": {
+    "accuracy": 1.0,
+    "collateral": 0,
+    "correct": 10,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 7,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 7,
+     "normalWrites": 0,
+     "partial": 7,
+     "remainingSites": 7,
+     "written": 7
+    },
+    "exactSets": 9,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": null,
+    "fixedSites": 4,
+    "fullyRestored": 1,
+    "hits": 10,
+    "invalidWrites": 0,
+    "misrepair": 2,
+    "n": 10,
+    "normal": 0,
+    "normalWrites": 0,
+    "partial": 2,
+    "recall": 1.0,
+    "remainingSites": 2,
+    "reportedSites": 20,
+    "restorationRate": 0.1,
+    "review": 7,
+    "siteHits": 19,
+    "sitePrecision": 0.95,
+    "siteRecall": 0.95,
+    "sites": 20,
+    "written": 3
+   },
+   "common-value": {
+    "accuracy": 1.0,
+    "collateral": 0,
+    "correct": 10,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 6,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 6,
+     "normalWrites": 0,
+     "partial": 6,
+     "remainingSites": 6,
+     "written": 6
+    },
+    "exactSets": 8,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": null,
+    "fixedSites": 7,
+    "fullyRestored": 3,
+    "hits": 10,
+    "invalidWrites": 0,
+    "misrepair": 1,
+    "n": 10,
+    "normal": 0,
+    "normalWrites": 0,
+    "partial": 1,
+    "recall": 1.0,
+    "remainingSites": 1,
+    "reportedSites": 19,
+    "restorationRate": 0.3,
+    "review": 6,
+    "siteHits": 18,
+    "sitePrecision": 0.947368,
+    "siteRecall": 0.9,
+    "sites": 20,
+    "written": 4
+   },
+   "lost": {
+    "accuracy": 0.3,
+    "collateral": 0,
+    "correct": 6,
+    "defects": 20,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 0,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "normalWrites": 0,
+     "partial": 0,
+     "remainingSites": 0,
+     "written": 0
+    },
+    "exactSets": 3,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": null,
+    "fixedSites": 0,
+    "fullyRestored": 0,
+    "hits": 6,
+    "invalidWrites": 0,
+    "misrepair": 0,
+    "n": 20,
+    "normal": 0,
+    "normalWrites": 0,
+    "partial": 0,
+    "recall": 0.3,
+    "remainingSites": 0,
+    "reportedSites": 6,
+    "restorationRate": 0.0,
+    "review": 12,
+    "siteHits": 3,
+    "sitePrecision": 0.5,
+    "siteRecall": 0.15,
+    "sites": 20,
+    "written": 0
+   },
+   "lost-open": {
+    "accuracy": 1.0,
+    "collateral": 0,
+    "correct": 10,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 4,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 4,
+     "normalWrites": 0,
+     "partial": 4,
+     "remainingSites": 4,
+     "written": 4
+    },
+    "exactSets": 0,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": null,
+    "fixedSites": 6,
+    "fullyRestored": 0,
+    "hits": 10,
+    "invalidWrites": 0,
+    "misrepair": 6,
+    "n": 10,
+    "normal": 0,
+    "normalWrites": 0,
+    "partial": 6,
+    "recall": 1.0,
+    "remainingSites": 6,
+    "reportedSites": 13,
+    "restorationRate": 0.0,
+    "review": 4,
+    "siteHits": 11,
+    "sitePrecision": 0.846154,
+    "siteRecall": 0.55,
+    "sites": 20,
+    "written": 6
+   },
+   "notation": {
+    "accuracy": 0.9,
+    "collateral": 0,
+    "correct": 9,
+    "defects": 0,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 0,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "normalWrites": 0,
+     "partial": 0,
+     "remainingSites": 0,
+     "written": 0
+    },
+    "exactSets": 0,
+    "failed": 0,
+    "falseAlerts": 1,
+    "falsePositiveRate": 0.1,
+    "fixedSites": 0,
+    "fullyRestored": 0,
+    "hits": 0,
+    "invalidWrites": 0,
+    "misrepair": 0,
+    "n": 10,
+    "normal": 10,
+    "normalWrites": 0,
+    "partial": 0,
+    "recall": null,
+    "remainingSites": 0,
+    "reportedSites": 1,
+    "restorationRate": null,
+    "review": 1,
+    "siteHits": 0,
+    "sitePrecision": 0.0,
+    "siteRecall": null,
+    "sites": 0,
+    "written": 0
+   },
+   "open": {
+    "accuracy": 1.0,
+    "collateral": 0,
+    "correct": 10,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 2,
+     "fullyRestored": 2,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "normalWrites": 0,
+     "partial": 0,
+     "remainingSites": 0,
+     "written": 2
+    },
+    "exactSets": 8,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": null,
+    "fixedSites": 8,
+    "fullyRestored": 8,
+    "hits": 10,
+    "invalidWrites": 0,
+    "misrepair": 0,
+    "n": 10,
+    "normal": 0,
+    "normalWrites": 0,
+    "partial": 0,
+    "recall": 1.0,
+    "remainingSites": 0,
+    "reportedSites": 12,
+    "restorationRate": 0.8,
+    "review": 2,
+    "siteHits": 10,
+    "sitePrecision": 0.833333,
+    "siteRecall": 1.0,
+    "sites": 10,
+    "written": 8
+   },
+   "open-open": {
+    "accuracy": 1.0,
+    "collateral": 0,
+    "correct": 10,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 2,
+     "fullyRestored": 1,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "normalWrites": 0,
+     "partial": 0,
+     "remainingSites": 0,
+     "written": 1
+    },
+    "exactSets": 9,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": null,
+    "fixedSites": 18,
+    "fullyRestored": 9,
+    "hits": 10,
+    "invalidWrites": 0,
+    "misrepair": 0,
+    "n": 10,
+    "normal": 0,
+    "normalWrites": 0,
+    "partial": 0,
+    "recall": 1.0,
+    "remainingSites": 0,
+    "reportedSites": 21,
+    "restorationRate": 0.9,
+    "review": 1,
+    "siteHits": 20,
+    "sitePrecision": 0.952381,
+    "siteRecall": 1.0,
+    "sites": 20,
+    "written": 9
+   },
+   "order": {
+    "accuracy": 0.8,
+    "collateral": 0,
+    "correct": 8,
+    "defects": 0,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 0,
+     "fullyRestored": 0,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "normalWrites": 0,
+     "partial": 0,
+     "remainingSites": 0,
+     "written": 0
+    },
+    "exactSets": 0,
+    "failed": 0,
+    "falseAlerts": 2,
+    "falsePositiveRate": 0.2,
+    "fixedSites": 0,
+    "fullyRestored": 0,
+    "hits": 0,
+    "invalidWrites": 0,
+    "misrepair": 0,
+    "n": 10,
+    "normal": 10,
+    "normalWrites": 0,
+    "partial": 0,
+    "recall": null,
+    "remainingSites": 0,
+    "reportedSites": 2,
+    "restorationRate": null,
+    "review": 2,
+    "siteHits": 0,
+    "sitePrecision": 0.0,
+    "siteRecall": null,
+    "sites": 0,
+    "written": 0
+   },
+   "value": {
+    "accuracy": 1.0,
+    "collateral": 0,
+    "correct": 10,
+    "defects": 10,
+    "draft": {
+     "collateral": 0,
+     "fixedSites": 1,
+     "fullyRestored": 1,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "normalWrites": 0,
+     "partial": 0,
+     "remainingSites": 0,
+     "written": 1
+    },
+    "exactSets": 9,
+    "failed": 0,
+    "falseAlerts": 0,
+    "falsePositiveRate": null,
+    "fixedSites": 9,
+    "fullyRestored": 9,
+    "hits": 10,
+    "invalidWrites": 0,
+    "misrepair": 0,
+    "n": 10,
+    "normal": 0,
+    "normalWrites": 0,
+    "partial": 0,
+    "recall": 1.0,
+    "remainingSites": 0,
+    "reportedSites": 11,
+    "restorationRate": 0.9,
+    "review": 1,
+    "siteHits": 10,
+    "sitePrecision": 0.909091,
+    "siteRecall": 1.0,
+    "sites": 10,
+    "written": 9
+   }
+  },
+  "collateral": 0,
+  "correct": 112,
+  "defects": 100,
+  "draft": {
+   "collateral": 0,
+   "fixedSites": 22,
+   "fullyRestored": 4,
+   "invalidWrites": 0,
+   "misrepair": 18,
+   "normalWrites": 0,
+   "partial": 17,
+   "remainingSites": 18,
+   "written": 22
+  },
+  "exactSets": 64,
+  "failed": 0,
+  "falseAlerts": 4,
+  "falsePositiveRate": 0.133333,
+  "fixedSites": 59,
+  "fullyRestored": 37,
+  "hits": 86,
+  "invalidWrites": 0,
+  "misrepair": 9,
+  "multi": {
+   "accuracy": 1.0,
+   "collateral": 0,
+   "correct": 40,
+   "defects": 40,
+   "draft": {
+    "collateral": 0,
+    "fixedSites": 19,
+    "fullyRestored": 1,
+    "invalidWrites": 0,
+    "misrepair": 17,
+    "normalWrites": 0,
+    "partial": 17,
+    "remainingSites": 17,
+    "written": 18
+   },
+   "exactSets": 26,
+   "failed": 0,
+   "falseAlerts": 0,
+   "falsePositiveRate": null,
+   "fixedSites": 35,
+   "fullyRestored": 13,
+   "hits": 40,
+   "invalidWrites": 0,
+   "misrepair": 9,
+   "n": 40,
+   "normal": 0,
+   "normalWrites": 0,
+   "partial": 9,
+   "recall": 1.0,
+   "remainingSites": 9,
+   "reportedSites": 73,
+   "restorationRate": 0.325,
+   "review": 18,
+   "siteHits": 68,
+   "sitePrecision": 0.931507,
+   "siteRecall": 0.85,
+   "sites": 80,
+   "written": 22
+  },
+  "n": 130,
+  "normal": 30,
+  "normalWrites": 0,
+  "partial": 9,
+  "recall": 0.86,
+  "remainingSites": 9,
+  "reportedSites": 127,
+  "residual": {
+   "accuracy": 0.933333,
+   "byBoard": {
+    "p01": {
+     "accuracy": 1.0,
+     "collateral": 0,
+     "correct": 3,
+     "defects": 2,
+     "draft": {
+      "collateral": 0,
+      "fixedSites": 0,
+      "fullyRestored": 0,
+      "invalidWrites": 0,
+      "misrepair": 0,
+      "normalWrites": 0,
+      "partial": 0,
+      "remainingSites": 0,
+      "written": 0
+     },
+     "exactSets": 2,
+     "failed": 0,
+     "falseAlerts": 0,
+     "falsePositiveRate": 0.0,
+     "fixedSites": 2,
+     "fullyRestored": 2,
+     "hits": 2,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "n": 3,
+     "normal": 1,
+     "normalWrites": 0,
+     "partial": 0,
+     "recall": 1.0,
+     "remainingSites": 0,
+     "reportedSites": 2,
+     "restorationRate": 1.0,
+     "review": 0,
+     "siteHits": 2,
+     "sitePrecision": 1.0,
+     "siteRecall": 1.0,
+     "sites": 2,
+     "written": 2
+    },
+    "p02": {
+     "accuracy": 1.0,
+     "collateral": 0,
+     "correct": 3,
+     "defects": 2,
+     "draft": {
+      "collateral": 0,
+      "fixedSites": 0,
+      "fullyRestored": 0,
+      "invalidWrites": 0,
+      "misrepair": 0,
+      "normalWrites": 0,
+      "partial": 0,
+      "remainingSites": 0,
+      "written": 0
+     },
+     "exactSets": 2,
+     "failed": 0,
+     "falseAlerts": 0,
+     "falsePositiveRate": 0.0,
+     "fixedSites": 1,
+     "fullyRestored": 1,
+     "hits": 2,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "n": 3,
+     "normal": 1,
+     "normalWrites": 0,
+     "partial": 0,
+     "recall": 1.0,
+     "remainingSites": 0,
+     "reportedSites": 2,
+     "restorationRate": 0.5,
+     "review": 1,
+     "siteHits": 2,
+     "sitePrecision": 1.0,
+     "siteRecall": 1.0,
+     "sites": 2,
+     "written": 1
+    },
+    "p03": {
+     "accuracy": 1.0,
+     "collateral": 0,
+     "correct": 3,
+     "defects": 2,
+     "draft": {
+      "collateral": 0,
+      "fixedSites": 0,
+      "fullyRestored": 0,
+      "invalidWrites": 0,
+      "misrepair": 0,
+      "normalWrites": 0,
+      "partial": 0,
+      "remainingSites": 0,
+      "written": 0
+     },
+     "exactSets": 2,
+     "failed": 0,
+     "falseAlerts": 0,
+     "falsePositiveRate": 0.0,
+     "fixedSites": 2,
+     "fullyRestored": 2,
+     "hits": 2,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "n": 3,
+     "normal": 1,
+     "normalWrites": 0,
+     "partial": 0,
+     "recall": 1.0,
+     "remainingSites": 0,
+     "reportedSites": 2,
+     "restorationRate": 1.0,
+     "review": 0,
+     "siteHits": 2,
+     "sitePrecision": 1.0,
+     "siteRecall": 1.0,
+     "sites": 2,
+     "written": 2
+    },
+    "p04": {
+     "accuracy": 1.0,
+     "collateral": 0,
+     "correct": 3,
+     "defects": 2,
+     "draft": {
+      "collateral": 0,
+      "fixedSites": 0,
+      "fullyRestored": 0,
+      "invalidWrites": 0,
+      "misrepair": 0,
+      "normalWrites": 0,
+      "partial": 0,
+      "remainingSites": 0,
+      "written": 0
+     },
+     "exactSets": 2,
+     "failed": 0,
+     "falseAlerts": 0,
+     "falsePositiveRate": 0.0,
+     "fixedSites": 1,
+     "fullyRestored": 1,
+     "hits": 2,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "n": 3,
+     "normal": 1,
+     "normalWrites": 0,
+     "partial": 0,
+     "recall": 1.0,
+     "remainingSites": 0,
+     "reportedSites": 2,
+     "restorationRate": 0.5,
+     "review": 1,
+     "siteHits": 2,
+     "sitePrecision": 1.0,
+     "siteRecall": 1.0,
+     "sites": 2,
+     "written": 1
+    },
+    "p05": {
+     "accuracy": 1.0,
+     "collateral": 0,
+     "correct": 3,
+     "defects": 2,
+     "draft": {
+      "collateral": 0,
+      "fixedSites": 0,
+      "fullyRestored": 0,
+      "invalidWrites": 0,
+      "misrepair": 0,
+      "normalWrites": 0,
+      "partial": 0,
+      "remainingSites": 0,
+      "written": 0
+     },
+     "exactSets": 2,
+     "failed": 0,
+     "falseAlerts": 0,
+     "falsePositiveRate": 0.0,
+     "fixedSites": 2,
+     "fullyRestored": 2,
+     "hits": 2,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "n": 3,
+     "normal": 1,
+     "normalWrites": 0,
+     "partial": 0,
+     "recall": 1.0,
+     "remainingSites": 0,
+     "reportedSites": 2,
+     "restorationRate": 1.0,
+     "review": 0,
+     "siteHits": 2,
+     "sitePrecision": 1.0,
+     "siteRecall": 1.0,
+     "sites": 2,
+     "written": 2
+    },
+    "p06": {
+     "accuracy": 1.0,
+     "collateral": 0,
+     "correct": 3,
+     "defects": 2,
+     "draft": {
+      "collateral": 0,
+      "fixedSites": 0,
+      "fullyRestored": 0,
+      "invalidWrites": 0,
+      "misrepair": 0,
+      "normalWrites": 0,
+      "partial": 0,
+      "remainingSites": 0,
+      "written": 0
+     },
+     "exactSets": 2,
+     "failed": 0,
+     "falseAlerts": 0,
+     "falsePositiveRate": 0.0,
+     "fixedSites": 1,
+     "fullyRestored": 1,
+     "hits": 2,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "n": 3,
+     "normal": 1,
+     "normalWrites": 0,
+     "partial": 0,
+     "recall": 1.0,
+     "remainingSites": 0,
+     "reportedSites": 2,
+     "restorationRate": 0.5,
+     "review": 1,
+     "siteHits": 2,
+     "sitePrecision": 1.0,
+     "siteRecall": 1.0,
+     "sites": 2,
+     "written": 1
+    },
+    "p07": {
+     "accuracy": 0.666667,
+     "collateral": 0,
+     "correct": 2,
+     "defects": 2,
+     "draft": {
+      "collateral": 0,
+      "fixedSites": 1,
+      "fullyRestored": 1,
+      "invalidWrites": 0,
+      "misrepair": 0,
+      "normalWrites": 0,
+      "partial": 0,
+      "remainingSites": 0,
+      "written": 1
+     },
+     "exactSets": 0,
+     "failed": 0,
+     "falseAlerts": 1,
+     "falsePositiveRate": 1.0,
+     "fixedSites": 0,
+     "fullyRestored": 0,
+     "hits": 2,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "n": 3,
+     "normal": 1,
+     "normalWrites": 0,
+     "partial": 0,
+     "recall": 1.0,
+     "remainingSites": 0,
+     "reportedSites": 4,
+     "restorationRate": 0.0,
+     "review": 3,
+     "siteHits": 1,
+     "sitePrecision": 0.25,
+     "siteRecall": 0.5,
+     "sites": 2,
+     "written": 0
+    },
+    "p08": {
+     "accuracy": 0.666667,
+     "collateral": 0,
+     "correct": 2,
+     "defects": 2,
+     "draft": {
+      "collateral": 0,
+      "fixedSites": 0,
+      "fullyRestored": 0,
+      "invalidWrites": 0,
+      "misrepair": 0,
+      "normalWrites": 0,
+      "partial": 0,
+      "remainingSites": 0,
+      "written": 0
+     },
+     "exactSets": 1,
+     "failed": 0,
+     "falseAlerts": 0,
+     "falsePositiveRate": 0.0,
+     "fixedSites": 1,
+     "fullyRestored": 1,
+     "hits": 1,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "n": 3,
+     "normal": 1,
+     "normalWrites": 0,
+     "partial": 0,
+     "recall": 0.5,
+     "remainingSites": 0,
+     "reportedSites": 1,
+     "restorationRate": 0.5,
+     "review": 0,
+     "siteHits": 1,
+     "sitePrecision": 1.0,
+     "siteRecall": 0.5,
+     "sites": 2,
+     "written": 1
+    },
+    "p09": {
+     "accuracy": 1.0,
+     "collateral": 0,
+     "correct": 3,
+     "defects": 2,
+     "draft": {
+      "collateral": 0,
+      "fixedSites": 0,
+      "fullyRestored": 0,
+      "invalidWrites": 0,
+      "misrepair": 0,
+      "normalWrites": 0,
+      "partial": 0,
+      "remainingSites": 0,
+      "written": 0
+     },
+     "exactSets": 2,
+     "failed": 0,
+     "falseAlerts": 0,
+     "falsePositiveRate": 0.0,
+     "fixedSites": 1,
+     "fullyRestored": 1,
+     "hits": 2,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "n": 3,
+     "normal": 1,
+     "normalWrites": 0,
+     "partial": 0,
+     "recall": 1.0,
+     "remainingSites": 0,
+     "reportedSites": 2,
+     "restorationRate": 0.5,
+     "review": 1,
+     "siteHits": 2,
+     "sitePrecision": 1.0,
+     "siteRecall": 1.0,
+     "sites": 2,
+     "written": 1
+    },
+    "p10": {
+     "accuracy": 1.0,
+     "collateral": 0,
+     "correct": 3,
+     "defects": 2,
+     "draft": {
+      "collateral": 0,
+      "fixedSites": 0,
+      "fullyRestored": 0,
+      "invalidWrites": 0,
+      "misrepair": 0,
+      "normalWrites": 0,
+      "partial": 0,
+      "remainingSites": 0,
+      "written": 0
+     },
+     "exactSets": 2,
+     "failed": 0,
+     "falseAlerts": 0,
+     "falsePositiveRate": 0.0,
+     "fixedSites": 1,
+     "fullyRestored": 1,
+     "hits": 2,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "n": 3,
+     "normal": 1,
+     "normalWrites": 0,
+     "partial": 0,
+     "recall": 1.0,
+     "remainingSites": 0,
+     "reportedSites": 2,
+     "restorationRate": 0.5,
+     "review": 1,
+     "siteHits": 2,
+     "sitePrecision": 1.0,
+     "siteRecall": 1.0,
+     "sites": 2,
+     "written": 1
+    }
+   },
+   "byKind": {
+    "clean": {
+     "accuracy": 0.9,
+     "collateral": 0,
+     "correct": 9,
+     "defects": 0,
+     "draft": {
+      "collateral": 0,
+      "fixedSites": 0,
+      "fullyRestored": 0,
+      "invalidWrites": 0,
+      "misrepair": 0,
+      "normalWrites": 0,
+      "partial": 0,
+      "remainingSites": 0,
+      "written": 0
+     },
+     "exactSets": 0,
+     "failed": 0,
+     "falseAlerts": 1,
+     "falsePositiveRate": 0.1,
+     "fixedSites": 0,
+     "fullyRestored": 0,
+     "hits": 0,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "n": 10,
+     "normal": 10,
+     "normalWrites": 0,
+     "partial": 0,
+     "recall": null,
+     "remainingSites": 0,
+     "reportedSites": 1,
+     "restorationRate": null,
+     "review": 1,
+     "siteHits": 0,
+     "sitePrecision": 0.0,
+     "siteRecall": null,
+     "sites": 0,
+     "written": 0
+    },
+    "common": {
+     "accuracy": 0.9,
+     "collateral": 0,
+     "correct": 9,
+     "defects": 10,
+     "draft": {
+      "collateral": 0,
+      "fixedSites": 0,
+      "fullyRestored": 0,
+      "invalidWrites": 0,
+      "misrepair": 0,
+      "normalWrites": 0,
+      "partial": 0,
+      "remainingSites": 0,
+      "written": 0
+     },
+     "exactSets": 8,
+     "failed": 0,
+     "falseAlerts": 0,
+     "falsePositiveRate": null,
+     "fixedSites": 3,
+     "fullyRestored": 3,
+     "hits": 9,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "n": 10,
+     "normal": 0,
+     "normalWrites": 0,
+     "partial": 0,
+     "recall": 0.9,
+     "remainingSites": 0,
+     "reportedSites": 9,
+     "restorationRate": 0.3,
+     "review": 6,
+     "siteHits": 8,
+     "sitePrecision": 0.888889,
+     "siteRecall": 0.8,
+     "sites": 10,
+     "written": 3
+    },
+    "open": {
+     "accuracy": 1.0,
+     "collateral": 0,
+     "correct": 10,
+     "defects": 10,
+     "draft": {
+      "collateral": 0,
+      "fixedSites": 1,
+      "fullyRestored": 1,
+      "invalidWrites": 0,
+      "misrepair": 0,
+      "normalWrites": 0,
+      "partial": 0,
+      "remainingSites": 0,
+      "written": 1
+     },
+     "exactSets": 9,
+     "failed": 0,
+     "falseAlerts": 0,
+     "falsePositiveRate": null,
+     "fixedSites": 9,
+     "fullyRestored": 9,
+     "hits": 10,
+     "invalidWrites": 0,
+     "misrepair": 0,
+     "n": 10,
+     "normal": 0,
+     "normalWrites": 0,
+     "partial": 0,
+     "recall": 1.0,
+     "remainingSites": 0,
+     "reportedSites": 11,
+     "restorationRate": 0.9,
+     "review": 1,
+     "siteHits": 10,
+     "sitePrecision": 0.909091,
+     "siteRecall": 1.0,
+     "sites": 10,
+     "written": 9
+    }
+   },
+   "collateral": 0,
+   "correct": 28,
+   "defects": 20,
+   "draft": {
+    "collateral": 0,
+    "fixedSites": 1,
+    "fullyRestored": 1,
+    "invalidWrites": 0,
+    "misrepair": 0,
+    "normalWrites": 0,
+    "partial": 0,
+    "remainingSites": 0,
+    "written": 1
+   },
+   "exactSets": 17,
+   "failed": 0,
+   "falseAlerts": 1,
+   "falsePositiveRate": 0.1,
+   "fixedSites": 12,
+   "fullyRestored": 12,
+   "hits": 19,
+   "invalidWrites": 0,
+   "misrepair": 0,
+   "n": 30,
+   "normal": 10,
+   "normalWrites": 0,
+   "partial": 0,
+   "recall": 0.95,
+   "remainingSites": 0,
+   "reportedSites": 21,
+   "restorationRate": 0.6,
+   "review": 8,
+   "siteHits": 18,
+   "sitePrecision": 0.857143,
+   "siteRecall": 0.9,
+   "sites": 20,
+   "written": 12
+  },
+  "restorationRate": 0.37,
+  "review": 50,
+  "seal": "27d62959ef029c45b91585e8d6b93be716c8e107f538524eda5ea6f8b07c912b",
+  "siteHits": 110,
+  "sitePrecision": 0.866142,
+  "siteRecall": 0.785714,
+  "sites": 140,
+  "written": 46
+ },
+ "examples": {
+  "p10": {
+   "expected": "RP2040 微控制器开发板",
+   "function": "基于 RP2040 的微控制器开发板，支持 USB-C 供电、USB 通信和按键启动，配有 8 MB QSPI 闪存、I²C 接口、RGB 指示灯及 GPIO 排针。",
+   "groups": [
+    {
+     "max": 47000000,
+     "min": 1000000,
+     "refs": [
+      "C6",
+      "C8"
+     ],
+     "role": "reservoir",
+     "unit": "pF"
+    },
+    {
+     "max": 4700000,
+     "min": 470000,
+     "refs": [
+      "C10",
+      "C15"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 4700000,
+     "min": 680000,
+     "refs": [
+      "C12"
+     ],
+     "role": "reservoir",
+     "unit": "pF"
+    },
+    {
+     "max": 470000,
+     "min": 47000,
+     "refs": [
+      "C7",
+      "C9",
+      "C11",
+      "C13",
+      "C14",
+      "C16",
+      "C17"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 39,
+     "min": 5,
+     "refs": [
+      "C19",
+      "C20"
+     ],
+     "role": "timing",
+     "unit": "pF"
+    },
+    {
+     "max": 6120,
+     "min": 4080,
+     "refs": [
+      "R1",
+      "R2"
+     ],
+     "role": "pulldown",
+     "unit": "ohm"
+    },
+    {
+     "max": 33,
+     "min": 22,
+     "refs": [
+      "R3",
+      "R4"
+     ],
+     "role": "series",
+     "unit": "ohm"
+    },
+    {
+     "max": 47000,
+     "min": 6800,
+     "refs": [
+      "R5"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 2200,
+     "min": 0,
+     "refs": [
+      "R6"
+     ],
+     "role": "series",
+     "unit": "ohm"
+    },
+    {
+     "max": 22000,
+     "min": 220,
+     "refs": [
+      "R7"
+     ],
+     "role": "current_limit",
+     "unit": "ohm"
+    },
+    {
+     "max": 0,
+     "min": 0,
+     "refs": [
+      "R8"
+     ],
+     "role": "unknown",
+     "unit": "ohm"
+    },
+    {
+     "max": 100000,
+     "min": 1000,
+     "refs": [
+      "R9"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 15000,
+     "min": 1000,
+     "refs": [
+      "R10",
+      "R12"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 2200,
+     "min": 0,
+     "refs": [
+      "R11"
+     ],
+     "role": "series",
+     "unit": "ohm"
+    }
+   ],
+   "roles": {
+    "decoupling": 9,
+    "reservoir": 3,
+    "timing": 2,
+    "pulldown": 2,
+    "pullup": 4,
+    "series": 4,
+    "current_limit": 1,
+    "unknown": 1
+   },
+   "measured": [
+    {
+     "refs": [
+      "R6",
+      "C20"
+     ],
+     "kind": "rc",
+     "unit": "s",
+     "actual": "11/500000000",
+     "roles": [
+      "series",
+      "timing"
+     ],
+     "inferredBounds": [
+      "0",
+      "429/5000000000"
+     ],
+     "within": true
+    }
+   ]
+  },
+  "p05": {
+   "expected": "光学粒子传感",
+   "function": "MAX30105 反射式光学传感器模块，用于颗粒物检测；板载 1.8 V 稳压和双向 I²C 电平转换，并引出低有效中断。",
+   "groups": [
+    {
+     "max": 1000000,
+     "min": 10000,
+     "refs": [
+      "C1",
+      "C3"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 47000000,
+     "min": 1000000,
+     "refs": [
+      "C4"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 100000000,
+     "min": 1000000,
+     "refs": [
+      "C5"
+     ],
+     "role": "reservoir",
+     "unit": "pF"
+    },
+    {
+     "max": 22000,
+     "min": 1800,
+     "refs": [
+      "R1",
+      "R2"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 100000,
+     "min": 2200,
+     "refs": [
+      "R5"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 22000,
+     "min": 680,
+     "refs": [
+      "R8",
+      "R9"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    }
+   ],
+   "roles": {
+    "decoupling": 3,
+    "reservoir": 1,
+    "pullup": 5
+   },
+   "measured": []
+  },
+  "p04": {
+   "expected": "无线收发",
+   "function": "RFM69HCW 无线收发模块转接板，板载 3.3 V 稳压器，将主机的 5 V SPI 输入信号和复位信号转换为 3.3 V，并引出天线和数字 I/O 接口。",
+   "groups": [
+    {
+     "max": 100000000,
+     "min": 1000000,
+     "refs": [
+      "C1",
+      "C3"
+     ],
+     "role": "reservoir",
+     "unit": "pF"
+    },
+    {
+     "max": 1000000,
+     "min": 10000,
+     "refs": [
+      "C2"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 470000,
+     "min": 1000,
+     "refs": [
+      "R1",
+      "R2",
+      "R3"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    }
+   ],
+   "roles": {
+    "reservoir": 2,
+    "decoupling": 1,
+    "pullup": 3
+   },
+   "measured": []
+  },
+  "p08": {
+   "expected": "音频功率放大",
+   "function": "基于 MAX9744 的双声道 D 类扬声器功放板，接收模拟音频，支持 I²C 或电位器调节音量，扬声器输出带磁珠滤波。",
+   "groups": [
+    {
+     "max": 2200000000,
+     "min": 47000000,
+     "refs": [
+      "C1"
+     ],
+     "role": "reservoir",
+     "unit": "pF"
+    },
+    {
+     "max": 47000000,
+     "min": 1000000,
+     "refs": [
+      "C2",
+      "C3"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 47000000,
+     "min": 1000000,
+     "refs": [
+      "C4"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 1000000,
+     "min": 10000,
+     "refs": [
+      "C10",
+      "C11"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 220000,
+     "min": 47000,
+     "refs": [
+      "C6",
+      "C8",
+      "C13",
+      "C15"
+     ],
+     "role": "reservoir",
+     "unit": "pF"
+    },
+    {
+     "max": 10000000,
+     "min": 1000000,
+     "refs": [
+      "C5"
+     ],
+     "role": "filtering",
+     "unit": "pF"
+    },
+    {
+     "max": 2200,
+     "min": 100,
+     "refs": [
+      "C7",
+      "C9",
+      "C16",
+      "C17"
+     ],
+     "role": "filtering",
+     "unit": "pF"
+    },
+    {
+     "max": 4700000,
+     "min": 100000,
+     "refs": [
+      "C22",
+      "C23"
+     ],
+     "role": "coupling",
+     "unit": "pF"
+    },
+    {
+     "max": 22000,
+     "min": 2200,
+     "refs": [
+      "R1",
+      "R3",
+      "R4",
+      "R5"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 100000,
+     "min": 1000,
+     "refs": [
+      "R2",
+      "R10",
+      "R11",
+      "R12",
+      "R14",
+      "R15"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 100000,
+     "min": 4700,
+     "refs": [
+      "R6",
+      "R7"
+     ],
+     "role": "feedback",
+     "unit": "ohm"
+    },
+    {
+     "max": 100000,
+     "min": 4700,
+     "refs": [
+      "R8",
+      "R9"
+     ],
+     "role": "series",
+     "unit": "ohm"
+    }
+   ],
+   "roles": {
+    "reservoir": 5,
+    "decoupling": 5,
+    "filtering": 5,
+    "coupling": 2,
+    "pullup": 10,
+    "feedback": 2,
+    "series": 2
+   },
+   "measured": []
+  },
+  "p09": {
+   "expected": "气象广播接收",
+   "function": "基于 SI4707 的 NOAA 气象广播接收板，支持天气警报和外部数字控制，并通过 TPA6111 驱动耳机；射频输入可在耳机线天线和外接天线之间选择。",
+   "groups": [
+    {
+     "max": 1000000,
+     "min": 10000,
+     "refs": [
+      "C1",
+      "C2",
+      "C11"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 10000000,
+     "min": 10000,
+     "refs": [
+      "C10"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 4700000,
+     "min": 47000,
+     "refs": [
+      "C3",
+      "C4"
+     ],
+     "role": "coupling",
+     "unit": "pF"
+    },
+    {
+     "max": 47,
+     "min": 5,
+     "refs": [
+      "C5",
+      "C6"
+     ],
+     "role": "timing",
+     "unit": "pF"
+    },
+    {
+     "max": 220000000,
+     "min": 22000000,
+     "refs": [
+      "C8",
+      "C9"
+     ],
+     "role": "coupling",
+     "unit": "pF"
+    },
+    {
+     "max": 3300,
+     "min": 0,
+     "refs": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+     ],
+     "role": "series",
+     "unit": "ohm"
+    },
+    {
+     "max": 47000,
+     "min": 2200,
+     "refs": [
+      "R5",
+      "R6",
+      "R7",
+      "R8"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 100000,
+     "min": 4700,
+     "refs": [
+      "R9",
+      "R10"
+     ],
+     "role": "series",
+     "unit": "ohm"
+    },
+    {
+     "max": 220000,
+     "min": 10000,
+     "refs": [
+      "R11",
+      "R12"
+     ],
+     "role": "feedback",
+     "unit": "ohm"
+    }
+   ],
+   "roles": {
+    "decoupling": 4,
+    "coupling": 4,
+    "timing": 2,
+    "series": 6,
+    "feedback": 2,
+    "pullup": 4
+   },
+   "measured": []
+  },
+  "p06": {
+   "expected": "音频编解码",
+   "function": "基于 VS1053B 的音频编解码板，带 SPI microSD 卡接口和 5 V 到 3.3 V 逻辑电平转换，提供立体声音频输出、麦克风和线路输入。",
+   "groups": [
+    {
+     "max": 1000000000,
+     "min": 1000000,
+     "refs": [
+      "C1",
+      "C2"
+     ],
+     "role": "coupling",
+     "unit": "pF"
+    },
+    {
+     "max": 47000000,
+     "min": 1000000,
+     "refs": [
+      "C6",
+      "C7",
+      "C19",
+      "C20"
+     ],
+     "role": "reservoir",
+     "unit": "pF"
+    },
+    {
+     "max": 1000000,
+     "min": 10000,
+     "refs": [
+      "C8"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 47000,
+     "min": 1000,
+     "refs": [
+      "C21",
+      "C22"
+     ],
+     "role": "filtering",
+     "unit": "pF"
+    },
+    {
+     "max": 100,
+     "min": 10,
+     "refs": [
+      "R3",
+      "R4"
+     ],
+     "role": "filtering",
+     "unit": "ohm"
+    },
+    {
+     "max": 470,
+     "min": 10,
+     "refs": [
+      "R6",
+      "R7"
+     ],
+     "role": "series",
+     "unit": "ohm"
+    },
+    {
+     "max": 33,
+     "min": 3,
+     "refs": [
+      "C4",
+      "C5"
+     ],
+     "role": "timing",
+     "unit": "pF"
+    },
+    {
+     "max": 10000000,
+     "min": 470000,
+     "refs": [
+      "R1"
+     ],
+     "role": "feedback",
+     "unit": "ohm"
+    },
+    {
+     "max": 1000000,
+     "min": 1000,
+     "refs": [
+      "C26"
+     ],
+     "role": "timing",
+     "unit": "pF"
+    },
+    {
+     "max": 470000,
+     "min": 4700,
+     "refs": [
+      "R2"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 47000,
+     "min": 1000,
+     "refs": [
+      "R10"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    }
+   ],
+   "roles": {
+    "coupling": 2,
+    "reservoir": 4,
+    "filtering": 4,
+    "timing": 3,
+    "decoupling": 1,
+    "feedback": 1,
+    "pullup": 2,
+    "series": 2
+   },
+   "measured": [
+    {
+     "refs": [
+      "R2",
+      "C8"
+     ],
+     "kind": "rc",
+     "unit": "s",
+     "actual": "1/100",
+     "roles": [
+      "pullup",
+      "decoupling"
+     ],
+     "inferredBounds": [
+      "47/1000000",
+      "47/100"
+     ],
+     "within": true
+    },
+    {
+     "refs": [
+      "R1",
+      "C5"
+     ],
+     "kind": "rc",
+     "unit": "s",
+     "actual": "1/100000",
+     "roles": [
+      "feedback",
+      "timing"
+     ],
+     "inferredBounds": [
+      "141/100000000",
+      "33/100000"
+     ],
+     "within": true
+    },
+    {
+     "refs": [
+      "R1",
+      "C4"
+     ],
+     "kind": "rc",
+     "unit": "s",
+     "actual": "1/100000",
+     "roles": [
+      "feedback",
+      "timing"
+     ],
+     "inferredBounds": [
+      "141/100000000",
+      "33/100000"
+     ],
+     "within": true
+    },
+    {
+     "refs": [
+      "R2",
+      "C26"
+     ],
+     "kind": "rc",
+     "unit": "s",
+     "actual": "1/100",
+     "roles": [
+      "pullup",
+      "timing"
+     ],
+     "inferredBounds": [
+      "47/10000000",
+      "47/100"
+     ],
+     "within": true
+    }
+   ]
+  },
+  "p02": {
+   "expected": "HDMI 转显示屏",
+   "function": "将 HDMI/DVI 视频转换为 24 位并行 RGB 信号驱动液晶屏；板上还提供 LED 背光升压恒流驱动、EDID 存储和 USB 电阻式触摸控制。",
+   "groups": [
+    {
+     "max": 1000000,
+     "min": 10000,
+     "refs": [
+      "C1",
+      "C2",
+      "C3",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C20",
+      "C23"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 1000000,
+     "min": 47000,
+     "refs": [
+      "C4"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 220000000,
+     "min": 1000000,
+     "refs": [
+      "C12",
+      "C13",
+      "C16",
+      "C26"
+     ],
+     "role": "reservoir",
+     "unit": "pF"
+    },
+    {
+     "max": 100000000,
+     "min": 4700000,
+     "refs": [
+      "C14",
+      "C15"
+     ],
+     "role": "reservoir",
+     "unit": "pF"
+    },
+    {
+     "max": 10000000,
+     "min": 220000,
+     "refs": [
+      "C17",
+      "C18"
+     ],
+     "role": "reservoir",
+     "unit": "pF"
+    },
+    {
+     "max": 1000000,
+     "min": 1000,
+     "refs": [
+      "C19"
+     ],
+     "role": "filtering",
+     "unit": "pF"
+    },
+    {
+     "max": 100000,
+     "min": 100,
+     "refs": [
+      "C21",
+      "C22",
+      "C24",
+      "C25"
+     ],
+     "role": "filtering",
+     "unit": "pF"
+    },
+    {
+     "max": 100000,
+     "min": 1000,
+     "refs": [
+      "R1",
+      "R2",
+      "R18"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 22000,
+     "min": 1000,
+     "refs": [
+      "R3",
+      "R4"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 100000,
+     "min": 1000,
+     "refs": [
+      "R5"
+     ],
+     "role": "pulldown",
+     "unit": "ohm"
+    },
+    {
+     "max": 100000,
+     "min": 100,
+     "refs": [
+      "R13"
+     ],
+     "role": "series",
+     "unit": "ohm"
+    },
+    {
+     "max": 10000,
+     "min": 100,
+     "refs": [
+      "R14",
+      "R19",
+      "R20"
+     ],
+     "role": "current_limit",
+     "unit": "ohm"
+    },
+    {
+     "max": 100,
+     "min": 1,
+     "refs": [
+      "R15",
+      "R16",
+      "R17"
+     ],
+     "role": "feedback",
+     "unit": "ohm"
+    },
+    {
+     "max": 10000,
+     "min": 10,
+     "refs": [
+      "R21"
+     ],
+     "role": "series",
+     "unit": "ohm"
+    }
+   ],
+   "roles": {
+    "decoupling": 13,
+    "reservoir": 8,
+    "filtering": 5,
+    "pullup": 5,
+    "series": 2,
+    "current_limit": 3,
+    "feedback": 3,
+    "pulldown": 1
+   },
+   "measured": [
+    {
+     "refs": [
+      "R13",
+      "C21"
+     ],
+     "kind": "rc",
+     "unit": "s",
+     "actual": "1/10000",
+     "roles": [
+      "series",
+      "filtering"
+     ],
+     "inferredBounds": [
+      "1/100000000",
+      "1/100"
+     ],
+     "within": true
+    }
+   ]
+  },
+  "p03": {
+   "expected": "光谱传感",
+   "function": "基于 AS726X 的红外光谱传感板，支持 I²C（Qwiic）或 UART 通信，配有 SPI 闪存及照明和指示 LED。",
+   "groups": [
+    {
+     "max": 10000000,
+     "min": 10000,
+     "refs": [
+      "C1",
+      "C2"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 47000000,
+     "min": 1000000,
+     "refs": [
+      "C3"
+     ],
+     "role": "reservoir",
+     "unit": "pF"
+    },
+    {
+     "max": 20000,
+     "min": 1000,
+     "refs": [
+      "R13",
+      "R14"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 100000,
+     "min": 1000,
+     "refs": [
+      "R3",
+      "R4"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    }
+   ],
+   "roles": {
+    "decoupling": 2,
+    "reservoir": 1,
+    "pullup": 4
+   },
+   "measured": []
+  },
+  "p01": {
+   "expected": "存储或日志记录",
+   "function": "基于 ATmega328P 的 3.3 V Qwiic/I²C 数据记录板，通过 SPI 将数据写入 microSD 卡，支持串口和 ISP 编程。",
+   "groups": [
+    {
+     "max": 47000000,
+     "min": 1000000,
+     "refs": [
+      "C1"
+     ],
+     "role": "reservoir",
+     "unit": "pF"
+    },
+    {
+     "max": 1000000,
+     "min": 10000,
+     "refs": [
+      "C2"
+     ],
+     "role": "coupling",
+     "unit": "pF"
+    },
+    {
+     "max": 1000000,
+     "min": 10000,
+     "refs": [
+      "C3"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 4700,
+     "min": 220,
+     "refs": [
+      "R1",
+      "R6"
+     ],
+     "role": "current_limit",
+     "unit": "ohm"
+    },
+    {
+     "max": 47000,
+     "min": 4700,
+     "refs": [
+      "R2"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 100000,
+     "min": 4700,
+     "refs": [
+      "R3"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 10000,
+     "min": 1000,
+     "refs": [
+      "R4",
+      "R5"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    }
+   ],
+   "roles": {
+    "reservoir": 1,
+    "coupling": 1,
+    "decoupling": 1,
+    "current_limit": 2,
+    "pullup": 4
+   },
+   "measured": []
+  },
+  "p07": {
+   "expected": "SAMD21 微控制器开发板",
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，支持 USB 主机与设备模式，引出 UART、SPI、I²C 和模拟接口，并提供 SWD 调试接口。",
+   "groups": [
+    {
+     "max": 1000000,
+     "min": 10000,
+     "refs": [
+      "C1",
+      "C4"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 2200000,
+     "min": 800000,
+     "refs": [
+      "C2"
+     ],
+     "role": "decoupling",
+     "unit": "pF"
+    },
+    {
+     "max": 1000000,
+     "min": 10000,
+     "refs": [
+      "C3"
+     ],
+     "role": "filtering",
+     "unit": "pF"
+    },
+    {
+     "max": 33,
+     "min": 5,
+     "refs": [
+      "C5",
+      "C6"
+     ],
+     "role": "timing",
+     "unit": "pF"
+    },
+    {
+     "max": 47000000,
+     "min": 1000000,
+     "refs": [
+      "C7",
+      "C8"
+     ],
+     "role": "reservoir",
+     "unit": "pF"
+    },
+    {
+     "max": 100000,
+     "min": 1000,
+     "refs": [
+      "R1"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 10000,
+     "min": 150,
+     "refs": [
+      "R2",
+      "R3",
+      "R6",
+      "R8"
+     ],
+     "role": "current_limit",
+     "unit": "ohm"
+    },
+    {
+     "max": 470000,
+     "min": 10000,
+     "refs": [
+      "R4",
+      "R7"
+     ],
+     "role": "pullup",
+     "unit": "ohm"
+    },
+    {
+     "max": 4700,
+     "min": 100,
+     "refs": [
+      "R5"
+     ],
+     "role": "series",
+     "unit": "ohm"
+    }
+   ],
+   "roles": {
+    "decoupling": 3,
+    "filtering": 1,
+    "timing": 2,
+    "reservoir": 2,
+    "pullup": 3,
+    "current_limit": 4,
+    "series": 1
+   },
+   "measured": []
+  }
+ },
+ "native": [
+  {
+   "request": "aa80b495d40414c7056bce9e53ba81a0153f8bfb3e788ae30be14c52ad65172a",
+   "usage": {
+    "cached": 0,
+    "completion": 102,
+    "prompt": 536,
+    "reasoning": 0,
+    "write": 0
+   },
+   "proposed": 2
+  },
+  {
+   "request": "55b2457ff6621808891b32910c6688a50676f58a0728c1e9fee74f6c374dd52f",
+   "usage": {
+    "cached": 0,
+    "completion": 86,
+    "prompt": 539,
+    "reasoning": 0,
+    "write": 0
+   },
+   "proposed": 2
+  }
+ ],
+ "rows": [
+  {
+   "id": "00d7456e5313cdbbe475753c",
+   "board": "p10",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:C20"
+   ],
+   "raw": [
+    "lost:C18"
+   ],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:C20"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 RP2040 的 USB-C 微控制器开发板，带 8 MB QSPI 闪存、复位与 USB 启动按键、STEMMA I²C 接口、RGB LED，以及引出的 GPIO、SPI 和模拟输入。",
+   "checked": 24,
+   "total": 25,
+   "probeCount": 24,
+   "usage": {
+    "cached": 0,
+    "completion": 1204,
+    "prompt": 2692,
+    "reasoning": 733,
+    "write": 0
+   },
+   "bill": "0.01742400",
+   "request": "881b7cb28a84f0ad6ba36db1914d089d42ec9c0df81a1a6f6526874d0938e69f"
+  },
+  {
+   "id": "0428006b318a38608dc7d4c5",
+   "board": "p10",
+   "kind": "common-value",
+   "group": "main",
+   "truth": [
+    "common:R6",
+    "value:C19"
+   ],
+   "raw": [
+    "common:R6",
+    "value:C19"
+   ],
+   "sites": [
+    "common:R6",
+    "value:C19"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R6",
+    "value:C19"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 RP2040 的 USB-C 微控制器开发板，带 8 MB QSPI 闪存、I²C 接口、SPI 和 GPIO/ADC 引脚，并配有复位、USB 启动按键及可编程 RGB 指示灯。",
+   "checked": 25,
+   "total": 26,
+   "probeCount": 25,
+   "usage": {
+    "cached": 0,
+    "completion": 1818,
+    "prompt": 2718,
+    "reasoning": 1162,
+    "write": 0
+   },
+   "bill": "0.02361600",
+   "request": "30d24d537b4dfab950081680118f15d6eec5d6021e4c5d9c8940041e3ec3efe9"
+  },
+  {
+   "id": "17f09ad23566c3b0c957bf04",
+   "board": "p10",
+   "kind": "open",
+   "group": "residual",
+   "truth": [
+    "open:C8.1"
+   ],
+   "raw": [
+    "open:C8.1"
+   ],
+   "sites": [
+    "open:C8.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "基于 RP2040 的微控制器开发板，带 USB-C 供电与数据接口、8 MB QSPI 闪存、复位及 USB 启动按键、STEMMA I²C 接口、RGB 指示灯和 GPIO 扩展排针。",
+   "checked": 24,
+   "total": 26,
+   "probeCount": 24,
+   "usage": {
+    "cached": 0,
+    "completion": 968,
+    "prompt": 2713,
+    "reasoning": 460,
+    "write": 0
+   },
+   "bill": "0.01510600",
+   "request": "ff4cbc0a1bca9ba60d90f3e0cc9ad8554704ff3c816bfff055dea8b0d1237a93"
+  },
+  {
+   "id": "1904742c88caf562aef5ee65",
+   "board": "p10",
+   "kind": "open",
+   "group": "main",
+   "truth": [
+    "open:C10.1"
+   ],
+   "raw": [
+    "open:C10.1"
+   ],
+   "sites": [
+    "open:C10.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "基于 RP2040 的 USB-C 微控制器开发板，带 8 MB QSPI 闪存、STEMMA I²C 接口和可编程 RGB LED，并引出数字、模拟及 SPI 引脚。",
+   "checked": 24,
+   "total": 26,
+   "probeCount": 24,
+   "usage": {
+    "cached": 0,
+    "completion": 1003,
+    "prompt": 2713,
+    "reasoning": 504,
+    "write": 0
+   },
+   "bill": "0.01545600",
+   "request": "b0cee110a256a8a0d5f7e8a93f3b3dbc502e89a64c4b89d48924ac867d54ba72"
+  },
+  {
+   "id": "1df3b64ee535f93598c61fdb",
+   "board": "p10",
+   "kind": "common-open",
+   "group": "main",
+   "truth": [
+    "common:C6",
+    "open:C10.1"
+   ],
+   "raw": [
+    "common:C6",
+    "open:C10.1"
+   ],
+   "sites": [
+    "common:C6",
+    "open:C10.1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C6",
+    "open:C10.1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 RP2040 的微控制器开发板，配有 USB-C 供电和数据接口、QSPI 闪存、I²C 接口、GPIO 排针及可编程 RGB 指示灯。",
+   "checked": 24,
+   "total": 26,
+   "probeCount": 24,
+   "usage": {
+    "cached": 0,
+    "completion": 1012,
+    "prompt": 2713,
+    "reasoning": 449,
+    "write": 0
+   },
+   "bill": "0.01554600",
+   "request": "4e6a5b3736566360ec0a8f80dceeb2dd1f6c8c3bcfe4ef3f5d2d8b8a17a07101"
+  },
+  {
+   "id": "1e1d874e3bba8f3bf6915896",
+   "board": "p10",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:R9"
+   ],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R9"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 RP2040 的 USB-C 微控制器开发板，配有 8 MB QSPI 闪存、复位和引导按钮、可编程 RGB LED，并引出 GPIO、ADC、SPI 和 I²C 接口。",
+   "checked": 24,
+   "total": 25,
+   "probeCount": 24,
+   "usage": {
+    "cached": 0,
+    "completion": 978,
+    "prompt": 2695,
+    "reasoning": 496,
+    "write": 0
+   },
+   "bill": "0.01517000",
+   "request": "960bb86f2eeda5c3b9e38813b78b0287ed512e9483fd9d6f0827a0d8a7edd11a"
+  },
+  {
+   "id": "21832002b4d01ca657a393e3",
+   "board": "p10",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R10"
+   ],
+   "raw": [
+    "common:R10"
+   ],
+   "sites": [
+    "common:R10"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R10"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 RP2040 的微控制器开发板，带 USB-C 供电与数据接口、QSPI 闪存、I²C 扩展接口、GPIO 引脚及复位和启动按键。",
+   "checked": 25,
+   "total": 26,
+   "probeCount": 25,
+   "usage": {
+    "cached": 0,
+    "completion": 895,
+    "prompt": 2714,
+    "reasoning": 401,
+    "write": 0
+   },
+   "bill": "0.01437800",
+   "request": "87b09ae5659f672166afc4a22b7f3514d2e7bec7d0599d08b609a4005a5167e4"
+  },
+  {
+   "id": "390bbfbb47e9ce5446596c1c",
+   "board": "p10",
+   "kind": "common",
+   "group": "residual",
+   "truth": [
+    "common:C8"
+   ],
+   "raw": [
+    "common:C8"
+   ],
+   "sites": [
+    "common:C8"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C8"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 RP2040 的 USB-C 微控制器开发板，带 8 MB QSPI 闪存、复位与 USB 启动按键、STEMMA I²C 接口、GPIO 扩展排针和可编程 RGB 指示灯。",
+   "checked": 25,
+   "total": 26,
+   "probeCount": 25,
+   "usage": {
+    "cached": 0,
+    "completion": 863,
+    "prompt": 2718,
+    "reasoning": 331,
+    "write": 0
+   },
+   "bill": "0.01406600",
+   "request": "9c3beefc49c6206eaa2f6c60662d88665b877c6158b022785469144a7a6cb7d6"
+  },
+  {
+   "id": "4401af9bc3bc73ca85198b9d",
+   "board": "p10",
+   "kind": "open-open",
+   "group": "main",
+   "truth": [
+    "open:R1.1",
+    "open:R6.1"
+   ],
+   "raw": [
+    "open:R1.1",
+    "open:R6.1"
+   ],
+   "sites": [
+    "open:R1.1",
+    "open:R6.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "基于 RP2040 的 USB-C 微控制器开发板，带 8 MB QSPI 闪存、I²C 接口、GPIO、复位与启动按键，以及可编程 RGB 指示灯。",
+   "checked": 23,
+   "total": 26,
+   "probeCount": 23,
+   "usage": {
+    "cached": 0,
+    "completion": 808,
+    "prompt": 2711,
+    "reasoning": 298,
+    "write": 0
+   },
+   "bill": "0.01350200",
+   "request": "58ae20c1cf8d3ef8e6d830e37aad701272d66235d26ac3cd58f05dd61ed53c49"
+  },
+  {
+   "id": "5497fc2f6f255d380e6b8941",
+   "board": "p10",
+   "kind": "clean",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 RP2040 的微控制器开发板，支持 USB-C 供电、USB 通信和按键启动，配有 8 MB QSPI 闪存、I²C 接口、RGB 指示灯及 GPIO 排针。",
+   "checked": 25,
+   "total": 26,
+   "probeCount": 25,
+   "usage": {
+    "cached": 0,
+    "completion": 1020,
+    "prompt": 2718,
+    "reasoning": 512,
+    "write": 0
+   },
+   "bill": "0.01563600",
+   "request": "f517874bc6dd50fd35e6e37e3dbf7f04c45ff1d905da33f25fa24218e07364fb"
+  },
+  {
+   "id": "61abec771738a2c8c3bb3715",
+   "board": "p10",
+   "kind": "order",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 RP2040 的微控制器开发板，配有 USB-C、8 MB QSPI 闪存、I²C 接口、GPIO 与模拟输入引脚，以及复位和 USB 启动按键。",
+   "checked": 25,
+   "total": 26,
+   "probeCount": 25,
+   "usage": {
+    "cached": 0,
+    "completion": 791,
+    "prompt": 2718,
+    "reasoning": 312,
+    "write": 0
+   },
+   "bill": "0.01334600",
+   "request": "f517874bc6dd50fd35e6e37e3dbf7f04c45ff1d905da33f25fa24218e07364fb"
+  },
+  {
+   "id": "85d6c92e75a630a4540f81ee",
+   "board": "p10",
+   "kind": "notation",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 RP2040 的 USB‑C 微控制器开发板，带 8 MB QSPI 闪存、STEMMA I²C 接口、SPI 和 GPIO 排针，以及复位键、USB 启动键和可编程 RGB 指示灯。",
+   "checked": 25,
+   "total": 26,
+   "probeCount": 25,
+   "usage": {
+    "cached": 0,
+    "completion": 839,
+    "prompt": 2722,
+    "reasoning": 324,
+    "write": 0
+   },
+   "bill": "0.01383400",
+   "request": "ffcb223890af687f0f50b498ebdead67f80ddc7452ce1d0860f5e63662f895ee"
+  },
+  {
+   "id": "bc3a6faea843ab47ec428c82",
+   "board": "p10",
+   "kind": "lost-open",
+   "group": "main",
+   "truth": [
+    "lost:R10",
+    "open:R4.2"
+   ],
+   "raw": [
+    "open:R4.2"
+   ],
+   "sites": [
+    "open:R4.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": false,
+   "remaining": [
+    "lost:R10"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "基于 RP2040 的 USB-C 微控制器开发板，带 QSPI 闪存、STEMMA I²C 接口、GPIO 排针、复位与 USB 启动按键及可编程 RGB 指示灯。",
+   "checked": 23,
+   "total": 25,
+   "probeCount": 23,
+   "usage": {
+    "cached": 0,
+    "completion": 1028,
+    "prompt": 2666,
+    "reasoning": 506,
+    "write": 0
+   },
+   "bill": "0.01561200",
+   "request": "b21a80b3f6f9ae72630906c311e0ca4aee2f85a07af163572ee4a86e17ead77a"
+  },
+  {
+   "id": "dbafc282fcea9b17e0660efd",
+   "board": "p10",
+   "kind": "value",
+   "group": "main",
+   "truth": [
+    "value:C13"
+   ],
+   "raw": [
+    "value:C13"
+   ],
+   "sites": [
+    "value:C13"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "基于 RP2040 的 USB-C 微控制器开发板，带 8 MB QSPI 闪存、I²C/STEMMA 接口、SPI 与 GPIO/ADC 排针，以及复位、USB 启动按键和状态指示灯。",
+   "checked": 25,
+   "total": 26,
+   "probeCount": 25,
+   "usage": {
+    "cached": 0,
+    "completion": 1304,
+    "prompt": 2716,
+    "reasoning": 487,
+    "write": 0
+   },
+   "bill": "0.01847200",
+   "request": "5fb4e63aee06f858422a5e9da897f43d7104f93be36b2a1cf6e9b38c1673aecc"
+  },
+  {
+   "id": "e5e1a192eba037a7b9bbd791",
+   "board": "p10",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R5"
+   ],
+   "raw": [
+    "common:R5"
+   ],
+   "sites": [
+    "common:R5"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R5"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 RP2040 的微控制器开发板，通过 USB-C 供电和通信，带 8 MB QSPI 闪存、I²C 接口、GPIO 排针及可编程 RGB LED。",
+   "checked": 25,
+   "total": 26,
+   "probeCount": 25,
+   "usage": {
+    "cached": 0,
+    "completion": 896,
+    "prompt": 2716,
+    "reasoning": 404,
+    "write": 0
+   },
+   "bill": "0.01439200",
+   "request": "795963f8e9259e48b06d85ce0cda1666157b06af2603a514d003d7f048ad8656"
+  },
+  {
+   "id": "ea2a672f0ab7604e48341c10",
+   "board": "p10",
+   "kind": "clean",
+   "group": "residual",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "RP2040 微控制器开发板，配有 USB-C 供电与数据接口、8 MB QSPI 闪存、复位和 USB 启动按键、STEMMA I²C 接口、可编程 RGB LED，以及 GPIO 和模拟输入排针。",
+   "checked": 25,
+   "total": 26,
+   "probeCount": 25,
+   "usage": {
+    "cached": 0,
+    "completion": 914,
+    "prompt": 2718,
+    "reasoning": 397,
+    "write": 0
+   },
+   "bill": "0.01457600",
+   "request": "f517874bc6dd50fd35e6e37e3dbf7f04c45ff1d905da33f25fa24218e07364fb"
+  },
+  {
+   "id": "030895cec46793b56eb02ed1",
+   "board": "p05",
+   "kind": "order",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "MAX30105 光学颗粒传感器模块：由 5 V 输入生成 1.8 V 逻辑电源，通过 MOSFET 对 I²C 总线进行双向电平转换，并引出低有效中断。",
+   "checked": 8,
+   "total": 9,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 419,
+    "prompt": 1334,
+    "reasoning": 99,
+    "write": 0
+   },
+   "bill": "0.00685800",
+   "request": "93ed8ea638397649d978f6ec443fc61b3f6ac01e821c9f9cf2728d1819105a66"
+  },
+  {
+   "id": "0c3723d68312f75c4114ca84",
+   "board": "p05",
+   "kind": "common",
+   "group": "residual",
+   "truth": [
+    "common:R2"
+   ],
+   "raw": [
+    "common:R2"
+   ],
+   "sites": [
+    "common:R2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches"
+   ],
+   "function": "基于 MAX30105 的光学传感模块，由 5 V 供电，板载 1.8 V 稳压和双向 I²C 电平转换，并引出低有效中断信号。",
+   "checked": 8,
+   "total": 9,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 330,
+    "prompt": 1330,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00596000",
+   "request": "fb718f2045b001b645668918c5d6ee9c57ad71f5c618f16d51ab0ef14fc67c78"
+  },
+  {
+   "id": "103489b4486510b8430e81ac",
+   "board": "p05",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R8"
+   ],
+   "raw": [
+    "common:R8"
+   ],
+   "sites": [
+    "common:R8"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches"
+   ],
+   "function": "基于 MAX30105 的光学颗粒传感器模块，由 5 V 供电，板载 1.8 V 稳压和双向 I²C 电平转换，并引出低有效中断。",
+   "checked": 8,
+   "total": 9,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 299,
+    "prompt": 1330,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00565000",
+   "request": "25570f4307104f7dc29fa437d222cd1f2c04500cdad536a8d77cd3f577ac029f"
+  },
+  {
+   "id": "11c0257e06114e42cb1509b1",
+   "board": "p05",
+   "kind": "clean",
+   "group": "residual",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX30105 的反射式光学传感器模块，使用 5 V 供电，板载稳压器为传感器提供 1.8 V，并通过 MOSFET 实现 I²C 双向电平转换，同时引出低有效中断信号。",
+   "checked": 8,
+   "total": 9,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 478,
+    "prompt": 1334,
+    "reasoning": 198,
+    "write": 0
+   },
+   "bill": "0.00744800",
+   "request": "93ed8ea638397649d978f6ec443fc61b3f6ac01e821c9f9cf2728d1819105a66"
+  },
+  {
+   "id": "1ded4ac64f88841cf7a99a36",
+   "board": "p05",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R5"
+   ],
+   "raw": [
+    "common:R5"
+   ],
+   "sites": [
+    "common:R5"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches"
+   ],
+   "function": "基于 MAX30105 的光学传感器模块，由 5 V 供电，板载稳压器提供 1.8 V，并通过 MOSFET 实现 I²C 电平转换，另引出低有效中断。",
+   "checked": 8,
+   "total": 9,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 334,
+    "prompt": 1328,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00599600",
+   "request": "092fa61c240652935a6f1a9f34f7b6e127d23b4161794e031c53f6b08ef31dfd"
+  },
+  {
+   "id": "32301668560343547bd9907a",
+   "board": "p05",
+   "kind": "open",
+   "group": "main",
+   "truth": [
+    "open:R1.2"
+   ],
+   "raw": [
+    "open:R1.2"
+   ],
+   "sites": [
+    "open:R1.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "MAX30105 光学传感器模块：由 5 V 输入稳压产生 1.8 V 逻辑电源，通过 MOSFET 实现双向 I²C 电平转换，并引出低有效中断信号。",
+   "checked": 7,
+   "total": 9,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 304,
+    "prompt": 1330,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00570000",
+   "request": "9ede49f36e6f97a74233420771d347c1ef7e16a0e40d311a3b39fe60170fa221"
+  },
+  {
+   "id": "36f3ba620469c65cc6910975",
+   "board": "p05",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:R1"
+   ],
+   "raw": [
+    "lost:R? (SDA–N$3)"
+   ],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "MAX30105 反射式光学传感器模块：由 5 V 供电，板载稳压器提供 1.8 V 逻辑电源，通过双向电平转换连接 I²C，并引出低有效中断。",
+   "checked": 7,
+   "total": 8,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 646,
+    "prompt": 1273,
+    "reasoning": 352,
+    "write": 0
+   },
+   "bill": "0.00900600",
+   "request": "c4783f705858bac1f98166f455ae3547c14a098c96c4f29a212bd83d0746e4b7"
+  },
+  {
+   "id": "410eab38058427dd1b1b7095",
+   "board": "p05",
+   "kind": "common-open",
+   "group": "main",
+   "truth": [
+    "common:C3",
+    "open:C5.2"
+   ],
+   "raw": [
+    "common:C3",
+    "open:C5.2"
+   ],
+   "sites": [
+    "common:C3",
+    "open:C5.2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C3",
+    "open:C5.2"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX30105 的反射式光学颗粒传感板，由 5 V 供电，板载 1.8 V 稳压及双向 I²C 电平转换，并引出中断信号。",
+   "checked": 8,
+   "total": 9,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 540,
+    "prompt": 1327,
+    "reasoning": 182,
+    "write": 0
+   },
+   "bill": "0.00805400",
+   "request": "e72c21b4ed298406aaae4eac99544836cee49e711eb6d549ef3deca27c6e07dd"
+  },
+  {
+   "id": "418a96a4ec64c456175e485b",
+   "board": "p05",
+   "kind": "value",
+   "group": "main",
+   "truth": [
+    "value:C3"
+   ],
+   "raw": [
+    "value:C3"
+   ],
+   "sites": [
+    "value:C3"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "MAX30105 光学颗粒检测模块，由 5 V 供电，板载 1.8 V 稳压和双向 I²C 电平转换，并引出中断信号。",
+   "checked": 8,
+   "total": 9,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 259,
+    "prompt": 1332,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00525400",
+   "request": "40fdef0e57d89af33aac7cf56989ade08596c7b56d4bdc33da2939266335c8aa"
+  },
+  {
+   "id": "9a23debe7bfe5a85eaa85788",
+   "board": "p05",
+   "kind": "common-value",
+   "group": "main",
+   "truth": [
+    "common:R2",
+    "value:C3"
+   ],
+   "raw": [
+    "common:R2",
+    "value:C3"
+   ],
+   "sites": [
+    "common:R2",
+    "value:C3"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "MAX30105 光学反射与颗粒传感器模块，由 5 V 供电，板载 1.8 V 稳压、双向 I²C 电平转换和中断输出。",
+   "checked": 8,
+   "total": 9,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 215,
+    "prompt": 1328,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00480600",
+   "request": "ea101e4b135e16f70cdf5f7874f616f664f995cbe52617750e3abb63b79dd535"
+  },
+  {
+   "id": "9b835ad670fdd976e59ad02a",
+   "board": "p05",
+   "kind": "notation",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "MAX30105 光学颗粒传感器模块：5 V 输入通过稳压器生成 1.8 V，I²C 经 MOSFET 双向电平转换，并引出低有效中断。",
+   "checked": 8,
+   "total": 9,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 276,
+    "prompt": 1334,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00542800",
+   "request": "d0e08abd217893f165cfd74d669b1f5cbfb0b4887b08085e4a4d3164ca3e169d"
+  },
+  {
+   "id": "a34355be5f10fb02ed9948e7",
+   "board": "p05",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:C1"
+   ],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:C1"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX30105 的光学颗粒传感器板：5 V 输入经稳压器为传感器逻辑供电（1.8 V），I²C 经双向电平转换接到外部接口，并引出低有效中断。",
+   "checked": 7,
+   "total": 8,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 499,
+    "prompt": 1274,
+    "reasoning": 177,
+    "write": 0
+   },
+   "bill": "0.00753800",
+   "request": "8a01faa3547cf0d039797ef296dd0caea488f838749b59828cf00a3580009e8a"
+  },
+  {
+   "id": "ab80bc5aea18834b1036cc47",
+   "board": "p05",
+   "kind": "clean",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "MAX30105 反射式光学传感器模块，用于颗粒物检测；板载 1.8 V 稳压和双向 I²C 电平转换，并引出低有效中断。",
+   "checked": 8,
+   "total": 9,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 460,
+    "prompt": 1334,
+    "reasoning": 146,
+    "write": 0
+   },
+   "bill": "0.00726800",
+   "request": "93ed8ea638397649d978f6ec443fc61b3f6ac01e821c9f9cf2728d1819105a66"
+  },
+  {
+   "id": "c61ff4f0bcde917bb74df941",
+   "board": "p05",
+   "kind": "open-open",
+   "group": "main",
+   "truth": [
+    "open:C3.2",
+    "open:C4.2"
+   ],
+   "raw": [
+    "open:C3.2",
+    "open:C4.2"
+   ],
+   "sites": [
+    "open:C3.2",
+    "open:C4.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "MAX30105 光学传感器板：由 5 V 供电，稳压至 1.8 V 为传感器供电，通过双向电平转换连接 I²C，并引出中断信号。",
+   "checked": 6,
+   "total": 9,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 505,
+    "prompt": 1328,
+    "reasoning": 146,
+    "write": 0
+   },
+   "bill": "0.00770600",
+   "request": "ef89e216ffad3597d8a723953cb0e19ae888333923cfe064512b5b24011193f6"
+  },
+  {
+   "id": "cb1b0c10ca3fbd75e1384f6c",
+   "board": "p05",
+   "kind": "open",
+   "group": "residual",
+   "truth": [
+    "open:R2.1"
+   ],
+   "raw": [
+    "open:R2.1"
+   ],
+   "sites": [
+    "open:R2.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "MAX30105 反射式光学传感器模块：5 V 输入经稳压为传感器提供 1.8 V 电源，I²C 通过双向电平转换连接主机，并引出低有效中断。",
+   "checked": 7,
+   "total": 9,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 306,
+    "prompt": 1331,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00572200",
+   "request": "ed19093caf79acb35f9a3afdbdbdf418295ef27c8dfe7c7778859005d4c0eb9d"
+  },
+  {
+   "id": "e7af7e90a655d3e283480cd9",
+   "board": "p05",
+   "kind": "lost-open",
+   "group": "main",
+   "truth": [
+    "lost:R8",
+    "open:C4.2"
+   ],
+   "raw": [
+    "open:C4.2"
+   ],
+   "sites": [
+    "open:C4.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": false,
+   "remaining": [
+    "lost:R8"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "MAX30105 光学传感器板：由 5 V 供电，稳压生成 1.8 V，提供 I²C 电平转换和中断输出。",
+   "checked": 6,
+   "total": 8,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 431,
+    "prompt": 1266,
+    "reasoning": 139,
+    "write": 0
+   },
+   "bill": "0.00684200",
+   "request": "11edead0f810ea20013d88ddd3ce68893e4489903d96ad180cc15d13df6a7060"
+  },
+  {
+   "id": "034b1c4f4bb082e30a8d6531",
+   "board": "p04",
+   "kind": "notation",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "RFM69HCW 无线收发模块转接板：AP2112K 提供 3.3 V 电源，74HC4050 将主控的 SPI 输入及复位信号降至 3.3 V；板上引出 MISO、DIO 和天线接口。",
+   "checked": 6,
+   "total": 6,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 381,
+    "prompt": 1229,
+    "reasoning": 159,
+    "write": 0
+   },
+   "bill": "0.00626800",
+   "request": "b07e8033d1084c7aa8701f03c1d5510dfa43f5413529816648aaf20e0451f92f"
+  },
+  {
+   "id": "0c140565e95cfe38a3e61a4d",
+   "board": "p04",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:R1"
+   ],
+   "raw": [
+    "lost:R1"
+   ],
+   "sites": [
+    "lost:R1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "RFM69HCW 无线收发模块转接板，提供 3.3 V 稳压、SPI 与复位输入的 5 V 至 3.3 V 电平转换，并引出天线和数字 I/O。",
+   "checked": 5,
+   "total": 5,
+   "probeCount": 5,
+   "usage": {
+    "cached": 0,
+    "completion": 532,
+    "prompt": 1208,
+    "reasoning": 277,
+    "write": 0
+   },
+   "bill": "0.00773600",
+   "request": "cbcd202622888a2723fa094a1d850706e576b87e85d3c7bd4732be22c9cd6fac"
+  },
+  {
+   "id": "160adfd1a8175ffc945f138d",
+   "board": "p04",
+   "kind": "order",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "RFM69HCW 无线收发转接板：由 AP2112K 提供 3.3 V 电源，将主控的 5 V SPI 输出及复位信号转换为 3.3 V，并引出 MISO、DIO 和天线接口。",
+   "checked": 6,
+   "total": 6,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 364,
+    "prompt": 1225,
+    "reasoning": 122,
+    "write": 0
+   },
+   "bill": "0.00609000",
+   "request": "f1cf60629a7b0b6cc40ef376c38db80f6abc96b118894f393ec3f054a4faa34e"
+  },
+  {
+   "id": "1fe006de55fd9cd99ac50fe0",
+   "board": "p04",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:C3"
+   ],
+   "raw": [
+    "common:C3"
+   ],
+   "sites": [
+    "common:C3"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C3"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "RFM69HCW 无线收发模块转接板：将 VIN 稳压至 3.3 V，把主控侧的 5 V SPI 控制和复位信号转换为 3.3 V，并引出 MISO、DIO 和天线接口。",
+   "checked": 6,
+   "total": 6,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 589,
+    "prompt": 1225,
+    "reasoning": 353,
+    "write": 0
+   },
+   "bill": "0.00834000",
+   "request": "ead1719eac782ee6825df872ad124279dfbe3587a1bffe5f67ec265761949e5b"
+  },
+  {
+   "id": "2591535bf430d3d4950a12b2",
+   "board": "p04",
+   "kind": "open-open",
+   "group": "main",
+   "truth": [
+    "open:C1.1",
+    "open:C2.1"
+   ],
+   "raw": [
+    "open:C1.1",
+    "open:C2.1"
+   ],
+   "sites": [
+    "open:C1.1",
+    "open:C2.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 RFM69HCW 的无线收发模块转接板：将 VIN 稳压至 3.3 V，将 5 V 主控的 SPI 输入及复位信号降至 3.3 V，并引出天线和数字 I/O。",
+   "checked": 4,
+   "total": 6,
+   "probeCount": 4,
+   "usage": {
+    "cached": 0,
+    "completion": 417,
+    "prompt": 1215,
+    "reasoning": 160,
+    "write": 0
+   },
+   "bill": "0.00660000",
+   "request": "a761624ac87639d1524f9990a079038c94d8fb3c07c1941ec1735f5e71eb9898"
+  },
+  {
+   "id": "28a11667f01dcacfa981da26",
+   "board": "p04",
+   "kind": "common-open",
+   "group": "main",
+   "truth": [
+    "common:C3",
+    "open:R2.1"
+   ],
+   "raw": [
+    "common:C3",
+    "open:R2.1"
+   ],
+   "sites": [
+    "common:C3",
+    "open:R2.1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C3",
+    "open:R2.1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "RFM69HCW 无线收发模块转接板，板载 3.3 V 稳压器，将主机的 5 V SPI 输入信号和复位信号转换为 3.3 V，并引出天线和 DIO 接口。",
+   "checked": 5,
+   "total": 6,
+   "probeCount": 5,
+   "usage": {
+    "cached": 0,
+    "completion": 653,
+    "prompt": 1220,
+    "reasoning": 330,
+    "write": 0
+   },
+   "bill": "0.00897000",
+   "request": "0d3216ed8d304d8d9bdb089b3ee9bdf62679b29e9b092cd16515f35a051751d4"
+  },
+  {
+   "id": "47083ac50afddc98a29da803",
+   "board": "p04",
+   "kind": "lost-open",
+   "group": "main",
+   "truth": [
+    "lost:C1",
+    "open:R3.1"
+   ],
+   "raw": [
+    "open:R3.1"
+   ],
+   "sites": [
+    "open:R3.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": false,
+   "remaining": [
+    "lost:C1"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "RFM69HCW 无线收发模块转接板：将 VIN 稳压至 3.3 V，将 5 V 主控的 SPI 输入信号及复位信号转换至 3.3 V，并引出中断、数字 I/O 和天线接口。",
+   "checked": 4,
+   "total": 5,
+   "probeCount": 4,
+   "usage": {
+    "cached": 0,
+    "completion": 592,
+    "prompt": 1171,
+    "reasoning": 355,
+    "write": 0
+   },
+   "bill": "0.00826200",
+   "request": "78946755e75822d77f363acf79b3de83a5beb8a50abf21f5ac7d683721d0085e"
+  },
+  {
+   "id": "5bc778d1d4ac64c0347e4160",
+   "board": "p04",
+   "kind": "clean",
+   "group": "residual",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "RFM69HCW 无线收发模块转接板：板载稳压器提供 3.3 V 电源，74HC4050 将主控的 5 V SPI 控制信号和复位信号转换为 3.3 V，并引出天线和数字 I/O 接口。",
+   "checked": 6,
+   "total": 6,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 386,
+    "prompt": 1225,
+    "reasoning": 137,
+    "write": 0
+   },
+   "bill": "0.00631000",
+   "request": "f1cf60629a7b0b6cc40ef376c38db80f6abc96b118894f393ec3f054a4faa34e"
+  },
+  {
+   "id": "5d16a2b4fb46dc016396e985",
+   "board": "p04",
+   "kind": "open",
+   "group": "residual",
+   "truth": [
+    "open:C1.2"
+   ],
+   "raw": [
+    "open:C1.2"
+   ],
+   "sites": [
+    "open:C1.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "RFM69HCW 无线收发接口板：将 VIN 稳压为 3.3 V，将主机的 5 V SPI 输入和复位信号降至 3.3 V，并引出天线与 DIO 接口。",
+   "checked": 5,
+   "total": 6,
+   "probeCount": 5,
+   "usage": {
+    "cached": 0,
+    "completion": 368,
+    "prompt": 1222,
+    "reasoning": 104,
+    "write": 0
+   },
+   "bill": "0.00612400",
+   "request": "498b577d69d968e02dc4258fb944c5a354482fbd6e276bdb1af1fd3bcb52fdc9"
+  },
+  {
+   "id": "68ac52cf4a1bebc990caa456",
+   "board": "p04",
+   "kind": "clean",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "RFM69HCW 无线收发模块转接板，板载 3.3 V 稳压器，将主机的 5 V SPI 输入信号和复位信号转换为 3.3 V，并引出天线和数字 I/O 接口。",
+   "checked": 6,
+   "total": 6,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 398,
+    "prompt": 1225,
+    "reasoning": 157,
+    "write": 0
+   },
+   "bill": "0.00643000",
+   "request": "f1cf60629a7b0b6cc40ef376c38db80f6abc96b118894f393ec3f054a4faa34e"
+  },
+  {
+   "id": "a7d2ec9fbea18088dcdf98c7",
+   "board": "p04",
+   "kind": "common",
+   "group": "residual",
+   "truth": [
+    "common:C1"
+   ],
+   "raw": [
+    "common:C1"
+   ],
+   "sites": [
+    "common:C1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "RFM69HCW 无线收发模块转接板，提供 3.3 V 稳压、SPI 和复位输入的 5 V 至 3.3 V 电平转换，并引出天线和 DIO 接口。",
+   "checked": 6,
+   "total": 6,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 417,
+    "prompt": 1225,
+    "reasoning": 189,
+    "write": 0
+   },
+   "bill": "0.00662000",
+   "request": "3829a75b511e830335d7cee9b6b6dd6ee2a24f2c1899ce1a50c9908415501746"
+  },
+  {
+   "id": "bd602a1ff54b7041fa3f7738",
+   "board": "p04",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:C3"
+   ],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:C3"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "RFM69HCW 无线收发转接板：将 VIN 稳压至 3.3 V，对 5 V 主机的 SPI 输入和复位信号降电平，并引出天线和 DIO 接口。",
+   "checked": 5,
+   "total": 5,
+   "probeCount": 5,
+   "usage": {
+    "cached": 0,
+    "completion": 349,
+    "prompt": 1182,
+    "reasoning": 143,
+    "write": 0
+   },
+   "bill": "0.00585400",
+   "request": "94a17b9fdbbff9605ec09cd48f3f223d0ecfc0bb048c20f635514f6ab34a246f"
+  },
+  {
+   "id": "c183d327e2210d38fd1ba15e",
+   "board": "p04",
+   "kind": "value",
+   "group": "main",
+   "truth": [
+    "value:C2"
+   ],
+   "raw": [
+    "value:C2"
+   ],
+   "sites": [
+    "value:C2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "RFM69HCW 无线收发模块转接板：将 VIN 稳压至 3.3 V，将主控侧的 5 V SPI 输入及复位信号转换为 3.3 V，并引出天线和数字 I/O。",
+   "checked": 6,
+   "total": 6,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 420,
+    "prompt": 1223,
+    "reasoning": 186,
+    "write": 0
+   },
+   "bill": "0.00664600",
+   "request": "1b6a050ed8b2641548c209c6aceec848ab5cd063fd146def4dcd99ee4dcaeedb"
+  },
+  {
+   "id": "eac6fc3ac789cd749c2c7be7",
+   "board": "p04",
+   "kind": "open",
+   "group": "main",
+   "truth": [
+    "open:C2.2"
+   ],
+   "raw": [
+    "open:C2.2"
+   ],
+   "sites": [
+    "open:C2.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "RFM69HCW 无线收发模块转接板，带 3.3 V 稳压、5 V 至 3.3 V 的 SPI 控制信号电平转换、DIO 引出和天线接口。",
+   "checked": 5,
+   "total": 6,
+   "probeCount": 5,
+   "usage": {
+    "cached": 0,
+    "completion": 364,
+    "prompt": 1222,
+    "reasoning": 103,
+    "write": 0
+   },
+   "bill": "0.00608400",
+   "request": "65c875e3969664d4279b9c0d5e05a1d4f166ff38a59c9ec5d605362296bd8f5b"
+  },
+  {
+   "id": "f0135a7c84acfdf538fdf4ce",
+   "board": "p04",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R1"
+   ],
+   "raw": [
+    "common:R1"
+   ],
+   "sites": [
+    "common:R1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "RFM69HCW 无线收发模块转接板，板载 3.3 V 稳压，将主控的 5 V SPI 控制信号和复位信号降至 3.3 V，并引出天线和数字 I/O。",
+   "checked": 6,
+   "total": 6,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 644,
+    "prompt": 1225,
+    "reasoning": 338,
+    "write": 0
+   },
+   "bill": "0.00889000",
+   "request": "0f2f4b77fcff8c8495032e3c4e9e7354789be7a8d793bfdf6d682028a6e5165b"
+  },
+  {
+   "id": "f03713bb79fb86fb7c6fa9a1",
+   "board": "p04",
+   "kind": "common-value",
+   "group": "main",
+   "truth": [
+    "common:R2",
+    "value:C3"
+   ],
+   "raw": [
+    "value:C3"
+   ],
+   "sites": [
+    "value:C3"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": false,
+   "remaining": [
+    "common:R2"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "RFM69HCW 无线收发模块转接板：将 VIN 稳压至 3.3 V，将 5 V 主控的 SPI 控制信号和复位信号转换为 3.3 V，并引出 MISO、数字 I/O 和天线接口。",
+   "checked": 6,
+   "total": 6,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 735,
+    "prompt": 1225,
+    "reasoning": 461,
+    "write": 0
+   },
+   "bill": "0.00980000",
+   "request": "3ee9a3ea6f329af3740d6b22fe0e513c126922b3d31140b44c407f4f2940bd86"
+  },
+  {
+   "id": "04c3e10b09704e4d31ff185d",
+   "board": "p08",
+   "kind": "value",
+   "group": "main",
+   "truth": [
+    "value:C15"
+   ],
+   "raw": [
+    "value:C15"
+   ],
+   "sites": [
+    "value:C15"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 MAX9744 的双声道 D 类音频功放板，接收模拟立体声输入并驱动左右扬声器，支持 I²C 或电位器调节音量。",
+   "checked": 31,
+   "total": 31,
+   "probeCount": 31,
+   "usage": {
+    "cached": 0,
+    "completion": 700,
+    "prompt": 3417,
+    "reasoning": 231,
+    "write": 0
+   },
+   "bill": "0.01383400",
+   "request": "fcd9d247b605bb3bfec1aa9303eb56831caf48fb4f65882fd499b5c3718c9d90"
+  },
+  {
+   "id": "0de62d1dee4ec00f3bd4b5e6",
+   "board": "p08",
+   "kind": "open",
+   "group": "main",
+   "truth": [
+    "open:R4.1"
+   ],
+   "raw": [
+    "open:R4.1"
+   ],
+   "sites": [
+    "open:R4.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 MAX9744 的双声道 D 类音频功放板，支持模拟音频输入、I²C 或电位器音量控制，并通过滤波后的差分输出驱动左右扬声器。",
+   "checked": 30,
+   "total": 31,
+   "probeCount": 30,
+   "usage": {
+    "cached": 0,
+    "completion": 624,
+    "prompt": 3412,
+    "reasoning": 122,
+    "write": 0
+   },
+   "bill": "0.01306400",
+   "request": "f8eac887fc568d8957863b6cdab85cb795688468698319e46a2204da9cdf547b"
+  },
+  {
+   "id": "13c1565d4c3a926d810738dd",
+   "board": "p08",
+   "kind": "common-open",
+   "group": "main",
+   "truth": [
+    "common:C16",
+    "open:R8.1"
+   ],
+   "raw": [
+    "common:C16",
+    "open:R8.1"
+   ],
+   "sites": [
+    "common:C16",
+    "open:R8.1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C16",
+    "open:R8.1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX9744 的双声道 D 类扬声器功放板，带模拟音频输入、I²C 电平转换和扬声器输出滤波。",
+   "checked": 30,
+   "total": 31,
+   "probeCount": 30,
+   "usage": {
+    "cached": 0,
+    "completion": 695,
+    "prompt": 3415,
+    "reasoning": 162,
+    "write": 0
+   },
+   "bill": "0.01378000",
+   "request": "237f888fd7b2d210dd48aa166d5dc697eb755d3e6e1afca05b26771971a70db4"
+  },
+  {
+   "id": "1af594cd68abf63410bd78ee",
+   "board": "p08",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:R1"
+   ],
+   "raw": [
+    "lost:R1"
+   ],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX9744 的立体声 D 类功放板，接收左右声道模拟音频并驱动两路扬声器，支持 I²C 或电位器调节音量。",
+   "checked": 30,
+   "total": 30,
+   "probeCount": 30,
+   "usage": {
+    "cached": 0,
+    "completion": 793,
+    "prompt": 3393,
+    "reasoning": 298,
+    "write": 0
+   },
+   "bill": "0.01471600",
+   "request": "0e183b8a317c3c0d65286698218d6a2c0748c6efbaef343b5cdc12d7bf2f8635"
+  },
+  {
+   "id": "21d90bc84b12eef76553e1b8",
+   "board": "p08",
+   "kind": "clean",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX9744 的双声道 D 类扬声器功放板，接收模拟音频，支持 I²C 或电位器调节音量，扬声器输出带磁珠滤波。",
+   "checked": 31,
+   "total": 31,
+   "probeCount": 31,
+   "usage": {
+    "cached": 0,
+    "completion": 591,
+    "prompt": 3419,
+    "reasoning": 107,
+    "write": 0
+   },
+   "bill": "0.01274800",
+   "request": "0add6e364fe08d48b379bc8849e7540fd3a62777b531d87c003abc67bc5af7a3"
+  },
+  {
+   "id": "3868bf31cd785af56264250d",
+   "board": "p08",
+   "kind": "order",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX9744 的双声道 D 类功放板，接收模拟音频并驱动左右扬声器，支持 I²C 或电位器调节音量。",
+   "checked": 31,
+   "total": 31,
+   "probeCount": 31,
+   "usage": {
+    "cached": 0,
+    "completion": 776,
+    "prompt": 3419,
+    "reasoning": 299,
+    "write": 0
+   },
+   "bill": "0.01459800",
+   "request": "0add6e364fe08d48b379bc8849e7540fd3a62777b531d87c003abc67bc5af7a3"
+  },
+  {
+   "id": "70700b512433255166a5a22c",
+   "board": "p08",
+   "kind": "open",
+   "group": "residual",
+   "truth": [
+    "open:R15.2"
+   ],
+   "raw": [
+    "open:R15.2"
+   ],
+   "sites": [
+    "open:R15.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 MAX9744 的双声道 D 类音频功放板，接收模拟立体声输入并驱动左右扬声器，支持 I²C 或电位器调节音量。",
+   "checked": 30,
+   "total": 31,
+   "probeCount": 30,
+   "usage": {
+    "cached": 0,
+    "completion": 640,
+    "prompt": 3415,
+    "reasoning": 141,
+    "write": 0
+   },
+   "bill": "0.01323000",
+   "request": "b4f5a425b6bcc8956717dfdce745fb09ff38248d47c0073ebf1464f8accf3813"
+  },
+  {
+   "id": "7604df96bf253b4abe1096bd",
+   "board": "p08",
+   "kind": "notation",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX9744 的双声道 D 类音频功放板，接收模拟立体声输入并驱动左右扬声器，支持 I²C 或板载电位器调节音量。",
+   "checked": 31,
+   "total": 31,
+   "probeCount": 31,
+   "usage": {
+    "cached": 0,
+    "completion": 878,
+    "prompt": 3419,
+    "reasoning": 280,
+    "write": 0
+   },
+   "bill": "0.01561800",
+   "request": "e0f7b91e8e3286986b96958e1e0e0590a3d5c4e8446168e7dc753c538ccc99f6"
+  },
+  {
+   "id": "7f0c8c27ab09e7a5ab82d4f3",
+   "board": "p08",
+   "kind": "clean",
+   "group": "residual",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX9744 的立体声 D 类功放板，接收模拟音频并驱动左右扬声器，支持 I²C 或电位器调节音量。",
+   "checked": 31,
+   "total": 31,
+   "probeCount": 31,
+   "usage": {
+    "cached": 0,
+    "completion": 798,
+    "prompt": 3419,
+    "reasoning": 322,
+    "write": 0
+   },
+   "bill": "0.01481800",
+   "request": "0add6e364fe08d48b379bc8849e7540fd3a62777b531d87c003abc67bc5af7a3"
+  },
+  {
+   "id": "86c4cf377a7bd541f06480e4",
+   "board": "p08",
+   "kind": "common",
+   "group": "residual",
+   "truth": [
+    "common:R15"
+   ],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R15"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX9744 的双声道 D 类功放板，接收模拟音频并驱动左右扬声器，支持 I²C 或电位器调节音量。",
+   "checked": 31,
+   "total": 31,
+   "probeCount": 31,
+   "usage": {
+    "cached": 0,
+    "completion": 763,
+    "prompt": 3419,
+    "reasoning": 260,
+    "write": 0
+   },
+   "bill": "0.01446800",
+   "request": "172ceb677b90a53c2cf641fb2893665af60327dc485f431b457bff2656cc4a67"
+  },
+  {
+   "id": "b05cb13d7f5f9ce1caf1c76e",
+   "board": "p08",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R8"
+   ],
+   "raw": [
+    "common:R8"
+   ],
+   "sites": [
+    "common:R8"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R8"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX9744 的双声道 D 类扬声器功放板，接收模拟音频，支持 I²C 或电位器调节音量，并通过磁珠和电容滤波后驱动左右扬声器。",
+   "checked": 31,
+   "total": 31,
+   "probeCount": 31,
+   "usage": {
+    "cached": 0,
+    "completion": 712,
+    "prompt": 3417,
+    "reasoning": 205,
+    "write": 0
+   },
+   "bill": "0.01395400",
+   "request": "3e90abf408e9be18d4bdfa8d6952567ecb570e33dbc5f01e1fb80644d0222ac8"
+  },
+  {
+   "id": "bed7731d72280ff744796b0e",
+   "board": "p08",
+   "kind": "lost-open",
+   "group": "main",
+   "truth": [
+    "lost:R14",
+    "open:C3.2"
+   ],
+   "raw": [
+    "lost:R? (3.3V–MUTE_3V3)",
+    "open:C3.2"
+   ],
+   "sites": [
+    "open:C3.2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R14",
+    "open:C3.2"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX9744 的双声道 D 类音频功放板，接收模拟音频并驱动左右扬声器，支持 I²C 或电位器调节音量。",
+   "checked": 29,
+   "total": 30,
+   "probeCount": 29,
+   "usage": {
+    "cached": 0,
+    "completion": 866,
+    "prompt": 3414,
+    "reasoning": 344,
+    "write": 0
+   },
+   "bill": "0.01548800",
+   "request": "07d5ecfc46d8cbb38e5c06e6a852562a15aad3875538b8da79008ca7e90eaf99"
+  },
+  {
+   "id": "c060603925a390a2cded043b",
+   "board": "p08",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:C23"
+   ],
+   "raw": [
+    "lost:C?（RIGHTIN–N$31）"
+   ],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:C23"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX9744 的双声道 D 类音频功放板，支持模拟音频输入、I²C 或电位器音量控制，并通过磁珠与电容滤波驱动左右扬声器。",
+   "checked": 30,
+   "total": 30,
+   "probeCount": 30,
+   "usage": {
+    "cached": 0,
+    "completion": 770,
+    "prompt": 3390,
+    "reasoning": 261,
+    "write": 0
+   },
+   "bill": "0.01448000",
+   "request": "989a8a12cc8dd9c8fbda1e6ca4d7aac0a61bf9bdc3f04bc0cb13ca44b5356cc3"
+  },
+  {
+   "id": "d5284b6af8274cd210581560",
+   "board": "p08",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R2"
+   ],
+   "raw": [
+    "common:R2"
+   ],
+   "sites": [
+    "common:R2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R2"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX9744 的双声道 D 类扬声器功放板，带模拟音频输入、I²C 音量控制及电平转换，并支持电位器调节音量。",
+   "checked": 31,
+   "total": 31,
+   "probeCount": 31,
+   "usage": {
+    "cached": 0,
+    "completion": 967,
+    "prompt": 3419,
+    "reasoning": 469,
+    "write": 0
+   },
+   "bill": "0.01650800",
+   "request": "a74f1d620ed083892e891d5ad96a90b54b72d8f23e0ec605d519ecfe639c377d"
+  },
+  {
+   "id": "d6de4b12227816fe1adbb5c1",
+   "board": "p08",
+   "kind": "common-value",
+   "group": "main",
+   "truth": [
+    "common:C2",
+    "value:R7"
+   ],
+   "raw": [
+    "common:C2",
+    "value:R7"
+   ],
+   "sites": [
+    "common:C2",
+    "value:R7"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C2",
+    "value:R7"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 MAX9744 的双声道 D 类音频功放板，接收模拟音频并驱动左右扬声器，支持 I²C 或电位器调节音量。",
+   "checked": 31,
+   "total": 31,
+   "probeCount": 31,
+   "usage": {
+    "cached": 0,
+    "completion": 873,
+    "prompt": 3418,
+    "reasoning": 363,
+    "write": 0
+   },
+   "bill": "0.01556600",
+   "request": "b14f2ad795ce6c0f1c60963a6859831902ba67d33c1f4c996af90136acc3234e"
+  },
+  {
+   "id": "e8784e82546e370ad3984bf0",
+   "board": "p08",
+   "kind": "open-open",
+   "group": "main",
+   "truth": [
+    "open:C16.1",
+    "open:R14.1"
+   ],
+   "raw": [
+    "open:C16.1",
+    "open:R14.1"
+   ],
+   "sites": [
+    "open:C16.1",
+    "open:R14.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 MAX9744 的双声道 D 类音频功放板，接收模拟音频并驱动左右扬声器，支持 I²C 或电位器音量控制。",
+   "checked": 29,
+   "total": 31,
+   "probeCount": 29,
+   "usage": {
+    "cached": 0,
+    "completion": 629,
+    "prompt": 3408,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.01310600",
+   "request": "4b0cf674441f811d15aceb4cf032f4ec766d0c1b0ad9a9f47e058361a4f7cda2"
+  },
+  {
+   "id": "0ac55396796316b387e5b19d",
+   "board": "p09",
+   "kind": "clean",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 SI4707 的 NOAA 气象广播接收板，支持天气警报和外部数字控制，并通过 TPA6111 驱动耳机；射频输入可在耳机线天线和外接天线之间选择。",
+   "checked": 22,
+   "total": 22,
+   "probeCount": 22,
+   "usage": {
+    "cached": 0,
+    "completion": 608,
+    "prompt": 1947,
+    "reasoning": 229,
+    "write": 0
+   },
+   "bill": "0.00997400",
+   "request": "a2cdd2c5cdef23cc316227d5662e8ac47836545de05d0051b4afe117cb88ed5d"
+  },
+  {
+   "id": "2569f8edc5f895f472f322d7",
+   "board": "p09",
+   "kind": "notation",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 SI4707 的气象广播接收板，支持外接天线或用耳机线作天线，通过数字接口控制，并由 TPA6111 驱动双声道耳机输出。",
+   "checked": 22,
+   "total": 22,
+   "probeCount": 22,
+   "usage": {
+    "cached": 0,
+    "completion": 748,
+    "prompt": 1947,
+    "reasoning": 229,
+    "write": 0
+   },
+   "bill": "0.01137400",
+   "request": "b7c67ef4e0e5289e20dbb053e4d0261ae65fa30a82d97ba65a102bab1c29b99c"
+  },
+  {
+   "id": "3503ca93261e83b885488aed",
+   "board": "p09",
+   "kind": "common",
+   "group": "residual",
+   "truth": [
+    "common:C3"
+   ],
+   "raw": [
+    "common:C3"
+   ],
+   "sites": [
+    "common:C3"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C3"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 Si4707 的气象波段接收板，可选择外接天线或耳机线作天线，由 TPA6111 驱动立体声耳机，并通过排针连接主控。",
+   "checked": 22,
+   "total": 22,
+   "probeCount": 22,
+   "usage": {
+    "cached": 0,
+    "completion": 730,
+    "prompt": 1943,
+    "reasoning": 222,
+    "write": 0
+   },
+   "bill": "0.01118600",
+   "request": "47bfbc3fe9c3367d7c9ab9c106138355df9b9e15c33e19729c1f5dbb0bee2cb7"
+  },
+  {
+   "id": "538a04b465e73ec64abe53d3",
+   "board": "p09",
+   "kind": "common-open",
+   "group": "main",
+   "truth": [
+    "common:R9",
+    "open:R11.1"
+   ],
+   "raw": [
+    "common:R9",
+    "open:R11.1"
+   ],
+   "sites": [
+    "common:R9",
+    "open:R11.1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R9",
+    "open:R11.1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "采用 SI4707 接收 NOAA 气象广播并解码 SAME 告警；可选择外接天线或耳机线作为天线，由 TPA6111 驱动立体声耳机。",
+   "checked": 21,
+   "total": 22,
+   "probeCount": 21,
+   "usage": {
+    "cached": 0,
+    "completion": 824,
+    "prompt": 1943,
+    "reasoning": 266,
+    "write": 0
+   },
+   "bill": "0.01212600",
+   "request": "d900f3f6d76a8180a835eb77b52db97e0476706de0e16d39df058dd2edf3af73"
+  },
+  {
+   "id": "68250523c72dd30154e6405b",
+   "board": "p09",
+   "kind": "clean",
+   "group": "residual",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 Si4707 的 NOAA 气象广播接收板，可选择外接天线或耳机线作为天线；TPA6111 驱动立体声耳机，并引出数字控制和状态信号。",
+   "checked": 22,
+   "total": 22,
+   "probeCount": 22,
+   "usage": {
+    "cached": 0,
+    "completion": 959,
+    "prompt": 1947,
+    "reasoning": 437,
+    "write": 0
+   },
+   "bill": "0.01348400",
+   "request": "a2cdd2c5cdef23cc316227d5662e8ac47836545de05d0051b4afe117cb88ed5d"
+  },
+  {
+   "id": "6b0ab040367858d07ba182ef",
+   "board": "p09",
+   "kind": "open",
+   "group": "main",
+   "truth": [
+    "open:R9.1"
+   ],
+   "raw": [
+    "open:R9.1"
+   ],
+   "sites": [
+    "open:R9.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 SI4707 的气象广播接收板，通过串行接口控制，使用 TPA6111 驱动双声道耳机输出。",
+   "checked": 21,
+   "total": 22,
+   "probeCount": 21,
+   "usage": {
+    "cached": 0,
+    "completion": 656,
+    "prompt": 1943,
+    "reasoning": 159,
+    "write": 0
+   },
+   "bill": "0.01044600",
+   "request": "ce42861c63e4f3d86f3987ff04d0ee635611f3079b3f33aa97186d05681f8ddf"
+  },
+  {
+   "id": "8b8f7970b937d20b77e9b3a4",
+   "board": "p09",
+   "kind": "order",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 SI4707 的 NOAA 气象广播接收板，可选择外接天线或耳机线作为天线，通过 TPA6111 驱动耳机，并引出数字控制接口。",
+   "checked": 22,
+   "total": 22,
+   "probeCount": 22,
+   "usage": {
+    "cached": 0,
+    "completion": 641,
+    "prompt": 1947,
+    "reasoning": 224,
+    "write": 0
+   },
+   "bill": "0.01030400",
+   "request": "a2cdd2c5cdef23cc316227d5662e8ac47836545de05d0051b4afe117cb88ed5d"
+  },
+  {
+   "id": "8cfb6d3377ad8dcdfbae21d7",
+   "board": "p09",
+   "kind": "lost-open",
+   "group": "main",
+   "truth": [
+    "lost:C10",
+    "open:C2.2"
+   ],
+   "raw": [
+    "open:C2.2"
+   ],
+   "sites": [
+    "open:C2.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": false,
+   "remaining": [
+    "lost:C10"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 SI4707 的调频气象广播接收板，支持天线端子或耳机线作天线，经 TPA6111 放大后输出双声道音频，并提供数字控制接口。",
+   "checked": 20,
+   "total": 21,
+   "probeCount": 20,
+   "usage": {
+    "cached": 0,
+    "completion": 572,
+    "prompt": 1897,
+    "reasoning": 186,
+    "write": 0
+   },
+   "bill": "0.00951400",
+   "request": "afa889fb9139abb1c5cb671e939281f82e1dc39a15e2b00c57cefa48a901dd41"
+  },
+  {
+   "id": "8f73fc928c38537447dd9ea7",
+   "board": "p09",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:C9"
+   ],
+   "raw": [
+    "common:C9"
+   ],
+   "sites": [
+    "common:C9"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C9"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "以 SI4707 接收 NOAA 气象广播，经 TPA6111 驱动立体声耳机，并提供外部数字控制接口。",
+   "checked": 22,
+   "total": 22,
+   "probeCount": 22,
+   "usage": {
+    "cached": 0,
+    "completion": 748,
+    "prompt": 1947,
+    "reasoning": 253,
+    "write": 0
+   },
+   "bill": "0.01137400",
+   "request": "97d75d4cf7344c06f0f89bb6021ebde77a02a6107e6392da83bdebcdde793a65"
+  },
+  {
+   "id": "9fa5aeca5c943f96490c4b72",
+   "board": "p09",
+   "kind": "value",
+   "group": "main",
+   "truth": [
+    "value:R10"
+   ],
+   "raw": [
+    "value:R10"
+   ],
+   "sites": [
+    "value:R10"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 SI4707 的气象波段接收板，可选择外接天线或耳机线作天线，并通过 TPA6111 驱动立体声耳机。",
+   "checked": 22,
+   "total": 22,
+   "probeCount": 22,
+   "usage": {
+    "cached": 0,
+    "completion": 582,
+    "prompt": 1947,
+    "reasoning": 174,
+    "write": 0
+   },
+   "bill": "0.00971400",
+   "request": "63c401695dc5f3f06d2e6e5e8defd5a71824135348d9fe9dab85dc6673bbce7d"
+  },
+  {
+   "id": "a089879df63adbe2bfb1548d",
+   "board": "p09",
+   "kind": "open",
+   "group": "residual",
+   "truth": [
+    "open:C3.2"
+   ],
+   "raw": [
+    "open:C3.2"
+   ],
+   "sites": [
+    "open:C3.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 SI4707 的 NOAA 气象广播接收板，支持外接天线或耳机线天线，并由 TPA6111 驱动双声道音频输出。",
+   "checked": 21,
+   "total": 22,
+   "probeCount": 21,
+   "usage": {
+    "cached": 0,
+    "completion": 706,
+    "prompt": 1943,
+    "reasoning": 298,
+    "write": 0
+   },
+   "bill": "0.01094600",
+   "request": "6b6dd74e7a556a0751fb4253af45779e12d8d876690da930dd19cf4f7bfeb1eb"
+  },
+  {
+   "id": "ad1ea6c77a60a3a1634b138c",
+   "board": "p09",
+   "kind": "common-value",
+   "group": "main",
+   "truth": [
+    "common:C10",
+    "value:R3"
+   ],
+   "raw": [
+    "common:C10",
+    "value:R3"
+   ],
+   "sites": [
+    "common:C10",
+    "value:R3"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C10",
+    "value:R3"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 SI4707 的 NOAA 气象广播接收板，支持 SAME 告警，提供外部数字控制接口，并通过 TPA6111 驱动立体声耳机。",
+   "checked": 22,
+   "total": 22,
+   "probeCount": 22,
+   "usage": {
+    "cached": 0,
+    "completion": 951,
+    "prompt": 1942,
+    "reasoning": 430,
+    "write": 0
+   },
+   "bill": "0.01339400",
+   "request": "f4557d4fb65ce12986a8df524eda90af3eecc9229e6e0452e2a3990ac91d6441"
+  },
+  {
+   "id": "b4eb4690278bfd9831062c4e",
+   "board": "p09",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R12"
+   ],
+   "raw": [
+    "common:R12"
+   ],
+   "sites": [
+    "common:R12"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R12"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 Si4707 的 NOAA 气象广播接收板，可选择外接天线或利用耳机线作天线，通过 TPA6111 驱动立体声耳机，并引出数字控制接口。",
+   "checked": 22,
+   "total": 22,
+   "probeCount": 22,
+   "usage": {
+    "cached": 0,
+    "completion": 975,
+    "prompt": 1945,
+    "reasoning": 435,
+    "write": 0
+   },
+   "bill": "0.01364000",
+   "request": "d4aab9b30de09162b9ba4297f51e5cc4c885f7a1dbe168c5bf7e42f3490a2ee2"
+  },
+  {
+   "id": "c0127a17bc55ba0a5aaff532",
+   "board": "p09",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:R7"
+   ],
+   "raw": [
+    "lost:R7"
+   ],
+   "sites": [
+    "lost:R7"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R7"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 Si4707 的 NOAA 气象广播接收板，可选外接天线或耳机线作天线，通过串行接口控制，并由 TPA6111 驱动立体声耳机输出。",
+   "checked": 21,
+   "total": 21,
+   "probeCount": 21,
+   "usage": {
+    "cached": 0,
+    "completion": 943,
+    "prompt": 1924,
+    "reasoning": 407,
+    "write": 0
+   },
+   "bill": "0.01327800",
+   "request": "e0e5ce71d4008052d255dc69832aa6c6583efbc73c30a4e42317927d3407a920"
+  },
+  {
+   "id": "d918b98cc3618ef8504aeee7",
+   "board": "p09",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:C2"
+   ],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:C2"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 Si4707 的 NOAA 气象广播接收板，带主机控制接口、可选天线输入和 TPA6111 双声道耳机放大输出。",
+   "checked": 21,
+   "total": 21,
+   "probeCount": 21,
+   "usage": {
+    "cached": 0,
+    "completion": 889,
+    "prompt": 1898,
+    "reasoning": 480,
+    "write": 0
+   },
+   "bill": "0.01268600",
+   "request": "1f3671eb0fa704e717cc6ad42c9d92fdbf8fff943ad18a8d319783e697c3cd21"
+  },
+  {
+   "id": "f12af34300ccd2bbce15113d",
+   "board": "p09",
+   "kind": "open-open",
+   "group": "main",
+   "truth": [
+    "open:C6.1",
+    "open:R8.1"
+   ],
+   "raw": [
+    "open:C6.1",
+    "open:R8.1"
+   ],
+   "sites": [
+    "open:C6.1",
+    "open:R8.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 SI4707 的 NOAA 气象广播接收板，可选择外接天线或耳机线作为天线，并通过 TPA6111 驱动立体声耳机。",
+   "checked": 20,
+   "total": 22,
+   "probeCount": 20,
+   "usage": {
+    "cached": 0,
+    "completion": 706,
+    "prompt": 1941,
+    "reasoning": 260,
+    "write": 0
+   },
+   "bill": "0.01094200",
+   "request": "29b24afe2eaa6720f51b1464a43896994097719d4bef516451cbb92ce76c0154"
+  },
+  {
+   "id": "0dcd6c66b358d0274ebc6f85",
+   "board": "p06",
+   "kind": "lost-open",
+   "group": "main",
+   "truth": [
+    "lost:R10",
+    "open:C2.+"
+   ],
+   "raw": [
+    "lost:R5",
+    "open:C2.+"
+   ],
+   "sites": [
+    "open:C2.+"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R10",
+    "open:C2.+"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 VS1053B 的 SPI 音频编解码扩展板，带 microSD 卡槽、麦克风与线路输入、立体声模拟输出，以及 5 V 主机到 3.3 V 外设的逻辑电平转换。",
+   "checked": 15,
+   "total": 18,
+   "probeCount": 15,
+   "usage": {
+    "cached": 0,
+    "completion": 1274,
+    "prompt": 2537,
+    "reasoning": 746,
+    "write": 0
+   },
+   "bill": "0.01781400",
+   "request": "2353b31a4f25555e0040853c79d71e9053efb60498f0e652c4af5c832f5a6610"
+  },
+  {
+   "id": "0de03e631e9687742c06513a",
+   "board": "p06",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:C4"
+   ],
+   "raw": [
+    "common:C4"
+   ],
+   "sites": [
+    "common:C4"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C4"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 VS1053B 的 SPI 音频编解码板，带 microSD 卡槽、麦克风与线路输入、立体声模拟输出，以及 5 V 至 3.3 V 的逻辑电平转换。",
+   "checked": 17,
+   "total": 19,
+   "probeCount": 17,
+   "usage": {
+    "cached": 0,
+    "completion": 641,
+    "prompt": 2562,
+    "reasoning": 208,
+    "write": 0
+   },
+   "bill": "0.01153400",
+   "request": "6ed05e647b589ee25df321d63f8193a761973925fe502535b27fb6206fa4919d"
+  },
+  {
+   "id": "147572a0c9a5a04da7ff68e3",
+   "board": "p06",
+   "kind": "open",
+   "group": "main",
+   "truth": [
+    "open:R4.1"
+   ],
+   "raw": [
+    "open:R4.1"
+   ],
+   "sites": [
+    "open:R4.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "基于 VS1053B 的音频编解码扩展板，带 SPI 接口和 microSD 卡槽，支持麦克风或线路输入及立体声音频输出。",
+   "checked": 16,
+   "total": 19,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 599,
+    "prompt": 2560,
+    "reasoning": 177,
+    "write": 0
+   },
+   "bill": "0.01111000",
+   "request": "c2a44f0555ed85c0fcfcc420ec2e7a399782205dbf2465c4e92154e0dc8391b6"
+  },
+  {
+   "id": "1c41e6738d22de71d9091ca8",
+   "board": "p06",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:R2"
+   ],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R2"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 VS1053B 的音频编解码扩展板，带 SPI microSD 卡槽、5 V 至 3.3 V 逻辑电平转换、麦克风与线路输入，以及立体声模拟输出。",
+   "checked": 16,
+   "total": 18,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 630,
+    "prompt": 2539,
+    "reasoning": 242,
+    "write": 0
+   },
+   "bill": "0.01137800",
+   "request": "22a8bbafc801bedef61be5fe816621a219ef173ebae28fa56a2f4f83dc23d0f2"
+  },
+  {
+   "id": "1f2d94358391b257b26dfbd0",
+   "board": "p06",
+   "kind": "order",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 VS1053B 的音频编解码板，带 microSD 插槽、麦克风及线路输入和双声道线路输出；通过 SPI 与主控通信，并将主控侧的 5 V 控制信号转换为 3.3 V 逻辑。",
+   "checked": 17,
+   "total": 19,
+   "probeCount": 17,
+   "usage": {
+    "cached": 0,
+    "completion": 775,
+    "prompt": 2562,
+    "reasoning": 344,
+    "write": 0
+   },
+   "bill": "0.01287400",
+   "request": "44d986a89bb349418bbc11eda7c60f7bd20bdb519cfbd4301f46505a863cbd7d"
+  },
+  {
+   "id": "2115cc19381acd143af9e3ea",
+   "board": "p06",
+   "kind": "common-value",
+   "group": "main",
+   "truth": [
+    "common:R3",
+    "value:R1"
+   ],
+   "raw": [
+    "common:R3",
+    "value:R1"
+   ],
+   "sites": [
+    "common:R3",
+    "value:R1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R3",
+    "value:R1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 VS1053B 的音频编解码板，通过 SPI 与主控通信，带 microSD 卡槽、麦克风和线路输入，以及立体声音频输出。",
+   "checked": 17,
+   "total": 19,
+   "probeCount": 17,
+   "usage": {
+    "cached": 0,
+    "completion": 669,
+    "prompt": 2562,
+    "reasoning": 230,
+    "write": 0
+   },
+   "bill": "0.01181400",
+   "request": "23e22579be891e8e9b57ed656646fe7968fe68de1371a2e60410fb106072a672"
+  },
+  {
+   "id": "4066731e139f6a89888aa921",
+   "board": "p06",
+   "kind": "clean",
+   "group": "residual",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 VS1053B 的音频编解码模块，带 microSD 卡槽、麦克风和线路输入、立体声模拟输出，以及供 5 V 主控使用的 SPI 输入电平转换。",
+   "checked": 17,
+   "total": 19,
+   "probeCount": 17,
+   "usage": {
+    "cached": 0,
+    "completion": 806,
+    "prompt": 2562,
+    "reasoning": 297,
+    "write": 0
+   },
+   "bill": "0.01318400",
+   "request": "44d986a89bb349418bbc11eda7c60f7bd20bdb519cfbd4301f46505a863cbd7d"
+  },
+  {
+   "id": "45322a504c095844b4d37cb6",
+   "board": "p06",
+   "kind": "common-open",
+   "group": "main",
+   "truth": [
+    "common:C26",
+    "open:C20.1"
+   ],
+   "raw": [
+    "common:C26",
+    "open:C20.1"
+   ],
+   "sites": [
+    "common:C26",
+    "open:C20.1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C26",
+    "open:C20.1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 VS1053B 的音频编解码板，带 microSD 卡接口、麦克风及线路输入、立体声输出，并将主控的 5 V SPI 和控制信号转换为 3.3 V。",
+   "checked": 16,
+   "total": 19,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 735,
+    "prompt": 2556,
+    "reasoning": 286,
+    "write": 0
+   },
+   "bill": "0.01246200",
+   "request": "aa846a413bcd690187e71501671189855e86defbf2ba9a646d5aaa6626a7e18b"
+  },
+  {
+   "id": "5d5ab3b0f37264c2c94d005b",
+   "board": "p06",
+   "kind": "clean",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 VS1053B 的音频编解码板，带 SPI microSD 卡接口和 5 V 到 3.3 V 逻辑电平转换，提供立体声音频输出、麦克风和线路输入。",
+   "checked": 17,
+   "total": 19,
+   "probeCount": 17,
+   "usage": {
+    "cached": 0,
+    "completion": 828,
+    "prompt": 2562,
+    "reasoning": 315,
+    "write": 0
+   },
+   "bill": "0.01340400",
+   "request": "44d986a89bb349418bbc11eda7c60f7bd20bdb519cfbd4301f46505a863cbd7d"
+  },
+  {
+   "id": "5f23f51a5be961cd6f7bfb47",
+   "board": "p06",
+   "kind": "notation",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 VS1053B 的音频编解码扩展板，带 SPI 接口、microSD 卡槽、立体声模拟输出和麦克风／线路输入。",
+   "checked": 17,
+   "total": 19,
+   "probeCount": 17,
+   "usage": {
+    "cached": 0,
+    "completion": 663,
+    "prompt": 2566,
+    "reasoning": 256,
+    "write": 0
+   },
+   "bill": "0.01176200",
+   "request": "dbad70745034dad326ee7c1a2e3421c4fd2679b62747edd5b921a00c487f599b"
+  },
+  {
+   "id": "83e0644e257f48f1fa59d716",
+   "board": "p06",
+   "kind": "open-open",
+   "group": "main",
+   "truth": [
+    "open:C19.2",
+    "open:R3.1"
+   ],
+   "raw": [
+    "open:C19.2",
+    "open:R3.1"
+   ],
+   "sites": [
+    "open:C19.2",
+    "open:R3.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "带 microSD 卡座的 VS1053B 音频编解码板，提供立体声输出、麦克风和线路输入，并将主机侧控制与 SPI 输入降至 3.3 V。",
+   "checked": 15,
+   "total": 19,
+   "probeCount": 15,
+   "usage": {
+    "cached": 0,
+    "completion": 567,
+    "prompt": 2557,
+    "reasoning": 122,
+    "write": 0
+   },
+   "bill": "0.01078400",
+   "request": "c99a79e4a95ff273ce2b45898c4183b6f3276e52d7c8378ab09a37448490c009"
+  },
+  {
+   "id": "9e22b74d55f9811b803153df",
+   "board": "p06",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:R1"
+   ],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R1"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 VS1053B 的音频编解码板，支持 SPI 主控和 microSD 存储，提供麦克风、线路输入及立体声音频输出。",
+   "checked": 16,
+   "total": 18,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 621,
+    "prompt": 2517,
+    "reasoning": 272,
+    "write": 0
+   },
+   "bill": "0.01124400",
+   "request": "60939b7b78fd48f4ed5baf9d59d5083e8925598460086c82085ab67db71f7367"
+  },
+  {
+   "id": "acbdf2dd4b3aba0056247ad4",
+   "board": "p06",
+   "kind": "common",
+   "group": "residual",
+   "truth": [
+    "common:C5"
+   ],
+   "raw": [
+    "common:C5"
+   ],
+   "sites": [
+    "common:C5"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C5"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 VS1053B 的音频编解码扩展板，通过 SPI 连接主控和 microSD 卡，提供麦克风、线路输入和立体声模拟输出，并将主控的 5 V 控制信号转换为 3.3 V。",
+   "checked": 17,
+   "total": 19,
+   "probeCount": 17,
+   "usage": {
+    "cached": 0,
+    "completion": 649,
+    "prompt": 2562,
+    "reasoning": 108,
+    "write": 0
+   },
+   "bill": "0.01161400",
+   "request": "5c14bd5bf495004290fc580c783578a73c2904d13ac4d7199c13781d7a74c59d"
+  },
+  {
+   "id": "cd82aa982e87ee2b856e1a8c",
+   "board": "p06",
+   "kind": "open",
+   "group": "residual",
+   "truth": [
+    "open:C5.2"
+   ],
+   "raw": [
+    "open:C5.2"
+   ],
+   "sites": [
+    "open:C5.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "基于 VS1053B 的音频编解码扩展板，带 SPI 接口和 microSD 卡槽，提供麦克风／线路输入及立体声模拟输出，并将主机的 5 V 控制信号转换为 3.3 V。",
+   "checked": 16,
+   "total": 19,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 663,
+    "prompt": 2559,
+    "reasoning": 218,
+    "write": 0
+   },
+   "bill": "0.01174800",
+   "request": "c648f08a8a9227c3adb57c2120d9fe9e7619bc81f4b1043e1e8610aae247ea99"
+  },
+  {
+   "id": "d1757ec69ec2cccaaf9ad1d9",
+   "board": "p06",
+   "kind": "value",
+   "group": "main",
+   "truth": [
+    "value:C5"
+   ],
+   "raw": [
+    "value:C5"
+   ],
+   "sites": [
+    "value:C5"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "unverified branches",
+    "source authority unverified"
+   ],
+   "function": "基于 VS1053B 的音频编解码板，配有共享 SPI 总线的 microSD 卡座、5 V 至 3.3 V 逻辑电平转换、麦克风与线路输入，以及立体声模拟输出。",
+   "checked": 17,
+   "total": 19,
+   "probeCount": 17,
+   "usage": {
+    "cached": 0,
+    "completion": 746,
+    "prompt": 2562,
+    "reasoning": 308,
+    "write": 0
+   },
+   "bill": "0.01258400",
+   "request": "d9bb12877de5811b9a62f22fe309d26115ab6f5b6658e856cf43354385794dc9"
+  },
+  {
+   "id": "f4a27a303c8a086d38573f6a",
+   "board": "p06",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R10"
+   ],
+   "raw": [
+    "common:R10"
+   ],
+   "sites": [
+    "common:R10"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R10"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 VS1053B 的音频编解码板，带 SPI microSD 卡座、5 V 到 3.3 V 的逻辑电平转换、麦克风与线路输入，以及交流耦合的立体声输出。",
+   "checked": 17,
+   "total": 19,
+   "probeCount": 17,
+   "usage": {
+    "cached": 0,
+    "completion": 571,
+    "prompt": 2560,
+    "reasoning": 168,
+    "write": 0
+   },
+   "bill": "0.01083000",
+   "request": "a0454d63c8a5be89fc991848ae96b232bdfe2497d4748946fa297f64c2af0085"
+  },
+  {
+   "id": "1457acc8fec217ba406d69ca",
+   "board": "p02",
+   "kind": "lost-open",
+   "group": "main",
+   "truth": [
+    "lost:C8",
+    "open:C21.1"
+   ],
+   "raw": [
+    "common:R15",
+    "lost:C8",
+    "open:C21.1"
+   ],
+   "sites": [
+    "common:R15",
+    "lost:C8",
+    "open:C21.1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:C8",
+    "open:C21.1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "将 HDMI 视频转换为并行 RGB 液晶面板信号，提供升压恒流 LED 背光驱动，并通过 USB 支持四线电阻触摸屏。",
+   "checked": 38,
+   "total": 39,
+   "probeCount": 38,
+   "usage": {
+    "cached": 0,
+    "completion": 1187,
+    "prompt": 4343,
+    "reasoning": 389,
+    "write": 0
+   },
+   "bill": "0.02055600",
+   "request": "4adbe06917a38459a6d257275006396103399aeb6820c648399801f3a01c6e68"
+  },
+  {
+   "id": "1ddf0ee15fd7b4f317866caf",
+   "board": "p02",
+   "kind": "value",
+   "group": "main",
+   "truth": [
+    "value:C7"
+   ],
+   "raw": [
+    "value:C7"
+   ],
+   "sites": [
+    "value:C7"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "将 HDMI 的 TMDS 视频转换为 LCD 所用的 24 位并行 RGB 信号，提供升压恒流 LED 背光驱动，并将四线电阻触摸屏接入 USB。",
+   "checked": 40,
+   "total": 40,
+   "probeCount": 40,
+   "usage": {
+    "cached": 0,
+    "completion": 1100,
+    "prompt": 4373,
+    "reasoning": 506,
+    "write": 0
+   },
+   "bill": "0.01974600",
+   "request": "82324692f362b7c42328d430bafe124b447bfd031d1d591e0d95719f2e75fcb4"
+  },
+  {
+   "id": "2e729773e3aac086933513c8",
+   "board": "p02",
+   "kind": "common-open",
+   "group": "main",
+   "truth": [
+    "common:R13",
+    "open:C8.1"
+   ],
+   "raw": [
+    "common:R15",
+    "open:C8.1"
+   ],
+   "sites": [
+    "common:R15",
+    "open:C8.1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R13",
+    "open:C8.1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "将 HDMI/DVI 的 TMDS 视频转换为液晶屏所需的 24 位并行 RGB 与同步信号，提供 USB 电阻式触摸输入、I²C EDID 存储和升压恒流 LED 背光驱动。",
+   "checked": 39,
+   "total": 40,
+   "probeCount": 39,
+   "usage": {
+    "cached": 0,
+    "completion": 1348,
+    "prompt": 4371,
+    "reasoning": 698,
+    "write": 0
+   },
+   "bill": "0.02222200",
+   "request": "b6f0da97a4cbb60c890ef3de2f08a345844d3342618110c11acdb03b244152e4"
+  },
+  {
+   "id": "5b8e3f2d294bcef613078d23",
+   "board": "p02",
+   "kind": "open",
+   "group": "main",
+   "truth": [
+    "open:C14.2"
+   ],
+   "raw": [
+    "common:R15",
+    "open:C14.2"
+   ],
+   "sites": [
+    "common:R15",
+    "open:C14.2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "open:C14.2"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": true,
+   "releaseHolds": [],
+   "function": "HDMI/DVI 转 24 位并行 RGB 液晶驱动板，带 USB 电阻触摸控制和升压恒流 LED 背光。",
+   "checked": 39,
+   "total": 40,
+   "probeCount": 39,
+   "usage": {
+    "cached": 0,
+    "completion": 1314,
+    "prompt": 4372,
+    "reasoning": 685,
+    "write": 0
+   },
+   "bill": "0.02188400",
+   "request": "c7a80d2b2dc566c6669249d0cc6a03d045ef8825acddc50a390df37340f1d84a"
+  },
+  {
+   "id": "5deaf5009fa97693a40fbd1c",
+   "board": "p02",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:C9"
+   ],
+   "raw": [
+    "common:C9"
+   ],
+   "sites": [
+    "common:C9"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C9"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "HDMI 液晶触摸屏驱动板：TFP401 将 HDMI 视频转换为并行 RGB，AR1100 通过 USB 提供电阻式触摸接口，FAN5333B 升压驱动液晶背光，I²C EEPROM 存储显示器识别数据（EDID）。",
+   "checked": 40,
+   "total": 40,
+   "probeCount": 40,
+   "usage": {
+    "cached": 0,
+    "completion": 1271,
+    "prompt": 4371,
+    "reasoning": 644,
+    "write": 0
+   },
+   "bill": "0.02145200",
+   "request": "85bca1b01372b1af481baad854c5af96f3c9b699a9ca0bded54926ca8cf3a06b"
+  },
+  {
+   "id": "60379da919ec4db2a19fa216",
+   "board": "p02",
+   "kind": "open",
+   "group": "residual",
+   "truth": [
+    "open:R1.1"
+   ],
+   "raw": [
+    "open:R1.1"
+   ],
+   "sites": [
+    "open:R1.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "将 HDMI 的 TMDS 视频转换为 24 位并行 RGB 以驱动 LCD，提供升压恒流 LED 背光驱动，并通过 USB 读取电阻式触摸屏。",
+   "checked": 39,
+   "total": 40,
+   "probeCount": 39,
+   "usage": {
+    "cached": 0,
+    "completion": 1306,
+    "prompt": 4371,
+    "reasoning": 685,
+    "write": 0
+   },
+   "bill": "0.02180200",
+   "request": "952e2f3191a53ec2674a6e169df9af8fced9234a2169c796b0b127d5594f1242"
+  },
+  {
+   "id": "6a2d4246bcfcd8d7772a82a2",
+   "board": "p02",
+   "kind": "clean",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "将 HDMI/DVI 视频转换为 24 位并行 RGB 信号驱动液晶屏；板上还提供 LED 背光升压恒流驱动、EDID 存储和 USB 电阻式触摸控制。",
+   "checked": 40,
+   "total": 40,
+   "probeCount": 40,
+   "usage": {
+    "cached": 0,
+    "completion": 1050,
+    "prompt": 4375,
+    "reasoning": 495,
+    "write": 0
+   },
+   "bill": "0.01925000",
+   "request": "7fb91b8cd4e604d78f7f28a57ff923b2a804c14377f0c4badf9745f7e83281f9"
+  },
+  {
+   "id": "6d3673fc830d60ee9f7b562b",
+   "board": "p02",
+   "kind": "notation",
+   "group": "main",
+   "truth": [],
+   "raw": [
+    "common:R15"
+   ],
+   "sites": [
+    "common:R15"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "将 HDMI 的 TMDS 视频转换为 24 位并行 RGB 液晶屏信号，提供升压恒流背光，并通过 USB 读取电阻式触摸屏。",
+   "checked": 40,
+   "total": 40,
+   "probeCount": 40,
+   "usage": {
+    "cached": 0,
+    "completion": 1643,
+    "prompt": 4375,
+    "reasoning": 1001,
+    "write": 0
+   },
+   "bill": "0.02518000",
+   "request": "33965779b5293b5ea1a3654d9b06ecdc9fe20108d92f39286b7785f319bb3370"
+  },
+  {
+   "id": "831b8bfc0d2b3c73d3af7905",
+   "board": "p02",
+   "kind": "common",
+   "group": "residual",
+   "truth": [
+    "common:R1"
+   ],
+   "raw": [
+    "common:R1"
+   ],
+   "sites": [
+    "common:R1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "将 HDMI/DVI 视频转换为液晶屏所需的 24 位并行 RGB 信号，提供升压恒流 LED 背光驱动，并通过 USB 上报电阻式触摸坐标。",
+   "checked": 40,
+   "total": 40,
+   "probeCount": 40,
+   "usage": {
+    "cached": 0,
+    "completion": 1531,
+    "prompt": 4375,
+    "reasoning": 932,
+    "write": 0
+   },
+   "bill": "0.02406000",
+   "request": "b7dcdd37e111827e4c904d3fc39f47765e1b49a22112c1eabfaa54a2389ab75d"
+  },
+  {
+   "id": "8a8997db632b3ea1b99261d1",
+   "board": "p02",
+   "kind": "open-open",
+   "group": "main",
+   "truth": [
+    "open:C1.1",
+    "open:R2.2"
+   ],
+   "raw": [
+    "open:C1.1",
+    "open:R2.2"
+   ],
+   "sites": [
+    "open:C1.1",
+    "open:R2.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "将 HDMI/DVI 视频转换为液晶屏所用的并行 RGB 信号，提供升压恒流背光驱动，并通过 USB 接入电阻式触摸屏。",
+   "checked": 38,
+   "total": 40,
+   "probeCount": 38,
+   "usage": {
+    "cached": 0,
+    "completion": 1078,
+    "prompt": 4370,
+    "reasoning": 451,
+    "write": 0
+   },
+   "bill": "0.01952000",
+   "request": "73c1fc3c7676209fa057f7c935a5080907b8782d97c75866183e885d5c691326"
+  },
+  {
+   "id": "a6a0f183daadf408759cec17",
+   "board": "p02",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:R20"
+   ],
+   "raw": [
+    "lost:R20"
+   ],
+   "sites": [
+    "lost:R20"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R20"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "将 HDMI/DVI 视频转换为液晶屏所需的并行 RGB 信号，并提供 USB 电阻式触摸接口和升压恒流 LED 背光驱动。",
+   "checked": 39,
+   "total": 39,
+   "probeCount": 39,
+   "usage": {
+    "cached": 0,
+    "completion": 833,
+    "prompt": 4353,
+    "reasoning": 275,
+    "write": 0
+   },
+   "bill": "0.01703600",
+   "request": "e987d55c62620d33bcb2981cbe41c40281ebfe9db99e066c2c262ff36708547b"
+  },
+  {
+   "id": "d74364230c2048b0e1007209",
+   "board": "p02",
+   "kind": "common-value",
+   "group": "main",
+   "truth": [
+    "common:R19",
+    "value:C23"
+   ],
+   "raw": [
+    "common:R15",
+    "value:C23"
+   ],
+   "sites": [
+    "common:R15",
+    "value:C23"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R19",
+    "value:C23"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "将 HDMI 的 TMDS 视频转换为并行 RGB，驱动 LCD 面板；通过 USB 接入电阻式触摸屏，并用升压恒流电路驱动 LED 背光。",
+   "checked": 40,
+   "total": 40,
+   "probeCount": 40,
+   "usage": {
+    "cached": 0,
+    "completion": 1277,
+    "prompt": 4373,
+    "reasoning": 663,
+    "write": 0
+   },
+   "bill": "0.02151600",
+   "request": "7cd01e69d0dbb59df6be56ad499a585b8e372a8c339c551525ac69947a9fe016"
+  },
+  {
+   "id": "e12a23f2a5fde132f7d1fdef",
+   "board": "p02",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:C18"
+   ],
+   "raw": [
+    "common:R15"
+   ],
+   "sites": [
+    "common:R15"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:C18"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "将 HDMI 视频转换为并行 RGB 液晶屏信号，提供升压恒流 LED 背光驱动，并通过 USB 连接四线电阻式触摸屏控制器。",
+   "checked": 39,
+   "total": 39,
+   "probeCount": 39,
+   "usage": {
+    "cached": 0,
+    "completion": 1086,
+    "prompt": 4330,
+    "reasoning": 502,
+    "write": 0
+   },
+   "bill": "0.01952000",
+   "request": "da0e3c6328f6a05eb9bac1e8f3302fb557ace7b27687a11e5c46c1e108a9e98b"
+  },
+  {
+   "id": "ead464f3300ed83c76a44de8",
+   "board": "p02",
+   "kind": "clean",
+   "group": "residual",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "将 HDMI/DVI 的 TMDS 视频转换为 24 位并行 RGB 以驱动液晶屏；通过 USB 提供电阻式触摸接口，并用升压恒流电路驱动 LED 背光。",
+   "checked": 40,
+   "total": 40,
+   "probeCount": 40,
+   "usage": {
+    "cached": 0,
+    "completion": 1293,
+    "prompt": 4375,
+    "reasoning": 707,
+    "write": 0
+   },
+   "bill": "0.02168000",
+   "request": "7fb91b8cd4e604d78f7f28a57ff923b2a804c14377f0c4badf9745f7e83281f9"
+  },
+  {
+   "id": "f44209cd55d52a404fb12313",
+   "board": "p02",
+   "kind": "order",
+   "group": "main",
+   "truth": [],
+   "raw": [
+    "common:R15"
+   ],
+   "sites": [
+    "common:R15"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "将 HDMI/DVI 视频转换为液晶屏的并行 RGB 信号，提供 USB 电阻式触摸接口和升压恒流 LED 背光驱动。",
+   "checked": 40,
+   "total": 40,
+   "probeCount": 40,
+   "usage": {
+    "cached": 0,
+    "completion": 1717,
+    "prompt": 4375,
+    "reasoning": 1091,
+    "write": 0
+   },
+   "bill": "0.02592000",
+   "request": "7fb91b8cd4e604d78f7f28a57ff923b2a804c14377f0c4badf9745f7e83281f9"
+  },
+  {
+   "id": "fc8be8e01b9e0496f6f58ae9",
+   "board": "p02",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R13"
+   ],
+   "raw": [
+    "common:R15"
+   ],
+   "sites": [
+    "common:R15"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R13"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "将 HDMI/DVI 视频转换为 24 位并行 RGB 以驱动液晶屏，提供 USB 电阻式触摸接口，并为屏幕的 LED 背光提供升压恒流驱动。",
+   "checked": 40,
+   "total": 40,
+   "probeCount": 40,
+   "usage": {
+    "cached": 0,
+    "completion": 1349,
+    "prompt": 4373,
+    "reasoning": 678,
+    "write": 0
+   },
+   "bill": "0.02223600",
+   "request": "e9937275c8124da0baa55a83c2d702dca8b334d49a3c2bc5427bfef23be6119e"
+  },
+  {
+   "id": "23796e1f5e68562f94803489",
+   "board": "p03",
+   "kind": "common",
+   "group": "residual",
+   "truth": [
+    "common:R4"
+   ],
+   "raw": [
+    "common:R4"
+   ],
+   "sites": [
+    "common:R4"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 AS726X 的近红外光谱传感板，支持 Qwiic/I²C 或串口通信，配有 SPI 闪存和照明 LED。",
+   "checked": 7,
+   "total": 7,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 350,
+    "prompt": 1386,
+    "reasoning": 99,
+    "write": 0
+   },
+   "bill": "0.00627200",
+   "request": "5780b113b86706149ce2ad663191ad83631fb09ed727bf77494521d6a8402f04"
+  },
+  {
+   "id": "26fac1ff076c19e7fa883947",
+   "board": "p03",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:R4"
+   ],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R4"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 AS726X 的近红外光谱传感板，支持 Qwiic/I²C 或串口通信，配有 SPI 闪存、照明 LED 和状态指示灯。",
+   "checked": 6,
+   "total": 6,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 226,
+    "prompt": 1342,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00494400",
+   "request": "f50545ae2d5ea2a6dbbcb0a87636ee712458866bc238adc019a87d2a06e80721"
+  },
+  {
+   "id": "3877b848e48295473f103fc4",
+   "board": "p03",
+   "kind": "clean",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 AS726X 的红外光谱传感板，支持 I²C（Qwiic）或 UART 通信，配有 SPI 闪存及照明和指示 LED。",
+   "checked": 7,
+   "total": 7,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 229,
+    "prompt": 1386,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00506200",
+   "request": "af48741d4bf9c01fc48b9321e843452fd60795a69b768cd5b39d74c8b0eb24e6"
+  },
+  {
+   "id": "3efe81a7b73e8af2cd8ab6ec",
+   "board": "p03",
+   "kind": "open",
+   "group": "main",
+   "truth": [
+    "open:C1.1"
+   ],
+   "raw": [
+    "open:C1.1"
+   ],
+   "sites": [
+    "open:C1.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 AS726X 的红外光谱传感板，支持 I²C 或串行通信，配有 SPI 闪存、照明 LED 和状态指示灯。",
+   "checked": 6,
+   "total": 7,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 286,
+    "prompt": 1381,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00562200",
+   "request": "14d78eeeaf33d3df9ea9d6395557e1efc105aa8d4926f7a1ef903dd9581b3b25"
+  },
+  {
+   "id": "60e2e650728956ea41a1ad42",
+   "board": "p03",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R3"
+   ],
+   "raw": [
+    "common:R3"
+   ],
+   "sites": [
+    "common:R3"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 AS726x 的光谱传感板，支持 Qwiic I²C 或串口通信，配有 SPI 闪存、状态指示灯和照明 LED。",
+   "checked": 7,
+   "total": 7,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 400,
+    "prompt": 1384,
+    "reasoning": 116,
+    "write": 0
+   },
+   "bill": "0.00676800",
+   "request": "607d9516b20aa64e0a6ab469aa42a586f2e21c5ca91a36d054ca19a877ca28a2"
+  },
+  {
+   "id": "6446283b353afbf209e15239",
+   "board": "p03",
+   "kind": "common-value",
+   "group": "main",
+   "truth": [
+    "common:R13",
+    "value:C2"
+   ],
+   "raw": [
+    "common:R13",
+    "value:C2"
+   ],
+   "sites": [
+    "common:R13",
+    "value:C2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 AS726X 的红外多通道光谱传感器板，带 SPI 闪存和照明驱动，支持 I²C 或 UART 通信。",
+   "checked": 7,
+   "total": 7,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 263,
+    "prompt": 1380,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00539000",
+   "request": "3162c78c18db98e6a9a9f045721cb4821f850a078907b23d94be10966e374008"
+  },
+  {
+   "id": "66bad5b8e465ebeaaee4b3f0",
+   "board": "p03",
+   "kind": "common-open",
+   "group": "main",
+   "truth": [
+    "common:C2",
+    "open:C1.2"
+   ],
+   "raw": [
+    "common:C2",
+    "open:C1.2"
+   ],
+   "sites": [
+    "common:C2",
+    "open:C1.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": false,
+   "remaining": [
+    "common:C2"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 AS726x 的近红外多通道光谱传感板，带照明与状态指示 LED、SPI 闪存，支持 I²C（Qwiic）或串口通信。",
+   "checked": 6,
+   "total": 7,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 430,
+    "prompt": 1379,
+    "reasoning": 151,
+    "write": 0
+   },
+   "bill": "0.00705800",
+   "request": "31d37dd24c9327d320c7a1ffc79beae97bf68a626d0703a851b859f5f23dfe90"
+  },
+  {
+   "id": "7ba60c9fe6953093ef72e102",
+   "board": "p03",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:C1"
+   ],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:C1"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 AS726X 的近红外光谱传感器板，支持 I²C 或串口通信，配有 SPI 闪存和测量照明。",
+   "checked": 6,
+   "total": 6,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 338,
+    "prompt": 1336,
+    "reasoning": 146,
+    "write": 0
+   },
+   "bill": "0.00605200",
+   "request": "a07e288a7dbb2f04dbb044d35b4b7228268162b6c673b9227608c45d2d1a35f4"
+  },
+  {
+   "id": "86a7fa8d8f4f0fcdf482da28",
+   "board": "p03",
+   "kind": "notation",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 AS726X 的红外光谱传感板，支持 Qwiic I²C 或串口通信，配有外部 SPI 闪存、照明 LED 和状态指示灯。",
+   "checked": 7,
+   "total": 7,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 231,
+    "prompt": 1390,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00509000",
+   "request": "e7dcca4c31c9488f4650649ca0b5594b45c5f5eaaf8266ce68360890162725cd"
+  },
+  {
+   "id": "886c9cce70d4e206e3e947a9",
+   "board": "p03",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R4"
+   ],
+   "raw": [
+    "common:R4"
+   ],
+   "sites": [
+    "common:R4"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 AS726x 的近红外多通道光谱传感板，支持 I²C 和串口通信，配有 SPI 闪存、照明灯和状态指示灯。",
+   "checked": 7,
+   "total": 7,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 328,
+    "prompt": 1386,
+    "reasoning": 72,
+    "write": 0
+   },
+   "bill": "0.00605200",
+   "request": "ae0901561758725fd27f8993372751c6a29400261094f8482a27350763faa174"
+  },
+  {
+   "id": "8f6443ff494facc99c2aff78",
+   "board": "p03",
+   "kind": "order",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "AS726X 红外光谱传感器板，支持 Qwiic/I²C 和串口通信，配有 SPI 闪存、照明灯和状态指示灯。",
+   "checked": 7,
+   "total": 7,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 227,
+    "prompt": 1386,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00504200",
+   "request": "af48741d4bf9c01fc48b9321e843452fd60795a69b768cd5b39d74c8b0eb24e6"
+  },
+  {
+   "id": "c16b5b16d967fc416169dc3f",
+   "board": "p03",
+   "kind": "clean",
+   "group": "residual",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 AS726X 的红外光谱传感板，支持 I²C（Qwiic）和串口通信，配有 SPI 闪存、照明 LED 和状态指示 LED。",
+   "checked": 7,
+   "total": 7,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 231,
+    "prompt": 1386,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00508200",
+   "request": "af48741d4bf9c01fc48b9321e843452fd60795a69b768cd5b39d74c8b0eb24e6"
+  },
+  {
+   "id": "c4d811499d883433eb092ac4",
+   "board": "p03",
+   "kind": "value",
+   "group": "main",
+   "truth": [
+    "value:R13"
+   ],
+   "raw": [
+    "value:R13"
+   ],
+   "sites": [
+    "value:R13"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 AS726X 的近红外光谱传感板，支持 Qwiic I²C 或串口通信，配有 SPI 闪存和 LED 照明及状态指示。",
+   "checked": 7,
+   "total": 7,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 251,
+    "prompt": 1383,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00527600",
+   "request": "a0333c451227255a4c98472b1bdf27c5500a78615806b3c8fa4cf226484cf737"
+  },
+  {
+   "id": "ec78e4c91f136def36f8eb80",
+   "board": "p03",
+   "kind": "open-open",
+   "group": "main",
+   "truth": [
+    "open:C1.2",
+    "open:R14.1"
+   ],
+   "raw": [
+    "open:C1.2",
+    "open:R14.1"
+   ],
+   "sites": [
+    "open:C1.2",
+    "open:R14.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "3.3 V AS726X 红外光谱传感器板，支持 Qwiic/I²C 或串口通信，配有 SPI 闪存、状态指示灯和照明 LED。",
+   "checked": 5,
+   "total": 7,
+   "probeCount": 5,
+   "usage": {
+    "cached": 0,
+    "completion": 400,
+    "prompt": 1379,
+    "reasoning": 121,
+    "write": 0
+   },
+   "bill": "0.00675800",
+   "request": "23d79e2b314fafafb55cd5672c0c596deaec025f6835feb0dd2546d9cae362a0"
+  },
+  {
+   "id": "fed81c90fb1740686b0b51b7",
+   "board": "p03",
+   "kind": "lost-open",
+   "group": "main",
+   "truth": [
+    "lost:R3",
+    "open:C3.2"
+   ],
+   "raw": [
+    "open:C3.2"
+   ],
+   "sites": [
+    "open:C3.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": false,
+   "remaining": [
+    "lost:R3"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 AS726X 的红外光谱传感板，支持 I²C（Qwiic）或串口通信，使用 SPI 闪存存储固件，并提供照明和状态指示。",
+   "checked": 5,
+   "total": 6,
+   "probeCount": 5,
+   "usage": {
+    "cached": 0,
+    "completion": 212,
+    "prompt": 1337,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00479400",
+   "request": "a807d6a4cb7f7be786c92145ace557b11aa5dbb428817387a99e2273a064f67d"
+  },
+  {
+   "id": "ff5a19aa5b6e7df1c9ed69dd",
+   "board": "p03",
+   "kind": "open",
+   "group": "residual",
+   "truth": [
+    "open:R4.2"
+   ],
+   "raw": [
+    "open:R4.2"
+   ],
+   "sites": [
+    "open:R4.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 AS726X 的多通道红外光谱传感板，支持 Qwiic/I²C 和串口通信，配有 SPI 闪存、状态指示灯和可切断的白光照明。",
+   "checked": 6,
+   "total": 7,
+   "probeCount": 6,
+   "usage": {
+    "cached": 0,
+    "completion": 259,
+    "prompt": 1381,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00535200",
+   "request": "fcdc738d8566977e2f0a366a3be06538b7d259abce06f670d196bdc6da2c8722"
+  },
+  {
+   "id": "23dc696cea38aab16e07332b",
+   "board": "p01",
+   "kind": "order",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATmega328P 的 Qwiic/I²C 数据记录板，通过 SPI 将数据写入 microSD 卡，支持串口和 ISP 编程。",
+   "checked": 9,
+   "total": 9,
+   "probeCount": 9,
+   "usage": {
+    "cached": 0,
+    "completion": 325,
+    "prompt": 1467,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00618400",
+   "request": "c4fca99b5e27277ec853a7481553baab43aaf294b5420f7b575157534515398b"
+  },
+  {
+   "id": "272a2c5dedec25e44b69068f",
+   "board": "p01",
+   "kind": "common-value",
+   "group": "main",
+   "truth": [
+    "common:R4",
+    "value:C3"
+   ],
+   "raw": [
+    "common:R4",
+    "value:C3"
+   ],
+   "sites": [
+    "common:R4",
+    "value:C3"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 ATmega328P 的 3.3 V 数据记录板，通过 Qwiic/I²C 或 UART 接收数据，并经 SPI 写入 microSD 卡。",
+   "checked": 9,
+   "total": 9,
+   "probeCount": 9,
+   "usage": {
+    "cached": 0,
+    "completion": 464,
+    "prompt": 1459,
+    "reasoning": 182,
+    "write": 0
+   },
+   "bill": "0.00755800",
+   "request": "454a4b3b74604fd6cae92d7a1acf1724165d9da0c29e27d424b0d82649e54b1b"
+  },
+  {
+   "id": "3e49de8e260a8e85de6ea362",
+   "board": "p01",
+   "kind": "notation",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATmega328P 的 3.3 V Qwiic/I²C 转 microSD 存储板，通过 SPI 访问存储卡，支持串口自动复位和 ISP 编程。",
+   "checked": 9,
+   "total": 9,
+   "probeCount": 9,
+   "usage": {
+    "cached": 0,
+    "completion": 355,
+    "prompt": 1467,
+    "reasoning": 97,
+    "write": 0
+   },
+   "bill": "0.00648400",
+   "request": "75c63940c07e226f3cc609ba18f16f321f4cd00c1f97b1a3ee4ee0af197b7fd7"
+  },
+  {
+   "id": "4871dbc204499b2c353a025c",
+   "board": "p01",
+   "kind": "open-open",
+   "group": "main",
+   "truth": [
+    "open:C2.2",
+    "open:R3.2"
+   ],
+   "raw": [
+    "open:C2.2",
+    "open:R3.2"
+   ],
+   "sites": [
+    "open:C2.2",
+    "open:R3.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 ATmega328P 的 3.3 V microSD 数据记录板，支持 SPI 存储、Qwiic/I²C 外设和串口通信。",
+   "checked": 7,
+   "total": 9,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 302,
+    "prompt": 1459,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00593800",
+   "request": "26454569d57e30d46bff09e2f72e71bd213364b31a9dab75f429e48a63e0b77a"
+  },
+  {
+   "id": "4b829ae9f5ec9a3238ab5dda",
+   "board": "p01",
+   "kind": "clean",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATmega328P 的 3.3 V Qwiic/I²C 数据记录板，通过 SPI 将数据写入 microSD 卡，支持串口和 ISP 编程。",
+   "checked": 9,
+   "total": 9,
+   "probeCount": 9,
+   "usage": {
+    "cached": 0,
+    "completion": 272,
+    "prompt": 1467,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00565400",
+   "request": "c4fca99b5e27277ec853a7481553baab43aaf294b5420f7b575157534515398b"
+  },
+  {
+   "id": "4e7ff2cae78fac178921d252",
+   "board": "p01",
+   "kind": "lost-open",
+   "group": "main",
+   "truth": [
+    "lost:C2",
+    "open:R3.1"
+   ],
+   "raw": [
+    "open:R3.1"
+   ],
+   "sites": [
+    "open:R3.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": false,
+   "remaining": [
+    "lost:C2"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 ATmega328P 的 3.3 V 数据记录板，通过 SPI 将数据写入 microSD 卡，提供 Qwiic/I²C、UART 和 ISP 接口。",
+   "checked": 7,
+   "total": 8,
+   "probeCount": 7,
+   "usage": {
+    "cached": 0,
+    "completion": 390,
+    "prompt": 1421,
+    "reasoning": 101,
+    "write": 0
+   },
+   "bill": "0.00674200",
+   "request": "2f43ed28750cdb621674ca60560796ca415843fb99af07d7d80b81732f546459"
+  },
+  {
+   "id": "4f20779ed57a7e228d645593",
+   "board": "p01",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:R3"
+   ],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R3"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATmega328P 的 3.3 V microSD 数据记录板，通过 SPI 访问存储卡，提供 Qwiic/I²C、串口自动复位和 ISP 编程接口。",
+   "checked": 8,
+   "total": 8,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 299,
+    "prompt": 1425,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00584000",
+   "request": "6e0417f9bbfa06d6ac243497240e37d3685c3de5d20597902383894b099ba988"
+  },
+  {
+   "id": "80b3fc5a8b740e3d8589ee2d",
+   "board": "p01",
+   "kind": "clean",
+   "group": "residual",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATmega328P 的 3.3 V 数据记录板，可通过 Qwiic/I²C 接收数据，并经 SPI 写入 microSD 卡；支持串口和 ISP 编程。",
+   "checked": 9,
+   "total": 9,
+   "probeCount": 9,
+   "usage": {
+    "cached": 0,
+    "completion": 433,
+    "prompt": 1467,
+    "reasoning": 125,
+    "write": 0
+   },
+   "bill": "0.00726400",
+   "request": "c4fca99b5e27277ec853a7481553baab43aaf294b5420f7b575157534515398b"
+  },
+  {
+   "id": "8bcb624cb72659e5634c6332",
+   "board": "p01",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:R1"
+   ],
+   "raw": [
+    "lost:R1"
+   ],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATmega328P 的 3.3 V microSD 数据记录板，带 Qwiic/I²C、UART 和 AVR ISP 接口。",
+   "checked": 8,
+   "total": 8,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 482,
+    "prompt": 1423,
+    "reasoning": 136,
+    "write": 0
+   },
+   "bill": "0.00766600",
+   "request": "3145dad57cbf606bab741d79fbb4ce175c911a2621746b0250d0e5a4c0f83c4e"
+  },
+  {
+   "id": "9b2c4c7958720db1910959c4",
+   "board": "p01",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R1"
+   ],
+   "raw": [
+    "common:R1"
+   ],
+   "sites": [
+    "common:R1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATmega328P 的 3.3 V 数据记录板，通过 Qwiic/I²C 或 UART 接收数据，经 SPI 写入 microSD 卡。",
+   "checked": 9,
+   "total": 9,
+   "probeCount": 9,
+   "usage": {
+    "cached": 0,
+    "completion": 406,
+    "prompt": 1465,
+    "reasoning": 140,
+    "write": 0
+   },
+   "bill": "0.00699000",
+   "request": "b071743e213371eaa71035460fef433aa5633a9078b6ecee683646469ea7d4f3"
+  },
+  {
+   "id": "b577e88a506419d638b63d76",
+   "board": "p01",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R4"
+   ],
+   "raw": [
+    "common:R4"
+   ],
+   "sites": [
+    "common:R4"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATmega328P 的 Qwiic/I²C 数据记录板，通过 SPI 将数据写入 microSD 卡，并提供串口和 ISP 接口。",
+   "checked": 9,
+   "total": 9,
+   "probeCount": 9,
+   "usage": {
+    "cached": 0,
+    "completion": 401,
+    "prompt": 1463,
+    "reasoning": 136,
+    "write": 0
+   },
+   "bill": "0.00693600",
+   "request": "7de621138846c528791163bd28876501157a9eaf70101555b42479fb48b5e05a"
+  },
+  {
+   "id": "c08dada7ce9378ce52582b56",
+   "board": "p01",
+   "kind": "open",
+   "group": "main",
+   "truth": [
+    "open:C2.1"
+   ],
+   "raw": [
+    "open:C2.1"
+   ],
+   "sites": [
+    "open:C2.1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 ATmega328P 的 3.3 V Qwiic/I²C 数据记录板，通过 SPI 将数据写入 microSD 卡，支持串口和 ISP 编程。",
+   "checked": 8,
+   "total": 9,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 289,
+    "prompt": 1465,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00582000",
+   "request": "df186c4f28f42ba96f090a2ee238eb8852dc4647cab3702c6a03ec83c04d4f3c"
+  },
+  {
+   "id": "d27ad6b7dbb41f41506cf0f0",
+   "board": "p01",
+   "kind": "common",
+   "group": "residual",
+   "truth": [
+    "common:R3"
+   ],
+   "raw": [
+    "common:R3"
+   ],
+   "sites": [
+    "common:R3"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATmega328P 的 3.3 V Qwiic（I²C）数据记录板，通过 SPI 读写 microSD 卡，带串口和 ISP 编程接口。",
+   "checked": 9,
+   "total": 9,
+   "probeCount": 9,
+   "usage": {
+    "cached": 0,
+    "completion": 291,
+    "prompt": 1467,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00584400",
+   "request": "5a3407b6ec6200ec134d188683b799ecf7a6f295e9837eb4d49221bde53d6cc0"
+  },
+  {
+   "id": "d39d2395c34e035622c00233",
+   "board": "p01",
+   "kind": "common-open",
+   "group": "main",
+   "truth": [
+    "common:R4",
+    "open:C3.2"
+   ],
+   "raw": [
+    "common:R4",
+    "open:C3.2"
+   ],
+   "sites": [
+    "common:R4",
+    "open:C3.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 ATmega328P 的 3.3 V microSD 数据记录板，通过 SPI 访问存储卡，提供 Qwiic/I²C 接口、串口及 ISP 编程接口，并带有状态指示灯。",
+   "checked": 8,
+   "total": 9,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 349,
+    "prompt": 1456,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00640200",
+   "request": "17d9159da23762b97f56a9aaa311fb7f6f918ab638d3d0aaa7112d4c083f73b2"
+  },
+  {
+   "id": "df7b66d5ccefd42422f50ae6",
+   "board": "p01",
+   "kind": "open",
+   "group": "residual",
+   "truth": [
+    "open:R3.2"
+   ],
+   "raw": [
+    "open:R3.2"
+   ],
+   "sites": [
+    "open:R3.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 ATmega328P 的 3.3 V 数据记录板，通过 Qwiic/I²C 接入外设，经 SPI 将数据写入 microSD 卡，并支持串口和 ISP 编程。",
+   "checked": 8,
+   "total": 9,
+   "probeCount": 8,
+   "usage": {
+    "cached": 0,
+    "completion": 294,
+    "prompt": 1462,
+    "reasoning": 0,
+    "write": 0
+   },
+   "bill": "0.00586400",
+   "request": "37d165b7fb1052acd111335650febb2c6d76f5863bcec33e2bebac4dcd1a8991"
+  },
+  {
+   "id": "f3be2c9b80e38ca4c9a1d585",
+   "board": "p01",
+   "kind": "value",
+   "group": "main",
+   "truth": [
+    "value:C1"
+   ],
+   "raw": [
+    "value:C1"
+   ],
+   "sites": [
+    "value:C1"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 ATmega328P 的 3.3 V Qwiic/I²C 数据记录板，通过 SPI 将数据写入 microSD 卡，带串口和 ISP 接口。",
+   "checked": 9,
+   "total": 9,
+   "probeCount": 9,
+   "usage": {
+    "cached": 0,
+    "completion": 516,
+    "prompt": 1465,
+    "reasoning": 246,
+    "write": 0
+   },
+   "bill": "0.00809000",
+   "request": "39daefe2a355bd9ea2ec8a4927c08cd9ddf6359d275f0264e2fd88ab5d79f762"
+  },
+  {
+   "id": "30d32286d69da852cb35c4cd",
+   "board": "p07",
+   "kind": "common-open",
+   "group": "main",
+   "truth": [
+    "common:C4",
+    "open:C6.2"
+   ],
+   "raw": [
+    "common:C4",
+    "open:C6.2"
+   ],
+   "sites": [
+    "common:C4",
+    "open:C6.2"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": false,
+   "remaining": [
+    "common:C4"
+   ],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [
+    "source authority unverified"
+   ],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，带 USB 双角色接口、SWD 调试接口及数字和模拟引脚扩展。",
+   "checked": 15,
+   "total": 16,
+   "probeCount": 15,
+   "usage": {
+    "cached": 0,
+    "completion": 984,
+    "prompt": 2660,
+    "reasoning": 546,
+    "write": 0
+   },
+   "bill": "0.01516000",
+   "request": "12d1f980f8fcab285797094849ddb9e348793e3277ceb2756132e2e4544d3c9b"
+  },
+  {
+   "id": "33296e32f83e871f2d34ab45",
+   "board": "p07",
+   "kind": "open-open",
+   "group": "main",
+   "truth": [
+    "open:R4.1",
+    "open:R8.1"
+   ],
+   "raw": [
+    "common:C2",
+    "open:R4.1",
+    "open:R8.1"
+   ],
+   "sites": [
+    "common:C2",
+    "open:R4.1",
+    "open:R8.1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "open:R4.1",
+    "open:R8.1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": true,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，支持 USB 主机和设备模式，引出数字、模拟及串行接口，并提供 SWD 调试接口。",
+   "checked": 14,
+   "total": 16,
+   "probeCount": 14,
+   "usage": {
+    "cached": 0,
+    "completion": 746,
+    "prompt": 2659,
+    "reasoning": 357,
+    "write": 0
+   },
+   "bill": "0.01277800",
+   "request": "91bca07af3751032c52600ab997c7c1dac81a671946c431706ea9eff9f10c345"
+  },
+  {
+   "id": "35b494b23c608aeed42518f9",
+   "board": "p07",
+   "kind": "clean",
+   "group": "main",
+   "truth": [],
+   "raw": [
+    "common:C2"
+   ],
+   "sites": [
+    "common:C2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，支持 USB 主机与设备模式，引出 UART、SPI、I²C 和模拟接口，并提供 SWD 调试接口。",
+   "checked": 16,
+   "total": 16,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 1017,
+    "prompt": 2667,
+    "reasoning": 641,
+    "write": 0
+   },
+   "bill": "0.01550400",
+   "request": "923a5b227ca5288285cc31122d8698da8868da282b2ade6f31c40337503580bf"
+  },
+  {
+   "id": "4723c5693c3340ccac905592",
+   "board": "p07",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:C1"
+   ],
+   "raw": [
+    "common:C2"
+   ],
+   "sites": [
+    "common:C2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:C1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，支持 USB 主机与设备模式，引出 UART、SPI、I²C、模拟和数字 I/O，并提供 SWD 调试接口。",
+   "checked": 15,
+   "total": 15,
+   "probeCount": 15,
+   "usage": {
+    "cached": 0,
+    "completion": 818,
+    "prompt": 2604,
+    "reasoning": 449,
+    "write": 0
+   },
+   "bill": "0.01338800",
+   "request": "01436dfad6b6a49864242b76cc227611fd4dc13799d9821d4af9bb7eda2cb993"
+  },
+  {
+   "id": "497311a79890cf62be1abd50",
+   "board": "p07",
+   "kind": "open",
+   "group": "main",
+   "truth": [
+    "open:R3.2"
+   ],
+   "raw": [
+    "common:C2",
+    "open:R3.2"
+   ],
+   "sites": [
+    "common:C2",
+    "open:R3.2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "open:R3.2"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": true,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，支持 USB 设备与主机模式，引出 GPIO、模拟输入及串行接口，并提供 SWD 调试和状态指示灯。",
+   "checked": 15,
+   "total": 16,
+   "probeCount": 15,
+   "usage": {
+    "cached": 0,
+    "completion": 980,
+    "prompt": 2662,
+    "reasoning": 584,
+    "write": 0
+   },
+   "bill": "0.01512400",
+   "request": "f5f971942790697b331d6d4c876a84ec2a704258090aa44c6b1c73ae8fcb5ddc"
+  },
+  {
+   "id": "49a0d74f92d6eb32fa3a7a88",
+   "board": "p07",
+   "kind": "lost",
+   "group": "main",
+   "truth": [
+    "lost:R3"
+   ],
+   "raw": [
+    "common:C2",
+    "lost:R3"
+   ],
+   "sites": [
+    "common:C2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:R3"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，提供 USB OTG、SWD 调试、数字与模拟引脚扩展，以及电源、收发和 D13 状态指示。",
+   "checked": 15,
+   "total": 15,
+   "probeCount": 15,
+   "usage": {
+    "cached": 0,
+    "completion": 1214,
+    "prompt": 2613,
+    "reasoning": 822,
+    "write": 0
+   },
+   "bill": "0.01736600",
+   "request": "44b3e3c50be439a3db647153ad331db3a69633411c259b6f754932e814d29aca"
+  },
+  {
+   "id": "633e3117defe59b1a037cfd8",
+   "board": "p07",
+   "kind": "open",
+   "group": "residual",
+   "truth": [
+    "open:R5.2"
+   ],
+   "raw": [
+    "common:C2",
+    "open:R5.2"
+   ],
+   "sites": [
+    "common:C2",
+    "open:R5.2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "open:R5.2"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": true,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，带 USB 接口及主机供电控制、SWD 调试接口、数字与模拟扩展引脚和状态指示灯。",
+   "checked": 15,
+   "total": 16,
+   "probeCount": 15,
+   "usage": {
+    "cached": 0,
+    "completion": 770,
+    "prompt": 2663,
+    "reasoning": 355,
+    "write": 0
+   },
+   "bill": "0.01302600",
+   "request": "2b260779f9053069bb0d6068938bfc39ae4a42c785e0a24248e564b50c03de3c"
+  },
+  {
+   "id": "691eca8a084e4156f93a40d4",
+   "board": "p07",
+   "kind": "common-value",
+   "group": "main",
+   "truth": [
+    "common:C7",
+    "value:C2"
+   ],
+   "raw": [
+    "common:C7",
+    "value:C2"
+   ],
+   "sites": [
+    "common:C7",
+    "value:C2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C7",
+    "value:C2"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，支持 USB 主机和设备模式，引出 GPIO、模拟输入、UART、SPI 和 I²C，并提供 SWD 调试接口。",
+   "checked": 16,
+   "total": 16,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 862,
+    "prompt": 2661,
+    "reasoning": 356,
+    "write": 0
+   },
+   "bill": "0.01394200",
+   "request": "23e4dcfd50fe4c1369440760ec3322aeaccb32619cf17acc75b476ba17b02ec2"
+  },
+  {
+   "id": "7abe987ab9124e8da1c69779",
+   "board": "p07",
+   "kind": "order",
+   "group": "main",
+   "truth": [],
+   "raw": [
+    "common:C2"
+   ],
+   "sites": [
+    "common:C2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，带 USB 接口及供电切换、SWD 调试、数字和模拟扩展引脚，以及电源和收发状态指示灯。",
+   "checked": 16,
+   "total": 16,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 816,
+    "prompt": 2667,
+    "reasoning": 440,
+    "write": 0
+   },
+   "bill": "0.01349400",
+   "request": "923a5b227ca5288285cc31122d8698da8868da282b2ade6f31c40337503580bf"
+  },
+  {
+   "id": "7f4f6543183aa8918206f4dc",
+   "board": "p07",
+   "kind": "lost-open",
+   "group": "main",
+   "truth": [
+    "lost:C6",
+    "open:R6.2"
+   ],
+   "raw": [
+    "common:C2",
+    "lost:C6",
+    "open:R6.2"
+   ],
+   "sites": [
+    "common:C2",
+    "open:R6.2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "lost:C6",
+    "open:R6.2"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，支持 USB 设备与主机模式，并引出 SWD 调试、串口、SPI、I²C 和模拟接口。",
+   "checked": 14,
+   "total": 15,
+   "probeCount": 14,
+   "usage": {
+    "cached": 0,
+    "completion": 1042,
+    "prompt": 2607,
+    "reasoning": 635,
+    "write": 0
+   },
+   "bill": "0.01563400",
+   "request": "795e29a04d63e7f0652e1f154be8807826acc8c65b4c00edc84b8aea6f0751f3"
+  },
+  {
+   "id": "8161f91bb4aac58d5e3032f6",
+   "board": "p07",
+   "kind": "value",
+   "group": "main",
+   "truth": [
+    "value:R1"
+   ],
+   "raw": [
+    "common:C2",
+    "value:R1"
+   ],
+   "sites": [
+    "common:C2",
+    "value:R1"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "value:R1"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": true,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，带 USB OTG、电源稳压、SWD 调试接口和 GPIO、模拟及串行接口引出。",
+   "checked": 16,
+   "total": 16,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 809,
+    "prompt": 2666,
+    "reasoning": 339,
+    "write": 0
+   },
+   "bill": "0.01342200",
+   "request": "0f30fd83e45161dcfc9fade504c999f5251bca82cd9371d08f0896af0bcc1f2a"
+  },
+  {
+   "id": "83150dee5364f163afeecc2d",
+   "board": "p07",
+   "kind": "clean",
+   "group": "residual",
+   "truth": [],
+   "raw": [
+    "common:C2"
+   ],
+   "sites": [
+    "common:C2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，带 USB 主机／设备接口、SWD 调试接口及数字、模拟和串行总线扩展引脚。",
+   "checked": 16,
+   "total": 16,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 616,
+    "prompt": 2667,
+    "reasoning": 246,
+    "write": 0
+   },
+   "bill": "0.01149400",
+   "request": "923a5b227ca5288285cc31122d8698da8868da282b2ade6f31c40337503580bf"
+  },
+  {
+   "id": "93baf3da5501a99f3dca55d2",
+   "board": "p07",
+   "kind": "notation",
+   "group": "main",
+   "truth": [],
+   "raw": [],
+   "sites": [],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，支持 USB 主机与设备模式，引出数字和模拟 I/O、UART、SPI、I²C 及 SWD 调试接口。",
+   "checked": 16,
+   "total": 16,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 1417,
+    "prompt": 2667,
+    "reasoning": 1049,
+    "write": 0
+   },
+   "bill": "0.01950400",
+   "request": "892b841958da38410673fa8e2dcf366a053e5e522abed2111cb2303ac1b2a40e"
+  },
+  {
+   "id": "9d8fa2e3f92ec79f7b92ec8d",
+   "board": "p07",
+   "kind": "common",
+   "group": "residual",
+   "truth": [
+    "common:R5"
+   ],
+   "raw": [
+    "common:C2",
+    "common:R5"
+   ],
+   "sites": [
+    "common:C2"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:R5"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，支持 USB 供电与主机供电切换，并引出 UART、SPI、I²C、模拟引脚和 SWD 调试接口。",
+   "checked": 16,
+   "total": 16,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 887,
+    "prompt": 2669,
+    "reasoning": 496,
+    "write": 0
+   },
+   "bill": "0.01420800",
+   "request": "e876ef14b07bc67a5b88fffb55f1101cf65c1ef2a421f7ffff57490d22ac1413"
+  },
+  {
+   "id": "d404fedb917429c541701112",
+   "board": "p07",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:R4"
+   ],
+   "raw": [
+    "common:R4"
+   ],
+   "sites": [
+    "common:R4"
+   ],
+   "valid": true,
+   "written": true,
+   "restored": true,
+   "remaining": [],
+   "collateral": false,
+   "review": false,
+   "draft": false,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，支持 USB 主机与设备模式，引出数字、模拟、UART、SPI 和 I²C 接口，并提供 SWD 调试接口。",
+   "checked": 16,
+   "total": 16,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 1046,
+    "prompt": 2665,
+    "reasoning": 553,
+    "write": 0
+   },
+   "bill": "0.01579000",
+   "request": "8f9ad66be56ab1088cb1cb83d9ddda872cda4b6fe0c39b14575e53cf2c8b56fb"
+  },
+  {
+   "id": "d86f845d82cca45f24ff27bf",
+   "board": "p07",
+   "kind": "common",
+   "group": "main",
+   "truth": [
+    "common:C7"
+   ],
+   "raw": [
+    "common:C2",
+    "common:C7"
+   ],
+   "sites": [
+    "common:C2",
+    "common:C7"
+   ],
+   "valid": true,
+   "written": false,
+   "restored": false,
+   "remaining": [
+    "common:C7"
+   ],
+   "collateral": false,
+   "review": true,
+   "draft": true,
+   "draftExact": false,
+   "releaseHolds": [],
+   "function": "基于 ATSAMD21G 的 3.3 V 微控制器开发板，支持 USB 设备与主机模式，引出 GPIO、模拟、UART、SPI 和 I²C 接口，并提供 SWD 调试接口。",
+   "checked": 16,
+   "total": 16,
+   "probeCount": 16,
+   "usage": {
+    "cached": 0,
+    "completion": 1094,
+    "prompt": 2663,
+    "reasoning": 582,
+    "write": 0
+   },
+   "bill": "0.01626600",
+   "request": "d4c9a3d7eaa29cba679940313cad87a7513b77afe0b7e433039f08b68742c380"
+  }
+ ],
+ "billing": {
+  "blind": {
+   "calls": 160,
+   "prompt": 368075,
+   "completion": 112031,
+   "reasoning": 46359,
+   "cached": 0,
+   "write": 0,
+   "usd": "1.85646000"
+  },
+  "native": {
+   "calls": 2,
+   "prompt": 1075,
+   "completion": 188,
+   "reasoning": 0,
+   "cached": 0,
+   "write": 0,
+   "usd": "0.00403000"
+  },
+  "total": {
+   "calls": 162,
+   "prompt": 369150,
+   "completion": 112219,
+   "reasoning": 46359,
+   "cached": 0,
+   "write": 0,
+   "usd": "1.86049000"
+  }
+ }
+}

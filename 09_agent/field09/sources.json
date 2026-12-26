@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "selection": {
+    "method": "One same-stem EAGLE XML pair per public non-fork upstream repository. First ten qualifying entries in listed order. Structural screening only, before defect creation or scoring.",
+    "criteria": "8-100 designators connected in both views, at least 4 R/C and 1 IC/U designators and 3 PCB signals. No circuit values or labels used.",
+    "exclusions": "Historical repository, revision, either raw file hash, normalized stem or repository name, and matching part-family tokens. No guarantee against undocumented derivatives.",
+    "candidates": [
+      "adafruit/Adafruit-BQ24074-PCB",
+      "sparkfun/Qwiic_OpenLog",
+      "adafruit/Adafruit-TFP401-HDMI-To-40Pin-TFT-PCB",
+      "sparkfun/Qwiic_Spectral_Sensor_AS726X",
+      "adafruit/Adafruit-RFM-LoRa-Radio-Breakout-PCB",
+      "sparkfun/MAX30105_Particle_Sensor_Breakout",
+      "adafruit/Adafruit-VS1053-Breakout-PCB",
+      "sparkfun/SAMD21_Mini_Breakout",
+      "adafruit/Adafruit-MAX9744-Amplifier-PCB",
+      "sparkfun/Si4707_Breakout",
+      "adafruit/Adafruit-KB2040-PCB",
+      "sparkfun/Serial_Basic_Breakout-CH340G",
+      "sparkfun/Low_Current_Sensor_Breakout-ACS712",
+      "sparkfun/nRF52832_Breakout"
+    ],
+    "rejected": [
+      {
+        "repo": "adafruit/Adafruit-BQ24074-PCB",
+        "reason": "ValueError structural limits"
+      }
+    ]
+  },
+  "history": {
+    "manifests": {
+      "analog09/boards.json": "e310add2c7865052e7edff9f3453ce168bdaa4789a71c797ebedcc42006df09c",
+      "spice09/boards.json": "6fcecf2decf983a11a62ee9907e68f7cfd4ba47969dccd88214c53f412f48f39",
+      "intent09/boards.json": "09d5b393690528cb7d80a870df89630b17c873fe6815b6dd359a8d89c74e6feb",
+      "power09/boards.json": "c3504fbaf35c1bf36dbf512c1631c9a70dbec367a4609c90c7501ce689d832b3",
+      "recover09/boards.json": "c70fb4d0039ed82f7f0c1958682ed73545358aa43341182b261ef1782bfdca29",
+      "recover09/confirm_boards.json": "7da8e23e1000ea0db8b52d094ebcef8b00f651fc3317d93c142b3147464af97c",
+      "function09/boards.json": "045a4ee37655fb103c950f31ca40e2edba0357f48ce3a4fc3041a7be70a1fdfe",
+      "equiv09/boards.json": "d12b8c14a78b1b427b547b06bacbdc6f29b20168aab10b4e7ea3d8a209d89a20",
+      "net09/boards.json": "647f81445992d573d5644901cbd1c06233be49d135c68b5a19bec8820997c175",
+      "witness09/boards.json": "ee83226659ec1757aca55a14c98cf895a09897eb8d0a171f9a8bad290747c04b",
+      "witness09/confirm_boards.json": "50b8aac593100d09169ec2f3957980216b2123ffc93ed5a20a5f95ed51c232b2"
+    },
+    "uniqueCounts": {
+      "repositories": 80,
+      "revisions": 86,
+      "files": 171,
+      "names": 122,
+      "families": 50
+    },
+    "inventorySHA256": "7bd067087a17e4c261513ad1c8c98e465ae643a1bb71cb0afad86ffce20d65a8"
+  },
+  "projects": [
+    {
+      "repo": "sparkfun/Qwiic_OpenLog",
+      "commit": "f3f6a3ec3f70fe4c14612b38fac360f26ee79a4c",
+      "stem": "Hardware/Qwiic-OpenLog",
+      "structure": {
+        "connectedRefs": 21,
+        "rcRefs": 9,
+        "icRefs": 1,
+        "signals": 20
+      },
+      "public": true,
+      "fork": false,
+      "files": {
+        "sch": {
+          "path": "Hardware/Qwiic-OpenLog.sch",
+          "sha256": "9c7c5e36c6c33858044099e6118e59d11d1a490edf871ef86924eaa22c68af57"
+        },
+        "brd": {
+          "path": "Hardware/Qwiic-OpenLog.brd",
+          "sha256": "eef0112c12bc691637164a21dc202afd789bf97938f3c4305f4cfe324585f287"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "License.md",
+          "sha256": "6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da",
+          "url": "https://github.com/sparkfun/Qwiic_OpenLog/blob/f3f6a3ec3f70fe4c14612b38fac360f26ee79a4c/License.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "a368f09587838c17f3ca0509d045f74cecec348499bbb9fc0bfe3b8c1c29e0dc",
+          "url": "https://github.com/sparkfun/Qwiic_OpenLog/blob/f3f6a3ec3f70fe4c14612b38fac360f26ee79a4c/README.md"
+        }
+      },
+      "id": "p01"
+    },
+    {
+      "repo": "adafruit/Adafruit-TFP401-HDMI-To-40Pin-TFT-PCB",
+      "commit": "41dcbc8f03c1b8e86d61f061a08a52dabeede7d3",
+      "stem": "Adafruit TFP401 to 40pin TFT",
+      "structure": {
+        "connectedRefs": 83,
+        "rcRefs": 47,
+        "icRefs": 5,
+        "signals": 113
+      },
+      "public": true,
+      "fork": false,
+      "files": {
+        "sch": {
+          "path": "Adafruit TFP401 to 40pin TFT.sch",
+          "sha256": "d8160e36719d1105205d33701d0b2ac4c70a577cc29effa21d3d3e5d4401b6c6"
+        },
+        "brd": {
+          "path": "Adafruit TFP401 to 40pin TFT.brd",
+          "sha256": "93457d14a82ce4b2d46217eb3948578dd0e10bf197b8df28461611e3881e9254"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "license.txt",
+          "sha256": "1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89",
+          "url": "https://github.com/adafruit/Adafruit-TFP401-HDMI-To-40Pin-TFT-PCB/blob/41dcbc8f03c1b8e86d61f061a08a52dabeede7d3/license.txt"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "8eb4c0e5365994f9acc2dbe0fa6eefb30414e57c53e3922248a8cf6df387318e",
+          "url": "https://github.com/adafruit/Adafruit-TFP401-HDMI-To-40Pin-TFT-PCB/blob/41dcbc8f03c1b8e86d61f061a08a52dabeede7d3/README.md"
+        }
+      },
+      "id": "p02"
+    },
+    {
+      "repo": "sparkfun/Qwiic_Spectral_Sensor_AS726X",
+      "commit": "4a5ba39e5a32962e019a8dc454d0946af5c83de7",
+      "stem": "Hardware/Qwiic_Spectral_Sensor-AS726x",
+      "structure": {
+        "connectedRefs": 21,
+        "rcRefs": 7,
+        "icRefs": 2,
+        "signals": 16
+      },
+      "public": true,
+      "fork": false,
+      "files": {
+        "sch": {
+          "path": "Hardware/Qwiic_Spectral_Sensor-AS726x.sch",
+          "sha256": "375c6e1d2e246c9328b6afd6083170efa6fb880ca77074373310dc00be06e65d"
+        },
+        "brd": {
+          "path": "Hardware/Qwiic_Spectral_Sensor-AS726x.brd",
+          "sha256": "79532581816523d002253a8a430ca3d5a56e1a4dd77a368ae01511feb737a086"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "LICENSE.md",
+          "sha256": "6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da",
+          "url": "https://github.com/sparkfun/Qwiic_Spectral_Sensor_AS726X/blob/4a5ba39e5a32962e019a8dc454d0946af5c83de7/LICENSE.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "a22ff7a853df4673fd9db3ff879c2be5830116135a1ec76aaddb6022378d3382",
+          "url": "https://github.com/sparkfun/Qwiic_Spectral_Sensor_AS726X/blob/4a5ba39e5a32962e019a8dc454d0946af5c83de7/README.md"
+        }
+      },
+      "id": "p03"
+    },
+    {
+      "repo": "adafruit/Adafruit-RFM-LoRa-Radio-Breakout-PCB",
+      "commit": "3ad6bed6e1b407afa7119ae548b5c2f1b107c6b1",
+      "stem": "Adafruit RFM+LoRa Breakout",
+      "structure": {
+        "connectedRefs": 13,
+        "rcRefs": 6,
+        "icRefs": 3,
+        "signals": 20
+      },
+      "public": true,
+      "fork": false,
+      "files": {
+        "sch": {
+          "path": "Adafruit RFM+LoRa Breakout.sch",
+          "sha256": "592011501f4b5f4f383d98c4215fda1fe5e63f814c71037611e34209229eb89a"
+        },
+        "brd": {
+          "path": "Adafruit RFM+LoRa Breakout.brd",
+          "sha256": "7c1436eaafa74ed13a5871eb45f9e25420dd3151dfacd0a81cd1246867e30ca8"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "license.txt",
+          "sha256": "1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89",
+          "url": "https://github.com/adafruit/Adafruit-RFM-LoRa-Radio-Breakout-PCB/blob/3ad6bed6e1b407afa7119ae548b5c2f1b107c6b1/license.txt"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "e302b2658728d34dd11963302fd2e0d2b36e236ce24a944a082b7d62f49adb0c",
+          "url": "https://github.com/adafruit/Adafruit-RFM-LoRa-Radio-Breakout-PCB/blob/3ad6bed6e1b407afa7119ae548b5c2f1b107c6b1/README.md"
+        }
+      },
+      "id": "p04"
+    },
+    {
+      "repo": "sparkfun/MAX30105_Particle_Sensor_Breakout",
+      "commit": "1c5c88c8b99ae6edd1ba226c16e37b433641d56e",
+      "stem": "Hardware/MAX30105_Breakout",
+      "structure": {
+        "connectedRefs": 17,
+        "rcRefs": 9,
+        "icRefs": 2,
+        "signals": 12
+      },
+      "public": true,
+      "fork": false,
+      "files": {
+        "sch": {
+          "path": "Hardware/MAX30105_Breakout.sch",
+          "sha256": "c0d87f5982f4d075aa0da0a6695f75c8b28c5f3cca1abc59781fdf707bae64e4"
+        },
+        "brd": {
+          "path": "Hardware/MAX30105_Breakout.brd",
+          "sha256": "df9f463189a1d63dcfc9010d7c89134568cbf94369c0c92144daedaca1eb0fb8"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "LICENSE.md",
+          "sha256": "6532771f09b24eadc3e75b9c2ecb035c38ebea295542833e892fab9018c678da",
+          "url": "https://github.com/sparkfun/MAX30105_Particle_Sensor_Breakout/blob/1c5c88c8b99ae6edd1ba226c16e37b433641d56e/LICENSE.md"
+        },
+        "readme": {
+          "path": "readme.md",
+          "sha256": "15c686a15c7de7e9dcec3542ae9a5f8cadfda8d236eb348679541c803afd9dc8",
+          "url": "https://github.com/sparkfun/MAX30105_Particle_Sensor_Breakout/blob/1c5c88c8b99ae6edd1ba226c16e37b433641d56e/readme.md"
+        }
+      },
+      "id": "p05"
+    },
+    {
+      "repo": "adafruit/Adafruit-VS1053-Breakout-PCB",
+      "commit": "61db4e571d89d321c33bb693b84f80da1510c5e2",
+      "stem": "Adafruit VS1053 Breakout",
+      "structure": {
+        "connectedRefs": 32,
+        "rcRefs": 22,
+        "icRefs": 3,
+        "signals": 46
+      },
+      "public": true,
+      "fork": false,
+      "files": {
+        "sch": {
+          "path": "Adafruit VS1053 Breakout.sch",
+          "sha256": "8a98feaf7a8b337daddd8111306d3fbc87c7729a226df19b7a3b8bc4d95b50c2"
+        },
+        "brd": {
+          "path": "Adafruit VS1053 Breakout.brd",
+          "sha256": "49f74d68d81ead8c1974d0289e93fac0ad371cf34ac7cc76ff81e0017a456c67"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "license.txt",
+          "sha256": "1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89",
+          "url": "https://github.com/adafruit/Adafruit-VS1053-Breakout-PCB/blob/61db4e571d89d321c33bb693b84f80da1510c5e2/license.txt"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "cf5697ce8b6c91cc38e7d1f87cfd509461d3601eb5be90231c51fc80ebb7f4ac",
+          "url": "https://github.com/adafruit/Adafruit-VS1053-Breakout-PCB/blob/61db4e571d89d321c33bb693b84f80da1510c5e2/README.md"
+        }
+      },
+      "id": "p06"
+    },
+    {
+      "repo": "sparkfun/SAMD21_Mini_Breakout",
+      "commit": "314ca1b375e24c2cebe20db55d8bfab2d6736247",
+      "stem": "Hardware/sparkfun-samd21-mini-breakout",
+      "structure": {
+        "connectedRefs": 35,
+        "rcRefs": 16,
+        "icRefs": 3,
+        "signals": 46
+      },
+      "public": true,
+      "fork": false,
+      "files": {
+        "sch": {
+          "path": "Hardware/sparkfun-samd21-mini-breakout.sch",
+          "sha256": "fa71c402363f47930f74046d47ccd2293d04dca993a0f4d4c34dbacca0acbea4"
+        },
+        "brd": {
+          "path": "Hardware/sparkfun-samd21-mini-breakout.brd",
+          "sha256": "f680621ad691269352547751372be5ae0b85ef1fc4e5da8196b9431443dc2bb2"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "LICENSE.md",
+          "sha256": "42cea91d2a147ee2c4df5377f822c0cb09c314bf6c53bbfbc75d3cf0e14580b0",
+          "url": "https://github.com/sparkfun/SAMD21_Mini_Breakout/blob/314ca1b375e24c2cebe20db55d8bfab2d6736247/LICENSE.md"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "3e2640d2867bfc8c114de1567b7584bac364ab16724db0bdee0a5fc04303bce1",
+          "url": "https://github.com/sparkfun/SAMD21_Mini_Breakout/blob/314ca1b375e24c2cebe20db55d8bfab2d6736247/README.md"
+        }
+      },
+      "id": "p07"
+    },
+    {
+      "repo": "adafruit/Adafruit-MAX9744-Amplifier-PCB",
+      "commit": "8df09f97bcc66b78a54ca049957f7637fdd513c0",
+      "stem": "Adafruit MAX9744",
+      "structure": {
+        "connectedRefs": 58,
+        "rcRefs": 31,
+        "icRefs": 2,
+        "signals": 42
+      },
+      "public": true,
+      "fork": false,
+      "files": {
+        "sch": {
+          "path": "Adafruit MAX9744.sch",
+          "sha256": "4a584aec7671dd3a3fa4b3e9bc496cf3cff9a4d415d33d6da397c8ec80a39380"
+        },
+        "brd": {
+          "path": "Adafruit MAX9744.brd",
+          "sha256": "537bef8c62c59672eb57d3a8293ee9b8c971be879718cf91c400d8afc70db0eb"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "license.txt",
+          "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
+          "url": "https://github.com/adafruit/Adafruit-MAX9744-Amplifier-PCB/blob/8df09f97bcc66b78a54ca049957f7637fdd513c0/license.txt"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "bb6e4ba85ae2376b894a0c0bf2dd365f56019c996496fed8af1abbb6c1b47fab",
+          "url": "https://github.com/adafruit/Adafruit-MAX9744-Amplifier-PCB/blob/8df09f97bcc66b78a54ca049957f7637fdd513c0/README.md"
+        }
+      },
+      "id": "p08"
+    },
+    {
+      "repo": "sparkfun/Si4707_Breakout",
+      "commit": "220ec557257443ec4e37b06531a7ebb33cd3d97b",
+      "stem": "hardware/SparkFun_Si4707_Breakout",
+      "structure": {
+        "connectedRefs": 34,
+        "rcRefs": 22,
+        "icRefs": 3,
+        "signals": 31
+      },
+      "public": true,
+      "fork": false,
+      "files": {
+        "sch": {
+          "path": "hardware/SparkFun_Si4707_Breakout.sch",
+          "sha256": "1ef7f65fce7ab27984d647ef1ffe8aa98ec7cc39e1df9c072aed3464d967b2f4"
+        },
+        "brd": {
+          "path": "hardware/SparkFun_Si4707_Breakout.brd",
+          "sha256": "e3c0a62cbadeb1c12a9fc9e1f6fb9eae370d1b684f5caf234c96694c96e892cd"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "notice": {
+          "path": "LICENSE.md",
+          "sha256": "a71fcaf8d3ac9c92ae640d42cf73d2c4fd724cc82167c4d0a418981c5df1e01b",
+          "url": "https://github.com/sparkfun/Si4707_Breakout/blob/220ec557257443ec4e37b06531a7ebb33cd3d97b/LICENSE.md"
+        },
+        "readme": {
+          "path": "readme.md",
+          "sha256": "926f51d0daa5063129b53ba3c7cc8c0f8026a0f0011ee67403f5e0e2e2d6a8ff",
+          "url": "https://github.com/sparkfun/Si4707_Breakout/blob/220ec557257443ec4e37b06531a7ebb33cd3d97b/readme.md"
+        }
+      },
+      "id": "p09"
+    },
+    {
+      "repo": "adafruit/Adafruit-KB2040-PCB",
+      "commit": "b4160dcf4385ef2cc30e9652489328321720ee4b",
+      "stem": "Adafruit KB2040",
+      "structure": {
+        "connectedRefs": 42,
+        "rcRefs": 26,
+        "icRefs": 3,
+        "signals": 49
+      },
+      "public": true,
+      "fork": false,
+      "files": {
+        "sch": {
+          "path": "Adafruit KB2040.sch",
+          "sha256": "d7663f4e2ba8a96b7a4c7ab5b964edb56cf2f0ed130397b7c927250946b438ef"
+        },
+        "brd": {
+          "path": "Adafruit KB2040.brd",
+          "sha256": "6fef1dc137e3ef2e2870be4618694b680f8ff729eb24d1f40409ea2decb6d083"
+        }
+      },
+      "license": {
+        "id": "CC-BY-SA-3.0",
+        "notice": {
+          "path": "license.txt",
+          "sha256": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+          "url": "https://github.com/adafruit/Adafruit-KB2040-PCB/blob/b4160dcf4385ef2cc30e9652489328321720ee4b/license.txt"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "2ef0cf4b4bac074b3cfa14831f3e59622365540ef1e6cd092d1a8a75e7f6392c",
+          "url": "https://github.com/adafruit/Adafruit-KB2040-PCB/blob/b4160dcf4385ef2cc30e9652489328321720ee4b/README.md"
+        }
+      },
+      "id": "p10"
+    }
+  ]
+}
