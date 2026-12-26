@@ -1,0 +1,132 @@
+[
+  {
+    "stages": {
+      "original": {
+        "pads": 20,
+        "reachable": 20,
+        "connected": true,
+        "thermalStrokes": 73,
+        "closedContours": 36,
+        "clearanceMil": 0.0,
+        "areaMM2": 3911.4584
+      },
+      "isolated": {
+        "pads": 20,
+        "reachable": 19,
+        "connected": false,
+        "thermalStrokes": 69,
+        "closedContours": 36,
+        "clearanceMil": 60.1,
+        "areaMM2": 3898.8301
+      },
+      "restored": {
+        "pads": 20,
+        "reachable": 20,
+        "connected": true,
+        "thermalStrokes": 73,
+        "closedContours": 36,
+        "clearanceMil": 0.0,
+        "areaMM2": 3911.4584
+      },
+      "saved": {
+        "pads": 20,
+        "reachable": 20,
+        "connected": true,
+        "thermalStrokes": 73,
+        "closedContours": 36,
+        "clearanceMil": 0.0,
+        "areaMM2": 3911.4584
+      },
+      "regenerated": {
+        "pads": 20,
+        "reachable": 20,
+        "connected": true,
+        "thermalStrokes": 73,
+        "closedContours": 36,
+        "clearanceMil": 0.0,
+        "areaMM2": 3911.4584
+      }
+    },
+    "drc": [
+      1,
+      3,
+      1,
+      1,
+      1
+    ],
+    "erc": [
+      1,
+      1
+    ],
+    "originalUnchanged": true,
+    "unselectedUnchanged": true,
+    "reopened": true,
+    "sessionsClosed": true,
+    "releaseReady": false
+  },
+  {
+    "stages": {
+      "original": {
+        "pads": 20,
+        "reachable": 20,
+        "connected": true,
+        "thermalStrokes": 73,
+        "closedContours": 36,
+        "clearanceMil": 0.0,
+        "areaMM2": 3911.4584
+      },
+      "isolated": {
+        "pads": 20,
+        "reachable": 19,
+        "connected": false,
+        "thermalStrokes": 69,
+        "closedContours": 36,
+        "clearanceMil": 58.415,
+        "areaMM2": 3899.81
+      },
+      "restored": {
+        "pads": 20,
+        "reachable": 20,
+        "connected": true,
+        "thermalStrokes": 73,
+        "closedContours": 36,
+        "clearanceMil": 0.0,
+        "areaMM2": 3911.4584
+      },
+      "saved": {
+        "pads": 20,
+        "reachable": 20,
+        "connected": true,
+        "thermalStrokes": 73,
+        "closedContours": 36,
+        "clearanceMil": 0.0,
+        "areaMM2": 3911.4584
+      },
+      "regenerated": {
+        "pads": 20,
+        "reachable": 20,
+        "connected": true,
+        "thermalStrokes": 73,
+        "closedContours": 36,
+        "clearanceMil": 0.0,
+        "areaMM2": 3911.4584
+      }
+    },
+    "drc": [
+      1,
+      3,
+      1,
+      1,
+      1
+    ],
+    "erc": [
+      1,
+      1
+    ],
+    "originalUnchanged": true,
+    "unselectedUnchanged": true,
+    "reopened": true,
+    "sessionsClosed": true,
+    "releaseReady": false
+  }
+]
