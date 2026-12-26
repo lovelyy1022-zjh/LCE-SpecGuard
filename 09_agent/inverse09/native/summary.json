@@ -1,0 +1,212 @@
+{
+  "editor": "4.1.128",
+  "cohort": "historical_sample",
+  "independentBoards": 1,
+  "dualMissingCases": 1,
+  "componentCount": 2,
+  "targetKinds": [
+    "47 kOhm resistor",
+    "100 nF capacitor"
+  ],
+  "evidence": [
+    "reference",
+    "part name",
+    "value",
+    "footprint",
+    "pin-to-net mapping",
+    "same-board peers"
+  ],
+  "initialSchematicWires": 34,
+  "initialTracks": 98,
+  "wholeBoardImport": {
+    "accepted": false,
+    "reasons": [
+      "unselected pcb"
+    ],
+    "targetCount": 2,
+    "bomRows": 16,
+    "created": 2,
+    "placed": 2,
+    "schematic": [
+      34,
+      32,
+      32,
+      34,
+      34
+    ],
+    "board": [
+      33,
+      31,
+      31,
+      33,
+      33
+    ],
+    "pads": [
+      83,
+      79,
+      79,
+      83,
+      83
+    ],
+    "drc": [
+      1,
+      1,
+      1,
+      11,
+      11
+    ],
+    "erc": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "archiveUnchanged": true,
+    "damagedUnchanged": true,
+    "sessionsClosed": true,
+    "releaseReady": false,
+    "recoveryConfirmed": true
+  },
+  "localCreation": {
+    "accepted": false,
+    "reasons": [
+      "native DRC changed"
+    ],
+    "targetCount": 2,
+    "bomRows": 16,
+    "created": 2,
+    "placed": 2,
+    "schematic": [
+      34,
+      32,
+      32,
+      34,
+      34
+    ],
+    "board": [
+      33,
+      31,
+      31,
+      33,
+      33
+    ],
+    "pads": [
+      83,
+      79,
+      79,
+      83,
+      83
+    ],
+    "drc": [
+      1,
+      1,
+      1,
+      5,
+      5
+    ],
+    "erc": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "archiveUnchanged": true,
+    "damagedUnchanged": true,
+    "sessionsClosed": true,
+    "releaseReady": false
+  },
+  "afterPlacementRefreshAndRepour": {
+    "accepted": true,
+    "reasons": [],
+    "targetCount": 2,
+    "bomRows": 16,
+    "created": 2,
+    "placed": 2,
+    "schematic": [
+      34,
+      32,
+      32,
+      34,
+      34
+    ],
+    "board": [
+      33,
+      31,
+      31,
+      33,
+      33
+    ],
+    "pads": [
+      83,
+      79,
+      79,
+      83,
+      83
+    ],
+    "drc": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "erc": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "archiveUnchanged": true,
+    "damagedUnchanged": true,
+    "sessionsClosed": true,
+    "releaseReady": false
+  },
+  "physical": {
+    "targetPads": 4,
+    "samePadProperties": true,
+    "otherPadsSame": true,
+    "registered": true,
+    "throughHole": true,
+    "stackEqual": true,
+    "signalLayers": [
+      1,
+      2
+    ],
+    "samePourRules": true,
+    "sameFillCommands": false,
+    "drc": [
+      1,
+      1
+    ],
+    "fill": [
+      {
+        "stepDegrees": 1,
+        "baseMm2": 3921.732,
+        "finalMm2": 3922.733755,
+        "differenceMm2": 1.002026,
+        "percent": 0.0255506,
+        "outside100MilMm2": 0.0
+      },
+      {
+        "stepDegrees": 0.5,
+        "baseMm2": 3921.7211,
+        "finalMm2": 3922.72272,
+        "differenceMm2": 1.001654,
+        "percent": 0.0255412,
+        "outside100MilMm2": 0.0
+      },
+      {
+        "stepDegrees": 0.25,
+        "baseMm2": 3921.718368,
+        "finalMm2": 3922.719955,
+        "differenceMm2": 1.001599,
+        "percent": 0.0255398,
+        "outside100MilMm2": 0.0
+      }
+    ]
+  },
+  "strictFillReproduction": false
+}

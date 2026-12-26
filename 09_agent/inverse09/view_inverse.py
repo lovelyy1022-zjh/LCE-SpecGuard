@@ -1,0 +1,92 @@
+"""Self-contained report. Input is the public, verified ledger only."""
+from pathlib import Path
+import argparse
+import json
+from measure import verify_report
+
+PAGE="""<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name=viewport content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>标称值反推 · 盲测复核</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f5f0;color:#202f32;font:15px/1.62 'Microsoft YaHei',sans-serif;margin:0}
+main{width:min(1120px,94%);margin:24px auto}header{background:#122e32;color:white;padding:26px 30px;border-radius:15px}
+small{font:13px/1.5 Consolas,monospace;letter-spacing:1px;color:#9ce1c4}h1{font-size:clamp(22px,4vw,32px);line-height:1.25;margin:10px 0}
+nav,section,details{background:white;border:1px solid #d9e0d8;border-radius:12px;padding:15px;margin:12px 0}
+nav{display:flex;gap:9px;flex-wrap:wrap;align-items:center}select,button{font:inherit;padding:7px;border:1px solid #89b3a6;border-radius:6px;color:#13483f;background:white;max-width:100%}
+button{background:#174a44;color:white;cursor:pointer}aside{margin-left:auto;color:#325d5c;font-weight:bold}
+#metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#metrics:has(article:nth-child(4):last-child){grid-template-columns:repeat(auto-fit,minmax(min(225px,46%),1fr))}
+article{background:white;border-radius:10px;padding:16px;border:1px solid #d9e0d8}
+strong{display:block;font-size:24px;color:#075747;margin-top:6px;font-variant-numeric:tabular-nums}
+i{font-style:normal;color:#607272;font-size:14px}h2{font-size:19px}p{margin:6px 0}
+details{margin:6px 0;padding:10px 14px;overflow-wrap:anywhere}summary{cursor:pointer}b{color:#075747}.bad{color:#ad3823}
+@media(max-width:650px){main{margin:10px auto}header{padding:18px}#metrics{grid-template-columns:1fr 1fr;gap:6px}article{padding:11px}strong{font-size:21px}aside{width:100%}i{font-size:13px}select{flex:1 1 44%}}
+</style>
+<main><header><small>LCE-SpecGuard　 /　 INVERSE 09</small>
+<h1>标称值反推与修复验收</h1>12 个公开工程 · 192 份主测 · 48 份复检 · GPT-6.2 Sol + ngspice
+<br>全组费用 <span id="bill"></span> · 同一工程的副本相关，嘉立创原生验证另计。</header>
+<nav><select id="group" aria-label="评测组"><option value="main">主测</option><option value="residual">残留复检</option></select>
+<select id="board" aria-label="工程"><option value="">全部工程</option></select>
+<select id="focus" aria-label="分组"><option value="">全部类型</option><option value="missing">双端缺件</option>
+<option value="unique">非重复缺件</option><option value="generic">非重复且无库定值</option>
+<option value="common">同步错值</option><option value="multi">多故障</option><option value="normal">正常对照</option></select>
+<button id="reset">重置</button><aside id="count"></aside></nav>
+<div id="metrics"></div><section id="note"></section><h2>逐份结果　<i>点击展开详情</i></h2>
+<div id="cases"></div></main>
+<script>
+const rows=__ROWS__, $=id=>document.getElementById(id), sum=(a,f)=>a.reduce((n,r)=>n+f(r),0);
+$('bill').textContent='$'+sum(rows,r=>Number(r.bill)).toFixed(6);
+for(const b of [...new Set(rows.map(r=>r.board))].sort())$('board').add(new Option(b,b));
+const type={lost:'双端缺件',open:'缺接点',value:'单侧错值',common:'同步错值',clean:'原样或已恢复',order:'顺序变体',notation:'同值改写'};
+function add(parent,tag,t,cls){let x=document.createElement(tag);x.textContent=t;if(cls)x.className=cls;parent.append(x);return x}
+const ratio=(a,b)=>b?(100*a/b).toFixed(1)+'% ('+a+'/'+b+')':'—';
+function report(){
+ const test=$('group').value==='main',base=test?'old':'probe',now=test?'new':'recheck';
+ const selected=rows.filter(r=>r.group===$('group').value&&(!$('board').value||r.board===$('board').value)&&
+ ({'':true,missing:r.missing,unique:r.unique,generic:r.unique&&!r.fixed,common:r.common,multi:r.truth.length>1,normal:!r.truth.length})[$('focus').value]);
+ const total=selected.length,good=selected.filter(r=>!r.truth.length),bad=total-good.length;
+ $('count').textContent=total+' 份 · '+bad+' 份有故障 · $'+sum(selected,r=>Number(r.bill)).toFixed(6);
+ const m=$('metrics');m.replaceChildren();
+ function card(title,a,b){let box=add(m,'article',title);add(box,'strong',b);add(box,'i','前版 '+a)}
+ const alerts=(r,k)=>r[k].length>0;
+ function detection(k){return [
+ ratio(sum(selected,r=>Number(alerts(r,k)===(r.truth.length>0))),total),
+ ratio(sum(good,r=>Number(alerts(r,k))),good.length),
+ ratio(sum(selected,r=>Number(r.truth.length>0&&alerts(r,k))),bad),
+ ratio(sum(selected,r=>r.truth.filter(x=>r[k].includes(x)).length),sum(selected,r=>r.truth.length))]}
+ const a=detection(base),b=detection(now);
+ ['准确率','正常副本误报率','故障报警率',test?'故障定位率':'残留精确检出率'].forEach((label,i)=>card(label,a[i],b[i]));
+ function outcome(k){const w=selected.filter(r=>r[k].written);return [ratio(w.filter(r=>!r[k].ok).length,w.length),ratio(w.filter(r=>r.truth.length&&r[k].ok).length,bad)]}
+ if(test){const u=outcome('control'),v=outcome('final');card('误修 / 写出',u[0],v[0]);card('完整恢复 / 全部故障',u[1],v[1])}
+ $('note').textContent=test?'误修含仅修复部分故障的副本。未写出仍计入端到端分母。非重复按同类元件完整网络组合唯一划分。':'复检模拟修复一处后的状态，只看剩余故障。前版采用单独复审，新版并入同一复检输入的本地与模型检测结果。';
+ const area=$('cases');area.replaceChildren();
+ const state=r=>!r.written?'未写出':r.ok?'完整恢复':'误修';
+ for(const r of selected){
+  let x=add(area,'details',''),label=r.kind.split('-').map(k=>type[k]||k).join(' + ');
+  let title=add(x,'summary',r.board+'　'+label+'　');add(title,'b',test?state(r.final):(r.truth.some(t=>r[now].includes(t))?'残留命中':r[now].length?'有警报':'无警报'),test&&state(r.final)==='误修'?'bad':'');
+  for(const [name,key] of [['注入位置','truth'],['前版定位',base],['本版定位',now]])add(x,'p',name+'　'+(r[key].join('、')||'无'));
+  if(test)add(x,'p','前版 '+state(r.control)+'　新版 '+state(r.final)+'　独立文件核验通过 '+(r.attested?'是':'否或未触发'));
+  for(const t of r.trials)add(x,'p',t.ref+' · '+t.role+' · 合格 '+t.feasible+'/'+t.count+' · '+(t.complete?'验算完成':'验算未完成')+' · 候选量值 (SI) '+t.considered.map(v=>+v.toPrecision(5)).join(', '));
+  add(x,'i',r.id+' · $'+Number(r.bill).toFixed(6));
+ }
+}
+for(const k of ['group','focus','board'])$(k).onchange=report;
+$('reset').onclick=()=>{for(const k of ['group','focus','board'])$(k).selectedIndex=0;report()};report();
+</script></html>"""
+
+
+def render(data):
+    verify_report(data)
+    raw=json.dumps(data["rows"],ensure_ascii=True,allow_nan=False,separators=(",",":"))
+    return PAGE.replace("__ROWS__",raw.replace("<","\\u003c"))
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("ledger",type=Path)
+    p.add_argument("output",type=Path)
+    args=p.parse_args()
+    page=render(json.loads(args.ledger.read_bytes()))
+    with args.output.open("x",encoding="utf8") as f:
+        f.write(page)
