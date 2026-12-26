@@ -1,0 +1,19 @@
+{
+  "knownPart": "0603WAF2203T5E",
+  "temporary": "R90001",
+  "siteSupport": 11,
+  "drc": [0, 0, 0, 2, 0, 0],
+  "reopened": true,
+  "rollback": true,
+  "originalUnchanged": true,
+  "unselectedUnchanged": true,
+  "erc": {
+    "OBJECTOUTSIDESHEET": 1,
+    "ATTRMATCHCODE": 1,
+    "CHECKFLOATPIN": 1
+  },
+  "layers": [1, 2, 15, 16],
+  "tracks": 7,
+  "vias": 4,
+  "releaseReady": false
+}
