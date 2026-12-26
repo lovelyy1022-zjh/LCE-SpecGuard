@@ -1,0 +1,146 @@
+[
+  {
+    "commit": "44233ee9745b90065778f47a497aaca7df131f38",
+    "files": {
+      "brd": "74f851200166ebcb584a26e6873150da928a5b0d67ca5191b0eaf99e89b6221d",
+      "sch": "ef1e8bc4ffc8bc736788978ba0eae2287b644edc91ec5d03038bac0b3136dd69"
+    },
+    "repo": "adafruit/Adafruit-AD8495-Breakout-PCB",
+    "stem": "Adafruit AD849x_Thermo"
+  },
+  {
+    "commit": "2d1e857d88c157422347d2568fdfcd76155c1997",
+    "files": {
+      "brd": "482cb7b4bc94ba5d7bd31e36109b513204b307caf7318202cba29f0f747e9859",
+      "sch": "dc47d2f80d3ebd5e56f33e4531e5725eb1a06266f31f58a9ed1b0bbbe86f1313"
+    },
+    "repo": "adafruit/Adafruit-BME680-PCB",
+    "stem": "Adafruit BME680"
+  },
+  {
+    "commit": "64c5a387aa807edb01eff440d1cd07ce4b608642",
+    "files": {
+      "brd": "52ad6a1b1521c4b4de9cc72a8d316cc08c6cd63a64ed77e590fc846be0e076ba",
+      "sch": "8cd9131adb78c1a137b493672f08d3adcb1f0bfd5d062b327bec11c270560a9b"
+    },
+    "repo": "adafruit/Adafruit-BNO055-Breakout-PCB",
+    "stem": "Adafruit BNO055"
+  },
+  {
+    "commit": "be9dc9984bb19b1e8ba31e8744917d0952993ef2",
+    "files": {
+      "brd": "ee62fe200964f49c09ce0fc0ec7f07cc4bebda074a07c79749befbf5aa2712d6",
+      "sch": "19255b0330332928295b952e19a2f9e15e0021878469c140c0dd8745263015d1"
+    },
+    "repo": "adafruit/Adafruit-BNO08x-PCB",
+    "stem": "Adafruit_BNO08x"
+  },
+  {
+    "commit": "4684fff897c221bcf2539f7125dbf4c11cbf1564",
+    "files": {
+      "brd": "e3f7afd48fe2b5a62920208cae0ce78bb9f19e813f368ce1223fb3699d95b3a2",
+      "sch": "e34ff4b7fb14ce63296dd1d0aa4c1dcae115b0160c2076b8d1b4b649ed913bbb"
+    },
+    "repo": "adafruit/Adafruit-CP2104-Friend-PCB",
+    "stem": "Adafruit CP2104 Friend"
+  },
+  {
+    "commit": "8c1084623d75d41d05dd5070c191f7a1176434ca",
+    "files": {
+      "brd": "b7a077685b223df3567e3263de127fa30daf9e99063459470749f3162796f435",
+      "sch": "7bf75177735900a234a2a7d649733d7838a4898737ccf78427bc3fb8dd56269d"
+    },
+    "repo": "adafruit/Adafruit-INA169-Breakout-PCB",
+    "stem": "Adafruit INA169 CurPowerMonitor"
+  },
+  {
+    "commit": "8cdc9051c29e348b88fd83b331d0875e7154879b",
+    "files": {
+      "brd": "8026c7b02718230ea1bf308607b2a385e8a6c43c9fe3d7e85474357c54f96cce",
+      "sch": "14d0b984078e5b147b9eb169ae897b09b908b7197954cee8a62a7f2f01284b8e"
+    },
+    "repo": "adafruit/Adafruit-MPM3610-PCB",
+    "stem": "Adafruit MPM3610"
+  },
+  {
+    "commit": "b20a708dd015cb81da8740460d47aae1555a1781",
+    "files": {
+      "brd": "731600be9d83725868a7dc424523f75f377917853a2333997361f63096d35bc5",
+      "sch": "c03d0994b59640a89bd1d2da9967bbd47c6d52b1f6081118511fb2780a153624"
+    },
+    "repo": "adafruit/Adafruit-STEMMA-Soil-Sensor-PCB",
+    "stem": "Adafruit STEMMA Soil Sensor"
+  },
+  {
+    "commit": "c5bdfe4c8e860cee7400539d6e45a235da7afcd2",
+    "files": {
+      "brd": "30daff5274a01c51231acf7d136e7b2792a78b3eded8966ac974686c0959cb44",
+      "sch": "45e6787c46112056932781c802ffc76bf46c5f9c889b1e5e29078bef65df659d"
+    },
+    "repo": "adafruit/Adafruit-TCA9548A-I2C-Multiplexer-PCB",
+    "stem": "Adafruit TCA9548A"
+  },
+  {
+    "commit": "3a2695463e52f72434d20daca6502fc62e8e2fcc",
+    "files": {
+      "brd": "f0b34b7eb81064aca6b893dd5bfb28eba59a6de152519c6ea6d10c8cb5c7265a",
+      "sch": "b26a5d99caa7515001b5fe315978942e2a8267df3f96978e9f84c076a2dbc1f4"
+    },
+    "repo": "adafruit/Adafruit-Trinket-PCB",
+    "stem": "Adafruit Trinket 3.3V"
+  },
+  {
+    "commit": "c8e08fe3e272270b8fe101589ec37858f0e59ce4",
+    "files": {
+      "brd": "0ba67a31796be8960bf0d6b40ab2f872839593f3e6945026622ac93ed8a7518a",
+      "sch": "e1a7d638f65b1b4650dff42abb3714a9b71bd0af723f6cdf3eead47ddf89eca1"
+    },
+    "repo": "adafruit/Adafruit_MCP73833_PCB",
+    "stem": "MCP73833_QFN_v1.0"
+  },
+  {
+    "commit": "5aa7dbfdd92692a7751740b0f622606c2ff9ca55",
+    "files": {
+      "brd": "d635801d947229adf46931b9e150b0b8ab61cd0cb9f27adbad825bba34061add",
+      "sch": "711dc11b21118d8e4629344a9f6037f183b348321b721bb0f74129a19570205b"
+    },
+    "repo": "adafruit/ADS1X15-Breakout-Board-PCBs",
+    "stem": "Adafruit ADS1015 ADC STEMMA QT"
+  },
+  {
+    "commit": "24f21ee7b71bf2f07594b96909ee8045eb931575",
+    "files": {
+      "brd": "e0026f38f725209ac15d654b9e451ffd1fd1e886b71f6e07106e9b9cb09b7823",
+      "sch": "ecd1245bade582313056e5ed3075763ada7acc25b8f57c0be85e95bf76d57ca9"
+    },
+    "repo": "sparkfun/Qwiic_BME280_CCS811_Combo",
+    "stem": "Hardware/CSS811_BME280_Breakout"
+  },
+  {
+    "commit": "465f70b1e79fbb3b3d0d95e501549b212098c5de",
+    "files": {
+      "brd": "00876447ecaab0c6428761dc424688f02d8bde18dcc41717273eea9c5ff44e63",
+      "sch": "3919fa1c1bfc9aef3d11e7390ce852da7652e69d8d2752f834488fb911346aef"
+    },
+    "repo": "sparkfun/Qwiic_GRIDEye",
+    "stem": "Hardware/Qwiic_Grideye"
+  },
+  {
+    "commit": "398c9a96426808707a5230f6aac4adc2eb47b9eb",
+    "files": {
+      "brd": "4fbd9f3e47422b29c857a1542599c56415d3e5dafa41fafefcd7242b81c9e8ae",
+      "sch": "1cacbe4fca9fa92feca030f5daa718cc0bd64f45f6c8e066e305491c64b50a84"
+    },
+    "repo": "sparkfun/Qwiic_Hat_for_Raspberry_Pi",
+    "stem": "Hardware/Qwiic Shield for RaspberryPi"
+  },
+  {
+    "commit": "035dccca8460e6320ef446646534df33f39546f3",
+    "files": {
+      "brd": "4b976022692036450684f649e44c8e5252cd0850292490a188aa1573ec4d0f06",
+      "sch": "0c68c978e7e11e37efb27d8fcbc71d6c8cf3b9c8d6b25e3364d52870264948b0"
+    },
+    "repo": "sparkfun/Qwiic_IR_Array_MLX90640",
+    "stem": "Hardware/sparkfun-mlx90640-qwiic-breakout"
+  }
+]
