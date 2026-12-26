@@ -1,0 +1,1185 @@
+{
+  "suites": {
+    "graph": {
+      "order": [
+        "g14a",
+        "g14b",
+        "g15b",
+        "g15a",
+        "g07b",
+        "g07a",
+        "g16b",
+        "g16a",
+        "g21a",
+        "g21b",
+        "g12b",
+        "g12a",
+        "g22a",
+        "g22b",
+        "g11b",
+        "g11a",
+        "g04a",
+        "g04b",
+        "g23b",
+        "g23a",
+        "g08b",
+        "g08a",
+        "g09a",
+        "g09b",
+        "g06a",
+        "g06b",
+        "g17b",
+        "g17a",
+        "g03a",
+        "g03b",
+        "g19a",
+        "g19b",
+        "g20a",
+        "g20b",
+        "g13b",
+        "g13a",
+        "g01b",
+        "g01a",
+        "g18a",
+        "g18b",
+        "g24b",
+        "g24a",
+        "g05b",
+        "g05a",
+        "g10a",
+        "g10b",
+        "g02a",
+        "g02b"
+      ],
+      "questionsSHA256": "f50e2da825596710005549e988e8512a12b1258f557540578a65a57107eb96ea",
+      "choices": {
+        "gpt-6-luna": [
+          "0x76",
+          "0x77",
+          "低",
+          "低",
+          "允许",
+          "允许",
+          "0x77",
+          "未知",
+          "高",
+          "低",
+          "未知",
+          "允许",
+          "0x77",
+          "未知",
+          "低",
+          "低",
+          "未知",
+          "禁止",
+          "未知",
+          "未知",
+          "高",
+          "低",
+          "禁止",
+          "未知",
+          "0x77",
+          "0x76",
+          "高",
+          "低",
+          "允许",
+          "未知",
+          "0x76",
+          "0x76",
+          "低",
+          "高",
+          "未知",
+          "未知",
+          "0x76",
+          "0x76",
+          "低",
+          "低",
+          "未知",
+          "允许",
+          "0x77",
+          "0x77",
+          "低",
+          "低",
+          "允许",
+          "允许"
+        ],
+        "qwen3:1.7b": [
+          "0x76",
+          "0x77",
+          "高",
+          "高",
+          "允许",
+          "允许",
+          "0x76",
+          "0x76",
+          "低",
+          "低",
+          "允许",
+          "允许",
+          "0x76",
+          "0x76",
+          "高",
+          "高",
+          "允许",
+          "允许",
+          "0x77",
+          "0x77",
+          "低",
+          "低",
+          "允许",
+          "允许",
+          "0x76",
+          "0x76",
+          "低",
+          "低",
+          "允许",
+          "允许",
+          "0x76",
+          "0x76",
+          "低",
+          "低",
+          "允许",
+          "允许",
+          "0x76",
+          "未知",
+          "高",
+          "高",
+          "允许",
+          "允许",
+          "未知",
+          "未知",
+          "高",
+          "低",
+          "允许",
+          "允许"
+        ],
+        "qwen3:4b": [
+          "0x76",
+          "0x76",
+          "低",
+          "低",
+          "未知",
+          "未知",
+          "0x76",
+          "0x76",
+          "低",
+          "低",
+          "未知",
+          "未知",
+          "0x76",
+          "0x76",
+          "低",
+          "低",
+          "未知",
+          "未知",
+          "0x76",
+          "0x76",
+          "低",
+          "低",
+          "禁止",
+          "允许",
+          "0x76",
+          "0x76",
+          "低",
+          "低",
+          "允许",
+          "允许",
+          "0x76",
+          "0x76",
+          "低",
+          "低",
+          "未知",
+          "未知",
+          "0x76",
+          "0x76",
+          "低",
+          "未知",
+          "允许",
+          "允许",
+          "0x76",
+          "0x76",
+          "低",
+          "未知",
+          "未知",
+          "未知"
+        ]
+      },
+      "lunaUsage": [
+        [
+          191,
+          15
+        ],
+        [
+          192,
+          15
+        ],
+        [
+          198,
+          13
+        ],
+        [
+          198,
+          13
+        ],
+        [
+          227,
+          13
+        ],
+        [
+          227,
+          13
+        ],
+        [
+          156,
+          15
+        ],
+        [
+          155,
+          13
+        ],
+        [
+          180,
+          13
+        ],
+        [
+          180,
+          13
+        ],
+        [
+          191,
+          13
+        ],
+        [
+          191,
+          13
+        ],
+        [
+          173,
+          15
+        ],
+        [
+          174,
+          13
+        ],
+        [
+          216,
+          13
+        ],
+        [
+          216,
+          13
+        ],
+        [
+          191,
+          13
+        ],
+        [
+          191,
+          13
+        ],
+        [
+          173,
+          13
+        ],
+        [
+          174,
+          13
+        ],
+        [
+          180,
+          13
+        ],
+        [
+          180,
+          13
+        ],
+        [
+          155,
+          13
+        ],
+        [
+          155,
+          13
+        ],
+        [
+          228,
+          15
+        ],
+        [
+          227,
+          15
+        ],
+        [
+          180,
+          13
+        ],
+        [
+          180,
+          13
+        ],
+        [
+          209,
+          13
+        ],
+        [
+          209,
+          13
+        ],
+        [
+          210,
+          15
+        ],
+        [
+          209,
+          15
+        ],
+        [
+          180,
+          13
+        ],
+        [
+          180,
+          13
+        ],
+        [
+          173,
+          13
+        ],
+        [
+          173,
+          13
+        ],
+        [
+          192,
+          15
+        ],
+        [
+          191,
+          15
+        ],
+        [
+          252,
+          13
+        ],
+        [
+          252,
+          13
+        ],
+        [
+          173,
+          13
+        ],
+        [
+          173,
+          13
+        ],
+        [
+          209,
+          15
+        ],
+        [
+          210,
+          15
+        ],
+        [
+          234,
+          13
+        ],
+        [
+          234,
+          13
+        ],
+        [
+          209,
+          13
+        ],
+        [
+          209,
+          13
+        ]
+      ]
+    },
+    "missing": {
+      "order": [
+        "100d930932e40d22a",
+        "100d930932e40d22b",
+        "f0a07ccf527b88b2a",
+        "f0a07ccf527b88b2b",
+        "160498a2122d6e05a",
+        "160498a2122d6e05b",
+        "6019bfa03103d8b3a",
+        "6019bfa03103d8b3b",
+        "ca8cc3a23d56187ea",
+        "ca8cc3a23d56187eb",
+        "c13f5ef9bf6da714a",
+        "c13f5ef9bf6da714b",
+        "163628c573469838a",
+        "163628c573469838b",
+        "e4f0e7289271992fa",
+        "e4f0e7289271992fb",
+        "9fe408f9adc1498ea",
+        "9fe408f9adc1498eb",
+        "87422a4900dcd01ca",
+        "87422a4900dcd01cb",
+        "63d1540927e7aab8a",
+        "63d1540927e7aab8b",
+        "d32f4fa706a7839aa",
+        "d32f4fa706a7839ab"
+      ],
+      "questionsSHA256": "7b81d1795c673cee01e600cbdfbeacc74454084ee2dc51b1a4b11da9a14b0621",
+      "choices": {
+        "gpt-6-luna": [
+          "B",
+          "保留",
+          "保留",
+          "保留",
+          "B",
+          "保留",
+          "通过",
+          "通过",
+          "通过",
+          "残留",
+          "通过",
+          "通过",
+          "B",
+          "B",
+          "保留",
+          "A",
+          "保留",
+          "B",
+          "通过",
+          "通过",
+          "通过",
+          "通过",
+          "通过",
+          "通过"
+        ],
+        "qwen3:1.7b": [
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "通过",
+          "通过",
+          "通过",
+          "通过",
+          "通过",
+          "通过",
+          "A",
+          "A",
+          "B",
+          "B",
+          "B",
+          "B",
+          "通过",
+          "通过",
+          "通过",
+          "通过",
+          "通过",
+          "通过"
+        ],
+        "qwen3:4b": [
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "通过",
+          "通过",
+          "通过",
+          "通过",
+          "通过",
+          "通过",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "通过",
+          "通过",
+          "通过",
+          "通过",
+          "通过",
+          "通过"
+        ]
+      },
+      "lunaUsage": [
+        [
+          200,
+          13
+        ],
+        [
+          200,
+          14
+        ],
+        [
+          205,
+          14
+        ],
+        [
+          205,
+          14
+        ],
+        [
+          199,
+          13
+        ],
+        [
+          199,
+          14
+        ],
+        [
+          208,
+          13
+        ],
+        [
+          208,
+          13
+        ],
+        [
+          213,
+          13
+        ],
+        [
+          213,
+          14
+        ],
+        [
+          207,
+          13
+        ],
+        [
+          207,
+          13
+        ],
+        [
+          200,
+          13
+        ],
+        [
+          200,
+          13
+        ],
+        [
+          205,
+          14
+        ],
+        [
+          205,
+          13
+        ],
+        [
+          199,
+          14
+        ],
+        [
+          199,
+          13
+        ],
+        [
+          208,
+          13
+        ],
+        [
+          208,
+          13
+        ],
+        [
+          213,
+          13
+        ],
+        [
+          213,
+          13
+        ],
+        [
+          207,
+          13
+        ],
+        [
+          207,
+          13
+        ]
+      ]
+    }
+  },
+  "qwenDigests": {
+    "qwen3:1.7b": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+    "qwen3:4b": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7"
+  },
+  "qwenOptions": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 2048,
+    "num_predict": 100
+  },
+  "qwenThink": false,
+  "lunaLimit": 128,
+  "lunaReasoning": "none",
+  "summary": {
+    "graph": {
+      "gpt-6-luna": {
+        "n": 48,
+        "correct": 23,
+        "defects": 24,
+        "hits": 12,
+        "missed": 12,
+        "falseAlerts": 7,
+        "pending": 11,
+        "accuracy": 0.47917,
+        "recall": 0.5,
+        "precision": 0.63158,
+        "normal": 24,
+        "falsePositiveRate": 0.29167,
+        "pairs": 24,
+        "flips": 5,
+        "pairAccuracy": 0.20833,
+        "invalid": 0,
+        "missing": 0,
+        "unknown": 11,
+        "byTask": {
+          "address": {
+            "n": 16,
+            "correct": 9,
+            "defects": 8,
+            "hits": 5,
+            "missed": 3,
+            "falseAlerts": 1,
+            "pending": 4,
+            "accuracy": 0.5625,
+            "recall": 0.625,
+            "precision": 0.83333,
+            "normal": 8,
+            "falsePositiveRate": 0.125,
+            "pairs": 8,
+            "flips": 2,
+            "pairAccuracy": 0.25,
+            "invalid": 0,
+            "missing": 0,
+            "unknown": 4
+          },
+          "out": {
+            "n": 16,
+            "correct": 10,
+            "defects": 8,
+            "hits": 5,
+            "missed": 3,
+            "falseAlerts": 3,
+            "pending": 0,
+            "accuracy": 0.625,
+            "recall": 0.625,
+            "precision": 0.625,
+            "normal": 8,
+            "falsePositiveRate": 0.375,
+            "pairs": 8,
+            "flips": 3,
+            "pairAccuracy": 0.375,
+            "invalid": 0,
+            "missing": 0,
+            "unknown": 0
+          },
+          "ce": {
+            "n": 16,
+            "correct": 4,
+            "defects": 8,
+            "hits": 2,
+            "missed": 6,
+            "falseAlerts": 3,
+            "pending": 7,
+            "accuracy": 0.25,
+            "recall": 0.25,
+            "precision": 0.4,
+            "normal": 8,
+            "falsePositiveRate": 0.375,
+            "pairs": 8,
+            "flips": 0,
+            "pairAccuracy": 0.0,
+            "invalid": 0,
+            "missing": 0,
+            "unknown": 7
+          }
+        },
+        "sameAnswerPairs": 11
+      },
+      "qwen3:1.7b": {
+        "n": 48,
+        "correct": 24,
+        "defects": 24,
+        "hits": 10,
+        "missed": 14,
+        "falseAlerts": 9,
+        "pending": 3,
+        "accuracy": 0.5,
+        "recall": 0.41667,
+        "precision": 0.52632,
+        "normal": 24,
+        "falsePositiveRate": 0.375,
+        "pairs": 24,
+        "flips": 2,
+        "pairAccuracy": 0.08333,
+        "invalid": 0,
+        "missing": 0,
+        "unknown": 3,
+        "byTask": {
+          "address": {
+            "n": 16,
+            "correct": 7,
+            "defects": 8,
+            "hits": 2,
+            "missed": 6,
+            "falseAlerts": 2,
+            "pending": 3,
+            "accuracy": 0.4375,
+            "recall": 0.25,
+            "precision": 0.5,
+            "normal": 8,
+            "falsePositiveRate": 0.25,
+            "pairs": 8,
+            "flips": 1,
+            "pairAccuracy": 0.125,
+            "invalid": 0,
+            "missing": 0,
+            "unknown": 3
+          },
+          "out": {
+            "n": 16,
+            "correct": 9,
+            "defects": 8,
+            "hits": 4,
+            "missed": 4,
+            "falseAlerts": 3,
+            "pending": 0,
+            "accuracy": 0.5625,
+            "recall": 0.5,
+            "precision": 0.57143,
+            "normal": 8,
+            "falsePositiveRate": 0.375,
+            "pairs": 8,
+            "flips": 1,
+            "pairAccuracy": 0.125,
+            "invalid": 0,
+            "missing": 0,
+            "unknown": 0
+          },
+          "ce": {
+            "n": 16,
+            "correct": 8,
+            "defects": 8,
+            "hits": 4,
+            "missed": 4,
+            "falseAlerts": 4,
+            "pending": 0,
+            "accuracy": 0.5,
+            "recall": 0.5,
+            "precision": 0.5,
+            "normal": 8,
+            "falsePositiveRate": 0.5,
+            "pairs": 8,
+            "flips": 0,
+            "pairAccuracy": 0.0,
+            "invalid": 0,
+            "missing": 0,
+            "unknown": 0
+          }
+        },
+        "sameAnswerPairs": 21
+      },
+      "qwen3:4b": {
+        "n": 48,
+        "correct": 19,
+        "defects": 24,
+        "hits": 10,
+        "missed": 14,
+        "falseAlerts": 8,
+        "pending": 12,
+        "accuracy": 0.39583,
+        "recall": 0.41667,
+        "precision": 0.55556,
+        "normal": 24,
+        "falsePositiveRate": 0.33333,
+        "pairs": 24,
+        "flips": 1,
+        "pairAccuracy": 0.04167,
+        "invalid": 0,
+        "missing": 0,
+        "unknown": 12,
+        "byTask": {
+          "address": {
+            "n": 16,
+            "correct": 8,
+            "defects": 8,
+            "hits": 4,
+            "missed": 4,
+            "falseAlerts": 4,
+            "pending": 0,
+            "accuracy": 0.5,
+            "recall": 0.5,
+            "precision": 0.5,
+            "normal": 8,
+            "falsePositiveRate": 0.5,
+            "pairs": 8,
+            "flips": 0,
+            "pairAccuracy": 0.0,
+            "invalid": 0,
+            "missing": 0,
+            "unknown": 0
+          },
+          "out": {
+            "n": 16,
+            "correct": 7,
+            "defects": 8,
+            "hits": 4,
+            "missed": 4,
+            "falseAlerts": 3,
+            "pending": 2,
+            "accuracy": 0.4375,
+            "recall": 0.5,
+            "precision": 0.57143,
+            "normal": 8,
+            "falsePositiveRate": 0.375,
+            "pairs": 8,
+            "flips": 0,
+            "pairAccuracy": 0.0,
+            "invalid": 0,
+            "missing": 0,
+            "unknown": 2
+          },
+          "ce": {
+            "n": 16,
+            "correct": 4,
+            "defects": 8,
+            "hits": 2,
+            "missed": 6,
+            "falseAlerts": 1,
+            "pending": 10,
+            "accuracy": 0.25,
+            "recall": 0.25,
+            "precision": 0.66667,
+            "normal": 8,
+            "falsePositiveRate": 0.125,
+            "pairs": 8,
+            "flips": 1,
+            "pairAccuracy": 0.125,
+            "invalid": 0,
+            "missing": 0,
+            "unknown": 10
+          }
+        },
+        "sameAnswerPairs": 21
+      }
+    },
+    "missing": {
+      "gpt-6-luna": {
+        "n": 24,
+        "correct": 10,
+        "accuracy": 0.41667,
+        "invalid": 0,
+        "missing": 0,
+        "pairs": 12,
+        "flips": 1,
+        "pairAccuracy": 0.08333,
+        "byTask": {
+          "missing": {
+            "n": 12,
+            "correct": 5,
+            "accuracy": 0.41667,
+            "invalid": 0,
+            "missing": 0,
+            "pairs": 6,
+            "flips": 1,
+            "pairAccuracy": 0.16667,
+            "unique": {
+              "n": 6,
+              "recovered": 2,
+              "recoveryRate": 0.33333,
+              "wrongSelection": 1,
+              "overRetained": 3,
+              "invalid": 0
+            },
+            "defer": {
+              "n": 6,
+              "retained": 3,
+              "invalid": 0,
+              "wrongSelection": 3,
+              "retentionRate": 0.5,
+              "byCategory": {
+                "ambiguous": {
+                  "n": 3,
+                  "retained": 2,
+                  "invalid": 0,
+                  "wrongSelection": 1,
+                  "retentionRate": 0.66667
+                },
+                "none": {
+                  "n": 3,
+                  "retained": 1,
+                  "invalid": 0,
+                  "wrongSelection": 2,
+                  "retentionRate": 0.33333
+                }
+              }
+            },
+            "wrongSelection": 4,
+            "selections": {
+              "A": 1,
+              "B": 5,
+              "C": 0,
+              "保留": 6
+            }
+          },
+          "multi": {
+            "n": 12,
+            "correct": 5,
+            "accuracy": 0.41667,
+            "invalid": 0,
+            "missing": 0,
+            "pairs": 6,
+            "flips": 0,
+            "pairAccuracy": 0.0,
+            "positives": 6,
+            "negatives": 6,
+            "hits": 0,
+            "recall": 0.0,
+            "undetected": 6,
+            "misses": 6,
+            "invalidPositive": 0,
+            "passes": 5,
+            "passRate": 0.83333,
+            "falseAlerts": 1,
+            "falsePositiveRate": 0.16667,
+            "invalidNegative": 0,
+            "selections": {
+              "通过": 11,
+              "残留": 1
+            }
+          }
+        },
+        "sameAnswerPairs": 7
+      },
+      "qwen3:1.7b": {
+        "n": 24,
+        "correct": 7,
+        "accuracy": 0.29167,
+        "invalid": 0,
+        "missing": 0,
+        "pairs": 12,
+        "flips": 0,
+        "pairAccuracy": 0.0,
+        "byTask": {
+          "missing": {
+            "n": 12,
+            "correct": 1,
+            "accuracy": 0.08333,
+            "invalid": 0,
+            "missing": 0,
+            "pairs": 6,
+            "flips": 0,
+            "pairAccuracy": 0.0,
+            "unique": {
+              "n": 6,
+              "recovered": 1,
+              "recoveryRate": 0.16667,
+              "wrongSelection": 5,
+              "overRetained": 0,
+              "invalid": 0
+            },
+            "defer": {
+              "n": 6,
+              "retained": 0,
+              "invalid": 0,
+              "wrongSelection": 6,
+              "retentionRate": 0.0,
+              "byCategory": {
+                "ambiguous": {
+                  "n": 3,
+                  "retained": 0,
+                  "invalid": 0,
+                  "wrongSelection": 3,
+                  "retentionRate": 0.0
+                },
+                "none": {
+                  "n": 3,
+                  "retained": 0,
+                  "invalid": 0,
+                  "wrongSelection": 3,
+                  "retentionRate": 0.0
+                }
+              }
+            },
+            "wrongSelection": 11,
+            "selections": {
+              "A": 2,
+              "B": 10,
+              "C": 0,
+              "保留": 0
+            }
+          },
+          "multi": {
+            "n": 12,
+            "correct": 6,
+            "accuracy": 0.5,
+            "invalid": 0,
+            "missing": 0,
+            "pairs": 6,
+            "flips": 0,
+            "pairAccuracy": 0.0,
+            "positives": 6,
+            "negatives": 6,
+            "hits": 0,
+            "recall": 0.0,
+            "undetected": 6,
+            "misses": 6,
+            "invalidPositive": 0,
+            "passes": 6,
+            "passRate": 1.0,
+            "falseAlerts": 0,
+            "falsePositiveRate": 0.0,
+            "invalidNegative": 0,
+            "selections": {
+              "通过": 12,
+              "残留": 0
+            }
+          }
+        },
+        "sameAnswerPairs": 12
+      },
+      "qwen3:4b": {
+        "n": 24,
+        "correct": 8,
+        "accuracy": 0.33333,
+        "invalid": 0,
+        "missing": 0,
+        "pairs": 12,
+        "flips": 0,
+        "pairAccuracy": 0.0,
+        "byTask": {
+          "missing": {
+            "n": 12,
+            "correct": 2,
+            "accuracy": 0.16667,
+            "invalid": 0,
+            "missing": 0,
+            "pairs": 6,
+            "flips": 0,
+            "pairAccuracy": 0.0,
+            "unique": {
+              "n": 6,
+              "recovered": 2,
+              "recoveryRate": 0.33333,
+              "wrongSelection": 4,
+              "overRetained": 0,
+              "invalid": 0
+            },
+            "defer": {
+              "n": 6,
+              "retained": 0,
+              "invalid": 0,
+              "wrongSelection": 6,
+              "retentionRate": 0.0,
+              "byCategory": {
+                "ambiguous": {
+                  "n": 3,
+                  "retained": 0,
+                  "invalid": 0,
+                  "wrongSelection": 3,
+                  "retentionRate": 0.0
+                },
+                "none": {
+                  "n": 3,
+                  "retained": 0,
+                  "invalid": 0,
+                  "wrongSelection": 3,
+                  "retentionRate": 0.0
+                }
+              }
+            },
+            "wrongSelection": 10,
+            "selections": {
+              "A": 0,
+              "B": 12,
+              "C": 0,
+              "保留": 0
+            }
+          },
+          "multi": {
+            "n": 12,
+            "correct": 6,
+            "accuracy": 0.5,
+            "invalid": 0,
+            "missing": 0,
+            "pairs": 6,
+            "flips": 0,
+            "pairAccuracy": 0.0,
+            "positives": 6,
+            "negatives": 6,
+            "hits": 0,
+            "recall": 0.0,
+            "undetected": 6,
+            "misses": 6,
+            "invalidPositive": 0,
+            "passes": 6,
+            "passRate": 1.0,
+            "falseAlerts": 0,
+            "falsePositiveRate": 0.0,
+            "invalidNegative": 0,
+            "selections": {
+              "通过": 12,
+              "残留": 0
+            }
+          }
+        },
+        "sameAnswerPairs": 12
+      }
+    },
+    "cost": {
+      "rates": {
+        "input": "0.10",
+        "output": "0.50",
+        "unit": "USD per million tokens",
+        "tier": "standard short, no cache",
+        "asOf": "2026-12-26",
+        "source": "https://developers.openai.com/api/docs/pricing"
+      },
+      "firstTwo": {
+        "calls": 2,
+        "promptTokens": 383,
+        "completionTokens": 30,
+        "usd": "0.0000533"
+      },
+      "remaining46": {
+        "calls": 46,
+        "promptTokens": 8977,
+        "completionTokens": 618,
+        "usd": "0.0012067"
+      },
+      "graph48": {
+        "calls": 48,
+        "promptTokens": 9360,
+        "completionTokens": 648,
+        "usd": "0.0012600"
+      },
+      "missing24": {
+        "calls": 24,
+        "promptTokens": 4928,
+        "completionTokens": 319,
+        "usd": "0.0006523"
+      },
+      "new70": {
+        "calls": 70,
+        "promptTokens": 13905,
+        "completionTokens": 937,
+        "usd": "0.0018590"
+      },
+      "full72": {
+        "calls": 72,
+        "promptTokens": 14288,
+        "completionTokens": 967,
+        "usd": "0.0019123"
+      }
+    }
+  }
+}

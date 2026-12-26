@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import re
+from time import perf_counter
 from urllib.parse import urlsplit
 from urllib.request import getproxies, proxy_bypass
 
@@ -86,6 +87,25 @@ def parse(reply, job, limit):
     if any(type(n) is not int or n < 0 for n in bill.values()) or bill["completion_tokens"] > limit:
         raise ValueError("invalid token usage")
     return obj, bill
+
+
+def usage_receipt(reply, body, job, order, elapsed):
+    """Normalized successful response metadata. Never log headers or arbitrary text."""
+    usage = reply["usage"]
+    tier = reply.get("service_tier")
+    result = dict(order=order, case=job["case"], payloadSHA256=sha256(body).hexdigest(),
+                  httpStatus=200, finishReason="stop", seconds=round(elapsed, 3),
+                  tier=tier if tier in ("default", "standard", "priority", "flex", "fast") else None)
+    for key in ("prompt_tokens", "completion_tokens", "total_tokens"):
+        value = usage.get(key)
+        result[key] = value if type(value) is int and value >= 0 else None
+    for group, keys in (("prompt_tokens_details", ("cached_tokens", "cache_write_tokens")),
+                        ("completion_tokens_details", ("reasoning_tokens",))):
+        detail = usage.get(group)
+        for key in keys:
+            value = detail.get(key) if isinstance(detail, dict) else None
+            result[key] = value if type(value) is int and value >= 0 else None
+    return result
 
 
 def model_name(value, secret):
@@ -190,11 +210,15 @@ def run(*, pairs=1, model="unconfigured", limit=128, send=False, base=None, cap=
     (out / "plan.json").write_text(json.dumps(result, indent=2), encoding="utf8")
     for key, row in previous.items():
         (out / (key+".json")).write_text(json.dumps(row, ensure_ascii=False), encoding="utf8")
+    metered = (endpoint == ("api.openai.com", 443, "/v1/chat/completions") and model == "gpt-6-luna")
+    receipts = []
     for job, body in zip(jobs[reused:], requests[reused:], strict=True):
         result["attempted"] += 1
         result["newAttempts"] += 1
         try:
+            started = perf_counter()
             reply = post(endpoint, body, secret)
+            elapsed = perf_counter() - started
             answer, bill = parse(reply, job, limit)
             actual = reply.get("model")
             if not model_name(actual, secret) or result.get("reportedModel", actual) != actual:
@@ -204,6 +228,11 @@ def run(*, pairs=1, model="unconfigured", limit=128, send=False, base=None, cap=
             result.update(usageKnown=False, stoppedAt=job["case"],
                           failure="response, usage or transport failure; no retry")
             break
+        if metered:
+            entry = usage_receipt(reply, body, job, result["newAttempts"], elapsed)
+            receipts.append(entry)
+            with (out / "usage.jsonl").open("a", encoding="utf8") as log:
+                log.write(json.dumps(entry) + "\n")
         answers[job["case"]] = json.dumps(answer, ensure_ascii=False)
         result["responses"][job["case"]] = dict(**answer, **bill)
         result["promptTokens"] += bill["prompt_tokens"]
@@ -214,6 +243,8 @@ def run(*, pairs=1, model="unconfigured", limit=128, send=False, base=None, cap=
         result.update(complete=True, metrics=scorer(answers))
         if baselines is not None:
             result["deltaPercentagePoints"] = differences(result["metrics"], baselines)
+    if metered:
+        (out / "timing.json").write_text(json.dumps(receipts, indent=2), encoding="utf8")
     (out / "report.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf8")
     return result
 

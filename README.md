@@ -2,7 +2,7 @@
 
 ## 开发分支 · 09 操作回执和模型对照
 
-[操作回执和 GPT 对照入口](09_agent/review_update.md)已完成离线测试。程序按实际写入、复验和撤销记录生成结论。新增[残留错值复核](09_agent/witness09/residual.md)只提供人工复核证据。[更正 TP4056 计分](09_agent/graph09/ce_correction.md)后，历史图任务 Qwen3 4B 准确率为 18/48，检出 9/24。GPT-6 Luna 已完成两题接口试跑，48 题同组成绩待测。
+[操作回执和 GPT 对照入口](09_agent/review_update.md)已完成离线测试。程序按实际写入、复验和撤销记录生成结论。新增[残留错值复核](09_agent/witness09/residual.md)只提供人工复核证据。[更正 TP4056 计分](09_agent/graph09/ce_correction.md)后，历史图任务 Qwen3 4B 准确率为 18/48，检出 9/24。[三模型 72 题同组实测](09_agent/graph09/luna72.md)中，GPT-6 Luna 图推理答对 23/48、检出 12/24、误报 7/24。多故障组的 6 道残留题，三个模型都未检出。
 
 ## 开发分支 · 09 双端缺件与多故障残留
 

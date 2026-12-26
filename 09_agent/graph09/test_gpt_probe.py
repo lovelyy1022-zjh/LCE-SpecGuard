@@ -161,3 +161,30 @@ def test_official_tls_tunnel_only(monkeypatch):
     p.connection("api.openai.com", 443)
     connector.assert_called_once_with("api.openai.com", 443, timeout=45)
     conn.set_tunnel.assert_not_called()
+
+
+def test_default_luna_receipts_exclude_server_text(tmp_path, monkeypatch):
+    def mock(endpoint, body, secret):
+        item = reply('{"answer":"未知"}')
+        item.update(model="gpt-6-luna", service_tier="default", extra=secret)
+        item["usage"].update(total_tokens=26,
+                            prompt_tokens_details=dict(cached_tokens=0, cache_write_tokens=0),
+                            completion_tokens_details=dict(reasoning_tokens=0))
+        return item
+    monkeypatch.setattr(p, "post", mock)
+    args = config(tmp_path / "study")
+    args.update(base="https://api.openai.com/v1", model="gpt-6-luna")
+    result = p.run(**args)
+    assert result["newAttempts"] == 2 and result["complete"]
+    data = json.loads((args["out"] / "timing.json").read_bytes())
+    lines = (args["out"] / "usage.jsonl").read_bytes().splitlines()
+    assert [json.loads(row) for row in lines] == data
+    assert len(data) == 2 and [x["case"] for x in data] == list(result["responses"])
+    assert all(x["total_tokens"] == 26 and x["tier"] == "default" for x in data)
+    assert all(b"fixture-test-only" not in path.read_bytes() for path in args["out"].iterdir())
+
+
+def test_unknown_charges_are_not_silently_zero():
+    data = p.usage_receipt(dict(usage={}), b"{}", {"case": "g01a"}, 1, 2)
+    assert data["tier"] is None and data["cached_tokens"] is None
+    assert data["cache_write_tokens"] is None and data["reasoning_tokens"] is None
