@@ -27,12 +27,13 @@ def topology(data):
 
 
 def test_frozen_inputs_and_code():
+    from post_trial import post_trial
     lock = read(HERE/"freeze.json")
     keys = read(HERE/"key.json")
     assert sha(HERE/"key.json") == lock["key"]
     assert sha(HERE/"build.py") == lock["generator"]
     assert sha(HERE/"prepare.py") == lock["preflight"]
-    for name, digest in lock["code"].items():
+    for name, digest in post_trial(lock["code"]).items():
         assert sha(HERE.parents[1]/name) == digest
     cases = make_cases()
     assert cases.keys() == keys.keys() == lock["boards"].keys()

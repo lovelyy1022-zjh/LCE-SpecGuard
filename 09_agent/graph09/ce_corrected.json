@@ -1,0 +1,593 @@
+{
+  "graph09": {
+    "freeze": "7148b7f53465e17922b0daee9aa875c58fcaf97173d03f2aeec8c297f234af59",
+    "models": {
+      "qwen3:1.7b": {
+        "after": {
+          "byScope": {
+            "extended": {
+              "accuracy": 0.54167,
+              "correct": 13,
+              "defects": 12,
+              "falseAlerts": 4,
+              "hits": 5,
+              "missed": 7,
+              "n": 24,
+              "pending": 0,
+              "precision": 0.55556,
+              "recall": 0.41667
+            },
+            "shared": {
+              "accuracy": 0.5,
+              "correct": 12,
+              "defects": 12,
+              "falseAlerts": 5,
+              "hits": 5,
+              "missed": 7,
+              "n": 24,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.41667
+            }
+          },
+          "byTask": {
+            "address": {
+              "accuracy": 0.5625,
+              "correct": 9,
+              "defects": 8,
+              "falseAlerts": 2,
+              "hits": 3,
+              "missed": 5,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.6,
+              "recall": 0.375
+            },
+            "ce": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            },
+            "out": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 3,
+              "hits": 3,
+              "missed": 5,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.375
+            }
+          },
+          "calls": 48,
+          "constant": 23,
+          "flips": 1,
+          "invalid": 0,
+          "seconds": 92.844,
+          "target": {
+            "accuracy": 0.52083,
+            "correct": 25,
+            "defects": 24,
+            "falseAlerts": 9,
+            "hits": 10,
+            "missed": 14,
+            "n": 48,
+            "pending": 0,
+            "precision": 0.52632,
+            "recall": 0.41667
+          }
+        },
+        "before": {
+          "byScope": {
+            "extended": {
+              "accuracy": 0.54167,
+              "correct": 13,
+              "defects": 12,
+              "falseAlerts": 4,
+              "hits": 5,
+              "missed": 7,
+              "n": 24,
+              "pending": 0,
+              "precision": 0.55556,
+              "recall": 0.41667
+            },
+            "shared": {
+              "accuracy": 0.5,
+              "correct": 12,
+              "defects": 12,
+              "falseAlerts": 5,
+              "hits": 5,
+              "missed": 7,
+              "n": 24,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.41667
+            }
+          },
+          "byTask": {
+            "address": {
+              "accuracy": 0.5625,
+              "correct": 9,
+              "defects": 8,
+              "falseAlerts": 2,
+              "hits": 3,
+              "missed": 5,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.6,
+              "recall": 0.375
+            },
+            "ce": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            },
+            "out": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 3,
+              "hits": 3,
+              "missed": 5,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.375
+            }
+          },
+          "calls": 48,
+          "constant": 23,
+          "flips": 1,
+          "invalid": 0,
+          "seconds": 92.844,
+          "target": {
+            "accuracy": 0.52083,
+            "correct": 25,
+            "defects": 24,
+            "falseAlerts": 9,
+            "hits": 10,
+            "missed": 14,
+            "n": 48,
+            "pending": 0,
+            "precision": 0.52632,
+            "recall": 0.41667
+          }
+        },
+        "changedCE": 16,
+        "gains": 8,
+        "losses": 8
+      },
+      "qwen3:4b": {
+        "after": {
+          "byScope": {
+            "extended": {
+              "accuracy": 0.29167,
+              "correct": 7,
+              "defects": 12,
+              "falseAlerts": 5,
+              "hits": 4,
+              "missed": 8,
+              "n": 24,
+              "pending": 8,
+              "precision": 0.44444,
+              "recall": 0.33333
+            },
+            "shared": {
+              "accuracy": 0.45833,
+              "correct": 11,
+              "defects": 12,
+              "falseAlerts": 4,
+              "hits": 5,
+              "missed": 7,
+              "n": 24,
+              "pending": 3,
+              "precision": 0.55556,
+              "recall": 0.41667
+            }
+          },
+          "byTask": {
+            "address": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            },
+            "ce": {
+              "accuracy": 0.25,
+              "correct": 4,
+              "defects": 8,
+              "falseAlerts": 1,
+              "hits": 2,
+              "missed": 6,
+              "n": 16,
+              "pending": 9,
+              "precision": 0.66667,
+              "recall": 0.25
+            },
+            "out": {
+              "accuracy": 0.375,
+              "correct": 6,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 3,
+              "missed": 5,
+              "n": 16,
+              "pending": 2,
+              "precision": 0.42857,
+              "recall": 0.375
+            }
+          },
+          "calls": 48,
+          "constant": 16,
+          "flips": 1,
+          "invalid": 0,
+          "seconds": 198.25,
+          "target": {
+            "accuracy": 0.375,
+            "correct": 18,
+            "defects": 24,
+            "falseAlerts": 9,
+            "hits": 9,
+            "missed": 15,
+            "n": 48,
+            "pending": 11,
+            "precision": 0.5,
+            "recall": 0.375
+          }
+        },
+        "before": {
+          "byScope": {
+            "extended": {
+              "accuracy": 0.29167,
+              "correct": 7,
+              "defects": 12,
+              "falseAlerts": 4,
+              "hits": 3,
+              "missed": 9,
+              "n": 24,
+              "pending": 8,
+              "precision": 0.42857,
+              "recall": 0.25
+            },
+            "shared": {
+              "accuracy": 0.41667,
+              "correct": 10,
+              "defects": 12,
+              "falseAlerts": 6,
+              "hits": 6,
+              "missed": 6,
+              "n": 24,
+              "pending": 3,
+              "precision": 0.5,
+              "recall": 0.5
+            }
+          },
+          "byTask": {
+            "address": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            },
+            "ce": {
+              "accuracy": 0.1875,
+              "correct": 3,
+              "defects": 8,
+              "falseAlerts": 2,
+              "hits": 2,
+              "missed": 6,
+              "n": 16,
+              "pending": 9,
+              "precision": 0.5,
+              "recall": 0.25
+            },
+            "out": {
+              "accuracy": 0.375,
+              "correct": 6,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 3,
+              "missed": 5,
+              "n": 16,
+              "pending": 2,
+              "precision": 0.42857,
+              "recall": 0.375
+            }
+          },
+          "calls": 48,
+          "constant": 16,
+          "flips": 0,
+          "invalid": 0,
+          "seconds": 198.25,
+          "target": {
+            "accuracy": 0.35417,
+            "correct": 17,
+            "defects": 24,
+            "falseAlerts": 10,
+            "hits": 9,
+            "missed": 15,
+            "n": 48,
+            "pending": 11,
+            "precision": 0.47368,
+            "recall": 0.375
+          }
+        },
+        "changedCE": 7,
+        "gains": 4,
+        "losses": 3
+      }
+    },
+    "seal": "2cf574d31afb1012c3aad7045b683e6683fec45ca82a46d3ca84a1d1e63948f0",
+    "verifiedFiles": 149
+  },
+  "scale09Diagnostic": {
+    "freeze": "7dedc9aeb3d6aaebee7000c2bf2fd32b0bd9ae908b3d85af982a2048aaadaefc",
+    "models": {
+      "qwen3:1.7b": {
+        "after": {
+          "byTask": {
+            "address": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            },
+            "ce": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            },
+            "out": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            }
+          },
+          "calls": 48,
+          "invalid": 0,
+          "medianSeconds": 1.149,
+          "seconds": 55.499,
+          "semantic": {
+            "accuracy": 0.5,
+            "correct": 24,
+            "defects": 24,
+            "falseAlerts": 12,
+            "hits": 12,
+            "missed": 12,
+            "n": 48,
+            "pending": 0,
+            "precision": 0.5,
+            "recall": 0.5
+          }
+        },
+        "before": {
+          "byTask": {
+            "address": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            },
+            "ce": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            },
+            "out": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            }
+          },
+          "calls": 48,
+          "invalid": 0,
+          "medianSeconds": 1.149,
+          "seconds": 55.499,
+          "semantic": {
+            "accuracy": 0.5,
+            "correct": 24,
+            "defects": 24,
+            "falseAlerts": 12,
+            "hits": 12,
+            "missed": 12,
+            "n": 48,
+            "pending": 0,
+            "precision": 0.5,
+            "recall": 0.5
+          }
+        },
+        "changedCE": 16,
+        "gains": 8,
+        "losses": 8
+      },
+      "qwen3:4b": {
+        "after": {
+          "byTask": {
+            "address": {
+              "accuracy": 0.375,
+              "correct": 6,
+              "defects": 8,
+              "falseAlerts": 2,
+              "hits": 3,
+              "missed": 5,
+              "n": 16,
+              "pending": 6,
+              "precision": 0.6,
+              "recall": 0.375
+            },
+            "ce": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            },
+            "out": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            }
+          },
+          "calls": 48,
+          "invalid": 0,
+          "medianSeconds": 2.812,
+          "seconds": 139.408,
+          "semantic": {
+            "accuracy": 0.45833,
+            "correct": 22,
+            "defects": 24,
+            "falseAlerts": 10,
+            "hits": 11,
+            "missed": 13,
+            "n": 48,
+            "pending": 6,
+            "precision": 0.52381,
+            "recall": 0.45833
+          }
+        },
+        "before": {
+          "byTask": {
+            "address": {
+              "accuracy": 0.375,
+              "correct": 6,
+              "defects": 8,
+              "falseAlerts": 2,
+              "hits": 3,
+              "missed": 5,
+              "n": 16,
+              "pending": 6,
+              "precision": 0.6,
+              "recall": 0.375
+            },
+            "ce": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            },
+            "out": {
+              "accuracy": 0.5,
+              "correct": 8,
+              "defects": 8,
+              "falseAlerts": 4,
+              "hits": 4,
+              "missed": 4,
+              "n": 16,
+              "pending": 0,
+              "precision": 0.5,
+              "recall": 0.5
+            }
+          },
+          "calls": 48,
+          "invalid": 0,
+          "medianSeconds": 2.812,
+          "seconds": 139.408,
+          "semantic": {
+            "accuracy": 0.45833,
+            "correct": 22,
+            "defects": 24,
+            "falseAlerts": 10,
+            "hits": 11,
+            "missed": 13,
+            "n": 48,
+            "pending": 6,
+            "precision": 0.52381,
+            "recall": 0.45833
+          }
+        },
+        "changedCE": 16,
+        "gains": 8,
+        "losses": 8
+      }
+    },
+    "seal": "daffb7dbb82a34795e35c074aaf492c1df56b6abcdc50265a2eae7152df4f529",
+    "verifiedFiles": 98
+  },
+  "scope": "archived replies, CE decoding correction only"
+}

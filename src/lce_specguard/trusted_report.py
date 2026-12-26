@@ -147,14 +147,6 @@ def _first(*values):
     return None, -1
 
 
-def _num(v) -> float | None:
-    if isinstance(v, bool):
-        return None
-    if isinstance(v, (int, float)):
-        return float(v)
-    return None
-
-
 class Derivation:
     """把记录推导成事实，同时记下每一项的**证据来源**与**无法确认的字段**。"""
 
@@ -269,7 +261,9 @@ def derive(bundle: dict) -> Derivation:
 
     # ---- 执行（写了几次、写了什么）--------------------------------
     execu = tx.get("execution") or {}
-    applied = _num(execu.get("appliedCount"))
+    applied = execu.get("appliedCount")
+    if type(applied) is not int or applied < 0:
+        applied = None
     success = execu.get("success")
     op_count = len(ops) if isinstance(ops, list) else None
     added = []
@@ -278,7 +272,7 @@ def derive(bundle: dict) -> Derivation:
     if before.get("components") is not None and after.get("components") is not None:
         added = sorted(set(after["components"]) - set(before["components"]))
     if applied is None:
-        d.unknown("executed", "记录缺少 execution.appliedCount，无法确认是否真的写过",
+        d.unknown("executed", "记录缺少有效的 execution.appliedCount，无法确认是否真的写过",
                   ["transaction.json"])
     else:
         executed = applied > 0
@@ -387,7 +381,7 @@ def derive(bundle: dict) -> Derivation:
                            "differences": rb.get("differences"),
                            "identityChanges": rb.get("identityChanges"),
                            "detail": rb.get("detail")}, "rollback.json")
-        if verified is None or consistent is None:
+        if type(verified) is not bool or type(consistent) is not bool:
             d.unknown("recovery", "恢复记录缺少 verified/consistent，无法确认是否已恢复",
                       ["rollback.json"])
         elif not (verified and consistent):
@@ -448,6 +442,9 @@ def derive(bundle: dict) -> Derivation:
     perms = _permission_basis(copy, tx, review, host_mode)
     if perms:
         d.set("permissions", perms, "copy_report.json + transaction.json")
+        if perms.get("rollbackModeConflict"):
+            d.conflict("permissions", "不同来源对强制回滚开关的记录互相矛盾或格式无效",
+                       perms["rollbackModeConflict"])
         if perms.get("rollbackAfterVerifySource"):
             d.sources.setdefault("permissions", []).append(
                 str(perms["rollbackAfterVerifySource"]))
@@ -486,13 +483,15 @@ def _cross_verify(d: Derivation, rec: dict) -> None:
 
     # ---- 1. 事务 ID：现场报告里的执行事务必须与事务记录一致 ----
     execu = tx.get("execution") or {}
-    copy_tx = ((copy.get("execution") or {}).get("transactionId")
-               or execu.get("transactionId"))
+    copy_tx = (copy.get("execution") or {}).get("transactionId")
+    review_tx = ((rec.get("review") or {}).get("execution") or {}).get("transactionId")
     tx_id = tx.get("transactionId")
-    if copy_tx and tx_id and copy_tx != tx_id:
+    if tx_id and any(value and value != tx_id for value in
+                     (copy_tx, review_tx, execu.get("transactionId"))):
         demote("transactionIdConfirmed",
-               f"现场报告记录的事务 {copy_tx} 与事务文件 {tx_id} 不一致（串错事务）",
-               ["copy_report.json:execution.transactionId", "transaction.json"])
+               "现场报告或执行记录与事务文件的事务 ID 不一致（串错事务）",
+               ["copy_report.json:execution.transactionId", "review.json:execution.transactionId",
+                "transaction.json"])
 
     # ---- 2. 关闭：会话必须是**实际绑定的那一个**，且状态为已关闭 ----
     # R3-2：不能只看「是否属于任一自有会话」。必须三方一致：
@@ -597,9 +596,9 @@ def _cross_verify(d: Derivation, rec: dict) -> None:
 
     # ---- 4. 终态与「已撤销」互斥 ----
     status = tx.get("status")
-    if status == COMMITTED and f.get("recoveryConfirmed") is not None:
+    if status != ROLLED_BACK and f.get("recoveryConfirmed") is True:
         demote("recoveryConfirmed",
-               "事务终态为 COMMITTED（已提交保留），不能同时确认已撤销恢复",
+               f"事务状态为 {status}，缺少 ROLLED_BACK 终态，不能确认已撤销恢复",
                ["transaction.json:status", "rollback.json"])
     if status == COMMITTED:
         # 已提交与「没有保留补丁」互斥：保留字段也要降级
@@ -721,7 +720,13 @@ def _cross_verify(d: Derivation, rec: dict) -> None:
     tid_state = d.facts.get("transactionIdConfirmed")
     tx_missing = "transactionId" in {
         u["field"] for u in d.unconfirmed if u["field"] == "transactionId"}
-    if tid_state is None:
+    if tid_state is False:
+        # 串错事务的原始数据留在证据包中，避免把其他事务的结果归给请求方。
+        for field in ("executed", "appliedCount", "addedComponents", "verificationPassed",
+                      "recoveryConfirmed", "closeConfirmed", "patchRetained"):
+            f[field] = None
+        f["attributionConfirmed"] = False
+    elif tid_state is None:
         why = ("事务 ID 缺失，无法确认这些事实属于哪个事务"
                if tx_missing else
                "事务归属存在冲突（现场执行 ID 与事务文件不一致），不能把事实归给目标事务")
@@ -808,15 +813,19 @@ def _permission_basis(copy: dict, tx: dict, review: dict,
     if "executed" in execution:
         out["modelProposalExecuted"] = execution.get("executed")
     # 宿主强制回滚开关：先看记录本身，再看宿主入口源码（后者是文件证据，带哈希）
-    flag = None
-    for src in (tx, execution):
-        for key in ("rollbackAfterVerify", "rollback_after_verify"):
-            if key in (src or {}):
-                flag = (src or {})[key]
-    if flag is not None:
-        out["rollbackAfterVerify"] = flag
-        out["rollbackAfterVerifySource"] = "transaction.json / review.json"
-    elif host_mode and host_mode.get("rollbackAfterVerify") is not None:
+    modes = {f"{name}:{key}": src[key]
+             for name, src in (("transaction.json", tx), ("review.json", review),
+                               ("review.json:execution", execution))
+             for key in ("rollbackAfterVerify", "rollback_after_verify")
+             if src.get(key) is not None}
+    if modes:
+        values = list(modes.values())
+        if all(type(v) is bool and v is values[0] for v in values):
+            out["rollbackAfterVerify"] = values[0]
+            out["rollbackAfterVerifySource"] = " / ".join(modes)
+        else:
+            out["rollbackModeConflict"] = list(modes)
+    elif host_mode and type(host_mode.get("rollbackAfterVerify")) is bool:
         out["rollbackAfterVerify"] = host_mode["rollbackAfterVerify"]
         out["rollbackAfterVerifySource"] = host_mode.get("source")
         out["rollbackAfterVerifyEvidence"] = host_mode.get("evidence")
@@ -980,11 +989,18 @@ def conclude(d: Derivation, model: dict | None = None) -> dict:
 def rollback_reason(d: Derivation) -> str:
     """只说明**记录里有依据**的撤销原因。"""
     f = d.facts
+    if f.get("transactionIdConfirmed") is not True:
+        return "事务归属无法确认，不能判断撤销原因。"
     if f.get("executed") is False:
         return "撤销原因：本次没有写入，不存在撤销。"
     perms = f.get("permissions") or {}
     status = f.get("status")
     if status == ROLLED_BACK:
+        # patch.apply 的失败分支同样会回滚。宿主模式只解释成功路径。
+        if f.get("verificationPassed") is False:
+            return "写入后验证未通过，事务按失败处理流程回滚。"
+        if f.get("verificationPassed") is not True or f.get("executed") is not True:
+            return "事务记录为 ROLLED_BACK，缺少核实写入及验证结果的证据，撤销原因未知。"
         if perms.get("rollbackAfterVerify") is True:
             src = perms.get("rollbackAfterVerifySource") or "记录"
             ev = perms.get("rollbackAfterVerifyEvidence") or {}
@@ -1014,12 +1030,18 @@ def model_section(bundle: dict, d: Derivation) -> dict:
     copy = rec.get("copyReport") or {}
     summary = None
     source = None
-    if (copy.get("followup") or {}).get("summary") is not None:
-        summary = copy["followup"]["summary"]
-        source = "copy_report.json:followup.summary"
-    elif (review.get("followup") or {}).get("summary") is not None:
-        summary = review["followup"]["summary"]
-        source = "review.json:followup.summary"
+    # 新版 followup.summary 为程序生成，绝不能当作模型原话参与冲突核对。
+    key = ("modelFollowup" if any("modelFollowup" in item or "operationReport" in item
+                                  for item in (review, copy)) else "followup")
+    for name, item in (("review.json", review), ("copy_report.json", copy)):
+        raw = item.get(key)
+        if isinstance(raw, dict) and isinstance(raw.get("summary"), str):
+            if summary is None:
+                summary = raw["summary"]
+                source = f"{name}:{key}.summary"
+            elif summary != raw["summary"]:
+                d.conflict("modelFollowup", "两份记录中的模型原文不一致",
+                           [source, f"{name}:{key}.summary"])
     claims = detect_claims(summary) if summary else {}
     conflicts: list[dict] = []
     f = d.facts
@@ -1036,14 +1058,14 @@ def model_section(bundle: dict, d: Derivation) -> dict:
         if claims.get("claimsSuccess") and f.get("recoveryConfirmed") is False:
             conflicts.append({"claim": "摘要称成功",
                               "fact": "恢复核验未通过", "verdict": "conflict"})
-        if claims.get("blamesGate") and f.get("recoveryConfirmed") is True:
+        if (claims.get("blamesGate") and f.get("recoveryConfirmed") is True
+                and f.get("status") == ROLLED_BACK and f.get("verificationPassed") is True):
             perms = f.get("permissions") or {}
             if perms.get("rollbackAfterVerify") is True:
                 conflicts.append({
                     "claim": "摘要把撤销归因于原始门禁 gatePassed=false",
-                    "fact": ("实际撤销依据是宿主「验证后强制回滚」"
-                             "（rollback_after_verify=True）；原始门禁 false 由基线既有"
-                             "警告造成，不是撤销原因"),
+                    "fact": ("验证通过后由宿主按「验证后强制回滚」模式撤销"
+                             "（rollback_after_verify=True）"),
                     "verdict": "conflict",
                 })
     return {"summary": summary, "summarySource": source, "claims": claims,
@@ -1053,14 +1075,22 @@ def model_section(bundle: dict, d: Derivation) -> dict:
 
 def detect_claims(summary: str) -> dict:
     """从模型摘要里识别**可核对的断言**（只做文本匹配，不改写原文）。"""
+    import re
+
     text = str(summary or "").lower()
+    # 只陈述原始 ERC 门禁未通过，不构成对回滚原因的指认。
+    gate = r"(?:gate|门禁)[^。.!?；;\n]{0,22}(?:false|fail|未通过|失败)"
+    cause = r"(?:because|due to|caused by|owing to|由于|因为|因)"
+    blamed = re.search(rf"{cause}[^。.!?；;\n]{{0,50}}{gate}|"
+                       rf"{gate}[^。.!?；;\n]{{0,18}}(?:caused|triggered|led to|导致|触发)", text)
     return {
-        "deniesWrite": any(p in text for p in (
-            "no writes were made", "no write was made", "no writes",
-            "did not write", "nothing was written", "未写入", "没有写入")),
-        "claimsSuccess": any(p in text for p in (
-            "verified successfully", "successful", "succeeded", "成功", "已修复")),
-        "blamesGate": ("gate" in text and ("false" in text or "fail" in text)),
+        "deniesWrite": bool(re.search(
+            r"\bno writes?\b(?!(?: were| was)? (?:retained|left|remain|persist))|"
+            r"did not write|nothing was written|未写入|没有写入", text)),
+        "claimsSuccess": bool(re.search(
+            r"(?<!not )\b(?:successful(?:ly)?|succeeded)\b|(?<![未不])成功|已修复", text)),
+        "blamesGate": bool(blamed and not re.search(
+            r"not (?:because|due to|caused by)|并非因|不是因", text)),
     }
 
 

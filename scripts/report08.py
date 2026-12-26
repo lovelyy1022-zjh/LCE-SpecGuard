@@ -64,7 +64,9 @@ def cmd_review(args) -> int:
           f"executed={s.get('sourceExecuted')} 完成={s['finalized']}；"
           f"已确认 {s['confirmedCount']}、未确认 {s['unconfirmedCount']}、"
           f"待查 {s['pendingCount']}、被拒动作 {s['rejectedCount']}；"
-          f"预检通过 {s['preflightPassed']}（未执行）")
+          f"仅只读预检通过 {s['preflightPassed']} 条")
+    if rep.get("operationReport"):
+        print(rep["operationReport"]["summary"])
     return 0
 
 

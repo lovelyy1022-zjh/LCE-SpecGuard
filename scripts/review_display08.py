@@ -260,8 +260,9 @@ def render_zh(report: dict) -> str:
     lines.append("")
     lines.append(f"- 本次动作：仅渲染（renderOnly={base._val(s.get('renderOnly'))}）")
     lines.append(f"- 原始记录是否可写：{base._val(s.get('sourceWritable'))}")
-    lines.append(f"- 原始记录是否执行写入：{base._val(s.get('sourceExecuted'))}"
+    lines.append(f"- 原始记录中写接口是否被调用　{base._val(s.get('sourceExecuted'))}"
                  + (f"（事务状态 {s['executionStatus']}）" if s.get("executionStatus") else ""))
+    lines.extend(base.operation_lines(report))
     lines.append(f"- 审查是否完成：{base._val(s['finalized'])}"
                  + (f"；未审网络 {s['unreviewed']}" if s["unreviewed"] else ""))
     lines.append(f"- 已确认缺陷 {s['confirmedCount']} 条；未确认风险 {s['unconfirmedCount']} 条；"

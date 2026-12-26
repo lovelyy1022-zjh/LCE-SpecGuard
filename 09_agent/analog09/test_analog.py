@@ -124,8 +124,9 @@ def test_fixture_catalogues():
 
 
 def test_frozen_inputs(tmp_path):
+    from post_trial import post_trial
     config=load(LOCK)
-    assert config["code"]==code()
+    assert post_trial(config["code"])==code()
     label=create(tmp_path/"cases")
     assert manifest(tmp_path/"cases")==config["inputs"]
     assert canonical(label)==config["labels"]

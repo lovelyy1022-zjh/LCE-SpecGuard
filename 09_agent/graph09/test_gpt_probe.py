@@ -1,0 +1,129 @@
+"""No paid service, credentials or real project inputs required."""
+import json
+import pytest
+import gpt_probe as p
+
+
+@pytest.fixture(autouse=True)
+def offline(monkeypatch):
+    def blocked(*args, **kwargs):
+        pytest.fail("unexpected connection")
+    monkeypatch.setattr(p, "HTTPSConnection", blocked)
+    monkeypatch.setenv("LCE_GPT_API_KEY", "fixture-test-only")
+
+
+def config(out):
+    return dict(send=True, base="https://example.invalid/v1", model="test-model", cap=2, out=out)
+
+
+def reply(answer):
+    return dict(model="test-model-v1", choices=[dict(finish_reason="stop", message=dict(content=answer))],
+                usage=dict(prompt_tokens=17, completion_tokens=9))
+
+
+def test_dry(monkeypatch):
+    monkeypatch.delenv("LCE_GPT_API_KEY")
+    plan = p.run(pairs=24)
+    assert plan['requests'] == 48 and plan['attempted'] == 0 and 'metrics' not in plan
+    assert p.run()['requests'] == 2
+
+
+@pytest.mark.parametrize("bad", ["http://service/v1", "https://someone@service/v1",
+                                  "https://service/v1?key=x", "https://service/#x"])
+def test_https_required(tmp_path, bad):
+    args = config(tmp_path/"r")
+    args["base"] = bad
+    with pytest.raises(ValueError):
+        p.run(**args)
+
+
+def test_zero_requests_on_invalid_budget_or_missing_key(tmp_path, monkeypatch):
+    args = config(tmp_path/"r")
+    with pytest.raises(ValueError):
+        p.run(pairs=2, **args)
+    monkeypatch.delenv("LCE_GPT_API_KEY")
+    with pytest.raises(ValueError):
+        p.run(**args)
+    assert not args["out"].exists()
+
+
+def test_paired(tmp_path, monkeypatch):
+    args = config(tmp_path/"r")
+    seen = []
+    def mock(endpoint, body, secret):
+        data = json.loads(body)
+        assert endpoint == ("example.invalid", 443, "/v1/chat/completions")
+        assert set(data) == {"model","messages","max_completion_tokens","stream","response_format"}
+        assert data["messages"] == p.prepare()[len(seen)]["messages"]
+        assert secret.encode() not in body
+        seen.append(body)
+        return reply('{"answer":"未知"}')
+    monkeypatch.setattr(p, "post", mock)
+    report = p.run(**args)
+    assert report["complete"] and len(seen) == 2
+    assert report["reportedModel"] == "test-model-v1"
+    assert "deltaPercentagePoints" not in report
+    assert report["metrics"]["unknown"] == 2 and not report["metrics"]["correct"]
+    assert report["completionTokens"] == 18 and report["promptTokens"] == 34
+    with pytest.raises(FileExistsError):
+        p.run(**args)
+    assert len(seen) == 2
+
+
+@pytest.mark.parametrize("fault", ["duplicate", "error", "limit", "bill", "truncated"])
+def test_no_retry_or_raw_output(tmp_path, monkeypatch, fault):
+    def mock(endpoint, body, secret):
+        if fault == "error":
+            raise TimeoutError(secret)
+        r = reply('{"answer":"未知"}')
+        if fault == "limit":
+            r["usage"]["completion_tokens"] = 999999
+        if fault == "bill":
+            del r["usage"]
+        if fault == "duplicate":
+            r["choices"][0]["message"]["content"] = '{"answer":"未知","answer":"未知"}'
+        if fault == "truncated":
+            r["choices"][0]["finish_reason"] = "length"
+        return r
+    monkeypatch.setattr(p, "post", mock)
+    report = p.run(**config(tmp_path/"r"))
+    assert not report["complete"] and report["attempted"] == 1 and "metrics" not in report
+    assert not report["usageKnown"]
+    assert all("fixture-test-only" not in f.read_text(encoding="utf8") for f in tmp_path.rglob("*.json"))
+
+
+def test_require_exact_send_switch(tmp_path, monkeypatch):
+    args = config(tmp_path / "r")
+    args["send"] = "false"
+    with pytest.raises(ValueError):
+        p.run(**args)
+    import sys
+    monkeypatch.setattr(sys, "argv", ["gpt_probe.py", "--s", "--model", "test-model",
+                        "--base", args["base"], "--cap", "2", "--out", str(args["out"])])
+    with pytest.raises(SystemExit) as e:
+        p.main()
+    assert e.value.code == 2 and not args["out"].exists()
+
+
+@pytest.mark.parametrize("model", ["other-model", "", None, "fixture-test-only"])
+def test_stop_on_model_drift_or_unusable_id(tmp_path, monkeypatch, model):
+    responses = [reply('{"answer":"未知"}'), reply('{"answer":"未知"}')]
+    responses[1]["model"] = model
+    monkeypatch.setattr(p, "post", lambda *args: responses.pop(0))
+    report = p.run(**config(tmp_path / "r"))
+    assert not report["complete"] and report["attempted"] == 2 and "metrics" not in report
+    assert all("fixture-test-only" not in f.read_text(encoding="utf8") for f in tmp_path.rglob("*.json"))
+
+
+def test_full_offline_comparison_against_corrected_counts(tmp_path, monkeypatch):
+    args = config(tmp_path / "full")
+    args.update(cap=48, pairs=24)
+    monkeypatch.setattr(p, "post", lambda *args: reply('{"answer":"未知"}'))
+    report = p.run(**args)
+    assert report["complete"] and report["attempted"] == 48
+    assert report["metrics"]["pending"] == 48
+    delta = report["deltaPercentagePoints"]
+    assert delta["qwen3:4b"] == dict(accuracy=-37.5, recall=-37.5,
+                                    falsePositiveRate=-37.5, pairAccuracy=-4.17)
+    assert delta["qwen3:1.7b"]["accuracy"] == -52.08
+    assert delta["qwen3:1.7b"]["recall"] == -41.67

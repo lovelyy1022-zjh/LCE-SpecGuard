@@ -11,6 +11,7 @@ from scale import projection, compare, check, api, decode, MODELS, OPTIONS, RULE
 from manual import legacy
 from trial_scale import WARM, LOCK, inputs, validate
 from score_scale import metrics, paired
+from answer_scale import state_for
 
 WORDS = dict(address=["0x76","0x77","未知"],out=["低","高","未知"],ce=["禁止","允许","未知"])
 
@@ -103,7 +104,7 @@ def score_split(store,stamp):
             times.append(log["elapsed"])
             answer = decode(model,req,log["reply"]).get("answer")
             invalid += int(answer is None)
-            value = FIELDS[task][WORDS[task].index(answer)] if answer else "invalid"
+            value = state_for(task, answer)
             y = labels[k]
             decision = compare({task:value},y["required"])[task]
             truth = y["expected"][task]

@@ -3,9 +3,10 @@ from pathlib import Path
 import json
 import sys
 from trial_graph import (validate, load_case, HERE, audit, old_result, read, sha, manifest, require,
-                         MODELS, WORDS, canonical, question)
+                         MODELS, canonical, question)
 from scale import FIELDS, decode
 from score_scale import metrics, paired
+from answer_scale import state_for
 
 
 def pins(board):
@@ -67,7 +68,7 @@ def score(store,stamp):
             req = question(b,c)
             require(req==log["request"] and canonical(req)==lock["cases"][k]["requestHash"],"prompt drift")
             answer = decode(model,req,log["reply"]).get("answer")
-            pred[model] = FIELDS[t][WORDS[t].index(answer)] if answer else "invalid"
+            pred[model] = state_for(t, answer)
             timing[model].append(log["elapsed"])
         for arm,value in pred.items():
             pending = value in ("invalid","unknown")

@@ -126,10 +126,11 @@ def run(out, freeze):
         client.deadline = time.monotonic() + engine.SECONDS
         result = engine.review(src, client, out)
         report["execution"] = result["execution"]
-        report["followup"] = result.get("followup")
+        for field in ("followup", "modelFollowup", "operationReport", "rollbackAfterVerify"):
+            report[field] = result.get(field)
         report["transactionOK"] = bool(result["finalized"] and result["execution"].get("ok")
             and result["execution"].get("transactionId") and result["execution"]["status"] == "ROLLED_BACK"
-            and result.get("followup", {}).get("decision") == "finish")
+            and result.get("operationReport", {}).get("effectiveDecision") == "finish")
     except Exception as exc:
         report["error"] = repr(exc)
         print(repr(exc))

@@ -3,8 +3,9 @@ import argparse
 import json
 from pathlib import Path
 from logic_graph import HERE, audit, read, require, documents, identify, BME, TIMER, TP
-from trial_graph import MODELS, check, question, api, WORDS
+from trial_graph import MODELS, check, question, api
 from scale import decode, FIELDS, wire
+from answer_scale import state_for
 
 
 def review_case(case, model=None, targets=None):
@@ -34,7 +35,7 @@ def review_case(case, model=None, targets=None):
             check(model)
             reply = decode(model,req,api("chat",dict(model=model,**req)))
             if reply:
-                state = FIELDS[t][WORDS[t].index(reply["answer"])]
+                state = state_for(t, reply["answer"])
                 suggestion.update(state=state,agrees=None if state=="unknown" else row["state"]==state)
             else:
                 suggestion["reason"] = "invalid response"

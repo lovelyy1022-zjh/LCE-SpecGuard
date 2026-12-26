@@ -41,8 +41,9 @@ def reindex(b):
 
 
 def test_rebuild_lock(tmp_path):
+    from post_trial import post_trial
     lock = read(LOCK)
-    assert lock["code"]==sources()
+    assert post_trial(lock["code"])==sources()
     assert canonical(materialize(tmp_path/"cases"))==lock["labels"]
     assert manifest(tmp_path/"cases")==lock["inputs"]
     assert len({m["shape"] for m in lock["cases"].values()})==48

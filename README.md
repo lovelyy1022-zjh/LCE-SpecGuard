@@ -1,5 +1,9 @@
 # LCE-SpecGuard
 
+## 开发分支 · 09 操作回执和模型对照
+
+[操作回执和 GPT 对照入口](09_agent/review_update.md)已完成离线测试。程序按实际写入、复验和撤销记录生成结论。新增[残留错值复核](09_agent/witness09/residual.md)只提供人工复核证据。[更正 TP4056 计分](09_agent/graph09/ce_correction.md)后，历史图任务 Qwen3 4B 准确率为 18/48，检出 9/24。本轮尚未调用外部模型。
+
 ## 开发分支 · 09 双端缺件与多故障残留
 
 [16 个新工程的 475 份副本](09_agent/witness09/README.md)中，电气等价修复 118/393 → 144/393，无定值库的非重复双端缺件 0/31 → 7/31。没有同值参照的 6 份仍未通过。另 6 个新工程用于[错值残留确认](09_agent/witness09/confirm.md)，附加规则适合人工复核。[原生覆铜](09_agent/witness09/native/README.md)实测读取嘉立创填充路径并核对两个接地焊盘。

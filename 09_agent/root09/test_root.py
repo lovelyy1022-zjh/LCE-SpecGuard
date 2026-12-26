@@ -9,9 +9,16 @@ from eagle_root import amount
 
 
 def test_frozen_roundtrip(tmp_path):
+    from post_trial import post_trial
     labels=generate(tmp_path/"inputs")
     summary=load(HERE/"paired.json")
-    cfg=validate(tmp_path,summary["freeze"])
+    from trial_root import code,manifest
+    with pytest.raises(ValueError, match="trial drift"):
+        validate(tmp_path,summary["freeze"])
+    cfg=load(LOCK)
+    assert sha(LOCK)==summary["freeze"]
+    assert code()==post_trial(cfg["code"])
+    assert manifest(tmp_path/"inputs")==cfg["inputs"]
     assert canonical(labels)==cfg["labels"]
     assert len({v["shape"] for v in cfg["tasks"].values()})==36
     old_hits=hits=strict=0

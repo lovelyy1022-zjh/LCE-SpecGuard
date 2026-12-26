@@ -6,7 +6,8 @@ from pathlib import Path
 from catalog_scale import (BME, TIMER, TP, MCU, AHC, HCT, AMP, VOLTS, EXTRA, DOCS,
                            documents, identify, limit, read, require)
 from scale import MODELS, api, check, decode, projection, compare
-from split_scale import questions, FIELDS, WORDS
+from split_scale import questions
+from answer_scale import state_for
 from copy_scale import bus_review
 
 
@@ -92,7 +93,7 @@ def analyze(board,condition=None,targets=None,model=None):
             check(model)
             for k,req in questions(board,condition).items():
                 answer = decode(model,req,api("chat",dict(model=model,**req))).get("answer")
-                value = FIELDS[k][WORDS[k].index(answer)] if answer else "unknown"
+                value = state_for(k, answer) if answer else "unknown"
                 result["advisory"][k] = dict(value=value,agrees=None if value=="unknown" else value==proof[k])
         except Exception as exc:
             result["modelError"] = type(exc).__name__

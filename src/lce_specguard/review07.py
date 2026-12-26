@@ -6,6 +6,7 @@ import json
 import time
 from pathlib import Path
 
+from .operation_result import record
 from .agent_loop import AgentLoop, LiveSource, SnapshotSource
 from .evidence_gate import (GROUND_NETS, _prop, is_capacitor, is_ic, is_rail_name,
                             parse_farads_uf, parse_ohms, is_resistor, rail_voltage, gate_plan)
@@ -308,10 +309,12 @@ def review(source, client, dest):
             dump(dest/"before_execution.json", report)
             # Fresh authorization, evidence, duplicate, identity, binding, reconstruction
             # and rollback checks all flow through 06. Never retry this call.
+            report["rollbackAfterVerify"] = source.rollback_after_verify
             outcome = loop._handle_propose(attempts[0])
             report["gateResult"] = outcome
             ex = report["execution"] = outcome.get("execution", dict(
                 executed=False, ok=False, blockedReason=outcome.get("reason", "rejected")))
+            record(report)
             dump(dest/"after_execution.json", report)
             feedback = {k: ex.get(k) for k in ("executed", "status", "ok", "rollback", "stopWriting")}
             feedback["verification"] = {k: (ex.get("verification") or {}).get(k) for k in
@@ -319,7 +322,7 @@ def review(source, client, dest):
                  "netlistReadPassed", "expectedChangesPassed")}
             try:
                 text = client.ask(FOLLOWUP, feedback, NEXT, "feedback")
-                report["followup"] = decode(text, NEXT)
+                record(report, decode(text, NEXT))
             except Exception as exc:
                 errors.append(dict(stage="feedback", reason=repr(exc)))
                 report["finalized"] = False

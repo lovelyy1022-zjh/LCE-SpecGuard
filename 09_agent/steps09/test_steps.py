@@ -37,8 +37,9 @@ class Double:
 
 
 def test_frozen_cases():
+    from post_trial import post_trial
     lock, keys = read(LOCK), read(HERE/"key.json")
-    assert sources() == lock["code"] and sha(HERE/"key.json") == lock["key"]
+    assert sources() == post_trial(lock["code"]) and sha(HERE/"key.json") == lock["key"]
     assert keys.keys() == lock["boards"].keys() == cases().keys()
     seen = {shape(read(p)) for p in (HERE.parent/"holdout09/boards").glob("*.json")}
     seen.update(shape(read(p)) for p in BENCH.glob("*.json"))

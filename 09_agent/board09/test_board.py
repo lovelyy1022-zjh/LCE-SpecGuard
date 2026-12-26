@@ -83,9 +83,10 @@ def test_safe_copy(tmp_path):
 
 
 def test_frozen_inputs_and_oracle(tmp_path):
+    from post_trial import post_trial
     labels = create(tmp_path/"cases")
     frozen = load(LOCK)
-    assert frozen["code"]==sources() and frozen["labels"]==canonical(labels)
+    assert post_trial(frozen["code"])==sources() and frozen["labels"]==canonical(labels)
     assert frozen["inputs"]==manifest(tmp_path/"cases")
     assert sha(LOCK)==load(HERE/"paired.json")["freeze"]
     for k,(b,key) in cases().items():

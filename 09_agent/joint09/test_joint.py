@@ -49,10 +49,13 @@ def find(run,label):
 
 
 def test_freeze_and_topologies():
+    from post_trial import post_trial
     lock=read(LOCK)
     # The order guard and decimal threshold are post-trial changes in joint.py.
-    measured=lock["code"].copy()
-    current=sources()
+    measured=post_trial(lock["code"])
+    with pytest.raises(ValueError, match="baseline changed"):
+        sources()
+    current={k:sha(HERE.parents[1]/k) for k in measured}
     entry="09_agent/joint09/joint.py"
     assert current.pop(entry)==sha(HERE/"joint.py")
     assert measured.pop(entry)==TRIAL_SHA

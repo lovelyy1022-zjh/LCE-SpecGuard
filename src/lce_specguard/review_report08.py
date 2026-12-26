@@ -19,6 +19,8 @@ import json
 from pathlib import Path
 from typing import Any
 
+from .operation_result import describe
+
 SCHEMA_VERSION = "08.2"
 
 #: 类别 → 中文标签（与 trusted_report 保持一致，含未确认档）
@@ -39,6 +41,7 @@ CATEGORY_LABELS = {
 PREFLIGHT_LABELS = {
     "not-requested": "未请求动作（仅报告）",
     "passed-readonly": "只读预检通过（未执行）",
+    "passed": "预检通过（实际执行结果见操作报告）",
     "rejected": "预检拒绝",
     "empty": "空计划",
 }
@@ -136,6 +139,21 @@ def build_review_report(review: dict) -> dict:
     proposals = [p for p in (review.get("proposals") or []) if isinstance(p, dict)]
     plans = [p for p in (review.get("validation") or []) if isinstance(p, dict)]
     ratings = review.get("ratings") or {}
+    execution = review.get("execution") or {}
+    # executed 只表示已调用接口。异常、部分应用和零应用要分别核对。
+    originally_writable = review.get("writable") is True
+    called = execution.get("executed")
+    originally_executed = called if type(called) is bool else None
+    source_is_live = (originally_writable or originally_executed is True
+                      or bool(execution.get("status")) or execution.get("applied") is not None)
+    raw = review.get("modelFollowup")
+    if "modelFollowup" not in review and "operationReport" not in review:
+        raw = review.get("followup")  # 旧版原话
+    model = raw if isinstance(raw, dict) else None
+    mode = review.get("rollbackAfterVerify")
+    # 操作结论完全从本次读入的执行记录重算，不采用已缓存的 operationReport。
+    operation = (describe(execution, model, rollback_after_verify=mode if type(mode) is bool else None)
+                 if source_is_live or model is not None else None)
 
     items: list[dict] = []
     for i, fnd in enumerate(findings):
@@ -144,6 +162,8 @@ def build_review_report(review: dict) -> dict:
         card = trace.get("facts") or {}
         proposal = next((p for p in proposals if p.get("findingId") == fid), None)
         state, reason = _preflight_state(trace, proposal, plans, fid)
+        if state == "passed-readonly" and source_is_live:
+            state = "passed"
         cat = str(fnd.get("category") or "")
         confirmed = fnd.get("confirmed")
         if confirmed is None:
@@ -226,12 +246,6 @@ def build_review_report(review: dict) -> dict:
             "kind": "rejected",
         })
 
-    execution = review.get("execution") or {}
-    # R2-2：渲染一份**历史**审查结果时，报告不能自称「本次只读、未执行写入」，
-    # 因为那次运行确实写过。把「本次动作」与「被渲染记录的原始动作」分开表述。
-    originally_writable = bool(review.get("writable"))
-    originally_executed = bool(execution.get("executed"))
-    source_is_live = originally_writable or originally_executed
     summary = {
         # 本次动作：渲染是纯读，永远不改工程
         "readOnly": True,
@@ -266,10 +280,24 @@ def build_review_report(review: dict) -> dict:
         "proposals": len(proposals),
         "preflightPassed": summary["preflightPassed"],
         "structuredConflicts": len(review.get("contradictions") or []),
-        "modelSummaryConflicts": 0,
+        "modelSummaryConflicts": len(operation["conflicts"]) if operation else 0,
     }
     return {"schemaVersion": SCHEMA_VERSION, "kind": "readonly-review",
-            "summary": summary, "items": items, "counts": counts}
+            "summary": summary, "items": items, "counts": counts,
+            "modelFollowup": model, "operationReport": operation}
+
+
+def operation_lines(report: dict) -> list[str]:
+    """中文展示仅使用重新核算的结果，模型原文保留在 JSON 的独立审计字段。"""
+    op = report.get("operationReport")
+    if not op:
+        return []
+    action = "转人工复核" if op["effectiveDecision"] == "escalate" else "结束本次操作"
+    lines = [f"- 程序核对结果　{op['summary']}", f"- 后续处理　{action}"]
+    if op["conflicts"]:
+        lines.append(f"- 模型摘要与记录有 {len(op['conflicts'])} 处冲突，详见 JSON 审计字段。")
+        lines.extend(f"  - {reason}" for reason in op["conflicts"])
+    return lines
 
 
 def _val(v) -> str:
@@ -303,8 +331,9 @@ def render_zh(report: dict) -> str:
     lines.append("")
     lines.append(f"- 本次动作：仅渲染（renderOnly={_val(s.get('renderOnly'))}）")
     lines.append(f"- 原始记录是否可写：{_val(s.get('sourceWritable'))}")
-    lines.append(f"- 原始记录是否执行写入：{_val(s.get('sourceExecuted'))}"
+    lines.append(f"- 原始记录中写接口是否被调用　{_val(s.get('sourceExecuted'))}"
                  + (f"（事务状态 {s['executionStatus']}）" if s.get("executionStatus") else ""))
+    lines.extend(operation_lines(report))
     lines.append(f"- 审查是否完成：{_val(s['finalized'])}"
                  + (f"；未审网络 {s['unreviewed']}" if s["unreviewed"] else ""))
     lines.append(f"- 已确认缺陷 {s['confirmedCount']} 条；未确认风险 {s['unconfirmedCount']} 条；"

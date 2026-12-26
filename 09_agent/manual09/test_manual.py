@@ -43,8 +43,9 @@ class Stub:
 
 
 def test_lock_and_balance():
+    from post_trial import post_trial
     lock=read(LOCK)
-    assert sources()==lock["code"] and lock["key"]==sha(HERE/"key.json")
+    assert sources()==post_trial(lock["code"]) and lock["key"]==sha(HERE/"key.json")
     keys=read(HERE/"key.json")
     assert keys.keys()==CASES.keys()==lock["boards"].keys()
     old={shape(read(p)) for group in ("holdout09","steps09","joint09")

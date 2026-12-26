@@ -23,8 +23,9 @@ def offline(monkeypatch):
 
 
 def test_lock():
+    from post_trial import post_trial
     lock = read(LOCK)
-    assert lock["code"]==code()
+    assert post_trial(lock["code"])==code()
     assert lock["models"]==MODELS
     assert lock["key"]==sha(HERE/"key.json")
     assert (lock["priorBoards"],lock["priorRequests"])==(84,1159)

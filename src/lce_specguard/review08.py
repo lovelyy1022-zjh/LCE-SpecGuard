@@ -26,6 +26,7 @@ import json
 import time
 from pathlib import Path
 
+from .operation_result import record
 from .agent_loop import AgentLoop, LiveSource, SnapshotSource
 from .evidence_gate import (GROUND_NETS, gate_plan, is_capacitor, is_ic,
                             is_rail_name, rail_voltage)
@@ -969,11 +970,13 @@ def review(source, client, dest):
             report["execution"].update(ok=False, blockedReason="unsafe source or stale evidence")
         else:
             dump(dest / "before_execution.json", report)
+            report["rollbackAfterVerify"] = source.rollback_after_verify
             outcome = loop._handle_propose(attempts[0])
             report["gateResult"] = outcome
             ex = report["execution"] = outcome.get("execution", dict(
                 executed=False, ok=False,
                 blockedReason=outcome.get("reason", "rejected")))
+            record(report)
             dump(dest / "after_execution.json", report)
             feedback = {k: ex.get(k) for k in
                         ("executed", "status", "ok", "rollback", "stopWriting")}
@@ -983,7 +986,7 @@ def review(source, client, dest):
                                          "netlistReadPassed", "expectedChangesPassed")}
             try:
                 text = client.ask(FOLLOWUP, feedback, NEXT, "feedback")
-                report["followup"] = decode(text, NEXT)
+                record(report, decode(text, NEXT))
             except Exception as exc:
                 errors.append(dict(stage="feedback", reason=repr(exc)))
                 report["finalized"] = False
