@@ -127,3 +127,37 @@ def test_full_offline_comparison_against_corrected_counts(tmp_path, monkeypatch)
                                     falsePositiveRate=-37.5, pairAccuracy=-4.17)
     assert delta["qwen3:1.7b"]["accuracy"] == -52.08
     assert delta["qwen3:1.7b"]["recall"] == -41.67
+
+
+def test_luna_small_completion_budget_and_stable_probe_prefix():
+    jobs = p.prepare(24)
+    prefix = [p.payload(x, "gpt-6-luna", 128) for x in p.prepare(1)]
+    assert prefix == [p.payload(x, "gpt-6-luna", 128) for x in jobs[:2]]
+    for job, body in zip(jobs[:2], prefix, strict=True):
+        data = json.loads(body)
+        assert data["messages"] == job["messages"]
+        assert data["reasoning_effort"] == "none" and data["max_completion_tokens"] == 128
+        assert data["prompt_cache_options"] == {"mode": "explicit"}
+        assert data["response_format"]["json_schema"]["strict"] is True
+
+
+def test_official_tls_tunnel_only(monkeypatch):
+    from unittest.mock import Mock
+    from types import SimpleNamespace
+    connector = Mock()
+    monkeypatch.setattr(p, "os", SimpleNamespace(name="nt"))
+    monkeypatch.setattr(p, "HTTPSConnection", connector)
+    monkeypatch.setattr(p, "proxy_bypass", lambda host: False)
+    monkeypatch.setattr(p, "getproxies", lambda: {"https": "http://127.0.0.1:9999"})
+    conn = p.connection("api.openai.com", 443)
+    connector.assert_called_once_with("127.0.0.1", 9999, timeout=45)
+    conn.set_tunnel.assert_called_once_with("api.openai.com", 443)
+    connector.reset_mock()
+    p.connection("example.invalid", 443)
+    connector.assert_called_once_with("example.invalid", 443, timeout=45)
+    conn.set_tunnel.assert_not_called()
+    connector.reset_mock()
+    monkeypatch.setattr(p, "proxy_bypass", lambda host: True)
+    p.connection("api.openai.com", 443)
+    connector.assert_called_once_with("api.openai.com", 443, timeout=45)
+    conn.set_tunnel.assert_not_called()

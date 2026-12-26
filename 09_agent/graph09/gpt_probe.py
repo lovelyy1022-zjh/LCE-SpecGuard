@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
+from urllib.request import getproxies, proxy_bypass
 
 from gpt_compare import prepare, score, _unique, corrected_baselines, differences
 
@@ -33,12 +34,28 @@ def payload(job, model, limit):
     data = dict(model=model, messages=job["messages"], max_completion_tokens=limit,
                 stream=False, response_format=dict(type="json_schema",
                 json_schema=dict(name="circuit_state", strict=True, schema=job["format"])))
+    if model == "gpt-6-luna":
+        # Same preset as the project's official OpenAI benchmark. Include in the plan hash.
+        data.update(reasoning_effort="none", prompt_cache_options={"mode": "explicit"})
     return json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
+
+
+def connection(host, port):
+    # Honor a Windows loopback CONNECT proxy on the official endpoint only.
+    # HTTPSConnection verifies the destination certificate before sending headers.
+    if os.name == "nt" and (host, port) == ("api.openai.com", 443):
+        proxy = urlsplit(getproxies().get("https", ""))
+        if (proxy.scheme == "http" and proxy.hostname in ("127.0.0.1", "::1")
+                and proxy.port and proxy.username is None and not proxy_bypass(host)):
+            conn = HTTPSConnection(proxy.hostname, proxy.port, timeout=45)
+            conn.set_tunnel(host, port)
+            return conn
+    return HTTPSConnection(host, port, timeout=45)
 
 
 def post(endpoint, body, secret):
     host, port, path = endpoint
-    conn = HTTPSConnection(host, port, timeout=45)
+    conn = connection(host, port)
     try:
         conn.request("POST", path, body, {"Content-Type": "application/json",
                                          "Authorization": "Bearer " + secret})
