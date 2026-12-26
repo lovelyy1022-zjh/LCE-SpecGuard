@@ -1,0 +1,136 @@
+{
+  "changes": {
+    "correct": {
+      "gained": 12,
+      "lost": 10
+    },
+    "equivalent": {
+      "gained": 50,
+      "lost": 0
+    },
+    "fixed": {
+      "gained": 49,
+      "lost": 0
+    }
+  },
+  "new": {
+    "controlsWithAlerts": [],
+    "coverage": {
+      "all": 192,
+      "used": 102
+    },
+    "missedOnRejected": {
+      "common": 6,
+      "lost": 4
+    },
+    "notesOnly": {
+      "controls": 6,
+      "correct": 6,
+      "defects": 10,
+      "detected": 0,
+      "equivalent": 0,
+      "falseAlarms": 0,
+      "n": 16,
+      "strict": 0
+    },
+    "overall": {
+      "controls": 51,
+      "correct": 271,
+      "defects": 280,
+      "detected": 220,
+      "equivalent": 124,
+      "falseAlarms": 0,
+      "n": 331,
+      "strict": 120
+    },
+    "rejectedCopies": {
+      "common-open": 6,
+      "lost-open": 2,
+      "triple": 2
+    },
+    "uniqueByLibrary": {
+      "fixed": {
+        "controls": 0,
+        "correct": 13,
+        "defects": 13,
+        "detected": 13,
+        "equivalent": 4,
+        "falseAlarms": 0,
+        "n": 13,
+        "strict": 0
+      },
+      "generic": {
+        "controls": 0,
+        "correct": 6,
+        "defects": 9,
+        "detected": 6,
+        "equivalent": 0,
+        "falseAlarms": 0,
+        "n": 9,
+        "strict": 0
+      }
+    }
+  },
+  "old": {
+    "controlsWithAlerts": [
+      7,
+      10,
+      11
+    ],
+    "coverage": {
+      "all": 192,
+      "used": 102
+    },
+    "missedOnRejected": {
+      "common": 6,
+      "lost": 2
+    },
+    "notesOnly": {
+      "controls": 0,
+      "correct": 0,
+      "defects": 0,
+      "detected": 0,
+      "equivalent": 0,
+      "falseAlarms": 0,
+      "n": 0,
+      "strict": 0
+    },
+    "overall": {
+      "controls": 51,
+      "correct": 269,
+      "defects": 280,
+      "detected": 224,
+      "equivalent": 74,
+      "falseAlarms": 6,
+      "n": 331,
+      "strict": 71
+    },
+    "rejectedCopies": {
+      "common-open": 6,
+      "lost-open": 1,
+      "triple": 1
+    },
+    "uniqueByLibrary": {
+      "fixed": {
+        "controls": 0,
+        "correct": 13,
+        "defects": 13,
+        "detected": 13,
+        "equivalent": 3,
+        "falseAlarms": 0,
+        "n": 13,
+        "strict": 0
+      },
+      "generic": {
+        "controls": 0,
+        "correct": 7,
+        "defects": 9,
+        "detected": 7,
+        "equivalent": 0,
+        "falseAlarms": 0,
+        "n": 9,
+        "strict": 0
+      }
+    }
+  }
+}
