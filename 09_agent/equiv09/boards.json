@@ -1,0 +1,83 @@
+[
+  {
+    "commit": "78a53522699b0f0661ed8fec2f3d5eb2d617e4b0",
+    "files": {
+      "brd": "e88407e0d77feb68e30cdb59a811d157fbf6fddbc5bfaabb308612bd4e6b821f",
+      "sch": "cff99dc6a10ef9d9f4122d58e459d60469e393cf4ac823583bbda4f5f7eafe9a"
+    },
+    "repo": "adafruit/Adafruit-DRV2605-PCB",
+    "stem": "Adafruit DRV2605L"
+  },
+  {
+    "commit": "cc7d6e2477db89dabc9c64f91ac5f30f354466be",
+    "files": {
+      "brd": "01830495f0e61780aba63709bdb3ba2ddadd4f3bf83ce6022c07f68072542906",
+      "sch": "cabe88a033312f13179e26bffac962da6d9a0c1b89579291077bba4267dac686"
+    },
+    "repo": "adafruit/Adafruit-MAX17048-PCB",
+    "stem": "Adafruit-MAX17048-STEMMA"
+  },
+  {
+    "commit": "456676008584923c0892454c5a9b0b33346f05f2",
+    "files": {
+      "brd": "d7a818eea5034ef4332b614f41007e14caf73e8c58410d963cfa389bc30e966d",
+      "sch": "cec2fe09e082428426b93dddf461f603e01214d45d53f1a26b61f8f124799f52"
+    },
+    "repo": "adafruit/Adafruit-MAX31865-PCB",
+    "stem": "Adafruit MAX31865"
+  },
+  {
+    "commit": "f73186f1b593f7a5a3e710d9ced889005b580c38",
+    "files": {
+      "brd": "f9a6331254fd36dfc499e143c33ba0d3ec2940aff86b7c56213042c7645a36a7",
+      "sch": "aa22d501fc859b9b84afd9e765e7f25371efaa13a8670c1735d16ceb37d8df67"
+    },
+    "repo": "adafruit/Adafruit-MCP23017-PCB",
+    "stem": "Adafruit MCP23017 GPIO Expander"
+  },
+  {
+    "commit": "c57b3e05fa7907f850a4f0af6fb211ae9c831847",
+    "files": {
+      "brd": "82b88af48fd6954e01d97c77bbd029e946b94b95aeb82a3afe8117bcfd122a1c",
+      "sch": "e4ce4dd4fcf78df8a85738dd8249a93ee3db1a9a45ac3b26134efc378ecc23c3"
+    },
+    "repo": "adafruit/Adafruit-MPL3115A2-PCB",
+    "stem": "MPL3115A2_v0.2"
+  },
+  {
+    "commit": "543b1e2d80325a39c2585882808757361f86cc66",
+    "files": {
+      "brd": "0705d900704d4ba9d78a18d0126cd4067e52c2402f01f066310bbb0960f1f456",
+      "sch": "b1fbc00f11de5e5e7dfd44feace261043fc47c179a8182157090dc9147d43acc"
+    },
+    "repo": "sparkfun/Qwiic_Distance_VL53L1X",
+    "stem": "Hardware/Qwiic Distance Sensor - VL53L1X"
+  },
+  {
+    "commit": "9167ef00efc6b20c69a5dd715c359d926beadd56",
+    "files": {
+      "brd": "7abddbb07fe1208bada10c2d68c684235389f156c33723e4ed917e093b3c0f5f",
+      "sch": "acba7b6ce666b33f419dc1fc0ddf62176113bbf2099a5b473f66e02aa4ff70a1"
+    },
+    "repo": "sparkfun/Qwiic_Magnetometer_MLX90393",
+    "stem": "Hardware/Qwiic_MLX90393_Magnetometer"
+  },
+  {
+    "commit": "c3ee0d437bd69ed8c1e5bce32e425c81365d2e21",
+    "files": {
+      "brd": "8328f8dc53a1cc0501968341a3cf96b779ce1e11d0e3cb69655dda4888c33451",
+      "sch": "c88909cd17a131c820f016075bf8ef047f0723c099f6d52c1805d9abb9f99edb"
+    },
+    "repo": "sparkfun/Qwiic_Micro_OLED",
+    "stem": "Hardware/Qwiic_OLED_Breakout"
+  },
+  {
+    "commit": "539c8268b0c5813d5f32cc3e4a8f4f7e78355bd0",
+    "files": {
+      "brd": "73dfcc4021effae81e52da13a15545a224070c15aadc728953a23e708ffe6720",
+      "sch": "f31302ce265e8c3c6761ee556a35746ab9dd2aebd10c465e03e358e985378802"
+    },
+    "repo": "sparkfun/Qwiic_Quad_Solid_State_Relay",
+    "stem": "Hardware/Qwiic Solid State Relay"
+  }
+]
