@@ -1,0 +1,43 @@
+{
+  "counts": {
+    "cachedPolygons": 179,
+    "excludedCopperGraphics": 19,
+    "pads": 241,
+    "teardrops": 176,
+    "vias": 7,
+    "zones": 1
+  },
+  "localClearance": {
+    "disconnectedPadNets": 1,
+    "layer": "B.Cu",
+    "marginMM": 0.1,
+    "missingPadLinks": 1,
+    "regionsTouched": 1
+  },
+  "releaseReady": false,
+  "sha256": "4bd316f0609b689c90add7426362ece5763dd3a4443a3d26fd73bce987a438aa",
+  "withFill": {
+    "apparentSpokePads": 39,
+    "components": 114,
+    "crossNetPairs": 0,
+    "disconnectedPadNets": 0,
+    "emptyIslands": 0,
+    "fillContacts": 43,
+    "floatingFillGroups": 0,
+    "missingPadLinks": 0,
+    "mixedComponents": 0,
+    "padFillTouches": 41
+  },
+  "withoutFill": {
+    "apparentSpokePads": 0,
+    "components": 154,
+    "crossNetPairs": 0,
+    "disconnectedPadNets": 1,
+    "emptyIslands": 0,
+    "fillContacts": 0,
+    "floatingFillGroups": 0,
+    "missingPadLinks": 40,
+    "mixedComponents": 0,
+    "padFillTouches": 0
+  }
+}
