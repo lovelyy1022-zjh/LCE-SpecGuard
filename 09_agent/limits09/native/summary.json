@@ -1,0 +1,392 @@
+{
+  "scope": "local development",
+  "release": false,
+  "cases": [
+    {
+      "case": "precision",
+      "design": "sample3",
+      "pinOnly": false,
+      "transientIds": 0,
+      "normalAlert": false,
+      "totalSites": 3,
+      "exactSites": 3,
+      "oldExact": 2,
+      "missingAlert": true,
+      "missingExact": true,
+      "nominalExact": true,
+      "pinExact": true,
+      "components": 33,
+      "pads": 83,
+      "tracks": 98,
+      "checksBefore": [
+        1,
+        1
+      ],
+      "checksDamaged": [
+        4,
+        1
+      ],
+      "sheets": 1,
+      "postHocDangling": [
+        0,
+        0
+      ],
+      "templatePeers": 2,
+      "samePackage": 4,
+      "status": "candidate",
+      "gate": "eligible",
+      "restarted": true,
+      "recovered": true,
+      "rollback": false,
+      "remainingAlert": true,
+      "checksReopened": [
+        2,
+        1
+      ],
+      "checksFinal": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "rating",
+      "design": "sample3",
+      "pinOnly": false,
+      "transientIds": 0,
+      "normalAlert": false,
+      "totalSites": 3,
+      "exactSites": 2,
+      "oldExact": 1,
+      "missingAlert": true,
+      "missingExact": false,
+      "nominalExact": true,
+      "pinExact": true,
+      "components": 33,
+      "pads": 83,
+      "tracks": 98,
+      "checksBefore": [
+        1,
+        1
+      ],
+      "checksDamaged": [
+        6,
+        1
+      ],
+      "sheets": 1,
+      "postHocDangling": [
+        0,
+        0
+      ],
+      "templatePeers": 0,
+      "samePackage": 0,
+      "status": "restored",
+      "gate": "unexplained omission",
+      "restarted": true,
+      "recovered": false,
+      "rollback": true,
+      "remainingAlert": true,
+      "checksReopened": [
+        2,
+        1
+      ]
+    },
+    {
+      "case": "ribbon",
+      "design": "sample1",
+      "pinOnly": false,
+      "transientIds": 0,
+      "normalAlert": false,
+      "totalSites": 1,
+      "exactSites": 0,
+      "oldExact": 0,
+      "missingAlert": true,
+      "missingExact": false,
+      "nominalExact": null,
+      "pinExact": null,
+      "components": 2,
+      "pads": 36,
+      "tracks": 16,
+      "checksBefore": [
+        38,
+        1
+      ],
+      "checksDamaged": [
+        20,
+        17
+      ],
+      "sheets": 1,
+      "postHocDangling": [
+        0,
+        0
+      ],
+      "templatePeers": 1,
+      "samePackage": 1,
+      "status": "held",
+      "gate": "no supported edit",
+      "restarted": false,
+      "recovered": false,
+      "rollback": false
+    },
+    {
+      "case": "f3_0",
+      "design": "f3_0",
+      "pinOnly": false,
+      "transientIds": 0,
+      "normalAlert": false,
+      "totalSites": 1,
+      "exactSites": 0,
+      "oldExact": null,
+      "missingAlert": false,
+      "missingExact": false,
+      "nominalExact": null,
+      "pinExact": null,
+      "components": 2,
+      "pads": 14,
+      "tracks": 12,
+      "checksBefore": [
+        0,
+        0
+      ],
+      "checksDamaged": [
+        0,
+        5
+      ],
+      "sheets": 1,
+      "postHocDangling": [
+        0,
+        4
+      ],
+      "status": "held",
+      "gate": "no supported edit",
+      "restarted": false,
+      "recovered": false,
+      "rollback": false
+    },
+    {
+      "case": "f5_1",
+      "design": "f5_1",
+      "pinOnly": true,
+      "transientIds": 0,
+      "normalAlert": false,
+      "totalSites": 1,
+      "exactSites": 1,
+      "oldExact": null,
+      "missingAlert": null,
+      "missingExact": null,
+      "nominalExact": null,
+      "pinExact": true,
+      "components": 44,
+      "pads": 161,
+      "tracks": 173,
+      "checksBefore": [
+        1,
+        0
+      ],
+      "checksDamaged": [
+        2,
+        0
+      ],
+      "sheets": 3,
+      "status": "candidate",
+      "gate": "eligible",
+      "restarted": true,
+      "recovered": true,
+      "rollback": false,
+      "remainingAlert": false,
+      "checksReopened": [
+        1,
+        0
+      ],
+      "checksFinal": [
+        1,
+        0
+      ]
+    },
+    {
+      "case": "f6_0",
+      "design": "f6_0",
+      "pinOnly": true,
+      "transientIds": 0,
+      "normalAlert": false,
+      "totalSites": 1,
+      "exactSites": 1,
+      "oldExact": null,
+      "missingAlert": null,
+      "missingExact": null,
+      "nominalExact": null,
+      "pinExact": true,
+      "components": 57,
+      "pads": 225,
+      "tracks": 237,
+      "checksBefore": [
+        16,
+        152
+      ],
+      "checksDamaged": [
+        18,
+        152
+      ],
+      "sheets": 2,
+      "status": "candidate",
+      "gate": "eligible",
+      "restarted": true,
+      "recovered": true,
+      "rollback": false,
+      "remainingAlert": false,
+      "checksReopened": [
+        16,
+        152
+      ],
+      "checksFinal": [
+        16,
+        152
+      ]
+    },
+    {
+      "case": "f11_0",
+      "design": "f11_0",
+      "pinOnly": true,
+      "transientIds": 4,
+      "normalAlert": false,
+      "totalSites": 1,
+      "exactSites": 1,
+      "oldExact": null,
+      "missingAlert": null,
+      "missingExact": null,
+      "nominalExact": null,
+      "pinExact": true,
+      "components": 28,
+      "pads": 95,
+      "tracks": 190,
+      "checksBefore": [
+        1,
+        1
+      ],
+      "checksDamaged": [
+        3,
+        1
+      ],
+      "sheets": 1,
+      "status": "candidate",
+      "gate": "eligible",
+      "restarted": true,
+      "recovered": true,
+      "rollback": false,
+      "remainingAlert": false,
+      "checksReopened": [
+        1,
+        1
+      ],
+      "checksFinal": [
+        1,
+        1
+      ]
+    },
+    {
+      "case": "f0_0",
+      "design": "f0_0",
+      "pinOnly": true,
+      "transientIds": 0,
+      "normalAlert": false,
+      "totalSites": 1,
+      "exactSites": 1,
+      "oldExact": null,
+      "missingAlert": null,
+      "missingExact": null,
+      "nominalExact": null,
+      "pinExact": true,
+      "components": 81,
+      "pads": 287,
+      "tracks": 744,
+      "checksBefore": [
+        0,
+        15
+      ],
+      "checksDamaged": [
+        3,
+        15
+      ],
+      "sheets": 5,
+      "status": "candidate",
+      "gate": "eligible",
+      "restarted": true,
+      "recovered": true,
+      "rollback": false,
+      "remainingAlert": false,
+      "checksReopened": [
+        0,
+        15
+      ],
+      "checksFinal": [
+        0,
+        15
+      ]
+    }
+  ],
+  "total": {
+    "projects": 7,
+    "normalAlerts": 0,
+    "reopened": 8,
+    "localizedCases": 5,
+    "incomplete": 0,
+    "exactSites": 9,
+    "sites": 12,
+    "recovered": 5,
+    "restarted": 6,
+    "rollback": 1,
+    "held": 2
+  },
+  "public": {
+    "projects": 5,
+    "normalAlerts": 0,
+    "reopened": 5,
+    "localizedCases": 4,
+    "incomplete": 0,
+    "exactSites": 4,
+    "sites": 5,
+    "recovered": 4,
+    "restarted": 4,
+    "rollback": 0,
+    "held": 1
+  },
+  "triples": {
+    "projects": 1,
+    "normalAlerts": 0,
+    "reopened": 2,
+    "localizedCases": 1,
+    "incomplete": 0,
+    "exactSites": 5,
+    "sites": 6,
+    "recovered": 1,
+    "restarted": 2,
+    "rollback": 1,
+    "held": 0
+  },
+  "pinOnly": {
+    "projects": 4,
+    "normalAlerts": 0,
+    "reopened": 4,
+    "localizedCases": 4,
+    "incomplete": 0,
+    "exactSites": 4,
+    "sites": 4,
+    "recovered": 4,
+    "restarted": 4,
+    "rollback": 0,
+    "held": 0
+  },
+  "withOmission": {
+    "projects": 3,
+    "normalAlerts": 0,
+    "reopened": 4,
+    "localizedCases": 1,
+    "incomplete": 0,
+    "exactSites": 5,
+    "sites": 8,
+    "recovered": 1,
+    "restarted": 2,
+    "rollback": 1,
+    "held": 2
+  },
+  "previousTripleSites": 3
+}

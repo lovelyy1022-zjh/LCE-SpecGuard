@@ -1,0 +1,426 @@
+{
+  "all": {
+    "counterfactual": {
+      "actual": {
+        "correctCandidates": 50,
+        "endToEndPct": 17.0833,
+        "falseRejectPct": 18.0,
+        "faults": 240,
+        "misrepairPct": 21.1538,
+        "misrepairs": 11,
+        "restored": 41,
+        "withheldBad": 0,
+        "withheldCorrect": 0,
+        "writes": 52,
+        "wronglyRejected": 9
+      },
+      "requireAllEdited": {
+        "correctCandidates": 50,
+        "endToEndPct": 17.0833,
+        "falseRejectPct": 18.0,
+        "faults": 240,
+        "misrepairPct": 21.1538,
+        "misrepairs": 11,
+        "restored": 41,
+        "withheldBad": 0,
+        "withheldCorrect": 0,
+        "writes": 52,
+        "wronglyRejected": 9
+      },
+      "requireAny": {
+        "correctCandidates": 50,
+        "endToEndPct": 17.0833,
+        "falseRejectPct": 18.0,
+        "faults": 240,
+        "misrepairPct": 21.1538,
+        "misrepairs": 11,
+        "restored": 41,
+        "withheldBad": 0,
+        "withheldCorrect": 0,
+        "writes": 52,
+        "wronglyRejected": 9
+      },
+      "requireAnyEdited": {
+        "correctCandidates": 50,
+        "endToEndPct": 17.0833,
+        "falseRejectPct": 18.0,
+        "faults": 240,
+        "misrepairPct": 21.1538,
+        "misrepairs": 11,
+        "restored": 41,
+        "withheldBad": 0,
+        "withheldCorrect": 0,
+        "writes": 52,
+        "wronglyRejected": 9
+      }
+    },
+    "labels": {
+      "affectedCases": 168,
+      "affectedRequests": 192,
+      "distinctNames": 11,
+      "fields": {
+        "linkMark": {
+          "cases": 96,
+          "hits": 120,
+          "scanned": 4200,
+          "unique": 4
+        },
+        "linkName": {
+          "cases": 168,
+          "hits": 408,
+          "scanned": 4200,
+          "unique": 9
+        },
+        "linkNet": {
+          "cases": 0,
+          "hits": 0,
+          "scanned": 17880,
+          "unique": 0
+        },
+        "linkPin": {
+          "cases": 0,
+          "hits": 0,
+          "scanned": 17880,
+          "unique": 0
+        },
+        "neighborNet": {
+          "cases": 0,
+          "hits": 0,
+          "scanned": 1756,
+          "unique": 0
+        },
+        "targetNet": {
+          "cases": 0,
+          "hits": 0,
+          "scanned": 5254,
+          "unique": 0
+        }
+      }
+    },
+    "requests": 336,
+    "sharing": {
+      "identical": 66,
+      "paired": 67,
+      "projectionOnly": 0,
+      "promptSameScreenDifferent": 0,
+      "separate": 1,
+      "shared": 66,
+      "sharedGradeDifference": 0
+    },
+    "support": {
+      "overrides": {
+        "bad": 0,
+        "cases": 0,
+        "correct": 0,
+        "noSimulation": 0,
+        "requireAllEdited": 0,
+        "requireAny": 0,
+        "requireAnyEdited": 0,
+        "responseOnly": 0
+      },
+      "uncertain": {
+        "bad": 0,
+        "cases": 0,
+        "correct": 0,
+        "noSimulation": 0,
+        "requireAllEdited": 0,
+        "requireAny": 0,
+        "requireAnyEdited": 0,
+        "responseOnly": 0
+      },
+      "uncertainOnly": {
+        "bad": 0,
+        "cases": 0,
+        "correct": 0,
+        "noSimulation": 0,
+        "requireAllEdited": 0,
+        "requireAny": 0,
+        "requireAnyEdited": 0,
+        "responseOnly": 0
+      }
+    }
+  },
+  "main": {
+    "counterfactual": {
+      "actual": {
+        "correctCandidates": 41,
+        "endToEndPct": 16.1765,
+        "falseRejectPct": 19.5122,
+        "faults": 204,
+        "misrepairPct": 25.0,
+        "misrepairs": 11,
+        "restored": 33,
+        "withheldBad": 0,
+        "withheldCorrect": 0,
+        "writes": 44,
+        "wronglyRejected": 8
+      },
+      "requireAllEdited": {
+        "correctCandidates": 41,
+        "endToEndPct": 16.1765,
+        "falseRejectPct": 19.5122,
+        "faults": 204,
+        "misrepairPct": 25.0,
+        "misrepairs": 11,
+        "restored": 33,
+        "withheldBad": 0,
+        "withheldCorrect": 0,
+        "writes": 44,
+        "wronglyRejected": 8
+      },
+      "requireAny": {
+        "correctCandidates": 41,
+        "endToEndPct": 16.1765,
+        "falseRejectPct": 19.5122,
+        "faults": 204,
+        "misrepairPct": 25.0,
+        "misrepairs": 11,
+        "restored": 33,
+        "withheldBad": 0,
+        "withheldCorrect": 0,
+        "writes": 44,
+        "wronglyRejected": 8
+      },
+      "requireAnyEdited": {
+        "correctCandidates": 41,
+        "endToEndPct": 16.1765,
+        "falseRejectPct": 19.5122,
+        "faults": 204,
+        "misrepairPct": 25.0,
+        "misrepairs": 11,
+        "restored": 33,
+        "withheldBad": 0,
+        "withheldCorrect": 0,
+        "writes": 44,
+        "wronglyRejected": 8
+      }
+    },
+    "labels": {
+      "affectedCases": 140,
+      "affectedRequests": 160,
+      "distinctNames": 11,
+      "fields": {
+        "linkMark": {
+          "cases": 80,
+          "hits": 100,
+          "scanned": 3500,
+          "unique": 4
+        },
+        "linkName": {
+          "cases": 140,
+          "hits": 340,
+          "scanned": 3500,
+          "unique": 9
+        },
+        "linkNet": {
+          "cases": 0,
+          "hits": 0,
+          "scanned": 14900,
+          "unique": 0
+        },
+        "linkPin": {
+          "cases": 0,
+          "hits": 0,
+          "scanned": 14900,
+          "unique": 0
+        },
+        "neighborNet": {
+          "cases": 0,
+          "hits": 0,
+          "scanned": 1462,
+          "unique": 0
+        },
+        "targetNet": {
+          "cases": 0,
+          "hits": 0,
+          "scanned": 4364,
+          "unique": 0
+        }
+      }
+    },
+    "requests": 280,
+    "sharing": {
+      "identical": 57,
+      "paired": 58,
+      "projectionOnly": 0,
+      "promptSameScreenDifferent": 0,
+      "separate": 1,
+      "shared": 57,
+      "sharedGradeDifference": 0
+    },
+    "support": {
+      "overrides": {
+        "bad": 0,
+        "cases": 0,
+        "correct": 0,
+        "noSimulation": 0,
+        "requireAllEdited": 0,
+        "requireAny": 0,
+        "requireAnyEdited": 0,
+        "responseOnly": 0
+      },
+      "uncertain": {
+        "bad": 0,
+        "cases": 0,
+        "correct": 0,
+        "noSimulation": 0,
+        "requireAllEdited": 0,
+        "requireAny": 0,
+        "requireAnyEdited": 0,
+        "responseOnly": 0
+      },
+      "uncertainOnly": {
+        "bad": 0,
+        "cases": 0,
+        "correct": 0,
+        "noSimulation": 0,
+        "requireAllEdited": 0,
+        "requireAny": 0,
+        "requireAnyEdited": 0,
+        "responseOnly": 0
+      }
+    }
+  },
+  "residual": {
+    "counterfactual": {
+      "actual": {
+        "correctCandidates": 9,
+        "endToEndPct": 22.2222,
+        "falseRejectPct": 11.1111,
+        "faults": 36,
+        "misrepairPct": 0.0,
+        "misrepairs": 0,
+        "restored": 8,
+        "withheldBad": 0,
+        "withheldCorrect": 0,
+        "writes": 8,
+        "wronglyRejected": 1
+      },
+      "requireAllEdited": {
+        "correctCandidates": 9,
+        "endToEndPct": 22.2222,
+        "falseRejectPct": 11.1111,
+        "faults": 36,
+        "misrepairPct": 0.0,
+        "misrepairs": 0,
+        "restored": 8,
+        "withheldBad": 0,
+        "withheldCorrect": 0,
+        "writes": 8,
+        "wronglyRejected": 1
+      },
+      "requireAny": {
+        "correctCandidates": 9,
+        "endToEndPct": 22.2222,
+        "falseRejectPct": 11.1111,
+        "faults": 36,
+        "misrepairPct": 0.0,
+        "misrepairs": 0,
+        "restored": 8,
+        "withheldBad": 0,
+        "withheldCorrect": 0,
+        "writes": 8,
+        "wronglyRejected": 1
+      },
+      "requireAnyEdited": {
+        "correctCandidates": 9,
+        "endToEndPct": 22.2222,
+        "falseRejectPct": 11.1111,
+        "faults": 36,
+        "misrepairPct": 0.0,
+        "misrepairs": 0,
+        "restored": 8,
+        "withheldBad": 0,
+        "withheldCorrect": 0,
+        "writes": 8,
+        "wronglyRejected": 1
+      }
+    },
+    "labels": {
+      "affectedCases": 28,
+      "affectedRequests": 32,
+      "distinctNames": 11,
+      "fields": {
+        "linkMark": {
+          "cases": 16,
+          "hits": 20,
+          "scanned": 700,
+          "unique": 4
+        },
+        "linkName": {
+          "cases": 28,
+          "hits": 68,
+          "scanned": 700,
+          "unique": 9
+        },
+        "linkNet": {
+          "cases": 0,
+          "hits": 0,
+          "scanned": 2980,
+          "unique": 0
+        },
+        "linkPin": {
+          "cases": 0,
+          "hits": 0,
+          "scanned": 2980,
+          "unique": 0
+        },
+        "neighborNet": {
+          "cases": 0,
+          "hits": 0,
+          "scanned": 294,
+          "unique": 0
+        },
+        "targetNet": {
+          "cases": 0,
+          "hits": 0,
+          "scanned": 890,
+          "unique": 0
+        }
+      }
+    },
+    "requests": 56,
+    "sharing": {
+      "identical": 9,
+      "paired": 9,
+      "projectionOnly": 0,
+      "promptSameScreenDifferent": 0,
+      "separate": 0,
+      "shared": 9,
+      "sharedGradeDifference": 0
+    },
+    "support": {
+      "overrides": {
+        "bad": 0,
+        "cases": 0,
+        "correct": 0,
+        "noSimulation": 0,
+        "requireAllEdited": 0,
+        "requireAny": 0,
+        "requireAnyEdited": 0,
+        "responseOnly": 0
+      },
+      "uncertain": {
+        "bad": 0,
+        "cases": 0,
+        "correct": 0,
+        "noSimulation": 0,
+        "requireAllEdited": 0,
+        "requireAny": 0,
+        "requireAnyEdited": 0,
+        "responseOnly": 0
+      },
+      "uncertainOnly": {
+        "bad": 0,
+        "cases": 0,
+        "correct": 0,
+        "noSimulation": 0,
+        "requireAllEdited": 0,
+        "requireAny": 0,
+        "requireAnyEdited": 0,
+        "responseOnly": 0
+      }
+    }
+  },
+  "seal": "4ed4fd124ed0cf4ce4b5beb53ad158bad3b4b1874a8811969243f5a433948c87"
+}

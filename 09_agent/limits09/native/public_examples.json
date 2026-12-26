@@ -1,0 +1,72 @@
+[
+  {
+    "folder": "f5_1",
+    "repo": "zhyu-24/mini-synth-keyboard",
+    "pin": "cf00eba4d84eee4d6cdacb8d14f5f4690550498b",
+    "path": "hardware/lceda/elec_piano.eprj2",
+    "license": "LICENSES/README.zh-CN.md",
+    "licenseDigest": "19b35df7dc46281f2813c21776570b9b86c243e4348cd53f51bc2f21a9b173d2",
+    "sha256": "844621f4a98eb44d95c989bc3cf9edac758f37babbf94eb05fe17a1525102eff",
+    "terms": "CERN-OHL-P-2.0"
+  },
+  {
+    "folder": "f13_0",
+    "repo": "nobodycareme/remote-ac-controller",
+    "pin": "bd036132e6f9bd2028b3a1a977b31fb000af0394",
+    "path": "hardware/pcb/source/Remote_AC_Controller_PCB_Rev1.0.1.eprj2",
+    "license": "LICENSE",
+    "licenseDigest": "db7332814a00615b025608278dc1cc53148209baaa4d71073e5f67cac82f979e",
+    "sha256": "5fccc63b77c9aeed345d4a2569842dc4daaff246052df650222c4346a089f3c9",
+    "terms": "Apache-2.0"
+  },
+  {
+    "folder": "f6_0",
+    "repo": "solitary-dev-50/open-pill-reminder",
+    "pin": "0dfecd9a9f4eb6639fb0bd2c07f52d3c1ea199de",
+    "path": "DOC/PCB/小药记.eprj2",
+    "license": "LICENSE-HARDWARE.en.md",
+    "licenseDigest": "49f28449cf35c2dcfdef8fa4cb5efe58fef6e94a07c8119a4c1ef33e0c8ea8fa",
+    "sha256": "be6805d3fe0f2a0248246ea2e46166c5c0d2667b128420918c970b9c95e795fa",
+    "terms": "CERN-OHL-S-2.0"
+  },
+  {
+    "folder": "f3_0",
+    "repo": "perspective-amplification/ValveTester",
+    "pin": "384d8b1a52738f1670c554baa20434bd872b880c",
+    "path": "hardware/AdapterBoard.eprj2",
+    "license": "LICENSE",
+    "licenseDigest": "d6475a84171f0cf7ff52667dea714df268fc65cea42f0bf328b0b70d4cd0ebab",
+    "sha256": "492036ffc097c945632166e2ae01fca9ffc523ec312350607f04cf4d654d4838",
+    "terms": "CERN-OHL-S-2.0"
+  },
+  {
+    "folder": "f0_0",
+    "repo": "WellsWang/vckb",
+    "pin": "cd15261032f8ba439b5bf2a094e53b70b2da5084",
+    "path": "src/PCB/LCEDA_Project/VibeKeyboard.eprj2",
+    "license": "LICENSE",
+    "licenseDigest": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "sha256": "8bf8134e3ed17f14d95d58bc0bb897706df80e097cb709b4b7185dcdafd998c8",
+    "terms": "GPL-3.0"
+  },
+  {
+    "folder": "f10_3",
+    "repo": "cailikelog/my_PCB_works",
+    "pin": "14f6ed6404f0373f4dbe1f3844ab778ff7b2ccac",
+    "path": "Power_Distribution_Board/Robot_Arm_End_PDB/Robot_Arm_End_PDB.eprj2",
+    "license": "LICENSE",
+    "licenseDigest": "0458b3049d6f2d9ec864b47e3bffeb418173c1a6db29b5936db243038a663b18",
+    "sha256": "2abf9b3887e3cbbb790fb8d42ad671b521964ff5d674b0668fa386833f8150b7",
+    "terms": "MIT"
+  },
+  {
+    "folder": "f11_0",
+    "repo": "m039/stc-playground",
+    "pin": "02bba1a6c1d4cf499fcb8d1cd78dddbad54ab089",
+    "path": "PCB/STC8G1K017A_Devboard/STC8G1K017A_Devboard.eprj2",
+    "license": "LICENSE",
+    "licenseDigest": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "sha256": "e0560b7ebb9c7abc0037a6c9159cb60f277d721e4583c47db64a3f1850190ccb",
+    "terms": "GPL-3.0"
+  }
+]

@@ -1,0 +1,157 @@
+{
+  "slot": {
+    "cases": [
+      {
+        "accepted": true,
+        "board": "p10",
+        "equivalent": true,
+        "id": "0b317c40c607e600ae3cd2d8",
+        "kind": "lost",
+        "reason": "",
+        "unknown": []
+      }
+    ],
+    "examined": 288,
+    "seal": "1c93d9fd8434186fafcd91180e11e4533a64cb3445f42fd56b71720dab2a1ba6"
+  },
+  "audit": {
+    "results": {
+      "main": {
+        "candidates": 58,
+        "channel asymmetry": 1,
+        "clean": 36,
+        "cleanFlags": 0,
+        "correct": 41,
+        "correctFlagged": 0,
+        "equivalentPreviews": 1,
+        "equivalentTriples": 1,
+        "manualPreviews": 1,
+        "released": 44,
+        "retained": 33,
+        "series nominal": 1,
+        "terminal gap": 9,
+        "triplePreviews": 1,
+        "wrong": 11,
+        "wrongRetained": 0
+      },
+      "residual": {
+        "candidates": 9,
+        "clean": 12,
+        "cleanFlags": 0,
+        "correct": 9,
+        "correctFlagged": 0,
+        "released": 8,
+        "retained": 8,
+        "wrong": 0,
+        "wrongRetained": 0
+      }
+    },
+    "stage": "post-score development only"
+  },
+  "divider": {
+    "stage": "post-score only",
+    "assumptions": "ideal high-impedance input, nominal output +/-5%, E12",
+    "rows": [
+      {
+        "board": "p03",
+        "ref": "R3",
+        "condition": {
+          "mode": "divider",
+          "upperTarget": true,
+          "peerOhm": 3300.0,
+          "railV": 5.0,
+          "tapRangeV": [
+            3.135,
+            3.465
+          ]
+        },
+        "bounds": {
+          "min": 1461.9047619047622,
+          "max": 1963.1578947368423,
+          "satisfiable": true,
+          "target": null,
+          "modes": [
+            "divider"
+          ]
+        },
+        "measured": [
+          {
+            "ohm": 1200.0,
+            "volts": 3.666667,
+            "consistent": false
+          },
+          {
+            "ohm": 1500.0,
+            "volts": 3.4375,
+            "consistent": true
+          },
+          {
+            "ohm": 1800.0,
+            "volts": 3.235294,
+            "consistent": true
+          },
+          {
+            "ohm": 2200.0,
+            "volts": 3.0,
+            "consistent": false
+          }
+        ],
+        "deck": "aaf7774b77e9e9d5cf39b1973d462044c5e4e657c584ba969786c5e1bbff3cea",
+        "backend": "ngspice-44.2",
+        "unique": null,
+        "humanReview": true,
+        "matches": null
+      },
+      {
+        "board": "p03",
+        "ref": "R4",
+        "condition": {
+          "mode": "divider",
+          "upperTarget": false,
+          "peerOhm": 1800.0,
+          "railV": 5.0,
+          "tapRangeV": [
+            3.135,
+            3.465
+          ]
+        },
+        "bounds": {
+          "min": 3025.7372654155492,
+          "max": 4063.192182410423,
+          "satisfiable": true,
+          "target": null,
+          "modes": [
+            "divider"
+          ]
+        },
+        "measured": [
+          {
+            "ohm": 2700.0,
+            "volts": 3.0,
+            "consistent": false
+          },
+          {
+            "ohm": 3300.0,
+            "volts": 3.235294,
+            "consistent": true
+          },
+          {
+            "ohm": 3900.0,
+            "volts": 3.421053,
+            "consistent": true
+          },
+          {
+            "ohm": 4700.0,
+            "volts": 3.615385,
+            "consistent": false
+          }
+        ],
+        "deck": "6e41033064e47818105e9d654e72b3901d1e7ed6b4fb1b9f0103e539fd70668b",
+        "backend": "ngspice-44.2",
+        "unique": null,
+        "humanReview": true,
+        "matches": null
+      }
+    ]
+  }
+}
