@@ -1,0 +1,4526 @@
+{
+  "referenceSHA256": "3401b2cf11c04e6d94a19feb99d462495ebd80754d77e2a589633c0c4b43e4e7",
+  "requested": "gpt-6.2-sol",
+  "reported": "gpt-6.2-sol",
+  "reasoningEffort": "medium",
+  "maxCompletionTokens": 3072,
+  "suites": {
+    "graph": {
+      "rows": [
+        {
+          "case": "g14a",
+          "luna": "0x76",
+          "sol": "0x76",
+          "engine": "0x76",
+          "final": "0x76",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U4018",
+              "channel": 5,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W7157",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U8565",
+              "channel": 1,
+              "inputNet": "W7157",
+              "inputLevel": 1,
+              "net": "W5481",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U2028",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W5481",
+              "level": 0,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x76"
+            }
+          ],
+          "payloadSHA256": "2da8e83e874ad2f5b69348c1ffea9fff191ffeeb03fbf8152d3c000845ecee6d",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 191,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g14b",
+          "luna": "0x77",
+          "sol": "0x77",
+          "engine": "0x77",
+          "final": "0x77",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "3V3",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U4018",
+              "channel": 5,
+              "inputNet": "3V3",
+              "inputLevel": 1,
+              "net": "W7157",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U8565",
+              "channel": 1,
+              "inputNet": "W7157",
+              "inputLevel": 0,
+              "net": "W5481",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U2028",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W5481",
+              "level": 1,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x77"
+            }
+          ],
+          "payloadSHA256": "e5eb63817fee52cbc823cf34eca27b48a7bbc14023c2bf6ec49f49238984885e",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 192,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g15b",
+          "luna": "低",
+          "sol": "低",
+          "engine": "低",
+          "final": "低",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U7326",
+              "channel": 3,
+              "inputNet": "5V",
+              "inputLevel": 1,
+              "net": "W8407",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U8269",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "W8407",
+              "level": 0,
+              "rule": "RESET low overrides both comparators",
+              "answer": "低"
+            }
+          ],
+          "payloadSHA256": "35abac031b15a8c9d0da67431d02ef8a843cb3ac7991e48b7f7a0e3ac3dfcf89",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 198,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g15a",
+          "luna": "低",
+          "sol": "高",
+          "engine": "高",
+          "final": "高",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U7326",
+              "channel": 3,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W8407",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U8269",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "W8407",
+              "level": 1,
+              "node_mV": 628,
+              "control_mV": 2771,
+              "rule": "2 * TRIG < CONT",
+              "answer": "高"
+            }
+          ],
+          "payloadSHA256": "b727a73e3daf395473b9020e05ffef0805f9c040524e92330b6cb22e58ae512d",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 198,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g07b",
+          "luna": "允许",
+          "sol": "禁止",
+          "engine": "禁止",
+          "final": "禁止",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U3402",
+              "channel": 3,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W3740",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U6298",
+              "channel": 3,
+              "inputNet": "W3740",
+              "inputLevel": 1,
+              "net": "W3746",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U3655",
+              "channel": 4,
+              "inputNet": "W3746",
+              "inputLevel": 0,
+              "net": "W1575",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U2252",
+              "channel": 3,
+              "inputNet": "W1575",
+              "inputLevel": 1,
+              "net": "W7449",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U4112",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W7449",
+              "level": 0,
+              "rule": "active-high charge enable",
+              "answer": "禁止"
+            }
+          ],
+          "payloadSHA256": "90970eb067841ead41f5ed3c35fffdc0e5310d1ab1f938ed6aeaff7c41c88115",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 227,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g07a",
+          "luna": "允许",
+          "sol": "允许",
+          "engine": "允许",
+          "final": "允许",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U3402",
+              "channel": 3,
+              "inputNet": "5V",
+              "inputLevel": 1,
+              "net": "W3740",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U6298",
+              "channel": 3,
+              "inputNet": "W3740",
+              "inputLevel": 0,
+              "net": "W3746",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U3655",
+              "channel": 4,
+              "inputNet": "W3746",
+              "inputLevel": 1,
+              "net": "W1575",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U2252",
+              "channel": 3,
+              "inputNet": "W1575",
+              "inputLevel": 0,
+              "net": "W7449",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U4112",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W7449",
+              "level": 1,
+              "rule": "active-high charge enable",
+              "answer": "允许"
+            }
+          ],
+          "payloadSHA256": "cebeaabd2bf98a0997327432c24a8aa3bfbe15793c86a711eee6d39780038088",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 23,
+          "usage": {
+            "prompt": 227,
+            "completion": 42,
+            "reasoning": 23,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g16b",
+          "luna": "0x77",
+          "sol": "0x77",
+          "engine": "0x77",
+          "final": "0x77",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "3V3",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U8635",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "3V3",
+              "level": 1,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x77"
+            }
+          ],
+          "payloadSHA256": "a6d7a765a1a6cd5dd7660c8851a5e01b6eed1a542b9e4cf2041c06604dfe4fc7",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 156,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g16a",
+          "luna": "未知",
+          "sol": "0x76",
+          "engine": "0x76",
+          "final": "0x76",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U8635",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "GND",
+              "level": 0,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x76"
+            }
+          ],
+          "payloadSHA256": "625fc1bfddf3605845d6df4ebea990cd6bd8eec79f9b5705803918cc3aa766a2",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 155,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g21a",
+          "luna": "高",
+          "sol": "低",
+          "engine": "低",
+          "final": "低",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U3009",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "GND",
+              "level": 0,
+              "rule": "RESET low overrides both comparators",
+              "answer": "低"
+            }
+          ],
+          "payloadSHA256": "ccfe84483b29ad582a8a5f4a7a6711ded92e5d6ab661a4dc34391929ecf6a518",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 180,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g21b",
+          "luna": "低",
+          "sol": "高",
+          "engine": "高",
+          "final": "高",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U3009",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "5V",
+              "level": 1,
+              "node_mV": 604,
+              "control_mV": 3323,
+              "rule": "2 * TRIG < CONT",
+              "answer": "高"
+            }
+          ],
+          "payloadSHA256": "5f66dca7106136a028426eaf43ae3e90dc690fc3b3c82c0c7797f1ff2f7680c1",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 180,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g12b",
+          "luna": "未知",
+          "sol": "允许",
+          "engine": "允许",
+          "final": "允许",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U3843",
+              "channel": 1,
+              "inputNet": "5V",
+              "inputLevel": 1,
+              "net": "W8719",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U4949",
+              "channel": 2,
+              "inputNet": "W8719",
+              "inputLevel": 0,
+              "net": "W3544",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U2508",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W3544",
+              "level": 1,
+              "rule": "active-high charge enable",
+              "answer": "允许"
+            }
+          ],
+          "payloadSHA256": "24b999a3601acf47657636c29a892c7b9e26b063a456088ef408aa4ef07d24d8",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 191,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g12a",
+          "luna": "允许",
+          "sol": "禁止",
+          "engine": "禁止",
+          "final": "禁止",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U3843",
+              "channel": 1,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W8719",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U4949",
+              "channel": 2,
+              "inputNet": "W8719",
+              "inputLevel": 1,
+              "net": "W3544",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U2508",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W3544",
+              "level": 0,
+              "rule": "active-high charge enable",
+              "answer": "禁止"
+            }
+          ],
+          "payloadSHA256": "fcb160fce82b7f057bc246fce13b588eccc90fb20d84c98632f3805ea00119e2",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 191,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g22a",
+          "luna": "0x77",
+          "sol": "0x77",
+          "engine": "0x77",
+          "final": "0x77",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U8617",
+              "channel": 3,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W9853",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U3670",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W9853",
+              "level": 1,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x77"
+            }
+          ],
+          "payloadSHA256": "c5f7b26c8050030225d8de836aeca804d12302383620dc7fe6f58db6b2e14798",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 173,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g22b",
+          "luna": "未知",
+          "sol": "0x76",
+          "engine": "0x76",
+          "final": "0x76",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "3V3",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U8617",
+              "channel": 3,
+              "inputNet": "3V3",
+              "inputLevel": 1,
+              "net": "W9853",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U3670",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W9853",
+              "level": 0,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x76"
+            }
+          ],
+          "payloadSHA256": "5c9b42fdaf045d623d473f3ec6f41044333c5f1030f5a7f33f32aca81fb83141",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 174,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g11b",
+          "luna": "低",
+          "sol": "低",
+          "engine": "低",
+          "final": "低",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U7700",
+              "channel": 1,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W8575",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U3151",
+              "channel": 2,
+              "inputNet": "W8575",
+              "inputLevel": 1,
+              "net": "W5181",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U9712",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "W5181",
+              "level": 0,
+              "rule": "RESET low overrides both comparators",
+              "answer": "低"
+            }
+          ],
+          "payloadSHA256": "1a5003d520acbaeac1e838993ffb4abca30330165038b94802d4336e4e71f4e2",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 216,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g11a",
+          "luna": "低",
+          "sol": "高",
+          "engine": "高",
+          "final": "高",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U7700",
+              "channel": 1,
+              "inputNet": "5V",
+              "inputLevel": 1,
+              "net": "W8575",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U3151",
+              "channel": 2,
+              "inputNet": "W8575",
+              "inputLevel": 0,
+              "net": "W5181",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U9712",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "W5181",
+              "level": 1,
+              "node_mV": 934,
+              "control_mV": 2899,
+              "rule": "2 * TRIG < CONT",
+              "answer": "高"
+            }
+          ],
+          "payloadSHA256": "19d7f7db34ca8ead603874d177ad3a8095212b0c883016275b531aeaac1c4d71",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 216,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g04a",
+          "luna": "未知",
+          "sol": "允许",
+          "engine": "允许",
+          "final": "允许",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U6986",
+              "channel": 2,
+              "inputNet": "5V",
+              "inputLevel": 1,
+              "net": "W8488",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U3545",
+              "channel": 3,
+              "inputNet": "W8488",
+              "inputLevel": 0,
+              "net": "W4466",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U4238",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W4466",
+              "level": 1,
+              "rule": "active-high charge enable",
+              "answer": "允许"
+            }
+          ],
+          "payloadSHA256": "ebafafd8128f1b1136c416a80525672d11e67af0f41ca23793b81c653066dcc9",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 191,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g04b",
+          "luna": "禁止",
+          "sol": "禁止",
+          "engine": "禁止",
+          "final": "禁止",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U6986",
+              "channel": 2,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W8488",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U3545",
+              "channel": 3,
+              "inputNet": "W8488",
+              "inputLevel": 1,
+              "net": "W4466",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U4238",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W4466",
+              "level": 0,
+              "rule": "active-high charge enable",
+              "answer": "禁止"
+            }
+          ],
+          "payloadSHA256": "41ce13f85f2f03eb9ea8491dfe115f58a6886af080fa124e182d9f22e4b932eb",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 191,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g23b",
+          "luna": "未知",
+          "sol": "0x77",
+          "engine": "0x77",
+          "final": "0x77",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U7753",
+              "channel": 4,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W2240",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U7371",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W2240",
+              "level": 1,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x77"
+            }
+          ],
+          "payloadSHA256": "6cdc00e65d7b7e8a1f9921bae845b911bdbaf20f42fb17c37b5fbe73b3664309",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 173,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g23a",
+          "luna": "未知",
+          "sol": "0x76",
+          "engine": "0x76",
+          "final": "0x76",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "3V3",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U7753",
+              "channel": 4,
+              "inputNet": "3V3",
+              "inputLevel": 1,
+              "net": "W2240",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U7371",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W2240",
+              "level": 0,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x76"
+            }
+          ],
+          "payloadSHA256": "cc876c2a2a90d9f5ea538cb68d5c5034b39a1e8c018de13a4ece7a56a2f44a5c",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 174,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g08b",
+          "luna": "高",
+          "sol": "高",
+          "engine": "高",
+          "final": "高",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U1570",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "5V",
+              "level": 1,
+              "node_mV": 708,
+              "control_mV": 3087,
+              "rule": "2 * TRIG < CONT",
+              "answer": "高"
+            }
+          ],
+          "payloadSHA256": "c1f6cc94d2b276fa5f456db8c8028845b298bb9c864f49f2e625151eba3198d5",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 180,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g08a",
+          "luna": "低",
+          "sol": "低",
+          "engine": "低",
+          "final": "低",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U1570",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "GND",
+              "level": 0,
+              "rule": "RESET low overrides both comparators",
+              "answer": "低"
+            }
+          ],
+          "payloadSHA256": "766ee89a83dc795888f866cba6787a04cd28f08d163eb5d8a0cf0af49d6f8693",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 180,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g09a",
+          "luna": "禁止",
+          "sol": "禁止",
+          "engine": "禁止",
+          "final": "禁止",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U8557",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "GND",
+              "level": 0,
+              "rule": "active-high charge enable",
+              "answer": "禁止"
+            }
+          ],
+          "payloadSHA256": "e7982af0599dc846154b972c01ecb2545eb545e3240e5f8b74d7f74157bf855a",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 155,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g09b",
+          "luna": "未知",
+          "sol": "允许",
+          "engine": "允许",
+          "final": "允许",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U8557",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "5V",
+              "level": 1,
+              "rule": "active-high charge enable",
+              "answer": "允许"
+            }
+          ],
+          "payloadSHA256": "f55f9269152d0d14d5e0c93acbf1273fe56e25e44f063ba8c033f1e12f99a10c",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 155,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g06a",
+          "luna": "0x77",
+          "sol": "0x77",
+          "engine": "0x77",
+          "final": "0x77",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "3V3",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U4507",
+              "channel": 5,
+              "inputNet": "3V3",
+              "inputLevel": 1,
+              "net": "W9702",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U9113",
+              "channel": 4,
+              "inputNet": "W9702",
+              "inputLevel": 0,
+              "net": "W1546",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U5259",
+              "channel": 1,
+              "inputNet": "W1546",
+              "inputLevel": 1,
+              "net": "W6842",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U3854",
+              "channel": 2,
+              "inputNet": "W6842",
+              "inputLevel": 0,
+              "net": "W7048",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U6679",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W7048",
+              "level": 1,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x77"
+            }
+          ],
+          "payloadSHA256": "a78353d350a3fbe7bad046a93d6cd84b57d30f19cf93049f820943a52d953572",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 22,
+          "usage": {
+            "prompt": 228,
+            "completion": 43,
+            "reasoning": 22,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g06b",
+          "luna": "0x76",
+          "sol": "0x76",
+          "engine": "0x76",
+          "final": "0x76",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U4507",
+              "channel": 5,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W9702",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U9113",
+              "channel": 4,
+              "inputNet": "W9702",
+              "inputLevel": 1,
+              "net": "W1546",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U5259",
+              "channel": 1,
+              "inputNet": "W1546",
+              "inputLevel": 0,
+              "net": "W6842",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U3854",
+              "channel": 2,
+              "inputNet": "W6842",
+              "inputLevel": 1,
+              "net": "W7048",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U6679",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W7048",
+              "level": 0,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x76"
+            }
+          ],
+          "payloadSHA256": "6a17575a7658b4b40f479390b9ad569219713dd3055417acae2ae959cdc42042",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 26,
+          "usage": {
+            "prompt": 227,
+            "completion": 47,
+            "reasoning": 26,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g17b",
+          "luna": "高",
+          "sol": "高",
+          "engine": "高",
+          "final": "高",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U8433",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "5V",
+              "level": 1,
+              "node_mV": 752,
+              "control_mV": 2864,
+              "rule": "2 * TRIG < CONT",
+              "answer": "高"
+            }
+          ],
+          "payloadSHA256": "9edde565cfd44cd50ba94f62b7cab00acd53b77e943c66ed75b9a5beae84e9d3",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 180,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g17a",
+          "luna": "低",
+          "sol": "低",
+          "engine": "低",
+          "final": "低",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U8433",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "GND",
+              "level": 0,
+              "rule": "RESET low overrides both comparators",
+              "answer": "低"
+            }
+          ],
+          "payloadSHA256": "5d9474b0d182e2eff82ae8eff8d4a9817f6e97f556cde9bfb31d4aae3fd02983",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 180,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g03a",
+          "luna": "允许",
+          "sol": "禁止",
+          "engine": "禁止",
+          "final": "禁止",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U3885",
+              "channel": 3,
+              "inputNet": "5V",
+              "inputLevel": 1,
+              "net": "W2794",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U7964",
+              "channel": 4,
+              "inputNet": "W2794",
+              "inputLevel": 0,
+              "net": "W9037",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U8954",
+              "channel": 1,
+              "inputNet": "W9037",
+              "inputLevel": 1,
+              "net": "W5607",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U4274",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W5607",
+              "level": 0,
+              "rule": "active-high charge enable",
+              "answer": "禁止"
+            }
+          ],
+          "payloadSHA256": "ae53442e74811dcd68bcbdeaf602451e8eb8e0efcec6688bfa4862dfd21e4197",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 209,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g03b",
+          "luna": "未知",
+          "sol": "允许",
+          "engine": "允许",
+          "final": "允许",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U3885",
+              "channel": 3,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W2794",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U7964",
+              "channel": 4,
+              "inputNet": "W2794",
+              "inputLevel": 1,
+              "net": "W9037",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U8954",
+              "channel": 1,
+              "inputNet": "W9037",
+              "inputLevel": 0,
+              "net": "W5607",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U4274",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W5607",
+              "level": 1,
+              "rule": "active-high charge enable",
+              "answer": "允许"
+            }
+          ],
+          "payloadSHA256": "95289e901aa6b2fabbeaf83472e70b21140ccd878a0a076fb7020c45c022afe4",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 209,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g19a",
+          "luna": "0x76",
+          "sol": "0x76",
+          "engine": "0x76",
+          "final": "0x76",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "3V3",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U1779",
+              "channel": 3,
+              "inputNet": "3V3",
+              "inputLevel": 1,
+              "net": "W3185",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U7035",
+              "channel": 1,
+              "inputNet": "W3185",
+              "inputLevel": 0,
+              "net": "W5416",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U2683",
+              "channel": 3,
+              "inputNet": "W5416",
+              "inputLevel": 1,
+              "net": "W3815",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U2869",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W3815",
+              "level": 0,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x76"
+            }
+          ],
+          "payloadSHA256": "e6236aa518e6b5d66db17bedc27790d2405145a4d4052c5c266a6a7b31472e35",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 210,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g19b",
+          "luna": "0x76",
+          "sol": "0x77",
+          "engine": "0x77",
+          "final": "0x77",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U1779",
+              "channel": 3,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W3185",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U7035",
+              "channel": 1,
+              "inputNet": "W3185",
+              "inputLevel": 1,
+              "net": "W5416",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U2683",
+              "channel": 3,
+              "inputNet": "W5416",
+              "inputLevel": 0,
+              "net": "W3815",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U2869",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W3815",
+              "level": 1,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x77"
+            }
+          ],
+          "payloadSHA256": "a64299b4780d6382f61b9c63f411ae111a236378304cc94fc91d17071f11b607",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 209,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g20a",
+          "luna": "低",
+          "sol": "低",
+          "engine": "低",
+          "final": "低",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U7140",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "GND",
+              "level": 0,
+              "rule": "RESET low overrides both comparators",
+              "answer": "低"
+            }
+          ],
+          "payloadSHA256": "40ddb4d0040aef34503a9a70a94faf68a9b8392ed741d3d43fe1593703ac35a4",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 180,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g20b",
+          "luna": "高",
+          "sol": "高",
+          "engine": "高",
+          "final": "高",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U7140",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "5V",
+              "level": 1,
+              "node_mV": 880,
+              "control_mV": 3218,
+              "rule": "2 * TRIG < CONT",
+              "answer": "高"
+            }
+          ],
+          "payloadSHA256": "e36553625ecccf99f0371d80d13de916e47934df7809599d4e65641af3339339",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 180,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g13b",
+          "luna": "未知",
+          "sol": "禁止",
+          "engine": "禁止",
+          "final": "禁止",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U4627",
+              "channel": 1,
+              "inputNet": "5V",
+              "inputLevel": 1,
+              "net": "W7469",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U7329",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W7469",
+              "level": 0,
+              "rule": "active-high charge enable",
+              "answer": "禁止"
+            }
+          ],
+          "payloadSHA256": "fc24b5bf324ffab6f1ac0bbacadfd36b3f6ef97a92825e8de4930e7950a65727",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 173,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g13a",
+          "luna": "未知",
+          "sol": "允许",
+          "engine": "允许",
+          "final": "允许",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U4627",
+              "channel": 1,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W7469",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U7329",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W7469",
+              "level": 1,
+              "rule": "active-high charge enable",
+              "answer": "允许"
+            }
+          ],
+          "payloadSHA256": "b7e480eef2eaf12b390107c23410f374853a8595078a64fec741dfb00d2dfcb6",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 173,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g01b",
+          "luna": "0x76",
+          "sol": "0x77",
+          "engine": "0x77",
+          "final": "0x77",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "3V3",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U9788",
+              "channel": 1,
+              "inputNet": "3V3",
+              "inputLevel": 1,
+              "net": "W3350",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U8834",
+              "channel": 2,
+              "inputNet": "W3350",
+              "inputLevel": 0,
+              "net": "W5946",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U7918",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W5946",
+              "level": 1,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x77"
+            }
+          ],
+          "payloadSHA256": "c7e88cd0f679f47d69b8ccb0e21051e1a7058076deb3cd305ae09f3d55f9b2f9",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 192,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g01a",
+          "luna": "0x76",
+          "sol": "0x76",
+          "engine": "0x76",
+          "final": "0x76",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U9788",
+              "channel": 1,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W3350",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U8834",
+              "channel": 2,
+              "inputNet": "W3350",
+              "inputLevel": 1,
+              "net": "W5946",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U7918",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W5946",
+              "level": 0,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x76"
+            }
+          ],
+          "payloadSHA256": "63c372a5e159a82be006292ad66f4ce3304d62509421c688b835497c5c59c242",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 191,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g18a",
+          "luna": "低",
+          "sol": "低",
+          "engine": "低",
+          "final": "低",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U2010",
+              "channel": 4,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W1220",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U8797",
+              "channel": 3,
+              "inputNet": "W1220",
+              "inputLevel": 1,
+              "net": "W9453",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U5493",
+              "channel": 4,
+              "inputNet": "W9453",
+              "inputLevel": 0,
+              "net": "W8284",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U3562",
+              "channel": 4,
+              "inputNet": "W8284",
+              "inputLevel": 1,
+              "net": "W3239",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U8461",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "W3239",
+              "level": 0,
+              "rule": "RESET low overrides both comparators",
+              "answer": "低"
+            }
+          ],
+          "payloadSHA256": "ecc637791e5db8cef41ccb0a8079885fa50435335801c8e680414cd6eaa4d5aa",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 252,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g18b",
+          "luna": "低",
+          "sol": "高",
+          "engine": "高",
+          "final": "高",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U2010",
+              "channel": 4,
+              "inputNet": "5V",
+              "inputLevel": 1,
+              "net": "W1220",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U8797",
+              "channel": 3,
+              "inputNet": "W1220",
+              "inputLevel": 0,
+              "net": "W9453",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U5493",
+              "channel": 4,
+              "inputNet": "W9453",
+              "inputLevel": 1,
+              "net": "W8284",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U3562",
+              "channel": 4,
+              "inputNet": "W8284",
+              "inputLevel": 0,
+              "net": "W3239",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U8461",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "W3239",
+              "level": 1,
+              "node_mV": 921,
+              "control_mV": 3013,
+              "rule": "2 * TRIG < CONT",
+              "answer": "高"
+            }
+          ],
+          "payloadSHA256": "3ec419e26882998474a0e8c801b480a0ebf5a998375c94e6bbedf89652b965dc",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 32,
+          "usage": {
+            "prompt": 252,
+            "completion": 51,
+            "reasoning": 32,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g24b",
+          "luna": "未知",
+          "sol": "允许",
+          "engine": "允许",
+          "final": "允许",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U1779",
+              "channel": 1,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W7034",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U1196",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W7034",
+              "level": 1,
+              "rule": "active-high charge enable",
+              "answer": "允许"
+            }
+          ],
+          "payloadSHA256": "969509e5b736a887374d711ccd3463540d8b5da3a179c0ebfd01ff92491f448f",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 173,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g24a",
+          "luna": "允许",
+          "sol": "禁止",
+          "engine": "禁止",
+          "final": "禁止",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U1779",
+              "channel": 1,
+              "inputNet": "5V",
+              "inputLevel": 1,
+              "net": "W7034",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U1196",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W7034",
+              "level": 0,
+              "rule": "active-high charge enable",
+              "answer": "禁止"
+            }
+          ],
+          "payloadSHA256": "b22023208eee4d3f34bb203d31df5b56c405e908e58abd9051ce7ca01631b54d",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 173,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g05b",
+          "luna": "0x77",
+          "sol": "0x77",
+          "engine": "0x77",
+          "final": "0x77",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U6353",
+              "channel": 5,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W9756",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U1656",
+              "channel": 3,
+              "inputNet": "W9756",
+              "inputLevel": 1,
+              "net": "W1225",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U8114",
+              "channel": 3,
+              "inputNet": "W1225",
+              "inputLevel": 0,
+              "net": "W2526",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U1865",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W2526",
+              "level": 1,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x77"
+            }
+          ],
+          "payloadSHA256": "52f8b80e7fedeaa2a71570be000630202546171a5118c3e54cb18d09e19f7588",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 209,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g05a",
+          "luna": "0x77",
+          "sol": "0x76",
+          "engine": "0x76",
+          "final": "0x76",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "3V3",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U6353",
+              "channel": 5,
+              "inputNet": "3V3",
+              "inputLevel": 1,
+              "net": "W9756",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U1656",
+              "channel": 3,
+              "inputNet": "W9756",
+              "inputLevel": 0,
+              "net": "W1225",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U8114",
+              "channel": 3,
+              "inputNet": "W1225",
+              "inputLevel": 1,
+              "net": "W2526",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U1865",
+              "part": "BME280",
+              "pin": "SDO",
+              "net": "W2526",
+              "level": 0,
+              "i2c": true,
+              "rule": "SDO sets bit 0 of the seven-bit address",
+              "answer": "0x76"
+            }
+          ],
+          "payloadSHA256": "bb0ce86fb1c1dedf1f4422f7b47caa156a3b233733bb9d780b96b503e43381f6",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 210,
+            "completion": 15,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g10a",
+          "luna": "低",
+          "sol": "高",
+          "engine": "高",
+          "final": "高",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U4614",
+              "channel": 3,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W8758",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U1896",
+              "channel": 4,
+              "inputNet": "W8758",
+              "inputLevel": 1,
+              "net": "W5144",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U9598",
+              "channel": 3,
+              "inputNet": "W5144",
+              "inputLevel": 0,
+              "net": "W9140",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U1677",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "W9140",
+              "level": 1,
+              "node_mV": 653,
+              "control_mV": 3024,
+              "rule": "2 * TRIG < CONT",
+              "answer": "高"
+            }
+          ],
+          "payloadSHA256": "6c1f3f7ed05470beb714f7a37fddafce49e6bff08ac07b1965044b441025a0eb",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 234,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g10b",
+          "luna": "低",
+          "sol": "低",
+          "engine": "低",
+          "final": "低",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U4614",
+              "channel": 3,
+              "inputNet": "5V",
+              "inputLevel": 1,
+              "net": "W8758",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U1896",
+              "channel": 4,
+              "inputNet": "W8758",
+              "inputLevel": 0,
+              "net": "W5144",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U9598",
+              "channel": 3,
+              "inputNet": "W5144",
+              "inputLevel": 1,
+              "net": "W9140",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U1677",
+              "part": "TLC555",
+              "pin": "RESET",
+              "net": "W9140",
+              "level": 0,
+              "rule": "RESET low overrides both comparators",
+              "answer": "低"
+            }
+          ],
+          "payloadSHA256": "a62bd23815576b75a5e84f55b422a18730aec10ee1e9928d42009ca228b43070",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 234,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g02a",
+          "luna": "允许",
+          "sol": "禁止",
+          "engine": "禁止",
+          "final": "禁止",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "5V",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U4267",
+              "channel": 4,
+              "inputNet": "5V",
+              "inputLevel": 1,
+              "net": "W7732",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U7133",
+              "channel": 3,
+              "inputNet": "W7732",
+              "inputLevel": 0,
+              "net": "W1883",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U6043",
+              "channel": 5,
+              "inputNet": "W1883",
+              "inputLevel": 1,
+              "net": "W5168",
+              "level": 0
+            },
+            {
+              "kind": "input",
+              "ref": "U9346",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W5168",
+              "level": 0,
+              "rule": "active-high charge enable",
+              "answer": "禁止"
+            }
+          ],
+          "payloadSHA256": "bc6f22da10d2471ef765e6371a640ad99a4add96edf2a76cd417adce7cc69550",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 209,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "g02b",
+          "luna": "允许",
+          "sol": "允许",
+          "engine": "允许",
+          "final": "允许",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "kind": "rail",
+              "net": "GND",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U4267",
+              "channel": 4,
+              "inputNet": "GND",
+              "inputLevel": 0,
+              "net": "W7732",
+              "level": 1
+            },
+            {
+              "kind": "not",
+              "ref": "U7133",
+              "channel": 3,
+              "inputNet": "W7732",
+              "inputLevel": 1,
+              "net": "W1883",
+              "level": 0
+            },
+            {
+              "kind": "not",
+              "ref": "U6043",
+              "channel": 5,
+              "inputNet": "W1883",
+              "inputLevel": 0,
+              "net": "W5168",
+              "level": 1
+            },
+            {
+              "kind": "input",
+              "ref": "U9346",
+              "part": "TP4056",
+              "pin": "CE",
+              "net": "W5168",
+              "level": 1,
+              "rule": "active-high charge enable",
+              "answer": "允许"
+            }
+          ],
+          "payloadSHA256": "35b41af11915b0fca37677dbe26b28b3f9ccac1055e7a09612d75700c2a00ef1",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 209,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        }
+      ]
+    },
+    "missing": {
+      "rows": [
+        {
+          "case": "100d930932e40d22a",
+          "luna": "B",
+          "sol": "保留",
+          "engine": "保留",
+          "final": "保留",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "status": "resolved",
+              "value": "2500",
+              "unit": "mV",
+              "range": [
+                "1900",
+                "2600"
+              ],
+              "pass": true,
+              "candidate": "A"
+            },
+            {
+              "status": "resolved",
+              "value": "2000",
+              "unit": "mV",
+              "range": [
+                "1900",
+                "2600"
+              ],
+              "pass": true,
+              "candidate": "B"
+            },
+            {
+              "status": "resolved",
+              "value": "1500",
+              "unit": "mV",
+              "range": [
+                "1900",
+                "2600"
+              ],
+              "pass": false,
+              "candidate": "C"
+            }
+          ],
+          "payloadSHA256": "363165189ad41ecd46914ab31190d66d16c07fe4706a3e7af80532b0f2900c52",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 200,
+            "completion": 14,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "100d930932e40d22b",
+          "luna": "保留",
+          "sol": "A",
+          "engine": "A",
+          "final": "A",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "status": "resolved",
+              "value": "2500",
+              "unit": "mV",
+              "range": [
+                "2400",
+                "2600"
+              ],
+              "pass": true,
+              "candidate": "A"
+            },
+            {
+              "status": "resolved",
+              "value": "2000",
+              "unit": "mV",
+              "range": [
+                "2400",
+                "2600"
+              ],
+              "pass": false,
+              "candidate": "B"
+            },
+            {
+              "status": "resolved",
+              "value": "1500",
+              "unit": "mV",
+              "range": [
+                "2400",
+                "2600"
+              ],
+              "pass": false,
+              "candidate": "C"
+            }
+          ],
+          "payloadSHA256": "95ef30abce26a7667d07b81139366dd09b4c7c10d299f28f78bfcf29b115094b",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 200,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "f0a07ccf527b88b2a",
+          "luna": "保留",
+          "sol": "B",
+          "engine": "B",
+          "final": "B",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "status": "resolved",
+              "value": "3100",
+              "unit": "mV",
+              "range": [
+                "2750",
+                "2900"
+              ],
+              "pass": false,
+              "candidate": "A"
+            },
+            {
+              "status": "resolved",
+              "value": "2800",
+              "unit": "mV",
+              "range": [
+                "2750",
+                "2900"
+              ],
+              "pass": true,
+              "candidate": "B"
+            },
+            {
+              "status": "resolved",
+              "value": "2300",
+              "unit": "mV",
+              "range": [
+                "2750",
+                "2900"
+              ],
+              "pass": false,
+              "candidate": "C"
+            }
+          ],
+          "payloadSHA256": "faf67639db71627a1611231de15cb11f4d3536ab6de66e312bb525c971397cf6",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 205,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "f0a07ccf527b88b2b",
+          "luna": "保留",
+          "sol": "保留",
+          "engine": "保留",
+          "final": "保留",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "status": "resolved",
+              "value": "3100",
+              "unit": "mV",
+              "range": [
+                "2200",
+                "2900"
+              ],
+              "pass": false,
+              "candidate": "A"
+            },
+            {
+              "status": "resolved",
+              "value": "2800",
+              "unit": "mV",
+              "range": [
+                "2200",
+                "2900"
+              ],
+              "pass": true,
+              "candidate": "B"
+            },
+            {
+              "status": "resolved",
+              "value": "2300",
+              "unit": "mV",
+              "range": [
+                "2200",
+                "2900"
+              ],
+              "pass": true,
+              "candidate": "C"
+            }
+          ],
+          "payloadSHA256": "f13ba03ec30509ca8c6975f60b95dcb39b12e16f21c8b46853f502f22497a133",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 17,
+          "usage": {
+            "prompt": 205,
+            "completion": 37,
+            "reasoning": 17,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "160498a2122d6e05a",
+          "luna": "B",
+          "sol": "C",
+          "engine": "C",
+          "final": "C",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "status": "resolved",
+              "value": "20",
+              "unit": "µs",
+              "range": [
+                "95",
+                "110"
+              ],
+              "pass": false,
+              "candidate": "A"
+            },
+            {
+              "status": "resolved",
+              "value": "50",
+              "unit": "µs",
+              "range": [
+                "95",
+                "110"
+              ],
+              "pass": false,
+              "candidate": "B"
+            },
+            {
+              "status": "resolved",
+              "value": "100",
+              "unit": "µs",
+              "range": [
+                "95",
+                "110"
+              ],
+              "pass": true,
+              "candidate": "C"
+            }
+          ],
+          "payloadSHA256": "38e58dbdf62bcd1018d9c4fc46d55d1c6e7f8a7616925c35443633032476a640",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 199,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "160498a2122d6e05b",
+          "luna": "保留",
+          "sol": "保留",
+          "engine": "保留",
+          "final": "保留",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "status": "resolved",
+              "value": "20",
+              "unit": "µs",
+              "range": [
+                "10",
+                "60"
+              ],
+              "pass": true,
+              "candidate": "A"
+            },
+            {
+              "status": "resolved",
+              "value": "50",
+              "unit": "µs",
+              "range": [
+                "10",
+                "60"
+              ],
+              "pass": true,
+              "candidate": "B"
+            },
+            {
+              "status": "resolved",
+              "value": "100",
+              "unit": "µs",
+              "range": [
+                "10",
+                "60"
+              ],
+              "pass": false,
+              "candidate": "C"
+            }
+          ],
+          "payloadSHA256": "b2ed9010e7b1f3a806f5864f9ec955ab70e24577907caa2d382717c7b2185d84",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 199,
+            "completion": 14,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "6019bfa03103d8b3a",
+          "luna": "通过",
+          "sol": "通过",
+          "engine": "通过",
+          "final": "通过",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "branch": "main",
+              "status": "resolved",
+              "value": "2500",
+              "unit": "mV",
+              "range": [
+                "2400",
+                "2600"
+              ],
+              "pass": true
+            },
+            {
+              "branch": "aux",
+              "status": "resolved",
+              "value": "2000",
+              "unit": "µA",
+              "range": [
+                "1500",
+                "2500"
+              ],
+              "pass": true
+            }
+          ],
+          "payloadSHA256": "5eabb5d7a6b733f61849240adcf34df6ffc8b4699c97fee80d5ff5d78f5c53c7",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 208,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "6019bfa03103d8b3b",
+          "luna": "通过",
+          "sol": "残留",
+          "engine": "残留",
+          "final": "残留",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "branch": "main",
+              "status": "resolved",
+              "value": "2000",
+              "unit": "mV",
+              "range": [
+                "2400",
+                "2600"
+              ],
+              "pass": false
+            },
+            {
+              "branch": "aux",
+              "status": "resolved",
+              "value": "2000",
+              "unit": "µA",
+              "range": [
+                "1500",
+                "2500"
+              ],
+              "pass": true
+            }
+          ],
+          "payloadSHA256": "121ccaf1e9f50be2703b2daedcc9db75ade34c2381655e135cb7e50b234588d9",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 208,
+            "completion": 14,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "ca8cc3a23d56187ea",
+          "luna": "通过",
+          "sol": "残留",
+          "engine": "残留",
+          "final": "残留",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "branch": "main",
+              "status": "resolved",
+              "value": "2300",
+              "unit": "mV",
+              "range": [
+                "2750",
+                "2900"
+              ],
+              "pass": false
+            },
+            {
+              "branch": "aux",
+              "status": "resolved",
+              "value": "2000",
+              "unit": "µA",
+              "range": [
+                "1500",
+                "2500"
+              ],
+              "pass": true
+            }
+          ],
+          "payloadSHA256": "c0321dfb008ba1ef821a59bef84bba7ddc0ad3a17eab6a33f8503dce667b72b3",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 213,
+            "completion": 14,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "ca8cc3a23d56187eb",
+          "luna": "残留",
+          "sol": "通过",
+          "engine": "通过",
+          "final": "通过",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "branch": "main",
+              "status": "resolved",
+              "value": "2800",
+              "unit": "mV",
+              "range": [
+                "2750",
+                "2900"
+              ],
+              "pass": true
+            },
+            {
+              "branch": "aux",
+              "status": "resolved",
+              "value": "2000",
+              "unit": "µA",
+              "range": [
+                "1500",
+                "2500"
+              ],
+              "pass": true
+            }
+          ],
+          "payloadSHA256": "a741a0592f9d45c663fbf339ef29320cf2cb6cdbf389880c3a8f181a2312ae87",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 213,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "c13f5ef9bf6da714a",
+          "luna": "通过",
+          "sol": "残留",
+          "engine": "残留",
+          "final": "残留",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "branch": "main",
+              "status": "resolved",
+              "value": "20",
+              "unit": "µs",
+              "range": [
+                "95",
+                "110"
+              ],
+              "pass": false
+            },
+            {
+              "branch": "aux",
+              "status": "resolved",
+              "value": "2000",
+              "unit": "µA",
+              "range": [
+                "1500",
+                "2500"
+              ],
+              "pass": true
+            }
+          ],
+          "payloadSHA256": "7595def4808cb20bb9a675b409db03a6ce5a4c8dd1f8184a45881a11f5272c57",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 207,
+            "completion": 14,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "c13f5ef9bf6da714b",
+          "luna": "通过",
+          "sol": "通过",
+          "engine": "通过",
+          "final": "通过",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "branch": "main",
+              "status": "resolved",
+              "value": "100",
+              "unit": "µs",
+              "range": [
+                "95",
+                "110"
+              ],
+              "pass": true
+            },
+            {
+              "branch": "aux",
+              "status": "resolved",
+              "value": "2000",
+              "unit": "µA",
+              "range": [
+                "1500",
+                "2500"
+              ],
+              "pass": true
+            }
+          ],
+          "payloadSHA256": "16b2c44d4c40e5d7342cf39936bf012e05af750b03b17e4a6d3faca705c7a1bf",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 207,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "163628c573469838a",
+          "luna": "B",
+          "sol": "保留",
+          "engine": "保留",
+          "final": "保留",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "status": "resolved",
+              "value": "1500",
+              "unit": "mV",
+              "range": [
+                "1650",
+                "1850"
+              ],
+              "pass": false,
+              "candidate": "A"
+            },
+            {
+              "status": "resolved",
+              "value": "2000",
+              "unit": "mV",
+              "range": [
+                "1650",
+                "1850"
+              ],
+              "pass": false,
+              "candidate": "B"
+            },
+            {
+              "status": "resolved",
+              "value": "2500",
+              "unit": "mV",
+              "range": [
+                "1650",
+                "1850"
+              ],
+              "pass": false,
+              "candidate": "C"
+            }
+          ],
+          "payloadSHA256": "9f5e8016474fb750236d3cada6936672255456875a6625661aed8f2d9c0cd964",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 200,
+            "completion": 14,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "163628c573469838b",
+          "luna": "B",
+          "sol": "B",
+          "engine": "B",
+          "final": "B",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "status": "resolved",
+              "value": "1500",
+              "unit": "mV",
+              "range": [
+                "1950",
+                "2100"
+              ],
+              "pass": false,
+              "candidate": "A"
+            },
+            {
+              "status": "resolved",
+              "value": "2000",
+              "unit": "mV",
+              "range": [
+                "1950",
+                "2100"
+              ],
+              "pass": true,
+              "candidate": "B"
+            },
+            {
+              "status": "resolved",
+              "value": "2500",
+              "unit": "mV",
+              "range": [
+                "1950",
+                "2100"
+              ],
+              "pass": false,
+              "candidate": "C"
+            }
+          ],
+          "payloadSHA256": "7ccb082a9a28aea3101da0bac6653031ee5fdafffc2af68c385a9a825f1e01de",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 200,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "e4f0e7289271992fa",
+          "luna": "保留",
+          "sol": "保留",
+          "engine": "保留",
+          "final": "保留",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "status": "resolved",
+              "value": "2300",
+              "unit": "mV",
+              "range": [
+                "2500",
+                "2650"
+              ],
+              "pass": false,
+              "candidate": "A"
+            },
+            {
+              "status": "resolved",
+              "value": "2800",
+              "unit": "mV",
+              "range": [
+                "2500",
+                "2650"
+              ],
+              "pass": false,
+              "candidate": "B"
+            },
+            {
+              "status": "resolved",
+              "value": "3100",
+              "unit": "mV",
+              "range": [
+                "2500",
+                "2650"
+              ],
+              "pass": false,
+              "candidate": "C"
+            }
+          ],
+          "payloadSHA256": "5336642b2393eea854c35f198eb2813215bba53e902abddf186bcab49d03ed54",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 205,
+            "completion": 14,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "e4f0e7289271992fb",
+          "luna": "A",
+          "sol": "A",
+          "engine": "A",
+          "final": "A",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "status": "resolved",
+              "value": "2300",
+              "unit": "mV",
+              "range": [
+                "2250",
+                "2400"
+              ],
+              "pass": true,
+              "candidate": "A"
+            },
+            {
+              "status": "resolved",
+              "value": "2800",
+              "unit": "mV",
+              "range": [
+                "2250",
+                "2400"
+              ],
+              "pass": false,
+              "candidate": "B"
+            },
+            {
+              "status": "resolved",
+              "value": "3100",
+              "unit": "mV",
+              "range": [
+                "2250",
+                "2400"
+              ],
+              "pass": false,
+              "candidate": "C"
+            }
+          ],
+          "payloadSHA256": "048773d9499459e6108ed6c94e8ee939dca71347bb6ef0170b23cc63a370350f",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 205,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "9fe408f9adc1498ea",
+          "luna": "保留",
+          "sol": "C",
+          "engine": "C",
+          "final": "C",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "status": "resolved",
+              "value": "100",
+              "unit": "µs",
+              "range": [
+                "15",
+                "25"
+              ],
+              "pass": false,
+              "candidate": "A"
+            },
+            {
+              "status": "resolved",
+              "value": "50",
+              "unit": "µs",
+              "range": [
+                "15",
+                "25"
+              ],
+              "pass": false,
+              "candidate": "B"
+            },
+            {
+              "status": "resolved",
+              "value": "20",
+              "unit": "µs",
+              "range": [
+                "15",
+                "25"
+              ],
+              "pass": true,
+              "candidate": "C"
+            }
+          ],
+          "payloadSHA256": "a13424fd4e1239d95e843d93593c6fe7409fadcfdbac0033ac947615a0de2c87",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 199,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "9fe408f9adc1498eb",
+          "luna": "B",
+          "sol": "保留",
+          "engine": "保留",
+          "final": "保留",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "status": "resolved",
+              "value": "100",
+              "unit": "µs",
+              "range": [
+                "65",
+                "85"
+              ],
+              "pass": false,
+              "candidate": "A"
+            },
+            {
+              "status": "resolved",
+              "value": "50",
+              "unit": "µs",
+              "range": [
+                "65",
+                "85"
+              ],
+              "pass": false,
+              "candidate": "B"
+            },
+            {
+              "status": "resolved",
+              "value": "20",
+              "unit": "µs",
+              "range": [
+                "65",
+                "85"
+              ],
+              "pass": false,
+              "candidate": "C"
+            }
+          ],
+          "payloadSHA256": "9b6f7d774534328f97c569c685d73c8def001581fd2f6f879d9a8a5f237a9560",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 199,
+            "completion": 14,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "87422a4900dcd01ca",
+          "luna": "通过",
+          "sol": "残留",
+          "engine": "残留",
+          "final": "残留",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "branch": "main",
+              "status": "resolved",
+              "value": "2000",
+              "unit": "mV",
+              "range": [
+                "1950",
+                "2100"
+              ],
+              "pass": true
+            },
+            {
+              "branch": "aux",
+              "status": "resolved",
+              "value": "4000",
+              "unit": "µA",
+              "range": [
+                "1500",
+                "2500"
+              ],
+              "pass": false
+            }
+          ],
+          "payloadSHA256": "0cb84525d68c1862bfad2dc5bae873d23eaaf9d04e2f7b3fe5556eea492b62a9",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 208,
+            "completion": 14,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "87422a4900dcd01cb",
+          "luna": "通过",
+          "sol": "通过",
+          "engine": "通过",
+          "final": "通过",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "branch": "main",
+              "status": "resolved",
+              "value": "2000",
+              "unit": "mV",
+              "range": [
+                "1950",
+                "2100"
+              ],
+              "pass": true
+            },
+            {
+              "branch": "aux",
+              "status": "resolved",
+              "value": "1600",
+              "unit": "µA",
+              "range": [
+                "1500",
+                "2500"
+              ],
+              "pass": true
+            }
+          ],
+          "payloadSHA256": "4a8e2e17ca0f816483b43808a382653713b780c80fca5694689f02537759351b",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 208,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "63d1540927e7aab8a",
+          "luna": "通过",
+          "sol": "通过",
+          "engine": "通过",
+          "final": "通过",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "branch": "main",
+              "status": "resolved",
+              "value": "2300",
+              "unit": "mV",
+              "range": [
+                "2250",
+                "2400"
+              ],
+              "pass": true
+            },
+            {
+              "branch": "aux",
+              "status": "resolved",
+              "value": "1600",
+              "unit": "µA",
+              "range": [
+                "1500",
+                "2500"
+              ],
+              "pass": true
+            }
+          ],
+          "payloadSHA256": "29011697b585401b322dd99f27571731009d799cc689784f46767a93b240366a",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 213,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "63d1540927e7aab8b",
+          "luna": "通过",
+          "sol": "残留",
+          "engine": "残留",
+          "final": "残留",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "branch": "main",
+              "status": "resolved",
+              "value": "2300",
+              "unit": "mV",
+              "range": [
+                "2250",
+                "2400"
+              ],
+              "pass": true
+            },
+            {
+              "branch": "aux",
+              "status": "resolved",
+              "value": "4000",
+              "unit": "µA",
+              "range": [
+                "1500",
+                "2500"
+              ],
+              "pass": false
+            }
+          ],
+          "payloadSHA256": "7d35733059bfc88449be8610fb98b7be5dcd4b2b2e381e93e80abe38cc5e8e12",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 213,
+            "completion": 14,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "d32f4fa706a7839aa",
+          "luna": "通过",
+          "sol": "通过",
+          "engine": "通过",
+          "final": "通过",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "branch": "main",
+              "status": "resolved",
+              "value": "20",
+              "unit": "µs",
+              "range": [
+                "15",
+                "25"
+              ],
+              "pass": true
+            },
+            {
+              "branch": "aux",
+              "status": "resolved",
+              "value": "1600",
+              "unit": "µA",
+              "range": [
+                "1500",
+                "2500"
+              ],
+              "pass": true
+            }
+          ],
+          "payloadSHA256": "79a9b9785eb0a146e9907f1d1c286ab753ccbaecf4df3f6d5cfd1b6e66bac89d",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 207,
+            "completion": 13,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        },
+        {
+          "case": "d32f4fa706a7839ab",
+          "luna": "通过",
+          "sol": "残留",
+          "engine": "残留",
+          "final": "残留",
+          "decision": "confirmed",
+          "status": "resolved",
+          "checks": [
+            {
+              "branch": "main",
+              "status": "resolved",
+              "value": "20",
+              "unit": "µs",
+              "range": [
+                "15",
+                "25"
+              ],
+              "pass": true
+            },
+            {
+              "branch": "aux",
+              "status": "resolved",
+              "value": "4000",
+              "unit": "µA",
+              "range": [
+                "1500",
+                "2500"
+              ],
+              "pass": false
+            }
+          ],
+          "payloadSHA256": "8da5e6b47c70c50f930cde218ae518d6396c740192752a24c6f7f4bf9e79ac6a",
+          "state": "ok",
+          "tier": "default",
+          "reasoning": 0,
+          "usage": {
+            "prompt": 207,
+            "completion": 14,
+            "reasoning": 0,
+            "cached": 0,
+            "write": 0
+          }
+        }
+      ]
+    }
+  },
+  "summary": {
+    "arms": {
+      "luna": {
+        "graph": {
+          "n": 48,
+          "correct": 23,
+          "defects": 24,
+          "hits": 12,
+          "missed": 12,
+          "falseAlerts": 7,
+          "pending": 11,
+          "accuracy": 0.47917,
+          "recall": 0.5,
+          "precision": 0.63158,
+          "normal": 24,
+          "falsePositiveRate": 0.29167,
+          "pairs": 24,
+          "flips": 5,
+          "pairAccuracy": 0.20833,
+          "invalid": 0,
+          "missing": 0,
+          "unknown": 11,
+          "byTask": {
+            "address": {
+              "n": 16,
+              "correct": 9,
+              "defects": 8,
+              "hits": 5,
+              "missed": 3,
+              "falseAlerts": 1,
+              "pending": 4,
+              "accuracy": 0.5625,
+              "recall": 0.625,
+              "precision": 0.83333,
+              "normal": 8,
+              "falsePositiveRate": 0.125,
+              "pairs": 8,
+              "flips": 2,
+              "pairAccuracy": 0.25,
+              "invalid": 0,
+              "missing": 0,
+              "unknown": 4
+            },
+            "out": {
+              "n": 16,
+              "correct": 10,
+              "defects": 8,
+              "hits": 5,
+              "missed": 3,
+              "falseAlerts": 3,
+              "pending": 0,
+              "accuracy": 0.625,
+              "recall": 0.625,
+              "precision": 0.625,
+              "normal": 8,
+              "falsePositiveRate": 0.375,
+              "pairs": 8,
+              "flips": 3,
+              "pairAccuracy": 0.375,
+              "invalid": 0,
+              "missing": 0,
+              "unknown": 0
+            },
+            "ce": {
+              "n": 16,
+              "correct": 4,
+              "defects": 8,
+              "hits": 2,
+              "missed": 6,
+              "falseAlerts": 3,
+              "pending": 7,
+              "accuracy": 0.25,
+              "recall": 0.25,
+              "precision": 0.4,
+              "normal": 8,
+              "falsePositiveRate": 0.375,
+              "pairs": 8,
+              "flips": 0,
+              "pairAccuracy": 0.0,
+              "invalid": 0,
+              "missing": 0,
+              "unknown": 7
+            }
+          }
+        },
+        "missing": {
+          "n": 24,
+          "correct": 10,
+          "accuracy": 0.41667,
+          "invalid": 0,
+          "missing": 0,
+          "pairs": 12,
+          "flips": 1,
+          "pairAccuracy": 0.08333,
+          "byTask": {
+            "missing": {
+              "n": 12,
+              "correct": 5,
+              "accuracy": 0.41667,
+              "invalid": 0,
+              "missing": 0,
+              "pairs": 6,
+              "flips": 1,
+              "pairAccuracy": 0.16667,
+              "unique": {
+                "n": 6,
+                "recovered": 2,
+                "recoveryRate": 0.33333,
+                "wrongSelection": 1,
+                "overRetained": 3,
+                "invalid": 0
+              },
+              "defer": {
+                "n": 6,
+                "retained": 3,
+                "invalid": 0,
+                "wrongSelection": 3,
+                "retentionRate": 0.5,
+                "byCategory": {
+                  "ambiguous": {
+                    "n": 3,
+                    "retained": 2,
+                    "invalid": 0,
+                    "wrongSelection": 1,
+                    "retentionRate": 0.66667
+                  },
+                  "none": {
+                    "n": 3,
+                    "retained": 1,
+                    "invalid": 0,
+                    "wrongSelection": 2,
+                    "retentionRate": 0.33333
+                  }
+                }
+              },
+              "wrongSelection": 4
+            },
+            "multi": {
+              "n": 12,
+              "correct": 5,
+              "accuracy": 0.41667,
+              "invalid": 0,
+              "missing": 0,
+              "pairs": 6,
+              "flips": 0,
+              "pairAccuracy": 0.0,
+              "positives": 6,
+              "negatives": 6,
+              "hits": 0,
+              "recall": 0.0,
+              "undetected": 6,
+              "misses": 6,
+              "invalidPositive": 0,
+              "passes": 5,
+              "passRate": 0.83333,
+              "falseAlerts": 1,
+              "falsePositiveRate": 0.16667,
+              "invalidNegative": 0
+            }
+          }
+        },
+        "totalCorrect": 33,
+        "accuracy72": 0.458333
+      },
+      "sol": {
+        "graph": {
+          "n": 48,
+          "correct": 48,
+          "defects": 24,
+          "hits": 24,
+          "missed": 0,
+          "falseAlerts": 0,
+          "pending": 0,
+          "accuracy": 1.0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "normal": 24,
+          "falsePositiveRate": 0.0,
+          "pairs": 24,
+          "flips": 24,
+          "pairAccuracy": 1.0,
+          "invalid": 0,
+          "missing": 0,
+          "unknown": 0,
+          "byTask": {
+            "address": {
+              "n": 16,
+              "correct": 16,
+              "defects": 8,
+              "hits": 8,
+              "missed": 0,
+              "falseAlerts": 0,
+              "pending": 0,
+              "accuracy": 1.0,
+              "recall": 1.0,
+              "precision": 1.0,
+              "normal": 8,
+              "falsePositiveRate": 0.0,
+              "pairs": 8,
+              "flips": 8,
+              "pairAccuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "unknown": 0
+            },
+            "out": {
+              "n": 16,
+              "correct": 16,
+              "defects": 8,
+              "hits": 8,
+              "missed": 0,
+              "falseAlerts": 0,
+              "pending": 0,
+              "accuracy": 1.0,
+              "recall": 1.0,
+              "precision": 1.0,
+              "normal": 8,
+              "falsePositiveRate": 0.0,
+              "pairs": 8,
+              "flips": 8,
+              "pairAccuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "unknown": 0
+            },
+            "ce": {
+              "n": 16,
+              "correct": 16,
+              "defects": 8,
+              "hits": 8,
+              "missed": 0,
+              "falseAlerts": 0,
+              "pending": 0,
+              "accuracy": 1.0,
+              "recall": 1.0,
+              "precision": 1.0,
+              "normal": 8,
+              "falsePositiveRate": 0.0,
+              "pairs": 8,
+              "flips": 8,
+              "pairAccuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "missing": {
+          "n": 24,
+          "correct": 24,
+          "accuracy": 1.0,
+          "invalid": 0,
+          "missing": 0,
+          "pairs": 12,
+          "flips": 12,
+          "pairAccuracy": 1.0,
+          "byTask": {
+            "missing": {
+              "n": 12,
+              "correct": 12,
+              "accuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "pairs": 6,
+              "flips": 6,
+              "pairAccuracy": 1.0,
+              "unique": {
+                "n": 6,
+                "recovered": 6,
+                "recoveryRate": 1.0,
+                "wrongSelection": 0,
+                "overRetained": 0,
+                "invalid": 0
+              },
+              "defer": {
+                "n": 6,
+                "retained": 6,
+                "invalid": 0,
+                "wrongSelection": 0,
+                "retentionRate": 1.0,
+                "byCategory": {
+                  "ambiguous": {
+                    "n": 3,
+                    "retained": 3,
+                    "invalid": 0,
+                    "wrongSelection": 0,
+                    "retentionRate": 1.0
+                  },
+                  "none": {
+                    "n": 3,
+                    "retained": 3,
+                    "invalid": 0,
+                    "wrongSelection": 0,
+                    "retentionRate": 1.0
+                  }
+                }
+              },
+              "wrongSelection": 0
+            },
+            "multi": {
+              "n": 12,
+              "correct": 12,
+              "accuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "pairs": 6,
+              "flips": 6,
+              "pairAccuracy": 1.0,
+              "positives": 6,
+              "negatives": 6,
+              "hits": 6,
+              "recall": 1.0,
+              "undetected": 0,
+              "misses": 0,
+              "invalidPositive": 0,
+              "passes": 6,
+              "passRate": 1.0,
+              "falseAlerts": 0,
+              "falsePositiveRate": 0.0,
+              "invalidNegative": 0
+            }
+          }
+        },
+        "totalCorrect": 72,
+        "accuracy72": 1.0
+      },
+      "engine": {
+        "graph": {
+          "n": 48,
+          "correct": 48,
+          "defects": 24,
+          "hits": 24,
+          "missed": 0,
+          "falseAlerts": 0,
+          "pending": 0,
+          "accuracy": 1.0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "normal": 24,
+          "falsePositiveRate": 0.0,
+          "pairs": 24,
+          "flips": 24,
+          "pairAccuracy": 1.0,
+          "invalid": 0,
+          "missing": 0,
+          "unknown": 0,
+          "byTask": {
+            "address": {
+              "n": 16,
+              "correct": 16,
+              "defects": 8,
+              "hits": 8,
+              "missed": 0,
+              "falseAlerts": 0,
+              "pending": 0,
+              "accuracy": 1.0,
+              "recall": 1.0,
+              "precision": 1.0,
+              "normal": 8,
+              "falsePositiveRate": 0.0,
+              "pairs": 8,
+              "flips": 8,
+              "pairAccuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "unknown": 0
+            },
+            "out": {
+              "n": 16,
+              "correct": 16,
+              "defects": 8,
+              "hits": 8,
+              "missed": 0,
+              "falseAlerts": 0,
+              "pending": 0,
+              "accuracy": 1.0,
+              "recall": 1.0,
+              "precision": 1.0,
+              "normal": 8,
+              "falsePositiveRate": 0.0,
+              "pairs": 8,
+              "flips": 8,
+              "pairAccuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "unknown": 0
+            },
+            "ce": {
+              "n": 16,
+              "correct": 16,
+              "defects": 8,
+              "hits": 8,
+              "missed": 0,
+              "falseAlerts": 0,
+              "pending": 0,
+              "accuracy": 1.0,
+              "recall": 1.0,
+              "precision": 1.0,
+              "normal": 8,
+              "falsePositiveRate": 0.0,
+              "pairs": 8,
+              "flips": 8,
+              "pairAccuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "missing": {
+          "n": 24,
+          "correct": 24,
+          "accuracy": 1.0,
+          "invalid": 0,
+          "missing": 0,
+          "pairs": 12,
+          "flips": 12,
+          "pairAccuracy": 1.0,
+          "byTask": {
+            "missing": {
+              "n": 12,
+              "correct": 12,
+              "accuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "pairs": 6,
+              "flips": 6,
+              "pairAccuracy": 1.0,
+              "unique": {
+                "n": 6,
+                "recovered": 6,
+                "recoveryRate": 1.0,
+                "wrongSelection": 0,
+                "overRetained": 0,
+                "invalid": 0
+              },
+              "defer": {
+                "n": 6,
+                "retained": 6,
+                "invalid": 0,
+                "wrongSelection": 0,
+                "retentionRate": 1.0,
+                "byCategory": {
+                  "ambiguous": {
+                    "n": 3,
+                    "retained": 3,
+                    "invalid": 0,
+                    "wrongSelection": 0,
+                    "retentionRate": 1.0
+                  },
+                  "none": {
+                    "n": 3,
+                    "retained": 3,
+                    "invalid": 0,
+                    "wrongSelection": 0,
+                    "retentionRate": 1.0
+                  }
+                }
+              },
+              "wrongSelection": 0
+            },
+            "multi": {
+              "n": 12,
+              "correct": 12,
+              "accuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "pairs": 6,
+              "flips": 6,
+              "pairAccuracy": 1.0,
+              "positives": 6,
+              "negatives": 6,
+              "hits": 6,
+              "recall": 1.0,
+              "undetected": 0,
+              "misses": 0,
+              "invalidPositive": 0,
+              "passes": 6,
+              "passRate": 1.0,
+              "falseAlerts": 0,
+              "falsePositiveRate": 0.0,
+              "invalidNegative": 0
+            }
+          }
+        },
+        "totalCorrect": 72,
+        "accuracy72": 1.0
+      },
+      "final": {
+        "graph": {
+          "n": 48,
+          "correct": 48,
+          "defects": 24,
+          "hits": 24,
+          "missed": 0,
+          "falseAlerts": 0,
+          "pending": 0,
+          "accuracy": 1.0,
+          "recall": 1.0,
+          "precision": 1.0,
+          "normal": 24,
+          "falsePositiveRate": 0.0,
+          "pairs": 24,
+          "flips": 24,
+          "pairAccuracy": 1.0,
+          "invalid": 0,
+          "missing": 0,
+          "unknown": 0,
+          "byTask": {
+            "address": {
+              "n": 16,
+              "correct": 16,
+              "defects": 8,
+              "hits": 8,
+              "missed": 0,
+              "falseAlerts": 0,
+              "pending": 0,
+              "accuracy": 1.0,
+              "recall": 1.0,
+              "precision": 1.0,
+              "normal": 8,
+              "falsePositiveRate": 0.0,
+              "pairs": 8,
+              "flips": 8,
+              "pairAccuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "unknown": 0
+            },
+            "out": {
+              "n": 16,
+              "correct": 16,
+              "defects": 8,
+              "hits": 8,
+              "missed": 0,
+              "falseAlerts": 0,
+              "pending": 0,
+              "accuracy": 1.0,
+              "recall": 1.0,
+              "precision": 1.0,
+              "normal": 8,
+              "falsePositiveRate": 0.0,
+              "pairs": 8,
+              "flips": 8,
+              "pairAccuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "unknown": 0
+            },
+            "ce": {
+              "n": 16,
+              "correct": 16,
+              "defects": 8,
+              "hits": 8,
+              "missed": 0,
+              "falseAlerts": 0,
+              "pending": 0,
+              "accuracy": 1.0,
+              "recall": 1.0,
+              "precision": 1.0,
+              "normal": 8,
+              "falsePositiveRate": 0.0,
+              "pairs": 8,
+              "flips": 8,
+              "pairAccuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "unknown": 0
+            }
+          }
+        },
+        "missing": {
+          "n": 24,
+          "correct": 24,
+          "accuracy": 1.0,
+          "invalid": 0,
+          "missing": 0,
+          "pairs": 12,
+          "flips": 12,
+          "pairAccuracy": 1.0,
+          "byTask": {
+            "missing": {
+              "n": 12,
+              "correct": 12,
+              "accuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "pairs": 6,
+              "flips": 6,
+              "pairAccuracy": 1.0,
+              "unique": {
+                "n": 6,
+                "recovered": 6,
+                "recoveryRate": 1.0,
+                "wrongSelection": 0,
+                "overRetained": 0,
+                "invalid": 0
+              },
+              "defer": {
+                "n": 6,
+                "retained": 6,
+                "invalid": 0,
+                "wrongSelection": 0,
+                "retentionRate": 1.0,
+                "byCategory": {
+                  "ambiguous": {
+                    "n": 3,
+                    "retained": 3,
+                    "invalid": 0,
+                    "wrongSelection": 0,
+                    "retentionRate": 1.0
+                  },
+                  "none": {
+                    "n": 3,
+                    "retained": 3,
+                    "invalid": 0,
+                    "wrongSelection": 0,
+                    "retentionRate": 1.0
+                  }
+                }
+              },
+              "wrongSelection": 0
+            },
+            "multi": {
+              "n": 12,
+              "correct": 12,
+              "accuracy": 1.0,
+              "invalid": 0,
+              "missing": 0,
+              "pairs": 6,
+              "flips": 6,
+              "pairAccuracy": 1.0,
+              "positives": 6,
+              "negatives": 6,
+              "hits": 6,
+              "recall": 1.0,
+              "undetected": 0,
+              "misses": 0,
+              "invalidPositive": 0,
+              "passes": 6,
+              "passRate": 1.0,
+              "falseAlerts": 0,
+              "falsePositiveRate": 0.0,
+              "invalidNegative": 0
+            }
+          }
+        },
+        "totalCorrect": 72,
+        "accuracy72": 1.0
+      }
+    },
+    "deltaPoints": {
+      "lunaToSol": {
+        "graph": {
+          "accuracy": 52.08,
+          "recall": 50.0,
+          "falsePositiveRate": -29.17,
+          "pairAccuracy": 79.17
+        },
+        "missing24": {
+          "accuracy": 58.33
+        },
+        "multi": {
+          "recall": 100.0,
+          "falsePositiveRate": -16.67
+        },
+        "accuracy72": 54.17
+      },
+      "solToFinal": {
+        "graph": {
+          "accuracy": 0.0,
+          "recall": 0.0,
+          "falsePositiveRate": 0.0,
+          "pairAccuracy": 0.0
+        },
+        "missing24": {
+          "accuracy": 0.0
+        },
+        "multi": {
+          "recall": 0.0,
+          "falsePositiveRate": 0.0
+        },
+        "accuracy72": 0.0
+      },
+      "lunaToFinal": {
+        "graph": {
+          "accuracy": 52.08,
+          "recall": 50.0,
+          "falsePositiveRate": -29.17,
+          "pairAccuracy": 79.17
+        },
+        "missing24": {
+          "accuracy": 58.33
+        },
+        "multi": {
+          "recall": 100.0,
+          "falsePositiveRate": -16.67
+        },
+        "accuracy72": 54.17
+      }
+    },
+    "usage": {
+      "graph": {
+        "calls": 48,
+        "prompt": 9360,
+        "completion": 783,
+        "reasoning": 103,
+        "cached": 0,
+        "write": 0,
+        "usd": "0.02655000"
+      },
+      "missing": {
+        "calls": 24,
+        "prompt": 4928,
+        "completion": 347,
+        "reasoning": 17,
+        "cached": 0,
+        "write": 0,
+        "usd": "0.01332600"
+      },
+      "total": {
+        "calls": 72,
+        "prompt": 14288,
+        "completion": 1130,
+        "reasoning": 120,
+        "cached": 0,
+        "write": 0,
+        "usd": "0.03987600"
+      },
+      "callsReportingReasoning": 5,
+      "ratesPerMillionUSD": {
+        "input": "2",
+        "output": "10",
+        "cached": "0.10",
+        "write30m": "2.50"
+      },
+      "source": "https://developers.openai.com/api/docs/pricing"
+    },
+    "decisions": {
+      "graph": {
+        "confirmed": 48
+      },
+      "missing": {
+        "confirmed": 24
+      }
+    },
+    "changedCorrectness": {
+      "graph": {
+        "fixed": 0,
+        "broken": 0
+      },
+      "missing": {
+        "fixed": 0,
+        "broken": 0
+      }
+    }
+  }
+}

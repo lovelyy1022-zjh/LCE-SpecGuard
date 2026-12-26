@@ -1,0 +1,26 @@
+[
+  {
+    "id": "filter",
+    "resistance": "2 kΩ",
+    "connections": {
+      "R": [
+        "IN",
+        "OUT"
+      ],
+      "capacitor": [
+        "OUT",
+        "GND"
+      ]
+    }
+  },
+  {
+    "id": "load",
+    "resistance": "1 kΩ",
+    "connections": {
+      "R": [
+        "V4",
+        "GND"
+      ]
+    }
+  }
+]

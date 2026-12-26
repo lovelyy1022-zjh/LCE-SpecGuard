@@ -1,0 +1,29 @@
+{
+  "filter": {
+    "kind": "rc",
+    "nodes": [
+      "IN",
+      "OUT",
+      "GND"
+    ],
+    "capacitor": "10 nF",
+    "unit": "µs",
+    "range": [
+      15,
+      25
+    ]
+  },
+  "load": {
+    "kind": "series",
+    "nodes": [
+      "V4",
+      "GND"
+    ],
+    "supply": "4 V",
+    "unit": "mA",
+    "range": [
+      "1.5",
+      "2.5"
+    ]
+  }
+}
