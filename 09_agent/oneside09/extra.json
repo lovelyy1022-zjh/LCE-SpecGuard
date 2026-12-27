@@ -1,0 +1,827 @@
+{
+ "code": {
+  "extra_sources.json": "424529b0ef164e58eb0228fb0032b5736e37c9f4b046cc6fe89e7b0fe8414369",
+  "landing_single.py": "fd87594de11adf8daf30eb22973533d1429f67d9d552bb2c4e5332f00e2c3ac2",
+  "masked_residual.py": "b6d77baeae1072cd7a08418f324d5fcb5ac9cac8d2476e3780f59529f4083492",
+  "one_proof.py": "74ba146fb1fa43235f9907749895c05a13354722a521d00c48557985a07a8c3e",
+  "policy.md": "fd1a60195913d705603ed6540a03cba178f844a259f733a32bdca8463417fc6a",
+  "publish_extra.py": "09ca843cdd4d417cb2eb98c0f9d6da415a16bf472dc613958c134c4687db746b",
+  "publish_extra_sources.py": "b30899e20dfb61eb84d819825306f3f8db02e0354860327cada9530a0d9444e5",
+  "selective.py": "9b281f56eb98130c419298ec54e76e0d94103b8ea297530541281fa3120f5855",
+  "single_run.py": "cabc5311c8e6dec49197968a66e020409294043ea5d48f1d78a4758550187284",
+  "single_score.py": "671a6d7acb383391527872a9cafe43d871521c7332be1917d5b2b949927984e4"
+ },
+ "fees": {
+  "cached": 0,
+  "calls": 2,
+  "completion": 764,
+  "prompt": 2240,
+  "reasoning": 232,
+  "usd": "0.01212000",
+  "write": 0
+ },
+ "rows": [
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "offered": false,
+    "ok": false,
+    "preview": true,
+    "previewOK": false,
+    "site": {
+     "both": false,
+     "geometry": false,
+     "inserted": false,
+     "network": false,
+     "nominal": false,
+     "readable": false
+    },
+    "sites": [
+     "lost:C3",
+     "open:R3.2",
+     "value:R4"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "offered": false,
+    "ok": false,
+    "preview": true,
+    "previewOK": false,
+    "site": {
+     "both": false,
+     "geometry": false,
+     "inserted": false,
+     "network": false,
+     "nominal": false,
+     "readable": false
+    },
+    "sites": [
+     "common:R5",
+     "lost:C3",
+     "open:R3.2",
+     "value:R4"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "offered": false,
+    "ok": false,
+    "preview": true,
+    "previewOK": false,
+    "site": {
+     "both": false,
+     "geometry": false,
+     "inserted": false,
+     "network": false,
+     "nominal": false,
+     "readable": false
+    },
+    "sites": [
+     "common:R5",
+     "lost:C3",
+     "open:R3.2",
+     "value:R4"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "barriers": [
+    "extreme masked discrepancy",
+    "remaining electrical evidence",
+    "terminal gap",
+    "unresolved original alert"
+   ],
+   "bill": "0.00592400",
+   "board": "extra-p01",
+   "edits": [
+    "open:R3.2",
+    "value:R4"
+   ],
+   "id": "1f0a4c4d09b5ac6eebff1553",
+   "kind": "lost-value-open",
+   "local": [
+    "open:R3.2",
+    "value:R4"
+   ],
+   "localOK": false,
+   "shared": {},
+   "templateFree": true,
+   "truth": [
+    "lost:C3",
+    "value:R4",
+    "open:R3.2"
+   ],
+   "usage": {
+    "mask00": {
+     "cached": 0,
+     "completion": 370,
+     "prompt": 1112,
+     "reasoning": 121,
+     "write": 0
+    }
+   }
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "sites": [
+     "lost:C3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "sites": [
+     "common:R3",
+     "common:R5",
+     "lost:C3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "sites": [
+     "common:R3",
+     "common:R5",
+     "lost:C3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "barriers": [
+    "extreme masked discrepancy"
+   ],
+   "bill": "0.00000000",
+   "board": "extra-p01",
+   "edits": [],
+   "id": "52a9384da5610eccd27f88fc",
+   "kind": "lost",
+   "local": [],
+   "localOK": false,
+   "shared": {
+    "mask00": "1f0a4c4d09b5ac6eebff1553"
+   },
+   "templateFree": true,
+   "truth": [
+    "lost:C3"
+   ],
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "sites": [
+     "common:R3",
+     "common:R5"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "sites": [
+     "common:R3",
+     "common:R5"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "barriers": [
+    "extreme masked discrepancy"
+   ],
+   "bill": "0.00619600",
+   "board": "extra-p01",
+   "edits": [],
+   "id": "c6cd50175f982b13add6e4d1",
+   "kind": "clean",
+   "local": [],
+   "localOK": false,
+   "shared": {},
+   "templateFree": false,
+   "truth": [],
+   "usage": {
+    "mask00": {
+     "cached": 0,
+     "completion": 394,
+     "prompt": 1128,
+     "reasoning": 111,
+     "write": 0
+    }
+   }
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "offered": false,
+    "ok": false,
+    "preview": true,
+    "previewOK": false,
+    "site": {
+     "both": false,
+     "geometry": false,
+     "inserted": false,
+     "network": false,
+     "nominal": false,
+     "readable": false
+    },
+    "sites": [
+     "lost:C3",
+     "open:R3.2"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "offered": false,
+    "ok": false,
+    "preview": true,
+    "previewOK": false,
+    "site": {
+     "both": false,
+     "geometry": false,
+     "inserted": false,
+     "network": false,
+     "nominal": false,
+     "readable": false
+    },
+    "sites": [
+     "common:R5",
+     "lost:C3",
+     "open:R3.2"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "offered": false,
+    "ok": false,
+    "preview": true,
+    "previewOK": false,
+    "site": {
+     "both": false,
+     "geometry": false,
+     "inserted": false,
+     "network": false,
+     "nominal": false,
+     "readable": false
+    },
+    "sites": [
+     "common:R5",
+     "lost:C3",
+     "open:R3.2"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "barriers": [
+    "extreme masked discrepancy",
+    "remaining electrical evidence",
+    "terminal gap",
+    "unresolved original alert"
+   ],
+   "bill": "0.00000000",
+   "board": "extra-p01",
+   "edits": [
+    "open:R3.2"
+   ],
+   "id": "deec49aec481046e1873b4c0",
+   "kind": "lost-common-open",
+   "local": [
+    "open:R3.2"
+   ],
+   "localOK": false,
+   "shared": {
+    "mask00": "1f0a4c4d09b5ac6eebff1553"
+   },
+   "templateFree": true,
+   "truth": [
+    "lost:C3",
+    "common:R4",
+    "open:R3.2"
+   ],
+   "usage": {}
+  }
+ ],
+ "seal": "437b776d2675ca01cc56a04ef06e2c96fa6cd4f730b8c27ea3e34b768ff5ca41",
+ "seed": 28091305,
+ "stage": "additional strict sites only",
+ "summary": {
+  "all": {
+   "A": {
+    "accurate": 4,
+    "cases": 4,
+    "completeLocation": 2,
+    "correct": 0,
+    "detected": 3,
+    "falseReject": 0,
+    "faults": 3,
+    "fp": 0,
+    "located": 6,
+    "locations": 7,
+    "misrepair": 0,
+    "normal": 1,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 6,
+    "types": {
+     "common": [
+      0,
+      1
+     ],
+     "lost": [
+      3,
+      3
+     ],
+     "open": [
+      2,
+      2
+     ],
+     "value": [
+      1,
+      1
+     ]
+    },
+    "written": 0
+   },
+   "B": {
+    "accurate": 3,
+    "cases": 4,
+    "completeLocation": 2,
+    "correct": 0,
+    "detected": 3,
+    "falseReject": 0,
+    "faults": 3,
+    "fp": 1,
+    "located": 6,
+    "locations": 7,
+    "misrepair": 0,
+    "normal": 1,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 12,
+    "types": {
+     "common": [
+      0,
+      1
+     ],
+     "lost": [
+      3,
+      3
+     ],
+     "open": [
+      2,
+      2
+     ],
+     "value": [
+      1,
+      1
+     ]
+    },
+    "written": 0
+   },
+   "C": {
+    "accurate": 3,
+    "cases": 4,
+    "completeLocation": 2,
+    "correct": 0,
+    "detected": 3,
+    "falseReject": 0,
+    "faults": 3,
+    "fp": 1,
+    "located": 6,
+    "locations": 7,
+    "misrepair": 0,
+    "normal": 1,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 12,
+    "types": {
+     "common": [
+      0,
+      1
+     ],
+     "lost": [
+      3,
+      3
+     ],
+     "open": [
+      2,
+      2
+     ],
+     "value": [
+      1,
+      1
+     ]
+    },
+    "written": 0
+   }
+  },
+  "clean": {
+   "A": {
+    "accurate": 1,
+    "cases": 1,
+    "completeLocation": 0,
+    "correct": 0,
+    "detected": 0,
+    "falseReject": 0,
+    "faults": 0,
+    "fp": 0,
+    "located": 0,
+    "locations": 0,
+    "misrepair": 0,
+    "normal": 1,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 0,
+    "types": {},
+    "written": 0
+   },
+   "B": {
+    "accurate": 0,
+    "cases": 1,
+    "completeLocation": 0,
+    "correct": 0,
+    "detected": 0,
+    "falseReject": 0,
+    "faults": 0,
+    "fp": 1,
+    "located": 0,
+    "locations": 0,
+    "misrepair": 0,
+    "normal": 1,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 2,
+    "types": {},
+    "written": 0
+   },
+   "C": {
+    "accurate": 0,
+    "cases": 1,
+    "completeLocation": 0,
+    "correct": 0,
+    "detected": 0,
+    "falseReject": 0,
+    "faults": 0,
+    "fp": 1,
+    "located": 0,
+    "locations": 0,
+    "misrepair": 0,
+    "normal": 1,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 2,
+    "types": {},
+    "written": 0
+   }
+  },
+  "lost": {
+   "A": {
+    "accurate": 1,
+    "cases": 1,
+    "completeLocation": 1,
+    "correct": 0,
+    "detected": 1,
+    "falseReject": 0,
+    "faults": 1,
+    "fp": 0,
+    "located": 1,
+    "locations": 1,
+    "misrepair": 0,
+    "normal": 0,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 1,
+    "types": {
+     "lost": [
+      1,
+      1
+     ]
+    },
+    "written": 0
+   },
+   "B": {
+    "accurate": 1,
+    "cases": 1,
+    "completeLocation": 1,
+    "correct": 0,
+    "detected": 1,
+    "falseReject": 0,
+    "faults": 1,
+    "fp": 0,
+    "located": 1,
+    "locations": 1,
+    "misrepair": 0,
+    "normal": 0,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 3,
+    "types": {
+     "lost": [
+      1,
+      1
+     ]
+    },
+    "written": 0
+   },
+   "C": {
+    "accurate": 1,
+    "cases": 1,
+    "completeLocation": 1,
+    "correct": 0,
+    "detected": 1,
+    "falseReject": 0,
+    "faults": 1,
+    "fp": 0,
+    "located": 1,
+    "locations": 1,
+    "misrepair": 0,
+    "normal": 0,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 3,
+    "types": {
+     "lost": [
+      1,
+      1
+     ]
+    },
+    "written": 0
+   }
+  },
+  "lost-common-open": {
+   "A": {
+    "accurate": 1,
+    "cases": 1,
+    "completeLocation": 0,
+    "correct": 0,
+    "detected": 1,
+    "falseReject": 0,
+    "faults": 1,
+    "fp": 0,
+    "located": 2,
+    "locations": 3,
+    "misrepair": 0,
+    "normal": 0,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 2,
+    "types": {
+     "common": [
+      0,
+      1
+     ],
+     "lost": [
+      1,
+      1
+     ],
+     "open": [
+      1,
+      1
+     ]
+    },
+    "written": 0
+   },
+   "B": {
+    "accurate": 1,
+    "cases": 1,
+    "completeLocation": 0,
+    "correct": 0,
+    "detected": 1,
+    "falseReject": 0,
+    "faults": 1,
+    "fp": 0,
+    "located": 2,
+    "locations": 3,
+    "misrepair": 0,
+    "normal": 0,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 3,
+    "types": {
+     "common": [
+      0,
+      1
+     ],
+     "lost": [
+      1,
+      1
+     ],
+     "open": [
+      1,
+      1
+     ]
+    },
+    "written": 0
+   },
+   "C": {
+    "accurate": 1,
+    "cases": 1,
+    "completeLocation": 0,
+    "correct": 0,
+    "detected": 1,
+    "falseReject": 0,
+    "faults": 1,
+    "fp": 0,
+    "located": 2,
+    "locations": 3,
+    "misrepair": 0,
+    "normal": 0,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 3,
+    "types": {
+     "common": [
+      0,
+      1
+     ],
+     "lost": [
+      1,
+      1
+     ],
+     "open": [
+      1,
+      1
+     ]
+    },
+    "written": 0
+   }
+  },
+  "lost-value-open": {
+   "A": {
+    "accurate": 1,
+    "cases": 1,
+    "completeLocation": 1,
+    "correct": 0,
+    "detected": 1,
+    "falseReject": 0,
+    "faults": 1,
+    "fp": 0,
+    "located": 3,
+    "locations": 3,
+    "misrepair": 0,
+    "normal": 0,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 3,
+    "types": {
+     "lost": [
+      1,
+      1
+     ],
+     "open": [
+      1,
+      1
+     ],
+     "value": [
+      1,
+      1
+     ]
+    },
+    "written": 0
+   },
+   "B": {
+    "accurate": 1,
+    "cases": 1,
+    "completeLocation": 1,
+    "correct": 0,
+    "detected": 1,
+    "falseReject": 0,
+    "faults": 1,
+    "fp": 0,
+    "located": 3,
+    "locations": 3,
+    "misrepair": 0,
+    "normal": 0,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 4,
+    "types": {
+     "lost": [
+      1,
+      1
+     ],
+     "open": [
+      1,
+      1
+     ],
+     "value": [
+      1,
+      1
+     ]
+    },
+    "written": 0
+   },
+   "C": {
+    "accurate": 1,
+    "cases": 1,
+    "completeLocation": 1,
+    "correct": 0,
+    "detected": 1,
+    "falseReject": 0,
+    "faults": 1,
+    "fp": 0,
+    "located": 3,
+    "locations": 3,
+    "misrepair": 0,
+    "normal": 0,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 4,
+    "types": {
+     "lost": [
+      1,
+      1
+     ],
+     "open": [
+      1,
+      1
+     ],
+     "value": [
+      1,
+      1
+     ]
+    },
+    "written": 0
+   }
+  }
+ }
+}

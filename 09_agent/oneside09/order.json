@@ -1,0 +1,37 @@
+{
+  "code": {
+    "publish_order.py": "5a6574dfcace74ef3dc1e555cd92c712a3e0f1fe75aab5663e84b76cb960e470",
+    "view_order.py": "1370810fb6a75e88e927eb360f95ab28fadda39e686f4632ab8b5b5b35677b63"
+  },
+  "results": {
+    "challenge": {
+      "cases": 44,
+      "correct": 44,
+      "extra": 0,
+      "locations": 44,
+      "matches": 44,
+      "proposed": 44,
+      "withManufacturer": 36
+    },
+    "main": {
+      "cases": 240,
+      "correct": 10,
+      "extra": 0,
+      "locations": 72,
+      "matches": 10,
+      "proposed": 10,
+      "withManufacturer": 5
+    },
+    "residual": {
+      "cases": 48,
+      "correct": 2,
+      "extra": 0,
+      "locations": 12,
+      "matches": 2,
+      "proposed": 2,
+      "withManufacturer": 1
+    }
+  },
+  "seal": "458e056fc1a2eaa1c1fa4567450dedb116d6bec23c170b1dff5ccabe903b8141",
+  "stage": "development only after disclosure"
+}
