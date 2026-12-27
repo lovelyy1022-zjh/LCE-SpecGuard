@@ -1,0 +1,52 @@
+[
+  {
+    "folder": "f8_0",
+    "repo": "lingetech/FacileFOC",
+    "pin": "01d9832398dd1ec565e4f04ced7aa312d5f094aa",
+    "path": "硬件/无刷电机控制器v2.8/无刷电机控制器v2.8.eprj2",
+    "license": "LICENSE",
+    "licenseDigest": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "sha256": "980b34bb4389f616251495c92cf2c9887c9b7ea119ccc46e98004624572a99ae",
+    "terms": "GPL-3.0"
+  },
+  {
+    "folder": "f10_0",
+    "repo": "cailikelog/my_PCB_works",
+    "pin": "14f6ed6404f0373f4dbe1f3844ab778ff7b2ccac",
+    "path": "MCU_Development_Board/STC89C52_Dev_Board.eprj2",
+    "license": "LICENSE",
+    "licenseDigest": "0458b3049d6f2d9ec864b47e3bffeb418173c1a6db29b5936db243038a663b18",
+    "sha256": "38a265bac001e4bdc2afd388fcf57b1006b1fe88ef005477ac40173ec00e64fa",
+    "terms": "MIT"
+  },
+  {
+    "folder": "f10_1",
+    "repo": "cailikelog/my_PCB_works",
+    "pin": "14f6ed6404f0373f4dbe1f3844ab778ff7b2ccac",
+    "path": "Power_Distribution_Board/Buck_Converter_PDB/Buck_Converter_PDB.eprj2",
+    "license": "LICENSE",
+    "licenseDigest": "0458b3049d6f2d9ec864b47e3bffeb418173c1a6db29b5936db243038a663b18",
+    "sha256": "37adaabb5c43753cf437b722ee2e47be02368426127fc7fc201b95a8952e5c24",
+    "terms": "MIT"
+  },
+  {
+    "folder": "f10_3",
+    "repo": "cailikelog/my_PCB_works",
+    "pin": "14f6ed6404f0373f4dbe1f3844ab778ff7b2ccac",
+    "path": "Power_Distribution_Board/Robot_Arm_End_PDB/Robot_Arm_End_PDB.eprj2",
+    "license": "LICENSE",
+    "licenseDigest": "0458b3049d6f2d9ec864b47e3bffeb418173c1a6db29b5936db243038a663b18",
+    "sha256": "2abf9b3887e3cbbb790fb8d42ad671b521964ff5d674b0668fa386833f8150b7",
+    "terms": "MIT"
+  },
+  {
+    "folder": "f13_0",
+    "repo": "nobodycareme/remote-ac-controller",
+    "pin": "bd036132e6f9bd2028b3a1a977b31fb000af0394",
+    "path": "hardware/pcb/source/Remote_AC_Controller_PCB_Rev1.0.1.eprj2",
+    "license": "LICENSE",
+    "licenseDigest": "db7332814a00615b025608278dc1cc53148209baaa4d71073e5f67cac82f979e",
+    "sha256": "5fccc63b77c9aeed345d4a2569842dc4daaff246052df650222c4346a089f3c9",
+    "terms": "Apache-2.0"
+  }
+]

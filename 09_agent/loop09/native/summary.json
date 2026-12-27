@@ -1,0 +1,265 @@
+{
+  "scope": "native development",
+  "release": false,
+  "history": {
+    "priorDualDocument": 7,
+    "priorBoardOnly": 2
+  },
+  "combinedProjects": 12,
+  "projects": 3,
+  "sourceRepos": 2,
+  "otherManifestEntries": [
+    "f10_3",
+    "f8_0"
+  ],
+  "sites": 6,
+  "exact": 6,
+  "recovered": 2,
+  "controlsWithActions": 0,
+  "controlsWithObjections": 1,
+  "mainRestarts": 2,
+  "cases": [
+    {
+      "source": "f10_1",
+      "scope": "net",
+      "mode": "mixed",
+      "layout": {
+        "sheets": 1,
+        "schemas": 1,
+        "boards": 1
+      },
+      "pins": 55,
+      "components": 22,
+      "pads": 71,
+      "tracks": 183,
+      "sites": 2,
+      "miswired": 1,
+      "exact": 2,
+      "extra": 0,
+      "control": 0,
+      "blockedBefore": 0,
+      "blockedAfter": 0,
+      "temporaryIds": 0,
+      "roundedMarker": true,
+      "checksOriginal": [
+        2,
+        61
+      ],
+      "checksInjected": [
+        9,
+        61
+      ],
+      "status": "candidate",
+      "restarts": 2,
+      "probe": false,
+      "recovered": true,
+      "rollback": false,
+      "residuals": [
+        1,
+        0
+      ],
+      "branchChecks": [
+        [
+          6,
+          61
+        ],
+        [
+          2,
+          61
+        ]
+      ],
+      "checksFinal": [
+        2,
+        61
+      ]
+    },
+    {
+      "source": "f10_0",
+      "scope": "net",
+      "mode": "open",
+      "layout": {
+        "sheets": 1,
+        "schemas": 1,
+        "boards": 1
+      },
+      "pins": 166,
+      "components": 40,
+      "pads": 176,
+      "tracks": 606,
+      "sites": 2,
+      "miswired": 0,
+      "exact": 2,
+      "extra": 0,
+      "control": 0,
+      "blockedBefore": 3,
+      "blockedAfter": 3,
+      "temporaryIds": 0,
+      "roundedMarker": false,
+      "checksOriginal": [
+        1,
+        195
+      ],
+      "checksInjected": [
+        10,
+        195
+      ],
+      "status": "held",
+      "restarts": 0,
+      "probe": false,
+      "recovered": false,
+      "rollback": false,
+      "residuals": [],
+      "branchChecks": []
+    },
+    {
+      "source": "f13_0",
+      "scope": "trace",
+      "status": "candidate",
+      "recovered": true,
+      "probe": false,
+      "control": 0,
+      "restarts": 0,
+      "rollback": false,
+      "sites": 2,
+      "exact": 2,
+      "extra": 0,
+      "details": {
+        "counts": {
+          "components": 3,
+          "pads": 37,
+          "lines": 33,
+          "arcs": 0,
+          "vias": 8,
+          "nets": 3
+        },
+        "cuts": 2,
+        "layers": [
+          2,
+          2
+        ],
+        "drc": [
+          2,
+          6,
+          6,
+          2,
+          2
+        ],
+        "opensWithTrackEvidence": 2,
+        "fillCalls": [
+          2,
+          2
+        ],
+        "geometry": true,
+        "sameSegments": true,
+        "unselectedUnchanged": true,
+        "reopened": true,
+        "releaseReady": false
+      }
+    }
+  ],
+  "probe": {
+    "source": "f10_1",
+    "scope": "net",
+    "mode": "mixed",
+    "layout": {
+      "sheets": 1,
+      "schemas": 1,
+      "boards": 1
+    },
+    "pins": 55,
+    "components": 22,
+    "pads": 71,
+    "tracks": 183,
+    "sites": 2,
+    "miswired": 1,
+    "exact": 2,
+    "extra": 0,
+    "control": 0,
+    "blockedBefore": 0,
+    "blockedAfter": 0,
+    "temporaryIds": 0,
+    "roundedMarker": true,
+    "checksOriginal": [
+      2,
+      61
+    ],
+    "checksInjected": [
+      9,
+      61
+    ],
+    "status": "restored",
+    "restarts": 1,
+    "probe": true,
+    "recovered": false,
+    "rollback": true,
+    "residuals": [
+      1
+    ],
+    "branchChecks": [
+      [
+        6,
+        61
+      ]
+    ],
+    "checksFinal": [
+      6,
+      61
+    ],
+    "reason": "residual"
+  },
+  "postHocIsolation": {
+    "source": "f10_0",
+    "scope": "net",
+    "mode": "open",
+    "layout": {
+      "sheets": 1,
+      "schemas": 1,
+      "boards": 1
+    },
+    "pins": 166,
+    "components": 40,
+    "pads": 176,
+    "tracks": 606,
+    "sites": 2,
+    "miswired": 0,
+    "exact": 2,
+    "extra": 0,
+    "control": 0,
+    "blockedBefore": 3,
+    "blockedAfter": 3,
+    "temporaryIds": 0,
+    "roundedMarker": false,
+    "checksOriginal": [
+      1,
+      195
+    ],
+    "checksInjected": [
+      10,
+      195
+    ],
+    "preservedObjections": 3,
+    "status": "candidate",
+    "restarts": 2,
+    "probe": false,
+    "recovered": true,
+    "rollback": false,
+    "residuals": [
+      1,
+      0
+    ],
+    "branchChecks": [
+      [
+        2,
+        195
+      ],
+      [
+        1,
+        195
+      ]
+    ],
+    "checksFinal": [
+      1,
+      195
+    ]
+  }
+}
