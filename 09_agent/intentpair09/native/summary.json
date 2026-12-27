@@ -1,0 +1,286 @@
+{
+  "scope": "reuse of native development designs",
+  "release": false,
+  "projects": 2,
+  "complete": 1,
+  "partial": 1,
+  "acceptedGroups": 4,
+  "controlsWithProposals": 0,
+  "controlsWithObjections": 1,
+  "supplementalReplay": {
+    "case": "supply",
+    "source": "f10_1",
+    "sheets": 1,
+    "devices": 22,
+    "pads": 71,
+    "tracks": 183,
+    "linkedPins": 55,
+    "controlProposals": 0,
+    "objections": 0,
+    "sites": 3,
+    "exact": 3,
+    "extra": 0,
+    "miswired": 1,
+    "groups": [
+      1,
+      2
+    ],
+    "conflicts": [],
+    "vetoes": [
+      "overlap",
+      "stale",
+      "foreign",
+      "dependent"
+    ],
+    "baseline": [
+      2,
+      61
+    ],
+    "damaged": [
+      12,
+      61
+    ],
+    "roundedMarker": true,
+    "status": "complete",
+    "steps": [
+      {
+        "selected": 1,
+        "persisted": 1,
+        "after": [
+          11,
+          61
+        ],
+        "trialResidual": 2,
+        "rollback": false,
+        "retained": 1,
+        "residual": 2,
+        "active": [
+          11,
+          61
+        ]
+      },
+      {
+        "selected": 2,
+        "persisted": 2,
+        "after": [
+          2,
+          61
+        ],
+        "trialResidual": 0,
+        "rollback": false,
+        "retained": 3,
+        "residual": 0,
+        "active": [
+          2,
+          61
+        ]
+      }
+    ],
+    "restarts": 2,
+    "accepted": 3,
+    "residual": 0,
+    "rollback": 0,
+    "final": [
+      2,
+      61
+    ],
+    "objectionsPreserved": 0,
+    "unselectedStable": true
+  },
+  "recordedRejections": {
+    "overlap": 2,
+    "stale": 2,
+    "foreign": 2,
+    "dependent": 2,
+    "quarantined": 1
+  },
+  "cases": [
+    {
+      "case": "keys",
+      "source": "f5_1",
+      "sheets": 3,
+      "devices": 44,
+      "pads": 161,
+      "tracks": 173,
+      "linkedPins": 104,
+      "controlProposals": 0,
+      "objections": 0,
+      "sites": 3,
+      "exact": 3,
+      "extra": 0,
+      "miswired": 0,
+      "groups": [
+        1,
+        2
+      ],
+      "conflicts": [],
+      "vetoes": [
+        "overlap",
+        "stale",
+        "foreign",
+        "dependent"
+      ],
+      "baseline": [
+        1,
+        0
+      ],
+      "damaged": [
+        8,
+        0
+      ],
+      "roundedMarker": false,
+      "status": "complete",
+      "steps": [
+        {
+          "selected": 1,
+          "persisted": 1,
+          "after": [
+            6,
+            0
+          ],
+          "trialResidual": 2,
+          "rollback": false,
+          "retained": 1,
+          "residual": 2,
+          "active": [
+            6,
+            0
+          ]
+        },
+        {
+          "selected": 2,
+          "persisted": 1,
+          "after": [
+            3,
+            0
+          ],
+          "trialResidual": 1,
+          "rollback": true,
+          "retained": 1,
+          "residual": 2,
+          "active": [
+            6,
+            0
+          ]
+        },
+        {
+          "selected": 2,
+          "persisted": 2,
+          "after": [
+            1,
+            0
+          ],
+          "trialResidual": 0,
+          "rollback": false,
+          "retained": 3,
+          "residual": 0,
+          "active": [
+            1,
+            0
+          ]
+        }
+      ],
+      "restarts": 3,
+      "accepted": 3,
+      "residual": 0,
+      "rollback": 1,
+      "final": [
+        1,
+        0
+      ],
+      "objectionsPreserved": 0,
+      "unselectedStable": true
+    },
+    {
+      "case": "mcu",
+      "source": "f10_0",
+      "sheets": 1,
+      "devices": 40,
+      "pads": 176,
+      "tracks": 606,
+      "linkedPins": 166,
+      "controlProposals": 0,
+      "objections": 3,
+      "sites": 4,
+      "exact": 4,
+      "extra": 0,
+      "miswired": 1,
+      "groups": [
+        1,
+        2
+      ],
+      "conflicts": [
+        1
+      ],
+      "vetoes": [
+        "overlap",
+        "stale",
+        "foreign",
+        "dependent",
+        "quarantined"
+      ],
+      "baseline": [
+        1,
+        195
+      ],
+      "damaged": [
+        11,
+        195
+      ],
+      "roundedMarker": true,
+      "status": "partial",
+      "steps": [
+        {
+          "selected": 1,
+          "persisted": 1,
+          "after": [
+            9,
+            195
+          ],
+          "trialResidual": 3,
+          "rollback": false,
+          "retained": 1,
+          "residual": 3,
+          "active": [
+            9,
+            195
+          ]
+        },
+        {
+          "selected": 2,
+          "persisted": 2,
+          "after": [
+            4,
+            195
+          ],
+          "trialResidual": 1,
+          "rollback": false,
+          "retained": 3,
+          "residual": 1,
+          "active": [
+            4,
+            195
+          ]
+        }
+      ],
+      "restarts": 2,
+      "accepted": 3,
+      "residual": 1,
+      "rollback": 0,
+      "final": [
+        4,
+        195
+      ],
+      "objectionsPreserved": 3,
+      "unselectedStable": true
+    }
+  ],
+  "sites": 7,
+  "exact": 7,
+  "extra": 0,
+  "miswired": 1,
+  "accepted": 6,
+  "residual": 1,
+  "rollback": 1,
+  "restarts": 5
+}
