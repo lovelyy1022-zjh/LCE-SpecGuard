@@ -1,0 +1,195 @@
+{
+  "scope": "native development replay",
+  "blind": false,
+  "release": false,
+  "reusedPublicDesigns": 3,
+  "sha256": {
+    "f5_1": "844621f4a98eb44d95c989bc3cf9edac758f37babbf94eb05fe17a1525102eff",
+    "f10_1": "37adaabb5c43753cf437b722ee2e47be02368426127fc7fc201b95a8952e5c24",
+    "f10_0": "38a265bac001e4bdc2afd388fcf57b1006b1fe88ef005477ac40173ec00e64fa"
+  },
+  "completedSessions": {
+    "topology": 9,
+    "knownNominal": 8
+  },
+  "topology": {
+    "case": "keyboard",
+    "source": "f5_1",
+    "sheets": 3,
+    "devices": 44,
+    "pads": 161,
+    "tracks": 173,
+    "linkedPins": 104,
+    "controlProposals": 0,
+    "objections": 0,
+    "sites": 3,
+    "exact": 3,
+    "extra": 0,
+    "miswired": 1,
+    "groups": [
+      1,
+      2
+    ],
+    "conflicts": [],
+    "vetoes": [
+      "overlap",
+      "stale",
+      "foreign",
+      "dependent"
+    ],
+    "baseline": [
+      1,
+      0
+    ],
+    "damaged": [
+      10,
+      0
+    ],
+    "roundedMarker": true,
+    "status": "complete",
+    "steps": [
+      {
+        "selected": 1,
+        "persisted": 1,
+        "after": [
+          8,
+          0
+        ],
+        "trialResidual": 2,
+        "rollback": false,
+        "retained": 1,
+        "residual": 2,
+        "active": [
+          8,
+          0
+        ]
+      },
+      {
+        "selected": 2,
+        "persisted": 1,
+        "after": [
+          3,
+          0
+        ],
+        "trialResidual": 1,
+        "rollback": true,
+        "retained": 1,
+        "residual": 2,
+        "active": [
+          8,
+          0
+        ]
+      },
+      {
+        "selected": 2,
+        "persisted": 2,
+        "after": [
+          1,
+          0
+        ],
+        "trialResidual": 0,
+        "rollback": false,
+        "retained": 3,
+        "residual": 0,
+        "active": [
+          1,
+          0
+        ]
+      }
+    ],
+    "restarts": 3,
+    "accepted": 3,
+    "residual": 0,
+    "rollback": 1,
+    "final": [
+      1,
+      0
+    ],
+    "objectionsPreserved": 0,
+    "unselectedStable": true
+  },
+  "knownNominal": [
+    {
+      "scenario": "known target",
+      "source": "f10_1",
+      "before": [
+        2,
+        61
+      ],
+      "steps": [
+        [
+          2,
+          61
+        ],
+        [
+          2,
+          61
+        ],
+        [
+          2,
+          61
+        ],
+        [
+          2,
+          61
+        ]
+      ],
+      "reopened": 2,
+      "devices": 22,
+      "pads": 71,
+      "instances": 1,
+      "schematic": true,
+      "board": true,
+      "netlistRows": 2,
+      "unselectedStable": true,
+      "restored": true,
+      "release": false,
+      "ohms": {
+        "original": 100,
+        "reopenedFault": 1000,
+        "reopenedRestoration": 100
+      }
+    },
+    {
+      "scenario": "known target",
+      "source": "f10_0",
+      "before": [
+        1,
+        195
+      ],
+      "steps": [
+        [
+          1,
+          195
+        ],
+        [
+          1,
+          195
+        ],
+        [
+          1,
+          195
+        ],
+        [
+          1,
+          195
+        ]
+      ],
+      "reopened": 2,
+      "devices": 40,
+      "pads": 176,
+      "instances": 1,
+      "schematic": true,
+      "board": true,
+      "netlistRows": 2,
+      "unselectedStable": true,
+      "restored": true,
+      "release": false,
+      "ohms": {
+        "original": 10000,
+        "reopenedFault": 1000,
+        "reopenedRestoration": 10000
+      }
+    }
+  ]
+}

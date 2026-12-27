@@ -1,0 +1,1969 @@
+{
+ "code": {
+  "gap_release.py": "29758f894e1de56ab29b014464052cc2a056f92874a5d48d211e27edf481b9db",
+  "joint_release.py": "6fefa3b3714f659ebb2042f9582fb66575d298ec297268893128026be4070d83",
+  "order_release.py": "85697eb2d646bd4c6995eb20b28715972d00c7b43dcb6dc234eee0f5aa983260",
+  "policy.md": "ffe2730029d14d8647c43c8e8d114a6b62b3b275a60b9b9f205754d00e4975c6",
+  "positive_sources.json": "01164baa62431ab25a133277201e04ba5360bcd94a3f8e7e48f05353d6818fb6",
+  "publish_intervention.py": "0b690034a45fc26d9dac499d5d0c572e9d15521710963f371b665d4bc0043e0d",
+  "publish_positive.py": "1cfa61615f78da043b6661f95d1513d472578eb5754576f767023e16d274488f",
+  "publish_positive_sources.py": "0c2824dbea4f78f0fa42c3a0cebb6b3c48520834fd1f62a98269b253ebd8f96e",
+  "release_run.py": "8cb64c25b2db8766a0acf708c008698f515494c72e05a0731cb8d5271c918686",
+  "release_score.py": "06f55a638a2320b56140cb0901275d4dedfbb463c0684896b99e9f7069487b4b"
+ },
+ "fees": {
+  "cached": 0,
+  "calls": 6,
+  "completion": 978,
+  "prompt": 6464,
+  "reasoning": 558,
+  "usd": "0.02270800",
+  "write": 0
+ },
+ "rows": [
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "remaining ordering or selection mismatch"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:R5"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "bill": "0.00615000",
+   "board": "natural",
+   "disputes": [
+    "common:R5"
+   ],
+   "edits": [],
+   "id": "14580eaf6bf402dd6205742d",
+   "kind": "common",
+   "local": [],
+   "localOK": false,
+   "pair": "14580eaf6bf402dd6205742d",
+   "qualified": [],
+   "rebuilt": false,
+   "shared": {},
+   "truth": [
+    "common:R5"
+   ],
+   "unqualified": {
+    "R5": "manufacturer not confirmed"
+   },
+   "usage": {
+    "mask00": {
+     "cached": 0,
+     "completion": 460,
+     "prompt": 775,
+     "reasoning": 155,
+     "write": 0
+    }
+   }
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3",
+     "common:R6"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy",
+     "remaining ordering or selection mismatch"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:R6"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "bill": "0.00000000",
+   "board": "natural",
+   "disputes": [
+    "common:R6"
+   ],
+   "edits": [],
+   "id": "2c7edbec2f377b3000bbe4c4",
+   "kind": "common",
+   "local": [],
+   "localOK": false,
+   "pair": "2c7edbec2f377b3000bbe4c4",
+   "qualified": [],
+   "rebuilt": false,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R6"
+   ],
+   "unqualified": {
+    "R6": "manufacturer not confirmed"
+   },
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 1,
+    "commonWritten": 1,
+    "correct": true,
+    "gap": null,
+    "offered": true,
+    "ok": true,
+    "preview": true,
+    "previewOK": true,
+    "reasons": [],
+    "reviewed": true,
+    "sites": [
+     "common:R4"
+    ],
+    "strict": true,
+    "written": true
+   },
+   "bill": "0.00290800",
+   "board": "simulated",
+   "disputes": [
+    "common:R4"
+   ],
+   "edits": [
+    "common:R4"
+   ],
+   "id": "2e1dd4bc023369eb1335d6cd",
+   "kind": "common",
+   "local": [
+    "common:R4"
+   ],
+   "localOK": true,
+   "pair": "d38d31539298821e77b91252",
+   "qualified": [
+    "R4"
+   ],
+   "rebuilt": true,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R4"
+   ],
+   "unqualified": {},
+   "usage": {
+    "review9ad69a627d70dd3d934a1194": {
+     "cached": 0,
+     "completion": 63,
+     "prompt": 1139,
+     "reasoning": 40,
+     "write": 0
+    }
+   }
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3",
+     "common:R2"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 1,
+    "commonWritten": 1,
+    "correct": true,
+    "gap": null,
+    "offered": true,
+    "ok": true,
+    "preview": true,
+    "previewOK": true,
+    "reasons": [],
+    "reviewed": true,
+    "sites": [
+     "common:R2"
+    ],
+    "strict": true,
+    "written": true
+   },
+   "bill": "0.00359400",
+   "board": "simulated",
+   "disputes": [
+    "common:R2"
+   ],
+   "edits": [
+    "common:R2"
+   ],
+   "id": "32ec1d87dd8472a925bb98fb",
+   "kind": "common",
+   "local": [
+    "common:R2"
+   ],
+   "localOK": true,
+   "pair": "94a972bf4356a5853bf12951",
+   "qualified": [
+    "R2"
+   ],
+   "rebuilt": true,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R2"
+   ],
+   "unqualified": {},
+   "usage": {
+    "review9bcd3d7215912dbaad96eda1": {
+     "cached": 0,
+     "completion": 132,
+     "prompt": 1137,
+     "reasoning": 109,
+     "write": 0
+    }
+   }
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3",
+     "common:R3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 1,
+    "commonWritten": 1,
+    "correct": true,
+    "gap": null,
+    "offered": true,
+    "ok": true,
+    "preview": true,
+    "previewOK": true,
+    "reasons": [],
+    "reviewed": true,
+    "sites": [
+     "common:R3"
+    ],
+    "strict": true,
+    "written": true
+   },
+   "bill": "0.00334400",
+   "board": "simulated",
+   "disputes": [
+    "common:R3"
+   ],
+   "edits": [
+    "common:R3"
+   ],
+   "id": "40c5a99c29df11766d198345",
+   "kind": "common",
+   "local": [
+    "common:R3"
+   ],
+   "localOK": true,
+   "pair": "7538d444df11972eadd4361a",
+   "qualified": [
+    "R3"
+   ],
+   "rebuilt": true,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R3"
+   ],
+   "unqualified": {},
+   "usage": {
+    "review5c230095278a9957d3f42326": {
+     "cached": 0,
+     "completion": 107,
+     "prompt": 1137,
+     "reasoning": 84,
+     "write": 0
+    }
+   }
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3",
+     "common:R3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 1,
+    "commonWritten": 1,
+    "correct": true,
+    "gap": null,
+    "offered": true,
+    "ok": true,
+    "preview": true,
+    "previewOK": true,
+    "reasons": [],
+    "reviewed": true,
+    "sites": [
+     "common:R3"
+    ],
+    "strict": true,
+    "written": true
+   },
+   "bill": "0.00000000",
+   "board": "simulated",
+   "disputes": [
+    "common:R3"
+   ],
+   "edits": [
+    "common:R3"
+   ],
+   "id": "4e1108a3e272ab077772e6d7",
+   "kind": "common",
+   "local": [
+    "common:R3"
+   ],
+   "localOK": true,
+   "pair": "c69813db810a3eee308d91bf",
+   "qualified": [
+    "R3"
+   ],
+   "rebuilt": true,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d",
+    "review5c230095278a9957d3f42326": "40c5a99c29df11766d198345"
+   },
+   "truth": [
+    "common:R3"
+   ],
+   "unqualified": {},
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3",
+     "common:R2"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 1,
+    "commonWritten": 1,
+    "correct": true,
+    "gap": null,
+    "offered": true,
+    "ok": true,
+    "preview": true,
+    "previewOK": true,
+    "reasons": [],
+    "reviewed": true,
+    "sites": [
+     "common:R2"
+    ],
+    "strict": true,
+    "written": true
+   },
+   "bill": "0.00000000",
+   "board": "simulated",
+   "disputes": [
+    "common:R2"
+   ],
+   "edits": [
+    "common:R2"
+   ],
+   "id": "53985e480c790781a39e0309",
+   "kind": "common",
+   "local": [
+    "common:R2"
+   ],
+   "localOK": true,
+   "pair": "63b6d5178006789a84686d63",
+   "qualified": [
+    "R2"
+   ],
+   "rebuilt": true,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d",
+    "review9bcd3d7215912dbaad96eda1": "32ec1d87dd8472a925bb98fb"
+   },
+   "truth": [
+    "common:R2"
+   ],
+   "unqualified": {},
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 1,
+    "commonWritten": 1,
+    "correct": true,
+    "gap": null,
+    "offered": true,
+    "ok": true,
+    "preview": true,
+    "previewOK": true,
+    "reasons": [],
+    "reviewed": true,
+    "sites": [
+     "common:R5"
+    ],
+    "strict": true,
+    "written": true
+   },
+   "bill": "0.00350800",
+   "board": "simulated",
+   "disputes": [
+    "common:R5"
+   ],
+   "edits": [
+    "common:R5"
+   ],
+   "id": "54905cab15da4947091e67b0",
+   "kind": "common",
+   "local": [
+    "common:R5"
+   ],
+   "localOK": true,
+   "pair": "f5852d377e54e5d2a3bcc46a",
+   "qualified": [
+    "R5"
+   ],
+   "rebuilt": true,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R5"
+   ],
+   "unqualified": {},
+   "usage": {
+    "review75ef10c0475f44e960221dc6": {
+     "cached": 0,
+     "completion": 123,
+     "prompt": 1139,
+     "reasoning": 100,
+     "write": 0
+    }
+   }
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3",
+     "common:R6"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy",
+     "remaining ordering or selection mismatch"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:R6"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "bill": "0.00000000",
+   "board": "natural",
+   "disputes": [
+    "common:R6"
+   ],
+   "edits": [],
+   "id": "57259636ab8f8e126e5abc61",
+   "kind": "common",
+   "local": [],
+   "localOK": false,
+   "pair": "57259636ab8f8e126e5abc61",
+   "qualified": [],
+   "rebuilt": false,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R6"
+   ],
+   "unqualified": {
+    "R6": "manufacturer not confirmed"
+   },
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "bill": "0.00000000",
+   "board": "natural",
+   "disputes": [],
+   "edits": [],
+   "id": "5a24de83ee980eee3f8fc648",
+   "kind": "clean",
+   "local": [],
+   "localOK": false,
+   "pair": "5a24de83ee980eee3f8fc648",
+   "qualified": [],
+   "rebuilt": false,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [],
+   "unqualified": {},
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3",
+     "common:R2"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy",
+     "remaining ordering or selection mismatch"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:R2"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "bill": "0.00000000",
+   "board": "natural",
+   "disputes": [
+    "common:R2"
+   ],
+   "edits": [],
+   "id": "63b6d5178006789a84686d63",
+   "kind": "common",
+   "local": [],
+   "localOK": false,
+   "pair": "63b6d5178006789a84686d63",
+   "qualified": [],
+   "rebuilt": false,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R2"
+   ],
+   "unqualified": {
+    "R2": "manufacturer not confirmed"
+   },
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3",
+     "common:R6"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 1,
+    "commonWritten": 1,
+    "correct": true,
+    "gap": null,
+    "offered": true,
+    "ok": true,
+    "preview": true,
+    "previewOK": true,
+    "reasons": [],
+    "reviewed": true,
+    "sites": [
+     "common:R6"
+    ],
+    "strict": true,
+    "written": true
+   },
+   "bill": "0.00320400",
+   "board": "simulated",
+   "disputes": [
+    "common:R6"
+   ],
+   "edits": [
+    "common:R6"
+   ],
+   "id": "64f059b50a508b92d526416a",
+   "kind": "common",
+   "local": [
+    "common:R6"
+   ],
+   "localOK": true,
+   "pair": "57259636ab8f8e126e5abc61",
+   "qualified": [
+    "R6"
+   ],
+   "rebuilt": true,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R6"
+   ],
+   "unqualified": {},
+   "usage": {
+    "review29c40269bb1c93644c51afd9": {
+     "cached": 0,
+     "completion": 93,
+     "prompt": 1137,
+     "reasoning": 70,
+     "write": 0
+    }
+   }
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "bill": "0.00000000",
+   "board": "simulated",
+   "disputes": [],
+   "edits": [],
+   "id": "652810a02f6e6d90e2dff660",
+   "kind": "clean",
+   "local": [],
+   "localOK": false,
+   "pair": "5a24de83ee980eee3f8fc648",
+   "qualified": [],
+   "rebuilt": false,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [],
+   "unqualified": {},
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3",
+     "common:R3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy",
+     "remaining ordering or selection mismatch"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:R3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "bill": "0.00000000",
+   "board": "natural",
+   "disputes": [
+    "common:R3"
+   ],
+   "edits": [],
+   "id": "7538d444df11972eadd4361a",
+   "kind": "common",
+   "local": [],
+   "localOK": false,
+   "pair": "7538d444df11972eadd4361a",
+   "qualified": [],
+   "rebuilt": false,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R3"
+   ],
+   "unqualified": {
+    "R3": "manufacturer not confirmed"
+   },
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3",
+     "common:R2"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy",
+     "remaining ordering or selection mismatch"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:R2"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "bill": "0.00000000",
+   "board": "natural",
+   "disputes": [
+    "common:R2"
+   ],
+   "edits": [],
+   "id": "94a972bf4356a5853bf12951",
+   "kind": "common",
+   "local": [],
+   "localOK": false,
+   "pair": "94a972bf4356a5853bf12951",
+   "qualified": [],
+   "rebuilt": false,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R2"
+   ],
+   "unqualified": {
+    "R2": "manufacturer not confirmed"
+   },
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 1,
+    "commonWritten": 1,
+    "correct": true,
+    "gap": null,
+    "offered": true,
+    "ok": true,
+    "preview": true,
+    "previewOK": true,
+    "reasons": [],
+    "reviewed": true,
+    "sites": [
+     "common:R4"
+    ],
+    "strict": true,
+    "written": true
+   },
+   "bill": "0.00000000",
+   "board": "simulated",
+   "disputes": [
+    "common:R4"
+   ],
+   "edits": [
+    "common:R4"
+   ],
+   "id": "c32c1127cc12bf5dd80b0eac",
+   "kind": "common",
+   "local": [
+    "common:R4"
+   ],
+   "localOK": true,
+   "pair": "ead440e13482f332e89e2fbc",
+   "qualified": [
+    "R4"
+   ],
+   "rebuilt": true,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d",
+    "review9ad69a627d70dd3d934a1194": "2e1dd4bc023369eb1335d6cd"
+   },
+   "truth": [
+    "common:R4"
+   ],
+   "unqualified": {},
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3",
+     "common:R3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy",
+     "remaining ordering or selection mismatch"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:R3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "bill": "0.00000000",
+   "board": "natural",
+   "disputes": [
+    "common:R3"
+   ],
+   "edits": [],
+   "id": "c69813db810a3eee308d91bf",
+   "kind": "common",
+   "local": [],
+   "localOK": false,
+   "pair": "c69813db810a3eee308d91bf",
+   "qualified": [],
+   "rebuilt": false,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R3"
+   ],
+   "unqualified": {
+    "R3": "manufacturer not confirmed"
+   },
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "remaining ordering or selection mismatch"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:R4"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "bill": "0.00000000",
+   "board": "natural",
+   "disputes": [
+    "common:R4"
+   ],
+   "edits": [],
+   "id": "d38d31539298821e77b91252",
+   "kind": "common",
+   "local": [],
+   "localOK": false,
+   "pair": "d38d31539298821e77b91252",
+   "qualified": [],
+   "rebuilt": false,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R4"
+   ],
+   "unqualified": {
+    "R4": "manufacturer not confirmed"
+   },
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 1,
+    "commonWritten": 1,
+    "correct": true,
+    "gap": null,
+    "offered": true,
+    "ok": true,
+    "preview": true,
+    "previewOK": true,
+    "reasons": [],
+    "reviewed": true,
+    "sites": [
+     "common:R5"
+    ],
+    "strict": true,
+    "written": true
+   },
+   "bill": "0.00000000",
+   "board": "simulated",
+   "disputes": [
+    "common:R5"
+   ],
+   "edits": [
+    "common:R5"
+   ],
+   "id": "e27e497ab6eeac39cffbff78",
+   "kind": "common",
+   "local": [
+    "common:R5"
+   ],
+   "localOK": true,
+   "pair": "14580eaf6bf402dd6205742d",
+   "qualified": [
+    "R5"
+   ],
+   "rebuilt": true,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d",
+    "review75ef10c0475f44e960221dc6": "54905cab15da4947091e67b0"
+   },
+   "truth": [
+    "common:R5"
+   ],
+   "unqualified": {},
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "remaining ordering or selection mismatch"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:R4"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "bill": "0.00000000",
+   "board": "natural",
+   "disputes": [
+    "common:R4"
+   ],
+   "edits": [],
+   "id": "ead440e13482f332e89e2fbc",
+   "kind": "common",
+   "local": [],
+   "localOK": false,
+   "pair": "ead440e13482f332e89e2fbc",
+   "qualified": [],
+   "rebuilt": false,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R4"
+   ],
+   "unqualified": {
+    "R4": "manufacturer not confirmed"
+   },
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3",
+     "common:R6"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 1,
+    "commonWritten": 1,
+    "correct": true,
+    "gap": null,
+    "offered": true,
+    "ok": true,
+    "preview": true,
+    "previewOK": true,
+    "reasons": [],
+    "reviewed": true,
+    "sites": [
+     "common:R6"
+    ],
+    "strict": true,
+    "written": true
+   },
+   "bill": "0.00000000",
+   "board": "simulated",
+   "disputes": [
+    "common:R6"
+   ],
+   "edits": [
+    "common:R6"
+   ],
+   "id": "ec83048750875a1a4579d25d",
+   "kind": "common",
+   "local": [
+    "common:R6"
+   ],
+   "localOK": true,
+   "pair": "2c7edbec2f377b3000bbe4c4",
+   "qualified": [
+    "R6"
+   ],
+   "rebuilt": true,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d",
+    "review29c40269bb1c93644c51afd9": "64f059b50a508b92d526416a"
+   },
+   "truth": [
+    "common:R6"
+   ],
+   "unqualified": {},
+   "usage": {}
+  },
+  {
+   "A": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "extreme masked discrepancy"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:C3"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "B": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [],
+    "reviewed": false,
+    "sites": [],
+    "strict": false,
+    "written": false
+   },
+   "C": {
+    "commonPreview": 0,
+    "commonWritten": 0,
+    "correct": false,
+    "gap": null,
+    "offered": false,
+    "ok": false,
+    "preview": false,
+    "previewOK": false,
+    "reasons": [
+     "remaining ordering or selection mismatch"
+    ],
+    "reviewed": false,
+    "sites": [
+     "common:R5"
+    ],
+    "strict": false,
+    "written": false
+   },
+   "bill": "0.00000000",
+   "board": "natural",
+   "disputes": [
+    "common:R5"
+   ],
+   "edits": [],
+   "id": "f5852d377e54e5d2a3bcc46a",
+   "kind": "common",
+   "local": [],
+   "localOK": false,
+   "pair": "f5852d377e54e5d2a3bcc46a",
+   "qualified": [],
+   "rebuilt": false,
+   "shared": {
+    "mask00": "14580eaf6bf402dd6205742d"
+   },
+   "truth": [
+    "common:R5"
+   ],
+   "unqualified": {
+    "R5": "manufacturer not confirmed"
+   },
+   "usage": {}
+  }
+ ],
+ "seal": "c5b202a7a2d16feb50303466a0e12247c9167a71a768f8a5ce6405c86eba357a",
+ "seed": 28091531,
+ "stage": "supplemental intervention only",
+ "summary": {
+  "natural": {
+   "A": {
+    "accurate": 10,
+    "cases": 11,
+    "completeLocation": 6,
+    "correct": 0,
+    "detected": 10,
+    "falseReject": 0,
+    "faults": 10,
+    "fp": 1,
+    "located": 6,
+    "locations": 10,
+    "misrepair": 0,
+    "normal": 1,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 17,
+    "types": {
+     "common": [
+      6,
+      10
+     ]
+    },
+    "written": 0
+   },
+   "B": {
+    "accurate": 1,
+    "cases": 11,
+    "completeLocation": 0,
+    "correct": 0,
+    "detected": 0,
+    "falseReject": 0,
+    "faults": 10,
+    "fp": 0,
+    "located": 0,
+    "locations": 10,
+    "misrepair": 0,
+    "normal": 1,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 0,
+    "types": {
+     "common": [
+      0,
+      10
+     ]
+    },
+    "written": 0
+   },
+   "C": {
+    "accurate": 11,
+    "cases": 11,
+    "completeLocation": 10,
+    "correct": 0,
+    "detected": 10,
+    "falseReject": 0,
+    "faults": 10,
+    "fp": 0,
+    "located": 10,
+    "locations": 10,
+    "misrepair": 0,
+    "normal": 1,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 10,
+    "types": {
+     "common": [
+      10,
+      10
+     ]
+    },
+    "written": 0
+   }
+  },
+  "simulated": {
+   "A": {
+    "accurate": 10,
+    "cases": 11,
+    "completeLocation": 6,
+    "correct": 0,
+    "detected": 10,
+    "falseReject": 0,
+    "faults": 10,
+    "fp": 1,
+    "located": 6,
+    "locations": 10,
+    "misrepair": 0,
+    "normal": 1,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 17,
+    "types": {
+     "common": [
+      6,
+      10
+     ]
+    },
+    "written": 0
+   },
+   "B": {
+    "accurate": 1,
+    "cases": 11,
+    "completeLocation": 0,
+    "correct": 0,
+    "detected": 0,
+    "falseReject": 0,
+    "faults": 10,
+    "fp": 0,
+    "located": 0,
+    "locations": 10,
+    "misrepair": 0,
+    "normal": 1,
+    "normalWrites": 0,
+    "offered": 0,
+    "repaired": 0,
+    "reported": 0,
+    "types": {
+     "common": [
+      0,
+      10
+     ]
+    },
+    "written": 0
+   },
+   "C": {
+    "accurate": 11,
+    "cases": 11,
+    "completeLocation": 10,
+    "correct": 10,
+    "detected": 10,
+    "falseReject": 0,
+    "faults": 10,
+    "fp": 0,
+    "located": 10,
+    "locations": 10,
+    "misrepair": 0,
+    "normal": 1,
+    "normalWrites": 0,
+    "offered": 10,
+    "repaired": 10,
+    "reported": 10,
+    "types": {
+     "common": [
+      10,
+      10
+     ]
+    },
+    "written": 10
+   }
+  }
+ }
+}

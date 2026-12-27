@@ -1,0 +1,175 @@
+{
+ "code": {
+  "positive_sources.json": "01164baa62431ab25a133277201e04ba5360bcd94a3f8e7e48f05353d6818fb6",
+  "publish_positive.py": "1cfa61615f78da043b6661f95d1513d472578eb5754576f767023e16d274488f",
+  "publish_positive_sources.py": "0c2824dbea4f78f0fa42c3a0cebb6b3c48520834fd1f62a98269b253ebd8f96e"
+ },
+ "decoder": "1370810fb6a75e88e927eb360f95ab28fadda39e686f4632ab8b5b5b35677b63",
+ "rows": [
+  {
+   "board": "z01",
+   "eligible": false,
+   "found": true,
+   "id": "14580eaf6bf402dd6205742d",
+   "manufacturer": false,
+   "matched": true,
+   "mode": "low",
+   "other": 0,
+   "ref": "R5"
+  },
+  {
+   "board": "z01",
+   "eligible": false,
+   "found": true,
+   "id": "2c7edbec2f377b3000bbe4c4",
+   "manufacturer": false,
+   "matched": true,
+   "mode": "high",
+   "other": 0,
+   "ref": "R6"
+  },
+  {
+   "board": "z01",
+   "eligible": false,
+   "found": true,
+   "id": "57259636ab8f8e126e5abc61",
+   "manufacturer": false,
+   "matched": true,
+   "mode": "low",
+   "other": 0,
+   "ref": "R6"
+  },
+  {
+   "board": "z01",
+   "eligible": false,
+   "found": false,
+   "id": "5a24de83ee980eee3f8fc648",
+   "manufacturer": null,
+   "matched": false,
+   "mode": "clean",
+   "other": 0,
+   "ref": null
+  },
+  {
+   "board": "z01",
+   "eligible": false,
+   "found": true,
+   "id": "63b6d5178006789a84686d63",
+   "manufacturer": false,
+   "matched": true,
+   "mode": "low",
+   "other": 0,
+   "ref": "R2"
+  },
+  {
+   "board": "z01",
+   "eligible": false,
+   "found": true,
+   "id": "7538d444df11972eadd4361a",
+   "manufacturer": false,
+   "matched": true,
+   "mode": "high",
+   "other": 0,
+   "ref": "R3"
+  },
+  {
+   "board": "z01",
+   "eligible": false,
+   "found": true,
+   "id": "94a972bf4356a5853bf12951",
+   "manufacturer": false,
+   "matched": true,
+   "mode": "high",
+   "other": 0,
+   "ref": "R2"
+  },
+  {
+   "board": "z01",
+   "eligible": false,
+   "found": true,
+   "id": "c69813db810a3eee308d91bf",
+   "manufacturer": false,
+   "matched": true,
+   "mode": "low",
+   "other": 0,
+   "ref": "R3"
+  },
+  {
+   "board": "z01",
+   "eligible": false,
+   "found": true,
+   "id": "d38d31539298821e77b91252",
+   "manufacturer": false,
+   "matched": true,
+   "mode": "low",
+   "other": 0,
+   "ref": "R4"
+  },
+  {
+   "board": "z01",
+   "eligible": false,
+   "found": true,
+   "id": "ead440e13482f332e89e2fbc",
+   "manufacturer": false,
+   "matched": true,
+   "mode": "high",
+   "other": 0,
+   "ref": "R4"
+  },
+  {
+   "board": "z01",
+   "eligible": false,
+   "found": true,
+   "id": "f5852d377e54e5d2a3bcc46a",
+   "manufacturer": false,
+   "matched": true,
+   "mode": "high",
+   "other": 0,
+   "ref": "R5"
+  }
+ ],
+ "seal": "0ee64fc1542a0082be760dc1db03ea70b00690ad29be21f36b3538100836a05c",
+ "seed": 28091531,
+ "summary": {
+  "clean": {
+   "cases": 1,
+   "eligible": 0,
+   "found": 0,
+   "manufacturer": 0,
+   "matched": 0,
+   "other": 0,
+   "positions": 0,
+   "projects": 1
+  },
+  "high": {
+   "cases": 5,
+   "eligible": 0,
+   "found": 5,
+   "manufacturer": 0,
+   "matched": 5,
+   "other": 0,
+   "positions": 5,
+   "projects": 1
+  },
+  "low": {
+   "cases": 5,
+   "eligible": 0,
+   "found": 5,
+   "manufacturer": 0,
+   "matched": 5,
+   "other": 0,
+   "positions": 5,
+   "projects": 1
+  },
+  "wrong": {
+   "cases": 10,
+   "eligible": 0,
+   "found": 10,
+   "manufacturer": 0,
+   "matched": 10,
+   "other": 0,
+   "positions": 5,
+   "projects": 1
+  }
+ }
+}
