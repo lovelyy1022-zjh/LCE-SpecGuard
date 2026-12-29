@@ -1,0 +1,62 @@
+[
+  {
+    "repo": "GaloisInc/BESSPIN-Demonstrator",
+    "commit": "f825dba97d8588508a9b7859b413fe714b9422bd",
+    "stem": "hardware/Speedometer/DIY Arduino - REV 1",
+    "stage": "development",
+    "files": {
+      "brd": {
+        "path": "hardware/Speedometer/DIY Arduino - REV 1.brd",
+        "sha256": "b13804a6e52c8fc5b14b35d37d80857f4b5f8d415ba6ce20f68ab98c8e215138"
+      },
+      "sch": {
+        "path": "hardware/Speedometer/DIY Arduino - REV 1.sch",
+        "sha256": "f09a15bbef39a3785dc590e8397ec63237655a828554d685f9264bed3a4eb3c4"
+      },
+      "readme": {
+        "path": "README.md",
+        "sha256": "693daab01576cb9b29a55f18f87409267817ca1fe8ddd46abd83c179d05ccb1a"
+      },
+      "license": {
+        "path": "LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      "hardware": {
+        "path": "hardware/LICENSE",
+        "sha256": "80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b"
+      }
+    },
+    "patterns": {
+      "layout": "a5147fed5daae4159ac3ea722ec18c14a17e0b69cbb0982437cc6fdb5aa5ddee",
+      "wiring": "c83fe841ab7bb3a8c15e5fc51b09bad349e7e02a2fb5954a344a5063de936ba0"
+    }
+  },
+  {
+    "repo": "juchong/iSensor-Expansion-Boards",
+    "commit": "5e670bd7394c405d8b37b538bfe311eb344d2ccb",
+    "stem": "iSensor Arduino Shield/ADIS Arduino Breakout RevA",
+    "stage": "fresh",
+    "files": {
+      "brd": {
+        "path": "iSensor Arduino Shield/ADIS Arduino Breakout RevA.brd",
+        "sha256": "262089c9fbc0a6f6c66ce37651e36a6510ee73298bcbdbfb4c3556c48a1449d7"
+      },
+      "sch": {
+        "path": "iSensor Arduino Shield/ADIS Arduino Breakout RevA.sch",
+        "sha256": "85805547a44741c445a6ada21d1a48808f65b437d3afb3a3be87ec44fb9cd3ef"
+      },
+      "readme": {
+        "path": "README.md",
+        "sha256": "a78e6774c00a38b25a8a1b6cb1d6282c1460e046434379c8dcb94518afc14260"
+      },
+      "license": {
+        "path": "LICENSE",
+        "sha256": "b38dcd3c326a9dbb9bfc00da8abded5d6c9a9ff2cdf48e31ea85a13f7522775a"
+      }
+    },
+    "patterns": {
+      "layout": "19131a8c4f0aaa2f797ab841a0a4d85b44219708d2570adae528841624c240b7",
+      "wiring": "76bf465775a8a6c6164b8fb3fdd7abfd665e0409b2c99d90d03df4657adb2536"
+    }
+  }
+]

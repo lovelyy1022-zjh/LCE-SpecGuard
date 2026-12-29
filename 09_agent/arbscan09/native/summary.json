@@ -1,0 +1,206 @@
+{
+  "phase": "development replay of saved native copies",
+  "release": false,
+  "files": {
+    "replay_identity.py": "cafa57fe0b04dea1edf992b583a7a136897c3e4fb7c45a89bc5c215f6fd34bb4",
+    "replay_worker.py": "551e8d56f62c6bfd87e12b06369d4429ec3a7a3387386670a4eacd428a64a189",
+    "replay_capture.py": "44b8d075dac2fab25abbc1ec0b13d4bac962330607a09f8813a4d851039b9210",
+    "blind_scan.py": "18c0046592aa13bdb369c8bfd996210766450b4cf28dd6ef051606b18dcb2c0e",
+    "native_bom_scan.py": "ba9708ca2176076aad9194d8cfe0b5cea82b1925146418d3e6b8a879659ef10d",
+    "native_bom_trial.py": "0822dc592d990164ac276ef2cf7f2de1db02e61794fcbb8e7e2a30f49d1cf320"
+  },
+  "attempts": [
+    {
+      "case": "pins4",
+      "source": "fresh4",
+      "mode": "pins",
+      "devices": 19,
+      "checks": [
+        [
+          1,
+          55
+        ],
+        [
+          12,
+          55
+        ],
+        [
+          1,
+          55
+        ]
+      ],
+      "sites": 3,
+      "exact": 3,
+      "digest": "be3ce0a0623796c348752a7e604b023f5aaa2de4dca0c3f6a743fcfb85be8e36",
+      "input": "e5f000f143ecce985d1e3b7535795ea5bd729b1709005e0ec9313f59945528ff",
+      "release": false,
+      "independentlyEquivalent": true,
+      "decision": {
+        "accepted": true,
+        "identity": {
+          "unbound": 1,
+          "warmBefore": 1,
+          "warmAfter": 1,
+          "coldAliases": 0,
+          "untouched": true
+        }
+      },
+      "negative": [
+        "duplicate-pcb-id",
+        "forged-pcb-id",
+        "unselected-value",
+        "package",
+        "unselected-coordinate",
+        "replacement-character",
+        "netlist-id",
+        "swapped-pcb-ids",
+        "foreign-alias",
+        "persisted-alias",
+        "changed-unbound-value",
+        "quarantined-target"
+      ]
+    },
+    {
+      "case": "values",
+      "source": "fresh4",
+      "mode": "BOM",
+      "devices": 19,
+      "checks": [
+        [
+          1,
+          55
+        ],
+        [
+          1,
+          55
+        ],
+        [
+          1,
+          55
+        ]
+      ],
+      "sites": 2,
+      "exact": 2,
+      "digest": "a94f6cbe54be66b9cc9cc18c2ff4874bf7f1dc73d7da9b7e55361e1cbd224c98",
+      "input": "8061e4cf480b20cfa2aed9cfc71e6c10827acce7c38617f0a19bea147e7d7858",
+      "release": false,
+      "independentlyEquivalent": true,
+      "decision": {
+        "accepted": true,
+        "identity": {
+          "unbound": 1,
+          "warmBefore": 1,
+          "warmAfter": 1,
+          "coldAliases": 0,
+          "untouched": true
+        }
+      },
+      "negative": [
+        "duplicate-pcb-id",
+        "forged-pcb-id",
+        "unselected-value",
+        "package",
+        "unselected-coordinate",
+        "replacement-character",
+        "netlist-id",
+        "swapped-pcb-ids",
+        "foreign-alias",
+        "persisted-alias",
+        "changed-unbound-value",
+        "quarantined-target"
+      ]
+    },
+    {
+      "case": "pins1",
+      "source": "fresh1",
+      "mode": "pins",
+      "devices": 17,
+      "checks": [
+        [
+          0,
+          19
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          0,
+          19
+        ]
+      ],
+      "sites": 3,
+      "exact": 3,
+      "digest": "ec3047d42dc4c71a90930133e7010267145e5730c833dd47c2d9a47298c85eaa",
+      "input": "a32d865c7b6d3190cdc8395c4b59f7518a10ea8bf0676412301ccaa9585c2373",
+      "release": false,
+      "independentlyEquivalent": true,
+      "decision": {
+        "accepted": true,
+        "identity": {
+          "unbound": 0,
+          "warmBefore": 0,
+          "warmAfter": 0,
+          "coldAliases": 0,
+          "untouched": true
+        }
+      },
+      "negative": [
+        "duplicate-pcb-id",
+        "forged-pcb-id",
+        "unselected-value",
+        "package",
+        "unselected-coordinate",
+        "replacement-character",
+        "netlist-id",
+        "swapped-pcb-ids"
+      ]
+    },
+    {
+      "case": "pins3",
+      "source": "fresh3",
+      "mode": "pins",
+      "devices": 116,
+      "checks": [
+        [
+          2,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "sites": 3,
+      "exact": 3,
+      "digest": "fddc91a3966ea8d10254dc25714077fd6962165494e344de04c5dccf8b63b659",
+      "input": "fe9e4c5d3bb1eaea7fcb34f417d501882d07c9fb21188393a808dfa824ccb8b9",
+      "release": false,
+      "independentlyEquivalent": true,
+      "decision": {
+        "accepted": true,
+        "identity": {
+          "unbound": 0,
+          "warmBefore": 0,
+          "warmAfter": 0,
+          "coldAliases": 0,
+          "untouched": true
+        }
+      },
+      "negative": [
+        "duplicate-pcb-id",
+        "forged-pcb-id",
+        "unselected-value",
+        "package",
+        "unselected-coordinate",
+        "replacement-character",
+        "netlist-id",
+        "swapped-pcb-ids"
+      ]
+    }
+  ]
+}
