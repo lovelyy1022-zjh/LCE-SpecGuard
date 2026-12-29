@@ -1,0 +1,110 @@
+[
+  {
+    "assembly": {
+      "path": "CAMOutputs/Assembly/breakout_v0.6.txt",
+      "sha256": "a32a32eb3cc2873ccbca30c522542bd91b42a77d852d510074d6ef7b55d75f06",
+      "url": "https://github.com/mikalstill/numitron/blob/51a2e33dbca61c8054da20c11f291ac114cc5174/eagle/breakout_v0.6_2024-05-18.zip"
+    },
+    "commit": "51a2e33dbca61c8054da20c11f291ac114cc5174",
+    "files": {
+      "brd": {
+        "path": "eagle/breakout_v0.6.brd",
+        "sha256": "b76ac7267405a2534cd8596a8783c32b4f8b3117e389b584ed98813bf1cd249f",
+        "url": "https://github.com/mikalstill/numitron/blob/51a2e33dbca61c8054da20c11f291ac114cc5174/eagle/breakout_v0.6.brd"
+      },
+      "sch": {
+        "path": "eagle/breakout_v0.6.sch",
+        "sha256": "4eb5b4c16f161135fc686dfffe2f6330f394b8a5d025a5aeb9e8e21d547405e3",
+        "url": "https://github.com/mikalstill/numitron/blob/51a2e33dbca61c8054da20c11f291ac114cc5174/eagle/breakout_v0.6.sch"
+      }
+    },
+    "id": "strict",
+    "manufacturing": {
+      "container": {
+        "path": "eagle/breakout_v0.6_2024-05-18.zip",
+        "sha256": "d73f93b1a46498f871aa070dbee33dd36d89c9b645e8c0669d293d5e729f3cf8",
+        "url": "https://github.com/mikalstill/numitron/blob/51a2e33dbca61c8054da20c11f291ac114cc5174/eagle/breakout_v0.6_2024-05-18.zip"
+      },
+      "kind": "assembly",
+      "proofs": [
+        {
+          "path": "CAMOutputs/GerberFiles/silkscreen_top.gbr",
+          "sha256": "1352e080b0cd6cde2db62ca7df0c89902d5ae3ba3766f284701fa799bc2de2c8",
+          "url": "https://github.com/mikalstill/numitron/blob/51a2e33dbca61c8054da20c11f291ac114cc5174/eagle/breakout_v0.6_2024-05-18.zip"
+        }
+      ]
+    },
+    "patterns": {
+      "layout": "4468dd0e29d8c01bfb8fa83bf6b5f35b9ab4c70ad554b51eca8aa46d3a57a67c",
+      "wiring": "caab0d6df9b9e3eb82905230fb945e411f0b7f35d133b0817202b5a01eb9a34e"
+    },
+    "placement": {},
+    "repo": "mikalstill/numitron",
+    "stem": "eagle/breakout_v0.6",
+    "structure": {
+      "assemblyRefs": 17,
+      "components": 17,
+      "eligible": 3,
+      "extra": 0,
+      "matched": 3,
+      "mismatch": 0,
+      "missing": 0,
+      "sheets": 1,
+      "templateFree": 1
+    }
+  },
+  {
+    "assembly": {
+      "path": "CAMOutputs/Assembly/kilo.txt",
+      "sha256": "312573b03e2011881f96786561103d2a3c18df3d1ea72ceece1dc980b62a2df0",
+      "url": "https://github.com/rrbutani/glowing-potato/blob/b408546328c71ba0df34e575f6221ae7d950bc83/hardware/boards/kilo/revB/gerber.zip"
+    },
+    "commit": "b408546328c71ba0df34e575f6221ae7d950bc83",
+    "files": {
+      "brd": {
+        "path": "hardware/boards/kilo/revB/kilo.brd",
+        "sha256": "add96b52abb6586a1d76a75ca626563e3b3254e12f155652e8191648fbcd5498",
+        "url": "https://github.com/rrbutani/glowing-potato/blob/b408546328c71ba0df34e575f6221ae7d950bc83/hardware/boards/kilo/revB/kilo.brd"
+      },
+      "sch": {
+        "path": "hardware/boards/kilo/revB/kilo.sch",
+        "sha256": "1349ca7fa0f5a738660aec77ae2341e28fe0a39d2e446b147384a0c0492db108",
+        "url": "https://github.com/rrbutani/glowing-potato/blob/b408546328c71ba0df34e575f6221ae7d950bc83/hardware/boards/kilo/revB/kilo.sch"
+      }
+    },
+    "id": "strict2",
+    "manufacturing": {
+      "container": {
+        "path": "hardware/boards/kilo/revB/gerber.zip",
+        "sha256": "553a5ca7278f725406edf11e72e4b620a1d60faf95ae830176ba685c45866eeb",
+        "url": "https://github.com/rrbutani/glowing-potato/blob/b408546328c71ba0df34e575f6221ae7d950bc83/hardware/boards/kilo/revB/gerber.zip"
+      },
+      "kind": "assembly",
+      "proofs": [
+        {
+          "path": "CAMOutputs/GerberFiles/silkscreen_top.gbr",
+          "sha256": "f2de1ef31ee89580db5ad06cf554af3825a81a3ef0f024de0fbd281a62230afa",
+          "url": "https://github.com/rrbutani/glowing-potato/blob/b408546328c71ba0df34e575f6221ae7d950bc83/hardware/boards/kilo/revB/gerber.zip"
+        }
+      ]
+    },
+    "patterns": {
+      "layout": "b047159f0885a4de548b1def5b88176b7910a10a2088d0dd84b0caa4ec1d415d",
+      "wiring": "1489b9020e703754e6ea158bd227c864688e79d73159825ef94d8492e955344c"
+    },
+    "placement": {},
+    "repo": "rrbutani/glowing-potato",
+    "stem": "hardware/boards/kilo/revB/kilo",
+    "structure": {
+      "assemblyRefs": 35,
+      "components": 35,
+      "eligible": 23,
+      "extra": 0,
+      "matched": 23,
+      "mismatch": 0,
+      "missing": 0,
+      "sheets": 5,
+      "templateFree": 1
+    }
+  }
+]

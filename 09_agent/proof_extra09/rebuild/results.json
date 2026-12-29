@@ -1,0 +1,658 @@
+{
+  "groups": {
+    "extension": {
+      "lock": "093411521e6a7ec66131ed2c80628f18e369cfda24e09088950b52bc5c038dff",
+      "rows": [
+        {
+          "board": "strict",
+          "choices": 2,
+          "first": true,
+          "id": "140103e60722d35722f2fdbd",
+          "offered": true,
+          "pool": true,
+          "previous": false,
+          "reason": "upright axial legend",
+          "rebuilt": true,
+          "truth": [
+            "lost:R1",
+            "common:C2",
+            "open:C1.2"
+          ],
+          "wholePreview": true,
+          "written": false
+        },
+        {
+          "board": "strict",
+          "choices": 2,
+          "first": true,
+          "id": "959a7bc17b9d4b30fe2a7bde",
+          "offered": true,
+          "pool": true,
+          "previous": false,
+          "reason": "upright axial legend",
+          "rebuilt": true,
+          "truth": [
+            "lost:R1"
+          ],
+          "wholePreview": true,
+          "written": false
+        },
+        {
+          "board": "strict",
+          "choices": 2,
+          "first": true,
+          "id": "b4b37befd7c8027f8602bcf4",
+          "offered": true,
+          "pool": true,
+          "previous": false,
+          "reason": "upright axial legend",
+          "rebuilt": true,
+          "truth": [
+            "lost:R1",
+            "value:C2",
+            "open:C1.1"
+          ],
+          "wholePreview": true,
+          "written": false
+        },
+        {
+          "board": "strict2",
+          "choices": 3,
+          "first": true,
+          "id": "6740620dfea68059d1d67415",
+          "offered": true,
+          "pool": true,
+          "previous": false,
+          "reason": "aligned positive trace",
+          "rebuilt": true,
+          "truth": [
+            "lost:C1",
+            "value:R13",
+            "open:R14.2"
+          ],
+          "wholePreview": true,
+          "written": false
+        },
+        {
+          "board": "strict2",
+          "choices": 3,
+          "first": true,
+          "id": "8f247f86621fc37b792ed648",
+          "offered": true,
+          "pool": true,
+          "previous": false,
+          "reason": "aligned positive trace",
+          "rebuilt": true,
+          "truth": [
+            "lost:C1"
+          ],
+          "wholePreview": true,
+          "written": false
+        },
+        {
+          "board": "strict2",
+          "choices": 3,
+          "first": true,
+          "id": "9875a3cd6a67dd86b5be2f09",
+          "offered": true,
+          "pool": true,
+          "previous": false,
+          "reason": "aligned positive trace",
+          "rebuilt": true,
+          "truth": [
+            "lost:C1",
+            "common:R15",
+            "open:R10.1"
+          ],
+          "wholePreview": true,
+          "written": false
+        }
+      ],
+      "summary": {
+        "first": 6,
+        "offered": 6,
+        "pool": 6,
+        "previous": 0,
+        "rebuilt": 6,
+        "wholePreview": 6,
+        "written": 0
+      }
+    },
+    "main": {
+      "lock": "21473988b6596ced4c73a06f59b90f9639f9273bf6d47affdfdee45d1477c17f",
+      "rows": [
+        {
+          "board": "p04",
+          "choices": 0,
+          "first": false,
+          "id": "00efc4069b10e4ad7320a8bd",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:C1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p05",
+          "choices": 0,
+          "first": false,
+          "id": "0591a64056a4691894084522",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:C13",
+            "open:R6.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p08",
+          "choices": 0,
+          "first": false,
+          "id": "1b3e3a6a5a49eca91ec8924c",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:R1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p03",
+          "choices": 0,
+          "first": false,
+          "id": "2d3a738734a2c42f6167fa68",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:R2",
+            "common:C1",
+            "open:R7.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p05",
+          "choices": 0,
+          "first": false,
+          "id": "3179987ea69e5744b99827d9",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:C13",
+            "common:C2",
+            "open:C4.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p08",
+          "choices": 0,
+          "first": false,
+          "id": "58f1c1b4f20dcc3fa4f21537",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:C10",
+            "common:R5",
+            "open:C9.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p11",
+          "choices": 2,
+          "first": false,
+          "id": "5d6f8cecded0feed90ffbda0",
+          "offered": true,
+          "pool": false,
+          "previous": false,
+          "reason": "same-sheet direction",
+          "rebuilt": false,
+          "truth": [
+            "lost:C6",
+            "common:R18",
+            "open:C18.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p08",
+          "choices": 2,
+          "first": true,
+          "id": "b438fe9dd1da0151d72baad5",
+          "offered": true,
+          "pool": true,
+          "previous": false,
+          "reason": "same-sheet direction",
+          "rebuilt": true,
+          "truth": [
+            "lost:C4"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p08",
+          "choices": 0,
+          "first": false,
+          "id": "b4d954e1ef70a6966aa912ca",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:C10"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p03",
+          "choices": 0,
+          "first": false,
+          "id": "c794e3b4647f0e4f589f4047",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:R2"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p05",
+          "choices": 0,
+          "first": false,
+          "id": "c8d01b8ffbe0cd8ea29fc503",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:C13"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p04",
+          "choices": 0,
+          "first": false,
+          "id": "cdea5f025fd3458ba635ea5b",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:C1",
+            "common:R6",
+            "open:R9.2"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p08",
+          "choices": 0,
+          "first": false,
+          "id": "d3e1a8ab0af2ff447f509697",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:R1",
+            "value:R5",
+            "open:C5.2"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p11",
+          "choices": 2,
+          "first": false,
+          "id": "e5cb3899ca7f553678275cf9",
+          "offered": true,
+          "pool": false,
+          "previous": false,
+          "reason": "same-sheet direction",
+          "rebuilt": false,
+          "truth": [
+            "lost:C6"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p08",
+          "choices": 2,
+          "first": true,
+          "id": "f465103a91d5773c86a7bd02",
+          "offered": true,
+          "pool": true,
+          "previous": false,
+          "reason": "same-sheet direction",
+          "rebuilt": true,
+          "truth": [
+            "lost:C4",
+            "common:C8",
+            "open:R4.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        }
+      ],
+      "summary": {
+        "first": 2,
+        "offered": 4,
+        "pool": 2,
+        "previous": 0,
+        "rebuilt": 2,
+        "wholePreview": 0,
+        "written": 0
+      }
+    },
+    "peer": {
+      "lock": "3e6445a7c00a1f6dbdfbabb49e92a6bdcfa240ab8dd56dcd045152f05a883c38",
+      "rows": [
+        {
+          "board": "p08",
+          "choices": 2,
+          "first": true,
+          "id": "190aa763c37a1d741f78073d",
+          "offered": true,
+          "pool": true,
+          "previous": false,
+          "reason": "same-sheet direction",
+          "rebuilt": true,
+          "truth": [
+            "lost:C4",
+            "value:C2",
+            "open:R1.2"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p08",
+          "choices": 2,
+          "first": true,
+          "id": "34d0c9962810db4e5d9a130a",
+          "offered": true,
+          "pool": true,
+          "previous": false,
+          "reason": "same-sheet direction",
+          "rebuilt": true,
+          "truth": [
+            "lost:C4",
+            "common:C2",
+            "open:C3.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p08",
+          "choices": 0,
+          "first": false,
+          "id": "5b827de0d808d68f6d3ab5f9",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:R1",
+            "common:C1",
+            "open:C5.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p08",
+          "choices": 0,
+          "first": false,
+          "id": "9b9f36ade442f690f2a73ff0",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:R1",
+            "value:R5",
+            "open:C7.2"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p08",
+          "choices": 0,
+          "first": false,
+          "id": "bf7bb68f65a5da3595d72b18",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:C10",
+            "common:C4",
+            "open:R4.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p08",
+          "choices": 0,
+          "first": false,
+          "id": "fd7e2be0d6800af5c66b8fe8",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:C10",
+            "value:C9",
+            "open:C4.2"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p11",
+          "choices": 2,
+          "first": false,
+          "id": "230a611029807e3a7bdcf57e",
+          "offered": true,
+          "pool": false,
+          "previous": false,
+          "reason": "same-sheet direction",
+          "rebuilt": false,
+          "truth": [
+            "lost:C6",
+            "common:R4",
+            "open:R16.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p11",
+          "choices": 2,
+          "first": false,
+          "id": "8aae26d00e007330ccd876c2",
+          "offered": true,
+          "pool": false,
+          "previous": false,
+          "reason": "same-sheet direction",
+          "rebuilt": false,
+          "truth": [
+            "lost:C6",
+            "value:C8",
+            "open:C7.2"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p03",
+          "choices": 0,
+          "first": false,
+          "id": "5cac888338faaaee7a3e8421",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:R2",
+            "common:R13",
+            "open:R6.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p03",
+          "choices": 0,
+          "first": false,
+          "id": "dafb4432388593f897a2110d",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:R2",
+            "value:C4",
+            "open:C9.2"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p04",
+          "choices": 0,
+          "first": false,
+          "id": "2cab384ba757cfeae7085314",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:C1",
+            "common:R13",
+            "open:R14.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p04",
+          "choices": 0,
+          "first": false,
+          "id": "597a71bd979075613584d3e0",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:C1",
+            "value:R1",
+            "open:C4.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p05",
+          "choices": 0,
+          "first": false,
+          "id": "2f79e0128195944966210690",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:C13",
+            "value:C8",
+            "open:C2.2"
+          ],
+          "wholePreview": false,
+          "written": false
+        },
+        {
+          "board": "p05",
+          "choices": 0,
+          "first": false,
+          "id": "c3e0193fe04b3a5a12a10b4b",
+          "offered": false,
+          "pool": false,
+          "previous": false,
+          "reason": "insufficient evidence",
+          "rebuilt": false,
+          "truth": [
+            "lost:C13",
+            "common:R5",
+            "open:R2.1"
+          ],
+          "wholePreview": false,
+          "written": false
+        }
+      ],
+      "summary": {
+        "first": 2,
+        "offered": 4,
+        "pool": 2,
+        "previous": 0,
+        "rebuilt": 2,
+        "wholePreview": 0,
+        "written": 0
+      }
+    }
+  },
+  "stage": "post-unseal development replay"
+}

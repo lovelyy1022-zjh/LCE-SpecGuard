@@ -1,0 +1,495 @@
+{
+  "labels": "9478899c420a60356d09e51978fe680946127ad3a768f437cc8d95d2389ea777",
+  "lock": "76ba516c41125e2fca88628b09bb3436ad7f3a1cdf11c7666e149c45f0d7c687",
+  "script": "4b8d6e40d8832f0653e3f7c8a2ac77a88c016060d109e93e9c414800d5be0273",
+  "checks": [
+    {
+      "id": "0a8c40a1808865711e963a22",
+      "group": "main",
+      "board": "p10",
+      "kind": "lost-common-open",
+      "ref": "R19",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror+half"
+      ]
+    },
+    {
+      "id": "1095f3585d5970086f19fbd7",
+      "group": "residual",
+      "board": "p10",
+      "kind": "lost",
+      "ref": "R15",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror"
+      ]
+    },
+    {
+      "id": "3038107a0bee8dea3a1e6235",
+      "group": "main",
+      "board": "p10",
+      "kind": "lost-value-open",
+      "ref": "R21",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror"
+      ]
+    },
+    {
+      "id": "325bba6ceabaa4386cb376fd",
+      "group": "main",
+      "board": "p08",
+      "kind": "lost-open",
+      "ref": "R4",
+      "diagnostic": "DIGIKEY",
+      "original": "electrical or unrelated XML drift",
+      "tried": [
+        "none",
+        "part",
+        "instance",
+        "element",
+        "part+instance",
+        "part+element",
+        "instance+element",
+        "part+instance+element"
+      ],
+      "restored": [
+        "part+instance+element"
+      ]
+    },
+    {
+      "id": "3ff3e90c5600c29d958119d4",
+      "group": "main",
+      "board": "p10",
+      "kind": "lost-common-open",
+      "ref": "R22",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror"
+      ]
+    },
+    {
+      "id": "42cca9f425b9f86b66776754",
+      "group": "residual",
+      "board": "p08",
+      "kind": "lost",
+      "ref": "R4",
+      "diagnostic": "DIGIKEY",
+      "original": "electrical or unrelated XML drift",
+      "tried": [
+        "none",
+        "part",
+        "instance",
+        "element",
+        "part+instance",
+        "part+element",
+        "instance+element",
+        "part+instance+element"
+      ],
+      "restored": [
+        "part+instance+element"
+      ]
+    },
+    {
+      "id": "447994428de625e7a2c6b172",
+      "group": "main",
+      "board": "p12",
+      "kind": "lost-value-open",
+      "ref": "R6",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror+half"
+      ]
+    },
+    {
+      "id": "47b79dd06fa71b48d7462241",
+      "group": "main",
+      "board": "p08",
+      "kind": "lost",
+      "ref": "R4",
+      "diagnostic": "DIGIKEY",
+      "original": "electrical or unrelated XML drift",
+      "tried": [
+        "none",
+        "part",
+        "instance",
+        "element",
+        "part+instance",
+        "part+element",
+        "instance+element",
+        "part+instance+element"
+      ],
+      "restored": [
+        "part+instance+element"
+      ]
+    },
+    {
+      "id": "5ede84b0dd2a7beefe9d371f",
+      "group": "main",
+      "board": "p12",
+      "kind": "lost",
+      "ref": "R6",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror+half"
+      ]
+    },
+    {
+      "id": "699e72ba1dc9a4c090bc8287",
+      "group": "main",
+      "board": "p10",
+      "kind": "lost-value",
+      "ref": "R14",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror+half"
+      ]
+    },
+    {
+      "id": "71ffa498b278dc52609327d8",
+      "group": "main",
+      "board": "p12",
+      "kind": "lost-common-open",
+      "ref": "R1",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror+half"
+      ]
+    },
+    {
+      "id": "782538586445d7c595d6b33b",
+      "group": "main",
+      "board": "p12",
+      "kind": "lost",
+      "ref": "R7",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror+half"
+      ]
+    },
+    {
+      "id": "7c72509bee4c9073d1388305",
+      "group": "main",
+      "board": "p12",
+      "kind": "lost-common-open",
+      "ref": "R7",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror+half"
+      ]
+    },
+    {
+      "id": "81a9d8c5ca0b7fcb084ac615",
+      "group": "main",
+      "board": "p10",
+      "kind": "lost",
+      "ref": "R12",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror"
+      ]
+    },
+    {
+      "id": "8796d9db0f7dbb60a34ad9da",
+      "group": "main",
+      "board": "p08",
+      "kind": "lost-value-open",
+      "ref": "R4",
+      "diagnostic": "DIGIKEY",
+      "original": "electrical or unrelated XML drift",
+      "tried": [
+        "none",
+        "part",
+        "instance",
+        "element",
+        "part+instance",
+        "part+element",
+        "instance+element",
+        "part+instance+element"
+      ],
+      "restored": [
+        "part+instance+element"
+      ]
+    },
+    {
+      "id": "8dec3026a1cbca223fb23207",
+      "group": "main",
+      "board": "p12",
+      "kind": "lost",
+      "ref": "R5",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror"
+      ]
+    },
+    {
+      "id": "925471222500f2134af2eba7",
+      "group": "main",
+      "board": "p10",
+      "kind": "lost",
+      "ref": "R22",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror"
+      ]
+    },
+    {
+      "id": "9786eef6cd1e9799e72236a3",
+      "group": "residual",
+      "board": "p12",
+      "kind": "lost",
+      "ref": "R1",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror+half"
+      ]
+    },
+    {
+      "id": "9a659e4b2d8a07d6bd596bd1",
+      "group": "main",
+      "board": "p10",
+      "kind": "lost",
+      "ref": "R19",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror+half"
+      ]
+    },
+    {
+      "id": "b052ddf70e6b0fe33afe329c",
+      "group": "main",
+      "board": "p10",
+      "kind": "lost-value-open",
+      "ref": "R12",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror"
+      ]
+    },
+    {
+      "id": "b094740c6a5e00551724bdcd",
+      "group": "main",
+      "board": "p10",
+      "kind": "lost",
+      "ref": "R21",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror"
+      ]
+    },
+    {
+      "id": "c275a01ee7e8f917219c7789",
+      "group": "main",
+      "board": "p12",
+      "kind": "lost-open",
+      "ref": "R6",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror+half"
+      ]
+    },
+    {
+      "id": "cace8a3982f2bf9fc242c803",
+      "group": "main",
+      "board": "p12",
+      "kind": "lost-value-open",
+      "ref": "R5",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror"
+      ]
+    },
+    {
+      "id": "d918802c41bee5eaaa15d82e",
+      "group": "main",
+      "board": "p12",
+      "kind": "lost",
+      "ref": "R1",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror+half"
+      ]
+    },
+    {
+      "id": "ee89a1347d94d24432c11626",
+      "group": "main",
+      "board": "p12",
+      "kind": "lost-value",
+      "ref": "R2",
+      "diagnostic": "schematic rot",
+      "original": "ambiguous or missing reconstruction",
+      "tried": [
+        "none",
+        "half",
+        "mirror",
+        "mirror+half"
+      ],
+      "restored": [
+        "mirror+half"
+      ]
+    },
+    {
+      "id": "f6955efbfa28f0a0ebfd3777",
+      "group": "main",
+      "board": "p08",
+      "kind": "lost-value",
+      "ref": "R5",
+      "diagnostic": "DIGIKEY",
+      "original": "electrical or unrelated XML drift",
+      "tried": [
+        "none",
+        "part",
+        "instance",
+        "element",
+        "part+instance",
+        "part+element",
+        "instance+element",
+        "part+instance+element"
+      ],
+      "restored": [
+        "part+instance+element"
+      ]
+    }
+  ]
+}
