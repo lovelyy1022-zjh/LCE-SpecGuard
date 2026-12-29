@@ -1,0 +1,50 @@
+{
+  "lock": {
+    "source": "55509cc345376f4e63410b7626082853aaec1d6db5bbfcd90e39833a585cd690",
+    "vendor": "ee2adb7699b513dd16047097eaaf854c91d56d75f13db79fb4dea48acf2fa132",
+    "scanner": "ba9708ca2176076aad9194d8cfe0b5cea82b1925146418d3e6b8a879659ef10d",
+    "task": "0822dc592d990164ac276ef2cf7f2de1db02e61794fcbb8e7e2a30f49d1cf320",
+    "inject": "385c4e4d7c7fc56ed2e7856eb27b2214f119c9968c05bf997864dd5d41062b96"
+  },
+  "source": "fresh4",
+  "path": "hardware/nes-rom-reader-BOM.csv",
+  "covered": 11,
+  "devices": 19,
+  "sites": 2,
+  "exact": 2,
+  "changes": [
+    {
+      "ref": "R1",
+      "old": "10kΩ",
+      "new": "20kΩ"
+    },
+    {
+      "ref": "C9",
+      "old": "10uF",
+      "new": "100nF"
+    }
+  ],
+  "complete": false,
+  "release": false,
+  "strictTrace": false,
+  "discrepancy": "U8 uniqueId changed on second in-session read",
+  "checks": [
+    [
+      1,
+      55
+    ],
+    [
+      1,
+      55
+    ],
+    [
+      1,
+      55
+    ]
+  ],
+  "unselectedStable": true,
+  "independentlyColdVerified": true,
+  "residual": 0,
+  "restored": 2,
+  "closingSHA256": "3dacad3969af6c5ce6e4475336fae55850e7940bfac88a79ac84a95451be10c9"
+}

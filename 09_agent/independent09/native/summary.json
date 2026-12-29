@@ -1,0 +1,163 @@
+{
+  "release": false,
+  "lock": {
+    "cases": [
+      "fresh1",
+      "fresh3",
+      "fresh4"
+    ],
+    "files": {
+      "09_agent/independent09/native/blind_scan.py": "18c0046592aa13bdb369c8bfd996210766450b4cf28dd6ef051606b18dcb2c0e",
+      "09_agent/independent09/native/choose_nodes.py": "e9ea89aa33c1ab39bb8c757eb5037e8018846c3f430c41bd74354453b5b13a4b",
+      "09_agent/independent09/native/native_batch.py": "a6ad7a76888fea86568af9e106d25101403fd4c90b20f28a7f5684c0587ceab2",
+      "09_agent/independent09/native/native_worker.py": "e77bfa94c58f4d21074ce7158d2a1cd3659e9d90c0c6d3b2ac2d88aee6db010f",
+      "09_agent/independent09/native/sources.json": "7830c7322235193493ae9d4da04677636d83fee9f0be6442715a2fe53a442f99",
+      "09_agent/intentpair09/native/pair_base.py": "f7082113dc96544c87e08e353c4a4631e4958d95ac5981d800f354801cffbf27",
+      "09_agent/intentpair09/native/pair_policy.py": "fdfc321929f2d9a7a7d9a7e5d3057f8dcd68e78c364cac4e999c4c2b6e2dbe28",
+      "09_agent/intentpair09/native/pair_run.py": "bf55c4cbca666693d97aee59fe53f07bbc7372a1b6728c58e8771818ec18d4b9",
+      "09_agent/intentpair09/native/pair_samples.py": "a0fb22c48678d4f18833411982d1b0b58639c11d5740d05e769a8d40edf9fbcc",
+      "09_agent/intentpair09/native/pair_verify.py": "fd0466b9a6de3a39cd021e88de4e89074f4ced5d00fb121d2902b0afa1f8a3f3",
+      "09_agent/loop09/native/loop_gate.py": "f34560e84d239a16b371eb7d539a8a1f0a1041b0adc6cce8ca915a105c15cc8d"
+    },
+    "probe": "fresh1",
+    "seed": "source SHA-256"
+  },
+  "cases": [
+    {
+      "source": "fresh1",
+      "devices": 17,
+      "pads": 89,
+      "sheets": 1,
+      "linked": 77,
+      "controlProposals": 0,
+      "held": 0,
+      "objections": 0,
+      "baseline": [
+        0,
+        19
+      ],
+      "damaged": [
+        8,
+        19
+      ],
+      "sites": 3,
+      "exact": 3,
+      "extra": 0,
+      "release": false,
+      "attempts": [
+        {
+          "writes": 2,
+          "cold": [
+            3,
+            19
+          ],
+          "residual": 1,
+          "vetoed": true,
+          "rollback": true
+        },
+        {
+          "writes": 3,
+          "cold": [
+            0,
+            19
+          ],
+          "residual": 0,
+          "vetoed": false,
+          "rollback": false
+        }
+      ],
+      "complete": true,
+      "unselectedStable": true,
+      "stepsSHA256": "8212d239ba811e5b423050f418563d18dfe4f5353ce82c1cf366af5f2955cbf4",
+      "strictTrace": false,
+      "discrepancy": "live injection H5 Description encoding",
+      "independentlyColdVerified": true
+    },
+    {
+      "source": "fresh3",
+      "devices": 116,
+      "pads": 434,
+      "sheets": 4,
+      "linked": 371,
+      "controlProposals": 0,
+      "held": 0,
+      "objections": 0,
+      "baseline": [
+        2,
+        1
+      ],
+      "damaged": [
+        11,
+        1
+      ],
+      "sites": 3,
+      "exact": 3,
+      "extra": 0,
+      "attempts": [
+        {
+          "writes": 3,
+          "cold": [
+            2,
+            1
+          ],
+          "residual": 0,
+          "vetoed": false,
+          "rollback": false
+        }
+      ],
+      "complete": true,
+      "unselectedStable": true,
+      "stepsSHA256": "e67b7a33f76a1b303b7acafb3a7d70b76789e37e7e4454a9cf63dd4d3e63ea8b",
+      "release": false,
+      "strictTrace": true,
+      "independentlyColdVerified": true
+    },
+    {
+      "source": "fresh4",
+      "devices": 19,
+      "pads": 240,
+      "sheets": 1,
+      "linked": 125,
+      "controlProposals": 0,
+      "held": 0,
+      "objections": 0,
+      "baseline": [
+        1,
+        55
+      ],
+      "damaged": [
+        12,
+        55
+      ],
+      "sites": 3,
+      "exact": 3,
+      "extra": 0,
+      "release": false,
+      "attempts": [
+        {
+          "writes": null,
+          "residual": null,
+          "vetoed": true,
+          "rollback": false,
+          "cold": null
+        }
+      ],
+      "complete": false,
+      "unselectedStable": true,
+      "stepsSHA256": "7e86c56b7f6f08152e5f3f33ac4adef72e2c5ce8fb3b67447e88821e7a147adc",
+      "strictTrace": false,
+      "discrepancy": "in-session object attributes changed",
+      "independentlyColdVerified": true,
+      "postMortem": {
+        "checks": [
+          1,
+          55
+        ],
+        "proposals": 0,
+        "objections": 0,
+        "equivalent": true,
+        "released": false
+      }
+    }
+  ]
+}

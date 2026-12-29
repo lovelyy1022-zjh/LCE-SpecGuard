@@ -1,0 +1,86 @@
+{
+  "ERA2AEB183X": {
+    "group": "high-precision",
+    "power": 0.063,
+    "package": "0402",
+    "ohms": 18000.0,
+    "tol": 0.1
+  },
+  "ERA2ARB363X": {
+    "group": "high-precision",
+    "power": 0.063,
+    "package": "0402",
+    "ohms": 36000.0,
+    "tol": 0.1
+  },
+  "ERA2VEB1001X": {
+    "group": "high-precision",
+    "power": 0.1,
+    "package": "0402",
+    "ohms": 1000.0,
+    "tol": 0.1
+  },
+  "ERA2VEB4701X": {
+    "group": "high-precision",
+    "power": 0.1,
+    "package": "0402",
+    "ohms": 4700.0,
+    "tol": 0.1
+  },
+  "ERJ2BQFR30X": {
+    "group": "current-sensing",
+    "power": 0.166,
+    "package": "0402",
+    "ohms": 0.3,
+    "tol": 1.0
+  },
+  "ERJ2RHD9101X": {
+    "group": "general-purpose",
+    "power": 0.1,
+    "package": "0402",
+    "ohms": 9100.0,
+    "tol": 0.5
+  },
+  "ERJ2RKF1001X": {
+    "group": "general-purpose",
+    "power": 0.1,
+    "package": "0402",
+    "ohms": 1000.0,
+    "tol": 1.0
+  },
+  "ERJ2RKF1002X": {
+    "group": "general-purpose",
+    "power": 0.1,
+    "package": "0402",
+    "ohms": 10000.0,
+    "tol": 1.0
+  },
+  "ERJ2RKF1200X": {
+    "group": "general-purpose",
+    "power": 0.1,
+    "package": "0402",
+    "ohms": 120.0,
+    "tol": 1.0
+  },
+  "ERJ2RKF4702X": {
+    "group": "general-purpose",
+    "power": 0.1,
+    "package": "0402",
+    "ohms": 47000.0,
+    "tol": 1.0
+  },
+  "ERJ3EKF1002V": {
+    "group": "general-purpose",
+    "power": 0.1,
+    "package": "0603",
+    "ohms": 10000.0,
+    "tol": 1.0
+  },
+  "ERJPB3D1001V": {
+    "group": "high-precision",
+    "power": 0.2,
+    "package": "0603",
+    "ohms": 1000.0,
+    "tol": 0.5
+  }
+}

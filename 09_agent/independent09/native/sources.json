@@ -1,0 +1,38 @@
+[
+  {
+    "key": "fresh1",
+    "repo": "SpeechlessPanda/EnvironmentalMonitoringInstrument",
+    "pin": "539535a701caf3b37343a43578cde2029922277b",
+    "path": "hardware/PCB.eprj2",
+    "license": "LICENSE",
+    "sha256": "f0f7f78b43157557c9162a13f033014bece6ccd5d1f5407f9fb693270bac4596",
+    "licenseDigest": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685"
+  },
+  {
+    "key": "fresh2",
+    "repo": "chiger-git/ESP32_chatpilot",
+    "pin": "aa0b746bd4b3936eaeb9bb64db8d495200055ddc",
+    "path": "hardware/jlc-esp32-mini-drone/ESP32迷你无人机.eprj2",
+    "license": "LICENSE",
+    "sha256": "b7d693e00b014884807718297c499b54c22e5a1e152937d3e9926e4168e651a4",
+    "licenseDigest": "1501643765e3015966833abbf1eae0dc7c198a9a48af4cd8fb18ec3434169d77"
+  },
+  {
+    "key": "fresh3",
+    "repo": "MakeACS/HW-USB-Hub-Switch",
+    "pin": "369dbfa770834211ec9680a57f7b0a0e8152bc86",
+    "path": "Hardware/Source/MakeACS USB Hub Switch.eprj2",
+    "license": "LICENSE.txt",
+    "sha256": "eda44048722088491ed44ea9ac6ef5927cb7b17c4daca34a642f473d712f2999",
+    "licenseDigest": "253ad3f89603e728abfa60c36fbcaf8225cf55c1eab12725f19fb3d74d647f3a"
+  },
+  {
+    "key": "fresh4",
+    "repo": "GOROman/nes-rom-reader",
+    "pin": "1cc9dcb2ae9b9cb26d0e833594ff0ba654db1f75",
+    "path": "hardware/nes-rom-reader.eprj2",
+    "license": "LICENSE",
+    "sha256": "55509cc345376f4e63410b7626082853aaec1d6db5bbfcd90e39833a585cd690",
+    "licenseDigest": "b675812a2f46ba7dd84e67bf046072662773aad9e2a69de20c4a1e54818cea1a"
+  }
+]

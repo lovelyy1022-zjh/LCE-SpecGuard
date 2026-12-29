@@ -1,0 +1,110 @@
+{
+  "repo": "PolySync/oscc",
+  "commit": "45ce9fccda8b75e58612b70bd45d88bc0621126b",
+  "license": "CC-BY-SA-4.0",
+  "boards": {
+    "gateway": {
+      "files": {
+        "sch": {
+          "path": "hardware/boards/gateway/gateway_r0.sch",
+          "sha256": "d576ecb391557a7a5578731556a2d94c680009d216b454ede915472a8791349f"
+        },
+        "brd": {
+          "path": "hardware/boards/gateway/gateway_r0.brd",
+          "sha256": "2703f7dab3e5e4de33fda331c54f8a79a654c0b5f615b020d3e42f791a17593b"
+        },
+        "bom": {
+          "path": "hardware/boards/gateway/polysync_gateway_v_1_0_0_BOM.csv",
+          "sha256": "3aca52d1ad5968fa73b8c4e3281962016052acfa519bf3040f08eb846adfbf64"
+        },
+        "xy": {
+          "path": "hardware/boards/gateway/polysync_gateway_v_1_0_0_MacroFab_XYRS_Data.csv",
+          "sha256": "14ba2daea935dc9bb9cc2220cd9694e4d5e0538fea5769bc2e777315f9ef7b16"
+        }
+      },
+      "patterns": {
+        "layout": "1f0fe97777f9eb8497414aceb5e98fc79ea8990a39ac73707e59a189b4c0e596",
+        "wiring": "ebabf0fb80042f1687efc3f52605cfe90a42f51f8ddc04dfb82d6a3e7be8079d"
+      },
+      "title": "Polysync Gateway Board BOM V1.0.0",
+      "revision": "45ce9fccda8b75e58612b70bd45d88bc0621126b",
+      "owner": "PolySync",
+      "structure": "24580c9a8a51e92e73537ba6f40146a9e9a7c6c288747cca4d2cdec4d849fa05"
+    },
+    "sensor_interface": {
+      "files": {
+        "sch": {
+          "path": "hardware/boards/sensor_interface/sensor_interface_1.1.0.sch",
+          "sha256": "40b3bdf15a5d836d586cc12028834e9568f91d08b31e633019afb2bfbd4545d8"
+        },
+        "brd": {
+          "path": "hardware/boards/sensor_interface/sensor_interface_1.1.0.brd",
+          "sha256": "b1513147bd9adf41d2d5cd0356ea33847d51dcbe839987a1630e221831df0d14"
+        },
+        "bom": {
+          "path": "hardware/boards/sensor_interface/polysync_sensor_v_1_1_0-1_BOM.csv",
+          "sha256": "047e2eede69150bb550074184e654a02fff42c5fd1f89b5b8bcbef82bc40e43d"
+        },
+        "xy": {
+          "path": "hardware/boards/sensor_interface/polysync_sensor_v_1_1_0-1_MacrFab_XTRS_Data.csv",
+          "sha256": "14ba2daea935dc9bb9cc2220cd9694e4d5e0538fea5769bc2e777315f9ef7b16"
+        }
+      },
+      "patterns": {
+        "layout": "a2d441fcd61fce0c7c08186a608ef8455370ea1a6ee5c7849854c7fd365acb15",
+        "wiring": "1991eb706e5517b8d942995782ec6867dd509d6d9089fd99011a2428e262769c"
+      },
+      "title": "Polysync Sensor BOM v1.1.0",
+      "revision": "45ce9fccda8b75e58612b70bd45d88bc0621126b",
+      "owner": "PolySync",
+      "structure": "86b4eed52aacf30e462429e5bdc6d382cc9802307099efb4b7e3a7f64604c686"
+    },
+    "filament": {
+      "files": {
+        "bom": {
+          "path": "electrical/smt/1-click-bom.csv",
+          "sha256": "e13a98a86300e1dbb8c00b95a32fff00978739b408a356d60af7e74ae9f363cb"
+        },
+        "links": {
+          "path": "electrical/smt/BOM.md",
+          "sha256": "f11635c935c164ecc3a9e77c3d9f6f85ca1b9b5c8fc01ad14c6de39c5bc294f5"
+        },
+        "sch": {
+          "path": "electrical/smt/EAGLE/filaSens.sch",
+          "sha256": "02f2ea0fa5459add97b85691a5f2f352f1b257e756ed65e4e98b18fc0040f6bc"
+        },
+        "brd": {
+          "path": "electrical/smt/EAGLE/filaSens.brd",
+          "sha256": "9ab1ebcbfba8d6745f0d304f47e5982bb74470bd3b511e814a6fa8573aafaf78"
+        },
+        "license": {
+          "path": "LICENSE",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+        },
+        "readme": {
+          "path": "README.md",
+          "sha256": "af5ce7d091701eb76a5e6efe91a6a705c8b095ea96e0339c37097e95219789a7"
+        }
+      },
+      "revision": "7717a6b1fd698c42070c5623b51f9c4f136f5664",
+      "repo": "drspangle/infidel-sensor",
+      "license": "CC0-1.0",
+      "owner": "drspangle",
+      "patterns": {
+        "layout": "43a0326adde7c7096e46f53a21809c29866a622a44ac50e9440f60c885d119f6",
+        "wiring": "d6302a8ad35f1d8baa2ae0196c474b38b2465c44c4871b453301b92f5d809c41"
+      },
+      "structure": "feaa8366b5e6d33e36bc1da9b4f2280991a14cf88137cbe19c127544831cc4e4"
+    }
+  },
+  "shared": {
+    "LICENSE.md": {
+      "path": "LICENSE.md",
+      "sha256": "ed0db10359b50c4beb225bfa00dec5c0f58ac85abec8e415d4f9dfc2413a5b12"
+    },
+    "README.md": {
+      "path": "README.md",
+      "sha256": "e8064ee1afba2300bc36d6fed38348f925374dedc0126afc513a9e5f34ca5fb9"
+    }
+  }
+}
