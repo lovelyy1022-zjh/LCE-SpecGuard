@@ -1,0 +1,75 @@
+{
+  "provider": "OpenAI",
+  "original": {
+    "sealed": 36,
+    "attempted": 1,
+    "http": 429,
+    "code": "credit_balance_exhausted",
+    "confirmed": 0,
+    "pending": 36
+  },
+  "permutation": {
+    "cases": 36,
+    "contract": "8be055bb4761308be818004b48d413c1550429eac198bc517ec6e21c0e395d41",
+    "devices": 299,
+    "effort": "medium",
+    "model": "gpt-6.2-sol",
+    "order": {
+      "base-both": {
+        "comparable": 0,
+        "observed": 0,
+        "planned": 36,
+        "stable": 0,
+        "unanimous": 0,
+        "valid": 0
+      },
+      "base-labels": {
+        "comparable": 0,
+        "observed": 0,
+        "planned": 36,
+        "stable": 0,
+        "unanimous": 0,
+        "valid": 0
+      },
+      "base-rows": {
+        "comparable": 0,
+        "observed": 0,
+        "planned": 36,
+        "stable": 0,
+        "unanimous": 0,
+        "valid": 0
+      },
+      "labels-both": {
+        "comparable": 0,
+        "observed": 0,
+        "planned": 36,
+        "stable": 0,
+        "unanimous": 0,
+        "valid": 0
+      },
+      "rows-both": {
+        "comparable": 0,
+        "observed": 0,
+        "planned": 36,
+        "stable": 0,
+        "unanimous": 0,
+        "valid": 0
+      }
+    },
+    "requests": 144,
+    "snapshots": [],
+    "usage": {
+      "cached": 0,
+      "calls": 0,
+      "completion": 0,
+      "prompt": 0,
+      "reasoning": 0,
+      "usd": "0.00000000",
+      "write": 0
+    }
+  },
+  "blindModelCalls": 0,
+  "platformBill": null,
+  "confirmedUsageUSD": "0.00000000",
+  "trial": "iterate09"
+}
