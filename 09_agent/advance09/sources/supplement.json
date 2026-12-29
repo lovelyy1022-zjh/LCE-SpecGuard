@@ -1,0 +1,124 @@
+{
+  "basis": "staged09 pre-screen only; no holdout credit",
+  "group": "development",
+  "history": "ac7a1b80561ebec286d9f04efb3ed684060bca52bb868561024fee6a02a81a46",
+  "projects": [
+    {
+      "assembly": {
+        "path": "HW/pcb/CAMOutputs/Assembly/mulemachinePCB_withLEDs.txt",
+        "sha256": "1bd0da52cf8208c826aae0be6ac341a008c624171750ab3692dfe99d5de3b563",
+        "url": "https://github.com/estods3/Mule-Machine/blob/19fef7c8f86a59a543fd8775797533d5b5defb2a/HW/pcb/CAMOutputs/Assembly/mulemachinePCB_withLEDs.txt"
+      },
+      "commit": "19fef7c8f86a59a543fd8775797533d5b5defb2a",
+      "files": {
+        "brd": {
+          "path": "HW/pcb/mulemachinePCB_withLEDs.brd",
+          "sha256": "ee43e5e5c48f256608f951a04b0fd70429415d9cad8a00df436f7d3d05eb58ca",
+          "url": "https://github.com/estods3/Mule-Machine/blob/19fef7c8f86a59a543fd8775797533d5b5defb2a/HW/pcb/mulemachinePCB_withLEDs.brd"
+        },
+        "sch": {
+          "path": "HW/pcb/mulemachinePCB_withLEDs.sch",
+          "sha256": "32f3b37ad863bfab9532b785af2604ae59d42983ca4916a65d9440a47c4b280a",
+          "url": "https://github.com/estods3/Mule-Machine/blob/19fef7c8f86a59a543fd8775797533d5b5defb2a/HW/pcb/mulemachinePCB_withLEDs.sch"
+        }
+      },
+      "id": "s01",
+      "patterns": {
+        "layout": "de2027db8bdc5414a85ac979c77ff2dc69634e3c2a8275e2a6f47625f2f4c570",
+        "wiring": "ee28ee1efab41ad9fdee3fa703db24df85d4771bf9db7c71fdc31e505f29d841"
+      },
+      "placement": {},
+      "repo": "estods3/Mule-Machine",
+      "stem": "HW/pcb/mulemachinePCB_withLEDs",
+      "structure": {
+        "assemblyRefs": 33,
+        "components": 33,
+        "eligible": 15,
+        "extra": 0,
+        "matched": 15,
+        "mismatch": 0,
+        "missing": 0,
+        "sheets": 1,
+        "templateFree": 1
+      }
+    },
+    {
+      "assembly": {
+        "path": "eagle/project/CAMOutputs/Assembly/simple_clock.txt",
+        "sha256": "699c3fe61699e9bafc88dcd282a0fbb99cc2cf5c4dcb896ab7f151504761373b",
+        "url": "https://github.com/palis-ss/simple_clock/blob/5a839e2249e2e8ac7c9affbb4ab495c071ab8667/eagle/project/CAMOutputs/Assembly/simple_clock.txt"
+      },
+      "commit": "5a839e2249e2e8ac7c9affbb4ab495c071ab8667",
+      "files": {
+        "brd": {
+          "path": "eagle/project/simple_clock.brd",
+          "sha256": "eb942d94a0c0db409aa3bd6d9d4e24746f7f21456df957f22c332e77d5ca2b54",
+          "url": "https://github.com/palis-ss/simple_clock/blob/5a839e2249e2e8ac7c9affbb4ab495c071ab8667/eagle/project/simple_clock.brd"
+        },
+        "sch": {
+          "path": "eagle/project/simple_clock.sch",
+          "sha256": "4498ad54dcbe615b799e86b29a433a0fbc7fcd04611c8f4686b30957c3c041d4",
+          "url": "https://github.com/palis-ss/simple_clock/blob/5a839e2249e2e8ac7c9affbb4ab495c071ab8667/eagle/project/simple_clock.sch"
+        }
+      },
+      "id": "s02",
+      "patterns": {
+        "layout": "dfabe89b5062722a7ee631d9f2853d495764c6370105f539d8df1e15e261a107",
+        "wiring": "8a410315997e0265373fd3bcf7dc6f397d1a09c00d8613fc02c599a8d9f4b651"
+      },
+      "placement": {},
+      "repo": "palis-ss/simple_clock",
+      "stem": "eagle/project/simple_clock",
+      "structure": {
+        "assemblyRefs": 10,
+        "components": 10,
+        "eligible": 2,
+        "extra": 0,
+        "matched": 2,
+        "mismatch": 0,
+        "missing": 0,
+        "sheets": 1,
+        "templateFree": 2
+      }
+    },
+    {
+      "assembly": {
+        "path": "Eagle/Gerbers/CAMOutputs/Assembly/LightBoard2.txt",
+        "sha256": "d5d8bc727c29293444e5cb24708948e30c03c7a3b72ff2ae119459e91936a8bf",
+        "url": "https://github.com/MadlyFX/OpenLUX-LED-Video-Light/blob/13dd1694182cff205ec6d595e763645ff11ac59f/Eagle/Gerbers/CAMOutputs/Assembly/LightBoard2.txt"
+      },
+      "commit": "13dd1694182cff205ec6d595e763645ff11ac59f",
+      "files": {
+        "brd": {
+          "path": "Eagle/LightBoard2.brd",
+          "sha256": "2a7b6b3137929f3c52478f809238aa126cd9ed08c5665a13ccd4e1935877facd",
+          "url": "https://github.com/MadlyFX/OpenLUX-LED-Video-Light/blob/13dd1694182cff205ec6d595e763645ff11ac59f/Eagle/LightBoard2.brd"
+        },
+        "sch": {
+          "path": "Eagle/LightBoard2.sch",
+          "sha256": "8727e038b9c6b8bb73dfe8c78d396febc6b80a8ea9a4358ad0b660f5e6828973",
+          "url": "https://github.com/MadlyFX/OpenLUX-LED-Video-Light/blob/13dd1694182cff205ec6d595e763645ff11ac59f/Eagle/LightBoard2.sch"
+        }
+      },
+      "id": "s03",
+      "patterns": {
+        "layout": "cd12e578e9e70d0f1ccad3fa39b1ea70476c08c58c52865b2d4bd5869f70684b",
+        "wiring": "b9badfe7175392211a8d6f06b24ed5ebc6d75361a7ff895b120ba123ec8a96a9"
+      },
+      "placement": {},
+      "repo": "MadlyFX/OpenLUX-LED-Video-Light",
+      "stem": "Eagle/LightBoard2",
+      "structure": {
+        "assemblyRefs": 11,
+        "components": 11,
+        "eligible": 1,
+        "extra": 0,
+        "matched": 1,
+        "mismatch": 0,
+        "missing": 0,
+        "sheets": 1,
+        "templateFree": 1
+      }
+    }
+  ]
+}
