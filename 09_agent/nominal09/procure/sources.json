@@ -1,0 +1,87 @@
+{
+  "revision": "3fdd8e1c7ca3fd7a4110aa20c58256e624b24fa7",
+  "repo": "spectraphilic/wsn_hardware",
+  "boards": {
+    "Lagopus_A": {
+      "files": {
+        "csv": {
+          "path": "Lagopus_Board/Lagopus_A.csv",
+          "sha256": "f81d06e158f2786c6512d09e0dbd6d3060c7dd517d85583ebd4271884a17dbc5"
+        },
+        "sch": {
+          "path": "Lagopus_Board/Lagopus_A.sch",
+          "sha256": "faa732e767f9580521702e2ae134a9962a334fce44134d0243526f0c89f2c63e"
+        },
+        "brd": {
+          "path": "Lagopus_Board/Lagopus_A.brd",
+          "sha256": "731d00ca3c819c0354be0274cfd1a1334d2c125816079ec7bf9cadbf979eb8ba"
+        }
+      },
+      "shape": "fe0f4f83dc5ced8e0ad1beddfa011bdf4b51ab2a85caf559f6407e8205940a6a",
+      "patterns": {
+        "layout": "4228a3190c4a28e175198d825180a58fc30d3379d9c16ca4ce083437fda020ec",
+        "wiring": "15b4351188dc00921933c61d16fa9ab18ac6e913f676420d4431ce3cbb09dfba"
+      }
+    },
+    "Lagopus_B": {
+      "files": {
+        "csv": {
+          "path": "Lagopus_Board/Lagopus_B.csv",
+          "sha256": "859e22301fecbd62be47b918ffaac135c735ddb7f6c96b960c58a8401c5a06ef"
+        },
+        "sch": {
+          "path": "Lagopus_Board/Lagopus_B.sch",
+          "sha256": "5bf6c98979b6b5f4822bf4f3827c79a0cdbdbb7508e53a8b4c7f5f54cd8de1dc"
+        },
+        "brd": {
+          "path": "Lagopus_Board/Lagopus_B.brd",
+          "sha256": "34679f206800d814ed03ea23045525fa23b07dbceb39cd9297b6395f1fb12fc7"
+        }
+      },
+      "shape": "2118a19040a128512b11604536a2025daeb60eeddb5898fbb1d5b96ebbc90d08",
+      "patterns": {
+        "layout": "aef3f9501c8785f2f85b76bd76c2f8a92b7009bbab799c58014e63b0610c5947",
+        "wiring": "f572edbe3a8a8baafb4d62801cc55a6747c6d3b74b75358621c77a43a4a907ab"
+      }
+    },
+    "Lemming_SMD": {
+      "files": {
+        "csv": {
+          "path": "Lemming_SMD/Lemming_SMD.csv",
+          "sha256": "6209015b657bbc416cee83f1b0c8e66fd76fee27e4f2b2e960ecb62f6881ebbf"
+        },
+        "sch": {
+          "path": "Lemming_SMD/Lemming_SMD.sch",
+          "sha256": "a399a5333f8f0606a1ef7251268aa95c9fbb3aefd20bb624d704c05a1b94bd2e"
+        },
+        "brd": {
+          "path": "Lemming_SMD/Lemming_SMD.brd",
+          "sha256": "9b93b78d6a2be76c7f4c5d9d7a7d0d93292c8da45de504b83e5b94f6ce762385"
+        },
+        "assembly": {
+          "path": "Lemming_SMD/CAMOutputs/Assembly/Lemming_SMD.txt",
+          "sha256": "8a7b4c9a0dae001eccbe46891f03d324f3c84865acd79b1a63e08674d97f9633"
+        },
+        "placements": {
+          "path": "Lemming_SMD/Lemming_SMD_part",
+          "sha256": "3297a55b86fd9d8926848bad1ab660f6f3970bda297c239462897c418f17dead"
+        }
+      },
+      "shape": "9a37453625583fcb461e12f4bf2d36b07e05c46e557d56de813efd82ddb6349e",
+      "patterns": {
+        "layout": "c188682b452fa781abf571313cb62f48cb7d1dea61c1ac366547e4001e53e02b",
+        "wiring": "111710521dab4c36ba8423280f8b80626421343dd8088e79c48a913e1f53c582"
+      }
+    }
+  },
+  "other": {
+    "README": {
+      "path": "README.md",
+      "sha256": "09deb8c6efbe791d20a3d7611e3990a57310014438d6bb747eb818c88bf23edb"
+    },
+    "older": {
+      "path": "WSN_2/Lemming_SMD_2_2_2019-12-19/CAMOutputs/Assembly/Lemming_SMD_2_2.txt",
+      "sha256": "cc7fdf97f2b45fabfc94d8d4fa6a5dcb55b71ef31283da1b076aa8cb90a8fb2a"
+    }
+  }
+}

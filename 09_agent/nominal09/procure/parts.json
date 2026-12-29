@@ -1,0 +1,50 @@
+{
+  "ERJ2RKF1002X": {
+    "power": 0.1,
+    "package": "0402",
+    "ohms": 10000.0,
+    "tol": 1.0
+  },
+  "ERJ2RKF1003X": {
+    "power": 0.1,
+    "package": "0402",
+    "ohms": 100000.0,
+    "tol": 1.0
+  },
+  "ERJ2RKF4701X": {
+    "power": 0.1,
+    "package": "0402",
+    "ohms": 4700.0,
+    "tol": 1.0
+  },
+  "ERJ3EKF1001V": {
+    "power": 0.1,
+    "package": "0603",
+    "ohms": 1000.0,
+    "tol": 1.0
+  },
+  "ERJ3EKF1002V": {
+    "power": 0.1,
+    "package": "0603",
+    "ohms": 10000.0,
+    "tol": 1.0
+  },
+  "ERJ3EKF1003V": {
+    "power": 0.1,
+    "package": "0603",
+    "ohms": 100000.0,
+    "tol": 1.0
+  },
+  "ERJ3EKF2201V": {
+    "power": 0.1,
+    "package": "0603",
+    "ohms": 2200.0,
+    "tol": 1.0
+  },
+  "ERJ3EKF4701V": {
+    "power": 0.1,
+    "package": "0603",
+    "ohms": 4700.0,
+    "tol": 1.0
+  }
+}

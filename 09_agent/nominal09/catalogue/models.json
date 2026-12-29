@@ -1,0 +1,2032 @@
+{
+  "C1608X7R1E334K080AC": {
+    "case": "0603",
+    "kind": "C",
+    "q": 330000,
+    "url": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1E334K080AC",
+    "vendor": "TDK",
+    "voltage": 25
+  },
+  "CGA5L1X7S1A226M160AC": {
+    "case": "1206",
+    "kind": "C",
+    "q": 22000000,
+    "url": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA5L1X7S1A226M160AC",
+    "vendor": "TDK",
+    "voltage": 10
+  },
+  "CL05A104KA5NNNC": {
+    "case": "0402",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05A104KA5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL05A104KA5NNND": {
+    "case": "0402",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05A104KA5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL05A105KA5NNNC": {
+    "case": "0402",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05A105KA5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL05A106MQ5NUNC": {
+    "case": "0402",
+    "kind": "C",
+    "q": 10000000.0,
+    "tolerance": 20.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05A106MQ5NUN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 6.3
+  },
+  "CL05A106MQ5NUNL": {
+    "case": "0402",
+    "kind": "C",
+    "q": 10000000.0,
+    "tolerance": 20.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05A106MQ5NUN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 6.3
+  },
+  "CL05A106MQ5NUNZ": {
+    "case": "0402",
+    "kind": "C",
+    "q": 10000000.0,
+    "tolerance": 20.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05A106MQ5NUN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 6.3
+  },
+  "CL05B102KB5NNNC": {
+    "case": "0402",
+    "kind": "C",
+    "q": 1000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05B102KB5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL05B102KB5NNND": {
+    "case": "0402",
+    "kind": "C",
+    "q": 1000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05B102KB5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL05B102KB5NNNO": {
+    "case": "0402",
+    "kind": "C",
+    "q": 1000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05B102KB5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL05B103KB5NNNC": {
+    "case": "0402",
+    "kind": "C",
+    "q": 10000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05B103KB5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL05B103KB5NNND": {
+    "case": "0402",
+    "kind": "C",
+    "q": 10000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05B103KB5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL05B103KB5NNNO": {
+    "case": "0402",
+    "kind": "C",
+    "q": 10000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05B103KB5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL05B104KO5NNNC": {
+    "case": "0402",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05B104KO5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 16.0
+  },
+  "CL05B104KO5NNND": {
+    "case": "0402",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05B104KO5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 16.0
+  },
+  "CL05B104KO5NNNL": {
+    "case": "0402",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05B104KO5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 16.0
+  },
+  "CL05B104KO5NNNO": {
+    "case": "0402",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05B104KO5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 16.0
+  },
+  "CL05B104KO5NNNY": {
+    "case": "0402",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL05B104KO5NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 16.0
+  },
+  "CL10A105KA8NNNC": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10A105KA8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL10A105KA8NNND": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10A105KA8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL10A105KA8NNNL": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10A105KA8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL10A105KB8NNNC": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10A105KB8NNND": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10A105KB8NNNL": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10A105KB8NNNY": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10A105KB8NNNZ": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B102KB8NNNC": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B102KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B102KB8NNND": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B102KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B102KB8NNNL": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B102KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B102KB8NNNO": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B102KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B103KB8NNNC": {
+    "case": "0603",
+    "kind": "C",
+    "q": 10000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B103KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B103KB8NNND": {
+    "case": "0603",
+    "kind": "C",
+    "q": 10000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B103KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B103KB8NNNL": {
+    "case": "0603",
+    "kind": "C",
+    "q": 10000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B103KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B103KB8NNNO": {
+    "case": "0603",
+    "kind": "C",
+    "q": 10000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B103KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B104KB8NNNC": {
+    "case": "0603",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B104KB8NNND": {
+    "case": "0603",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B104KB8NNNE": {
+    "case": "0603",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B104KB8NNNL": {
+    "case": "0603",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B104KB8NNNO": {
+    "case": "0603",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B104KB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10B105KP8NNNC": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 10.0
+  },
+  "CL10B105KP8NNND": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 10.0
+  },
+  "CL10B105KP8NNNL": {
+    "case": "0603",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 10.0
+  },
+  "CL10C100JB8NNNC": {
+    "case": "0603",
+    "kind": "C",
+    "q": 10.0,
+    "tolerance": 5.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10C100JB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10C100JB8NNND": {
+    "case": "0603",
+    "kind": "C",
+    "q": 10.0,
+    "tolerance": 5.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10C100JB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10C100JB8NNNL": {
+    "case": "0603",
+    "kind": "C",
+    "q": 10.0,
+    "tolerance": 5.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10C100JB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10C180JB8NNNC": {
+    "case": "0603",
+    "kind": "C",
+    "q": 18.0,
+    "tolerance": 5.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10C180JB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10C180JB8NNND": {
+    "case": "0603",
+    "kind": "C",
+    "q": 18.0,
+    "tolerance": 5.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10C180JB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10C180JB8NNNL": {
+    "case": "0603",
+    "kind": "C",
+    "q": 18.0,
+    "tolerance": 5.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10C180JB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10C220JB8NNNC": {
+    "case": "0603",
+    "kind": "C",
+    "q": 22.0,
+    "tolerance": 5.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10C220JB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10C220JB8NNND": {
+    "case": "0603",
+    "kind": "C",
+    "q": 22.0,
+    "tolerance": 5.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10C220JB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10C220JB8NNNL": {
+    "case": "0603",
+    "kind": "C",
+    "q": 22.0,
+    "tolerance": 5.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10C220JB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL10C220JB8NNNO": {
+    "case": "0603",
+    "kind": "C",
+    "q": 22.0,
+    "tolerance": 5.0,
+    "url": "https://product.samsungsem.com/mlcc/CL10C220JB8NNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL21A106KAYNNNE": {
+    "case": "0805",
+    "kind": "C",
+    "q": 10000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21A106KAYNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL21A106KAYNNNF": {
+    "case": "0805",
+    "kind": "C",
+    "q": 10000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21A106KAYNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL21A106KAYNNNG": {
+    "case": "0805",
+    "kind": "C",
+    "q": 10000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21A106KAYNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL21A106KAYNNNR": {
+    "case": "0805",
+    "kind": "C",
+    "q": 10000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21A106KAYNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL21A106KAYNNNW": {
+    "case": "0805",
+    "kind": "C",
+    "q": 10000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21A106KAYNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL21A106KOFNNNE": {
+    "case": "0805",
+    "kind": "C",
+    "q": 10000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21A106KOFNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 16.0
+  },
+  "CL21A106KOFNNNG": {
+    "case": "0805",
+    "kind": "C",
+    "q": 10000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21A106KOFNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 16.0
+  },
+  "CL21A226MAYNNNE": {
+    "case": "0805",
+    "kind": "C",
+    "q": 22000000.0,
+    "tolerance": 20.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21A226MAYNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL21A226MAYNNNF": {
+    "case": "0805",
+    "kind": "C",
+    "q": 22000000.0,
+    "tolerance": 20.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21A226MAYNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL21A226MAYNNNG": {
+    "case": "0805",
+    "kind": "C",
+    "q": 22000000.0,
+    "tolerance": 20.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21A226MAYNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL21A226MAYNNNR": {
+    "case": "0805",
+    "kind": "C",
+    "q": 22000000.0,
+    "tolerance": 20.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21A226MAYNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL21B104KBCNNNC": {
+    "case": "0805",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21B104KBCNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL21B104KBCNNND": {
+    "case": "0805",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21B104KBCNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL21B104KBCNNNL": {
+    "case": "0805",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21B104KBCNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL21B105KBFNNNE": {
+    "case": "0805",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21B105KBFNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL21B105KBFNNNF": {
+    "case": "0805",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21B105KBFNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL21B105KBFNNNG": {
+    "case": "0805",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21B105KBFNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL21B105KBFNNNW": {
+    "case": "0805",
+    "kind": "C",
+    "q": 1000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL21B105KBFNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL31A106KBHNNNE": {
+    "case": "1206",
+    "kind": "C",
+    "q": 10000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL31A106KBHNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL31A106KBHNNNF": {
+    "case": "1206",
+    "kind": "C",
+    "q": 10000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL31A106KBHNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL31A226KAHNNNE": {
+    "case": "1206",
+    "kind": "C",
+    "q": 22000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL31A226KAHNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL31A226KAHNNNF": {
+    "case": "1206",
+    "kind": "C",
+    "q": 22000000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL31A226KAHNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 25.0
+  },
+  "CL31B104KBCNNNC": {
+    "case": "1206",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL31B104KBCNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL31B104KBCNNND": {
+    "case": "1206",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL31B104KBCNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "CL31B104KBCNNNL": {
+    "case": "1206",
+    "kind": "C",
+    "q": 100000.0,
+    "tolerance": 10.0,
+    "url": "https://product.samsungsem.com/mlcc/CL31B104KBCNNN.do",
+    "vendor": "SAMSUNG",
+    "voltage": 50.0
+  },
+  "ERJ2RHD9101X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 9100.0,
+    "tolerance": 0.5,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RHD9101X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF1000X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 100.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1000X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF1001X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 1000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1001X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF1002X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 10000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1002X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF1003X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 100000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1003X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF1004X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 1000000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1004X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF10R0X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 10.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF10R0X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF1200X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 120.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1200X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF1201X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 1200.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1201X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF1202X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 12000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1202X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF1500X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 150.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1500X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF1501X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 1500.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1501X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF1502X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 15000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1502X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF2001X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 2000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF2001X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF2002X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 20000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF2002X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF2200X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 220.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF2200X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF2201X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 2200.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF2201X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF2202X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 22000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF2202X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF2203X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 220000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF2203X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF22R0X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 22.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF22R0X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF2700X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 270.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF2700X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF3300X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 330.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF3300X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF3301X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 3300.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF3301X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF3302X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 33000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF3302X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF33R0X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 33.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF33R0X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF4700X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 470.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF4700X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF4701X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 4700.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF4701X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF4702X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 47000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF4702X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF4703X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 470000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF4703X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF47R0X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 47.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF47R0X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF49R9X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 49.9,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF49R9X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF5100X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 510.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF5100X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF5101X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 5100.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF5101X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF5102X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 51000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF5102X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF60R4X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 60.4,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF60R4X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF6800X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 680.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF6800X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF6801X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 6800.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF6801X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF6802X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 68000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF6802X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF7500X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 750.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF7500X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF75R0X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 75.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF75R0X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ2RKF8200X": {
+    "case": "0402",
+    "kind": "R",
+    "q": 820.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF8200X",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF1000V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 100.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF1000V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF1001V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 1000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF1001V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF1002V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 10000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF1002V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF1003V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 100000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF1003V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF1004V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 1000000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF1004V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF1022V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 10200.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF1022V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF10R0V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 10.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF10R0V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF1200V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 120.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF1200V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF1201V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 1200.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF1201V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF1202V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 12000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF1202V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF1500V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 150.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF1500V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF1501V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 1500.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF1501V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF1502V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 15000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF1502V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF2001V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 2000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF2001V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF2002V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 20000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF2002V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF2200V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 220.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF2200V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF2201V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 2200.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF2201V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF2202V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 22000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF2202V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF2203V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 220000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF2203V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF22R0V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 22.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF22R0V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF2700V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 270.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF2700V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF3162V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 31600.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF3162V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF3300V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 330.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF3300V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF3301V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 3300.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF3301V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF3302V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 33000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF3302V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF33R0V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 33.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF33R0V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF4700V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 470.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF4700V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF4701V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 4700.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF4701V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF4703V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 470000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF4703V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF47R0V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 47.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF47R0V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF4991V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 4990.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF4991V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF49R9V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 49.9,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF49R9V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF5100V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 510.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF5100V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF5101V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 5100.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF5101V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF5102V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 51000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF5102V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF60R4V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 60.4,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF60R4V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF6800V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 680.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF6800V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF6801V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 6800.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF6801V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF6802V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 68000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF6802V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF7500V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 750.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF7500V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF75R0V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 75.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF75R0V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ3EKF8200V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 820.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ3EKF8200V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.1
+  },
+  "ERJ6ENF1000V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 100.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1000V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF1001V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 1000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1001V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF1002V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 10000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1002V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF1003V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 100000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1003V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF1004V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 1000000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1004V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF10R0V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 10.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF10R0V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF1200V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 120.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1200V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF1201V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 1200.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1201V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF1202V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 12000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1202V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF1500V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 150.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1500V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF1501V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 1500.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1501V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF1502V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 15000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF1502V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF2001V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 2000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF2001V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF2002V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 20000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF2002V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF2200V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 220.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF2200V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF2201V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 2200.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF2201V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF2202V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 22000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF2202V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF2203V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 220000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF2203V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF22R0V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 22.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF22R0V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF2700V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 270.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF2700V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF3301V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 3300.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF3301V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF3302V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 33000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF3302V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF33R0V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 33.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF33R0V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF4700V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 470.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF4700V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF4701V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 4700.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF4701V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF4702V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 47000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF4702V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF4703V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 470000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF4703V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF47R0V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 47.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF47R0V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF49R9V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 49.9,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF49R9V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF5101V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 5100.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF5101V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF5102V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 51000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF5102V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF60R4V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 60.4,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF60R4V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF6800V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 680.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF6800V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF6801V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 6800.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF6801V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF6802V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 68000.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF6802V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF7500V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 750.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF7500V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF75R0V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 75.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF75R0V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6ENF8200V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 820.0,
+    "tolerance": 1.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6ENF8200V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6GEYJ101V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 100.0,
+    "tolerance": 5.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6GEYJ101V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6GEYJ102V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 1000.0,
+    "tolerance": 5.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6GEYJ102V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6GEYJ103V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 10000.0,
+    "tolerance": 5.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6GEYJ103V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6GEYJ104V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 100000.0,
+    "tolerance": 5.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6GEYJ104V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6GEYJ221V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 220.0,
+    "tolerance": 5.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6GEYJ221V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6GEYJ222V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 2200.0,
+    "tolerance": 5.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6GEYJ222V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6GEYJ223V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 22000.0,
+    "tolerance": 5.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6GEYJ223V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6GEYJ331V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 330.0,
+    "tolerance": 5.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6GEYJ331V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6GEYJ471V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 470.0,
+    "tolerance": 5.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6GEYJ471V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6GEYJ472V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 4700.0,
+    "tolerance": 5.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6GEYJ472V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJ6GEYJ473V": {
+    "case": "0805",
+    "kind": "R",
+    "q": 47000.0,
+    "tolerance": 5.0,
+    "url": "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ6GEYJ473V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.125
+  },
+  "ERJPB3D1001V": {
+    "case": "0603",
+    "kind": "R",
+    "q": 1000.0,
+    "tolerance": 0.5,
+    "url": "https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERJPB3D1001V",
+    "vendor": "PANASONIC",
+    "voltage": null,
+    "watts": 0.2
+  }
+}
