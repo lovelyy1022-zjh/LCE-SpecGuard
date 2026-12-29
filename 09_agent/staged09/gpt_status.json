@@ -1,0 +1,35 @@
+{
+  "provider": "OpenAI",
+  "original": {
+    "sealed": 36,
+    "attempted": 1,
+    "http": 429,
+    "code": "credit_balance_exhausted",
+    "confirmed": 0,
+    "pending": 36
+  },
+  "permutation": {
+    "agreed": 0,
+    "comparable": 0,
+    "contract": "6828481333bc38d3595a2bd7fa1ed7fa4591a38fec4290ee14c685b6ab5cbf05",
+    "devices": 299,
+    "effort": "medium",
+    "identical": 0,
+    "model": "gpt-6.2-sol",
+    "planned": 36,
+    "results": {},
+    "snapshots": [],
+    "usage": {
+      "cached": 0,
+      "calls": 0,
+      "completion": 0,
+      "prompt": 0,
+      "reasoning": 0,
+      "usd": "0.00000000",
+      "write": 0
+    }
+  },
+  "blindModelCalls": 0,
+  "platformBill": null,
+  "confirmedUsageUSD": "0.00000000"
+}

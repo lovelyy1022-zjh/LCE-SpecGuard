@@ -1,0 +1,677 @@
+{
+  "course": [],
+  "development": [
+    {
+      "assembly": {
+        "path": "project_02/MFG/CAMOutputs/Assembly/etchasketch.txt",
+        "sha256": "3ea28684f66bef7f37728eb905b23ba777e66ec97de8239d32faa473d385d53f",
+        "url": "https://github.com/sophiloh/EDES301/blob/fb5a64dee8f14bc0ec7085b228c8f39e9d3623f4/project_02/MFG/CAMOutputs/Assembly/etchasketch.txt"
+      },
+      "commit": "fb5a64dee8f14bc0ec7085b228c8f39e9d3623f4",
+      "files": {
+        "brd": {
+          "path": "project_02/EAGLE/etchasketch.brd",
+          "sha256": "332d09d772ef446a8a843cc1d30ae5230d67dbe10c5eaada4c823d962eeb8f66",
+          "url": "https://github.com/sophiloh/EDES301/blob/fb5a64dee8f14bc0ec7085b228c8f39e9d3623f4/project_02/EAGLE/etchasketch.brd"
+        },
+        "sch": {
+          "path": "project_02/EAGLE/etchasketch.sch",
+          "sha256": "5ffd910f0f6f4a96fbcca00f43150b1c5b569eaebc700b17866c0d798b66f729",
+          "url": "https://github.com/sophiloh/EDES301/blob/fb5a64dee8f14bc0ec7085b228c8f39e9d3623f4/project_02/EAGLE/etchasketch.sch"
+        }
+      },
+      "group": "development",
+      "id": "d01",
+      "overlap": "",
+      "patterns": {
+        "layout": "628b34fc0e27fd9f1aca63d0ee1e6ee36fec4dcde12089f28ea266c68fba26e0",
+        "wiring": "87a9621d7820a259617a78c0a6f86886e66859111cf664516fd44d1a39f07cc3"
+      },
+      "placement": {
+        "back": {
+          "path": "project_02/MFG/CAMOutputs/Assembly/PnP_etchasketch_back.txt",
+          "sha256": "0f786361505e36668f2f184a9400a9e4c29c0a4a74a397ae1b984b70c186e463",
+          "url": "https://github.com/sophiloh/EDES301/blob/fb5a64dee8f14bc0ec7085b228c8f39e9d3623f4/project_02/MFG/CAMOutputs/Assembly/PnP_etchasketch_back.txt"
+        },
+        "front": {
+          "path": "project_02/MFG/CAMOutputs/Assembly/PnP_etchasketch_front.txt",
+          "sha256": "6edfb94eeac9ef8b8ffa82447e241f21ab0f73b03fdf8fdd930bb53cdd07948e",
+          "url": "https://github.com/sophiloh/EDES301/blob/fb5a64dee8f14bc0ec7085b228c8f39e9d3623f4/project_02/MFG/CAMOutputs/Assembly/PnP_etchasketch_front.txt"
+        }
+      },
+      "repo": "sophiloh/EDES301",
+      "stem": "project_02/EAGLE/etchasketch",
+      "structure": {
+        "components": 24,
+        "eligible": 3,
+        "readable": 1,
+        "resistors": 0,
+        "strict": 1,
+        "through": 0
+      }
+    },
+    {
+      "assembly": {
+        "path": "hardware/board/CAMOutputs/Assembly/board.txt",
+        "sha256": "f1063b16ffee426c9968a9952b2835a3357d5b09e13f5edbc7b669d84abfa515",
+        "url": "https://github.com/AndruePeters/bescor_mp101_controller/blob/002810f83dfe532e64448271d8d3fae469b85355/hardware/board/CAMOutputs/Assembly/board.txt"
+      },
+      "commit": "002810f83dfe532e64448271d8d3fae469b85355",
+      "files": {
+        "brd": {
+          "path": "hardware/board/board.brd",
+          "sha256": "5b92b6cd272eb8ae610a35effd9465801f3c91b9519a2ce501b37d1a5982aff0",
+          "url": "https://github.com/AndruePeters/bescor_mp101_controller/blob/002810f83dfe532e64448271d8d3fae469b85355/hardware/board/board.brd"
+        },
+        "sch": {
+          "path": "hardware/board/board.sch",
+          "sha256": "f450cfa9fdf07b56caa7436aa15bad0fa6b5de98e13d2784698356b2884ea135",
+          "url": "https://github.com/AndruePeters/bescor_mp101_controller/blob/002810f83dfe532e64448271d8d3fae469b85355/hardware/board/board.sch"
+        }
+      },
+      "group": "development",
+      "id": "d02",
+      "overlap": "",
+      "patterns": {
+        "layout": "d5931c2dece8d9b3dcf8c65dcadd835a33ebd08513edc5d1f7c9e8b1462c5150",
+        "wiring": "bfac35ac3e687f8058ee7d4e4b35d02217cfbe1b06a0c6e6ac28799299d7aaf5"
+      },
+      "placement": {
+        "front": {
+          "path": "hardware/board/CAMOutputs/Assembly/PnP_board_front.csv",
+          "sha256": "71549f7cfc384f820294a87b0076d0e9ef74f3881391e758e35238cdde8b641b",
+          "url": "https://github.com/AndruePeters/bescor_mp101_controller/blob/002810f83dfe532e64448271d8d3fae469b85355/hardware/board/CAMOutputs/Assembly/PnP_board_front.csv"
+        }
+      },
+      "repo": "AndruePeters/bescor_mp101_controller",
+      "stem": "hardware/board/board",
+      "structure": {
+        "components": 7,
+        "eligible": 1,
+        "readable": 1,
+        "resistors": 1,
+        "strict": 1,
+        "through": 0
+      }
+    }
+  ],
+  "excluded": {
+    "commit": "08c6baff44835710ae900f0afec77b96a03ebc69",
+    "placement": {
+      "files": {
+        "front": {
+          "path": "project_02/MFG/alarm_clock_CAM/CAMOutputs/Assembly/PnP_alarm_clock_front.txt",
+          "sha256": "9fadd5aed248106cde0464564995da7313dac69d92c017501c1c2140e8dfcc4c",
+          "url": "https://github.com/sahana-p10/ENGI301/blob/08c6baff44835710ae900f0afec77b96a03ebc69/project_02/MFG/alarm_clock_CAM/CAMOutputs/Assembly/PnP_alarm_clock_front.txt"
+        }
+      },
+      "reason": "overlapping placement centres"
+    },
+    "reason": [
+      "model series",
+      "normalized design name"
+    ],
+    "repo": "sahana-p10/ENGI301"
+  },
+  "fresh": [],
+  "history": {
+    "development": "ac7a1b80561ebec286d9f04efb3ed684060bca52bb868561024fee6a02a81a46"
+  },
+  "screened": {
+    "aarjavpatni/hero-macos-arm64": {
+      "commit": "549484c6f9f0cae1de84c00e4377b6b49c357e13",
+      "files": {}
+    },
+    "adam0brien/nursebot": {
+      "commit": "3b7677b3ee8bee481ab95dc4ca690b17a581104f",
+      "files": {}
+    },
+    "ag2048/spark_frosh_kit_2t5": {
+      "commit": "652a87e79bccfa26e6b4f7dd3ef64e0fcbb0a61d",
+      "files": {}
+    },
+    "agile-and-adaptive-robotics/quadruped_robot": {
+      "commit": "5fd0b2e8f0e9b7e8d2d7a435c1cf531be351b919",
+      "files": {}
+    },
+    "alokaseneviratne/controllable-light-ring": {
+      "commit": "b9bf6a6ffce784c93323733366ba11f64b2c8ced",
+      "files": {}
+    },
+    "amcjen/ksp8-powersupply": {
+      "commit": "1a4bc698b09f43082c7b1adda9c586a02d259cc5",
+      "files": {
+        "KSP8 Power Supply Board v48.sch": "221c16d975924f70bd7cac48d6480a3154b0e79ea07e702cdadd9ab18bb98b5f",
+        "KSP8_Power_Supply_Board_v81.brd": "26460ee2d3826fdaf5a293f22e012ff611102f4f626e8e6d99314484d1beed7c"
+      }
+    },
+    "arnaldojr/mybot_description": {
+      "commit": "4de7fbb8293a0e74325df3c560df03decd222fe9",
+      "files": {
+        "ConectorRaspberry/shieldrasp.brd": "1ff151f7ae7eab3368f625eb4551c5260d6f3c0807969bdea322a735ff9aaa95",
+        "ConectorRaspberry/shieldrasp.sch": "cff8ce4f1c27194e81312977af34a7f8fe9985de866bbbc8630f68344c478210",
+        "ConectorRaspberry/shieldrasp2.brd": "bd5ae076d25f429167684270452d4bde2caf51db2bc117f9566e294037d55a85",
+        "ConectorRaspberry/shieldrasp2.sch": "d21bfb636badd9bcb7c62ebf4b62c9e5835b12ccfcce57e80cbb3f808f558644",
+        "ConectorRaspberry/shieldrasp3.brd": "86f94ea3c28347a6d0b4067fd14ff7a84edbdf30477a1d81fde7739ed4e38d5b",
+        "ConectorRaspberry/shieldrasp3.sch": "6f0e13efcb1db8ba4a013e61abc8991c0dceb0a82c7c268c710c9cde3a8e0ad5"
+      }
+    },
+    "awsomestar123456/volumetric_display": {
+      "commit": "4148898295e722eeffe2b2f3a310e3f4e299461e",
+      "files": {}
+    },
+    "bardo91/elric": {
+      "commit": "4caf0e792152c2775c44d07bd6c8d093b635fbcb",
+      "files": {
+        "electronics/0.shared/test_board_attiny84.brd": "b2bdef4a21eb430022db3d3da4c189a3dc38fb357e6b34e44dd7f5affa319937",
+        "electronics/0.shared/test_board_attiny84.sch": "7bfde34c103da8f50a56f90293f600135468578363bd9fb7911837f7f4f33ae7",
+        "electronics/1.hand/elric20-01A.brd": "10bc349d6c23573745fc32a94a04b527eaf330fb60b659ca0ce06cb5122f309d",
+        "electronics/1.hand/elric20-01A.sch": "e1bcc7432072a9f83b67792f1b66545e2a08103a0733834612f80c96c5513a0f",
+        "electronics/1.hand/elric20-01B.brd": "9f8bfc0f96a48939562ee0795c10e9fcf0aaafa429b32be43f1b120b6885a7c8",
+        "electronics/1.hand/elric20-01B.sch": "56ccc164003d91ac663d9a90e416eb1676ecb71b850fed72fd9ccabcee608bcd"
+      }
+    },
+    "blurridge/60-second-timer-pcb": {
+      "commit": "006fd9c17593617a617a5bbbc007cf268ec3e3ce",
+      "files": {
+        "Custom Frame.sch": "ab7c7de3652543863e61f438935fecd25fe5eb04aa9f567f3b673fd423da6f06",
+        "Group 1-1_PP.brd": "ad24908bcbbb8ece5ffaaf2ae3e83994195e2fc71d7bb026b6d36ed3f27cbfdf",
+        "Group 1-1_PP.sch": "7d1c4ea7f1d75740300d90aa837c5fa2db4a1584cec70267650ed3cb630b9893"
+      }
+    },
+    "brianoaden/dog-treat-launcher": {
+      "commit": "12f060bd93628963d68528d2f42265c57e873381",
+      "files": {
+        "project_02/EAGLE/dog_treat_launcher.brd": "ca696075576ad6ea5fe7a012f4fd2098d6fbaaa61c41775fa5e194508ad63240",
+        "project_02/EAGLE/dog_treat_launcher.sch": "df878b336c7c4960a0592bff1b38f15c4312466ab3ff18a758e026adb97a40d8"
+      }
+    },
+    "cagoldsmith/pcb-schematics": {
+      "commit": "e03c9e1cec9cf0929c2bfc209294d462d2a48bf0",
+      "files": {}
+    },
+    "carl1961/uln2003apg-io-relay-board": {
+      "commit": "b7b3c36996d32baab8f9a5ca185d56a031a0681c",
+      "files": {
+        "ULN2003A-Relay-Driver/ULN2003A-Relay-Driver.brd": "c33ecd89d77db9143a56a02b6a1352dcfaf5c342743ad3aa9ae73764578b5b42",
+        "ULN2003A-Relay-Driver/ULN2003A-Relay-Driver.sch": "91db2ea383f3cdc148d9b23b0f73fd0c55720cf2b057f1a629f4934d2e64a01c"
+      }
+    },
+    "connor-kelly/engi301": {
+      "commit": "d3cef0f83cd0ca23f0ba1bb1914aa300280c497a",
+      "files": {}
+    },
+    "danielhood/dlp": {
+      "commit": "c800a9f246f5fce822de3ce01ba84865a8a861ab",
+      "files": {
+        "v1.0/schematics/eagle/asdr/asdr-dual.sch": "31c1f59c2c7fc0a81e77ab6072c6f59ac557c888fbda8700146ed827e1fc31c5",
+        "v1.0/schematics/eagle/asdr/asdr.sch": "f9c07990adac2e5061de7651e2674864df772dda3ca7d874b44df3358c9f6433",
+        "v1.0/schematics/eagle/bd/909.v1.sch": "1e2f60f39703f06b84b7427357d08cba4088eaac0c4ea564ff1c0ab1c83b3679",
+        "v1.0/schematics/eagle/dlp.2-channel-mixer.v1.0.sch": "14b7d3117ce1d01576d9e48c532c6be62128bbae412bf7f00e8a083e99096177",
+        "v1.0/schematics/eagle/lfo/lfo.sch": "2a93415340718e4dd5b23b1a46ca7b75dc498e499051bfe1a250aedab86c300a",
+        "v1.0/schematics/eagle/midi2cv/midi2cv.sch": "6f5f272dfdda637bcc3b2678a593ad69d8d2297e5bc75625e80d352d70a3e89f",
+        "v1.0/schematics/eagle/midi2cv/midi2cv.v2.sch": "29931f0696f63f312385d684d7dfcce709f498319b736ae696d3f85c64769433",
+        "v1.0/schematics/eagle/midi2cv/midi2cv.v3.sch": "36703b4d22dbabf49019e3a1a420861ad0c40bfbac27c8a7179a09b290dcd00c",
+        "v1.0/schematics/eagle/psu/psu-12v.sch": "6eb9f654d50d776b1b2096c777076a2d18726175f60aa5f118fe17cd2f69936d",
+        "v1.0/schematics/eagle/vca/vca.sch": "fbc89c27f83319d9eb11297371e42cd41b1c14da3b461bfa8905cbbc52c6f54d",
+        "v1.0/schematics/eagle/vcf/vcf-diode-ladder.sch": "e71e6013659551b9c7bce73f2427d75012960f3fd741def39dd7e4dd8467836b",
+        "v1.0/schematics/eagle/vco/dlp.vco.v1.0.sch": "0232098a376b6c05ab2af4584b8fe82d5c7295ac2e67c344398d28df28f7dfe5",
+        "v2.0/schematics/eagle/decay.vca/dcy.vca.v1.0.0.sch": "cba6d412e7a6f0dd2f4dce76d60689ac0840b7912d202f8a2d0b1c883b4a36d1",
+        "v2.0/schematics/eagle/dual.seq/dual.seq.v1.0.0.main.brd": "cc0af7dd39ac4e4f74581c152ebae6ad0a8fa91ca93de470dbf2f39bea73042d",
+        "v2.0/schematics/eagle/dual.seq/dual.seq.v1.0.0.main.sch": "00f1867f7b91bf63c9419ce4b08005688c4b9457c84cdf434599c5cea24cea23",
+        "v2.0/schematics/eagle/dual.seq/dual.seq.v1.0.0.pnl.brd": "1f183511c97c92517eb1698c6101a42f77c0b035f1984123e95ace21abb5aff0",
+        "v2.0/schematics/eagle/dual.seq/dual.seq.v1.0.0.pnl.sch": "10e680a318d9952c3de8eddceb6868e68486f0fb21d0a0679951f1de5f38a159",
+        "v2.0/schematics/eagle/dual.seq/dual.seq.v1.0.1.main.brd": "2057c6d150b5752ebc2678ac296f0e087d2af2466731d149fcce334e7ca6c3e2",
+        "v2.0/schematics/eagle/dual.seq/dual.seq.v1.0.1.main.sch": "00f1867f7b91bf63c9419ce4b08005688c4b9457c84cdf434599c5cea24cea23",
+        "v2.0/schematics/eagle/dual.seq/dualseq.v1.0.0.frontpanel.brd": "c6bfefa833339468f0b70694905d6fdf025e839acb83148fbde19cbe64f06c11",
+        "v2.0/schematics/eagle/dual.vca/rev01/dual.vca.jumper.brd": "8459f4ede32c8be99e67eab3076ce2652aea6e669b62c4311a3b06228c08ee47",
+        "v2.0/schematics/eagle/dual.vca/rev01/dual.vca.jumper.sch": "a194b4a89f27609b2347b43b52fb65b90147595350046ff29fd2bb73ef7e4bce",
+        "v2.0/schematics/eagle/dual.vca/rev01/dual.vca.main.brd": "8c903d4f49c68479fdc1da0e02a2e55581bc9604482d7398750a02bfab1810c6",
+        "v2.0/schematics/eagle/dual.vca/rev01/dual.vca.main.old.brd": "cab254c4db8d63877486505eaa1928bc7a4db31ce680adbcac6849eaf14d2d10",
+        "v2.0/schematics/eagle/dual.vca/rev01/dual.vca.main.sch": "5a8085883f18f641d1390df87182750dcaf94ff0d70cc79fd0ab624cb596d683",
+        "v2.0/schematics/eagle/dual.vca/rev01/dual.vca.pnl.brd": "4fa3677a200915abd29ce9e8aacf4bf2737aac4282c473be8de814ccf9973d7a",
+        "v2.0/schematics/eagle/dual.vca/rev01/dual.vca.pnl.sch": "f7fdda925137f0045a546c4aa334e4b5311ccf586152b850b5a7fea05555c2ac",
+        "v2.0/schematics/eagle/lfovca/lfovca-pnl-rev2.brd": "e21b3616d0644cfdac2c6057222ddf36f8576b4fc73128eeb4544011caf4b006",
+        "v2.0/schematics/eagle/lfovca/lfovca-pnl-rev2.sch": "272f3f5523a266201ddd8070f14a57e9204dcefe062079359bc0933758b73f17",
+        "v2.0/schematics/eagle/lfovca/lfovca-rev1.sch": "cd4dfa9a3867618303dbefbe58bd64b5944445c4a6e511e2d00cc9501a07632d",
+        "v2.0/schematics/eagle/lfovca/lfovca-rev2.brd": "8240f3e0ac13e4d2431fd6c7858e397861a3bacc93a69445ddfc356d3e684306",
+        "v2.0/schematics/eagle/lfovca/lfovca-rev2.sch": "d4360f9d22ccb93bce5bba4e22bf8a03d9bade458c58ff773a86b5dfe23a9e01",
+        "v2.0/schematics/eagle/lfovca/lfovca-rev3.brd": "2aebdad797f3ad2e2751c40d228eec50cc87b1e5e4e8aca7d63bc230bea29069",
+        "v2.0/schematics/eagle/lfovca/lfovca-rev3.sch": "4a8ac172e01bc6218b80a97241a8207ddbcb0332712e3724af442027b407d61a",
+        "v2.0/schematics/eagle/midi2cv.rev2/midi2cv.2.2.main.brd": "17237716b5e377ba27d7f50eed9cd34b0bffcbd8ce6a8fd4644b64c6620cd28c",
+        "v2.0/schematics/eagle/midi2cv.rev2/midi2cv.2.2.main.sch": "d6e8664b584de52cae7172229a9964a76fca5576a757a250e951fc892f9b87be",
+        "v2.0/schematics/eagle/midi2cv.rev2/midi2cv.2.2.pnl.brd": "2b2fc010f769442ef339faf50c15d8f930fa55b782f37be1147e1818b981254e",
+        "v2.0/schematics/eagle/midi2cv.rev2/midi2cv.2.2.pnl.sch": "48c95f7f5f6fb7998ecbc94cabe1a28dca04f0607932a75efcd736f52e465a30",
+        "v2.0/schematics/eagle/midi2cv/midi2cv.2.0.brd": "e2331c760516524310d598aa8e5107ca0676f07dfc2d08b7d18dfa7eaa894e26",
+        "v2.0/schematics/eagle/midi2cv/midi2cv.2.0.sch": "99891a6a814ea6c63b367f7f4d88abee3d127cdc38f3718c06e1c2105d13f549",
+        "v2.0/schematics/eagle/midi2cv/midi2cv.2.1.brd": "4dba54889f4ca2e38f07f7984244357ed997182109de827cb2d0fcdb178cb223",
+        "v2.0/schematics/eagle/midi2cv/midi2cv.2.1.main.brd": "236eae326ec4f986724bf9a6cfcd3403af19971f1a61ab73713a6589aa96cd7e",
+        "v2.0/schematics/eagle/midi2cv/midi2cv.2.1.main.sch": "6f9708eb23337f2d2e6a186b0f97b669d0f34029679b6eb331f41b3adf7acde4",
+        "v2.0/schematics/eagle/midi2cv/midi2cv.2.1.pnl.brd": "e1fa38ce314535310b424e0834e33b730893c7a23c1ffc04e082d3e31a95883c",
+        "v2.0/schematics/eagle/midi2cv/midi2cv.2.1.pnl.sch": "19dd44921b423fb6dbeecb482d52845f2efb913ce0ac5c02b1518a0fc83220db",
+        "v2.0/schematics/eagle/midi2cv/midi2cv.2.1.sch": "1c6738f3f45a011f0dec59b824fff6bacbd85c1943c6e61629efa52c2df173b4",
+        "v2.0/schematics/eagle/mixer.rev1/mixer-board1.brd": "09e1ccb34669a36fa6bca08f93fd04bf9d90aa15302591298250869286edadd0",
+        "v2.0/schematics/eagle/mixer.rev1/mixer-board1.sch": "09af684c52163ace0480dfacf506fbf96dae6d2349eb33ee9cbd69f70c453da1",
+        "v2.0/schematics/eagle/mixer.rev1/mixer-board2.brd": "2cae15cd4c98d0d5e8bbfcb3c27cee0be53ca2ec0aaf4cdd2c5a030fe43b9d47",
+        "v2.0/schematics/eagle/mixer.rev1/mixer-board2.sch": "ab7f5e9fb13b410032e151c2ddeb5d1b03d49507b3837494fedf743582701c5a",
+        "v2.0/schematics/eagle/mixer.rev1/mixer-board3.brd": "28f8e54f8e27ee6e6c6ca079d33c7e76ddae2ab3f2a2a37a0d04304a4a6a823d",
+        "v2.0/schematics/eagle/mixer.rev1/mixer-board3.sch": "255e6e7d28bc382199c7215978f46269e261da95b12424e838977c4d03c58a33",
+        "v2.0/schematics/eagle/mixer.rev1/mixer-board4.brd": "dc683c9fd41baf7880982d91f7fe28be4e9a0652f5189eb924de866ff46c6e38",
+        "v2.0/schematics/eagle/mixer.rev1/mixer-board4.sch": "bbd3ebff270d1fe726ae2446efb930dd9246f89cd6791c755200beff228b5b1f",
+        "v2.0/schematics/eagle/mixer.rev1/mixer-panel.brd": "e5f000c2fa5bc2e7c2e0bdff64762c0320c9ff57153c96c58a67a308d5558926",
+        "v2.0/schematics/eagle/mono.stereo.mixer/mono.stereo.mixer.brd": "05bd8d8d66d07b28626f683aaa7aee1e6524ecc697bc00ad1ddfac5a1cfbcb42",
+        "v2.0/schematics/eagle/mono.stereo.mixer/mono.stereo.mixer.noninv.brd": "12618a7b61cfde9ffd00d4319461dbcc0b011bcb52d4452945b690c71188afb9",
+        "v2.0/schematics/eagle/mono.stereo.mixer/mono.stereo.mixer.noninv.sch": "a7604df11c43a7084f924b90b98c77a9453b31cc4063838e517311010a16946d",
+        "v2.0/schematics/eagle/mono.stereo.mixer/mono.stereo.mixer.sch": "8f56de75836f9f957221269475cd3f2c55d6c5ddb8c89f2132e3b3b095a97647",
+        "v2.0/schematics/eagle/protoboard/protoboard-pnl.rev01.brd": "0733f116e8394024ac0d259bc87d250f9fb8bc32cce8d6276cc0c6a2c87723f2",
+        "v2.0/schematics/eagle/protoboard/protoboard.rev01.brd": "d8abf27a549363fdeb90edc5b20659102b0d134da17ee33f511b0ef421d5f1a8",
+        "v2.0/schematics/eagle/protoboard/protoboard.rev01.sch": "e6cb169670d7cd4f448f65861dc22cc93bbaf5d63c435c72a85882e819d3e34e",
+        "v2.0/schematics/eagle/quad.decay/quad.decay.v1.0.1.brd": "ba867aa98df8837c1355fe2854dc9ebf00c04aa61ff03211e9ef24e6057a14f1",
+        "v2.0/schematics/eagle/quad.decay/quad.decay.v1.0.1.pnl.brd": "24f3786d97ef549fd70ab8ca9c3cf393aa18ae89d8cd97c9dd8768deb3327b02",
+        "v2.0/schematics/eagle/quad.decay/quad.decay.v1.0.1.pnl.sch": "b2a03add059441ba3abb7e58246c03b5d9832543ee6dfb6d1751fd6c47fb8f3e",
+        "v2.0/schematics/eagle/quad.decay/quad.decay.v1.0.1.sch": "1802428d3f820cc97868c93c3d18bc1d4b0b0532f5ba6d6936c1e7b845b430b0",
+        "v2.0/schematics/eagle/quad.decay/quad.decay.v1.0.2.brd": "0512d6f345670bfc21e223c0bc512b6ccdbb305d791b33692ab7a2b4e64b82e1",
+        "v2.0/schematics/eagle/quad.decay/quad.decay.v1.0.2.sch": "3bf6c20c2ecefb328f37e90fd1bce6630f94dc0c3abf0880c54bd1556a93563a",
+        "v2.0/schematics/eagle/quad.vca/dual.vca.main.brd": "46bdab77f55eb6276789ec41ad0e4ae13403b7696388b40c556af868646a00e1",
+        "v2.0/schematics/eagle/quad.vca/dual.vca.main.sch": "1d1ef24b20be1c56c0f4d2bfb6f9c17784657b37414b1124e99f10c1c900ae9e",
+        "v2.0/schematics/eagle/quad.vca/dual.vca.pnl.brd": "612d363012f09b5dd77cf7838fdd52f66d3642aab8b88889c04398300b21e6bc",
+        "v2.0/schematics/eagle/quad.vca/dual.vca.pnl.sch": "5bbff839d3d7d604d2e70ca4244298ccdb5a14aae3cb64ed00810fb23636ed37",
+        "v2.0/schematics/eagle/quad.vca/quad.exp.vca.main.brd": "f1aa5917a8afae2a793c29e25308c1e2af635a5fe6ba9ae9ff7506437759c149",
+        "v2.0/schematics/eagle/quad.vca/quad.exp.vca.main.sch": "5769f65a41e402870312717265ba1fad690d2e3b85d93f58bc23396aa823b5d9"
+      }
+    },
+    "diyagupta2328/engi301": {
+      "commit": "da07c34f98178b125885bf39e966a3f8158ff6e4",
+      "files": {
+        "project_02/EAGLE/project_02.brd": "50b0236e6540f760abb5d6ec5de130c44b7abea814f6ac5ca59845a60f8a1b63",
+        "project_02/EAGLE/project_02.sch": "1409ab15cfe467a5616cf01f6c4ed6085d737e4386185cf34e241d47ff8352cb"
+      }
+    },
+    "donaldsonlab/operant-cage": {
+      "commit": "6293db6d1eb5688524ca08a2964443e6c36c3adb",
+      "files": {}
+    },
+    "elecrow-rd/crowpanel_2.01_inch-hmi_esp32_watch_display_240_296": {
+      "commit": "aa6477b22849bef6eb37bf361ca1285034d1edf3",
+      "files": {}
+    },
+    "emmabk2003/edes301": {
+      "commit": "046c6473b0a3d1a866accfd5df916a2782dba1c9",
+      "files": {
+        "project_02/EAGLE/EtchASketch.brd": "a3ce7eb175476a3b1ab07b2a380dab3b3194f3a2dff763aed702f11bc5ea9288",
+        "project_02/EAGLE/EtchASketch.sch": "07f596490807acaa02386eada62002965de895d2777c246707745e45c965c557"
+      }
+    },
+    "erickof/mp6158-systemintegration-tutorials": {
+      "commit": "879f614dc0c14f5462cbb27dadd5c1170bb22c9b",
+      "files": {
+        "Tutorial1/WLCSP56_footprint_for_AD5940/tutorial1.brd": "8eea19195f58522b1ba36190c52f446451b0ee087eb436fd5cce40c489ba2087",
+        "Tutorial1/WLCSP56_footprint_for_AD5940/tutorial1.sch": "97ce2f26bc6ffa2e0a0369f0e3aae60e32f44b0890fbdc2e023b31d45c8c0e0e"
+      }
+    },
+    "extentsoftware/farmsensors": {
+      "commit": "a018e83e5da62f23b91e11d96cd579025d45637f",
+      "files": {}
+    },
+    "fayupable/mymacrokeyboardkeycode": {
+      "commit": "ff9a38e84cc4dcae96496b9b4b869510eb94e2c8",
+      "files": {
+        "PCB/Gerbers/PCBWAY/Ocreeb 12_W_ARTWORK.brd": "2879da48af3d939c02267a4dd8ffd00a392ad41f888149d2bac251c32e42b6a4",
+        "PCB/Ocreeb 12.brd": "584ddcdd111823c55c2932f4f5660b0f64321a90fe8e3ff459de51fecbeb08c9",
+        "PCB/Ocreeb 12.sch": "d3b9298f7b92b6de801fe0bd3471ef3207c869a2001dfa90bf2fb8ca1a81f321"
+      }
+    },
+    "ganeshprasadbk/pcb_projects": {
+      "commit": "767445b800005d2de5e552efdd879d08ea39782c",
+      "files": {
+        "Burglar_Alarm/Burglar alarm.brd": "98f5c8c30dcd590c392bdb694952ba2341176cb368258345616fd8088967841c",
+        "Burglar_Alarm/Burglar alarm.sch": "bddd24ab9b4fa7a074c5e77575bc582c29a8408609b34302c5cd1465b15c0f4c",
+        "Clap_Operated_System/Clap operated system.brd": "3149da16179c26d359ae8476e0e1e93b6473790bbc1cd792bba7eac73bdc60e9",
+        "Clap_Operated_System/Clap operated system.sch": "f55db822efc367d646e6c4eed5f3eb746aa3ede19fb39d5808a1e20420fefd10",
+        "Electronic_Cricket/Electronic Cricket.brd": "c9a7066f5410acc752f9f8d086cedb2dbeb480ecbd60b1fc999c70bee95ec154",
+        "Electronic_Cricket/Electronic Cricket.sch": "3d1307e0d9bb7300851d06f7d6f9c75748bad10215aa5b11eb9fbd6923ffdecf"
+      }
+    },
+    "insper/lab-arquitetura-de-computadores": {
+      "commit": "71b4b450d95aa8635eebf7f148fcfc33299cc8d8",
+      "files": {}
+    },
+    "ivbarriosun/rpm-hall-un": {
+      "commit": "e588c071a57fadd182046e33a8fa5afb1e2243ef",
+      "files": {
+        "archivos electro/PCBs/Sensor Hall/Sensor hall.brd": "66edda364406ab3ce0d407e00e79ab57ed4aeda41d206a8f112a57e87142dbbb",
+        "archivos electro/PCBs/Sensor Hall/Sensor hall.sch": "1722808440a86d7c885f9e5c591f6ca6cca64eb846a9ff1579f338879f870186"
+      }
+    },
+    "jah118/arduino_mediakeys": {
+      "commit": "0f43f3b6ad18fa12281f4408aa3f3ea568c74648",
+      "files": {
+        "Board design/v.1/diymediabuttons/Board.brd": "d807de784a5ddf4c3ed21f067ca1e1131f9c2e97064b56fdefe3388cd5adcb6f",
+        "Board design/v.1/diymediabuttons/Board.sch": "56e1a5602e36719e8ec47feb3a32a03b1c392d12d5ac366aaf6216cd80f9cf09"
+      }
+    },
+    "jakeread/clank-corexy": {
+      "commit": "723c33f8765ff02e86f313b850bf5489097bd377",
+      "files": {}
+    },
+    "jbennet-t/exoskeletonrobotteleop": {
+      "commit": "e1d72bb2e512b2a4a26a2c36bf4ee1e80ad3fd49",
+      "files": {}
+    },
+    "josha158/edes301": {
+      "commit": "b8edd8923dd0f3dc78e62734e386bf05abf3e686",
+      "files": {
+        "project_2/EAGLE/Etcha_Sketch.brd": "e0e6e2f9437004042bd8c730c288055c28b60d9b541a9c1694613fe0ae4ef6ff",
+        "project_2/EAGLE/Etcha_Sketch.sch": "5a0f01d86a88f508e4019c1559804986e885ef6cd79c5c9901e848eb35fdb5f4"
+      }
+    },
+    "jwlieb/edes301": {
+      "commit": "80e4bc5effd9017b05b783defb68563385632596",
+      "files": {
+        "project-02/EAGLE/fish.brd": "7561133658e8b74264620b4a8c5a69bfb165d799045083c4f12c1c3f217e392b",
+        "project-02/EAGLE/fish.sch": "38d6e92959068f488e2761f38709f4432b3733f5296e8f456db39ec5f187e362"
+      }
+    },
+    "khalillab/epace-nme2cas9-analysis": {
+      "commit": "eb85cf07004ffc856181e26c73e26997121b3b38",
+      "files": {
+        "millifluidics/ipp_8ch/ipp_8ch.brd": "5f63a169a164b2d4266ee614e8618c9a51d6c3601e076bc0202c026e83e21fda",
+        "millifluidics/ipp_8ch/ipp_8ch.sch": "f0f9b9f70e362f1ee8982839024e1fb85e8b5cbb4cce8530d7e127731b09f222",
+        "millifluidics/pressure_regulator_8ch/pressure_regulator_8ch.brd": "85854fff021d4628740469daf53894c94bf30319c9b33631dc528810e9404d1a",
+        "millifluidics/pressure_regulator_8ch/pressure_regulator_8ch.sch": "88841289da66af092d456ebd2bc0855aed9598340b3aaba539b7f88c2573b81a"
+      }
+    },
+    "kiansamra/engi301": {
+      "commit": "5168cd51d3615b7511f83df87a1f9e604407c752",
+      "files": {
+        "project_02/EAGLE/ExerciseTracker.brd": "6e0f1c2b2d63cfc706afd275067a472ed05b9df4a8a3a64219af02bf903ae243",
+        "project_02/EAGLE/ExerciseTracker.sch": "ecbf1a817250fd49b5aa8beb0964572873e02eb78529a4f2bdfe672e5b45918c"
+      }
+    },
+    "kushalvenx/ne555timerbasic-pcbd": {
+      "commit": "219f42202b02e84440a7c8e3adc0fdfafdda701c",
+      "files": {}
+    },
+    "leodtprojectsd/roxtag-sensor-readout-with-passive-nfc": {
+      "commit": "90e0e8ef467f0b0c11102b399d7071c9ddcc9273",
+      "files": {}
+    },
+    "lscholnik/engi301": {
+      "commit": "d85c26e0210cc1d72cfa86adfe91834ce3c9b01a",
+      "files": {
+        "project_02/PCB/Eagle/puppetboard.brd": "95c0917344ad87dfec8f7f6ad9e3cd08a437a91dbe92049425aa2d5040de6c9d",
+        "project_02/PCB/Eagle/puppetboard.sch": "4c90e3a40610c811deb39dfeea629cb7e3551388b764c35774700a4da80fba88"
+      }
+    },
+    "luni64/encodertool": {
+      "commit": "102db9be68c0ad8b166f408231c83a4696b4f442",
+      "files": {
+        "Resources/Extras/Boards/ENCODER_BOARD/Eagle/ENC_BOARD_V01.brd": "e09fc64f074c97384550a20849278d6e836ee9b4526120c9eb8b00fd9118b75c",
+        "Resources/Extras/Boards/ENCODER_BOARD/Eagle/ENC_BOARD_V01.sch": "b10531df0ea4f2ac2829dec0563274886e9b6e0e6a4593dc49c803229e8d6389",
+        "Resources/Extras/Boards/MPX_4067/Eagle/MPX_4067.sch": "5efbe45c72261b255c5b0ce923de2e6887b4a3b00903816767be77a5ff40b029",
+        "Resources/Extras/Boards/MPX_74165/Eagle/ENC_MPX_V0.1.brd": "621ee5802dd45226e387ff014ed11c3ed4e202601a9ef0d28aa8c86954e3ae14",
+        "Resources/Extras/Boards/MPX_74165/Eagle/ENC_MPX_V0.1.sch": "775024879d90c3de15181455e11ba27c563ce59e65cfd232cefba32c96da83be"
+      }
+    },
+    "marco-mello/maxtouch-ext-v1": {
+      "commit": "9654ce4d0d0de7ef3767b60f8d169d8eec728544",
+      "files": {
+        "Arquivos Eagle/maxTouch-EXT V1.brd": "292ddc202f0b242769f60d8123b4812636a02ee8a424715b85389bd04a982192",
+        "Arquivos Eagle/maxTouch-EXT V1.sch": "35cab57cca842b25081d420fedc82730d775a1521a8418045b86154e8329ebb0",
+        "Código de Teste (Atmel Studio)/maxTouch-EXT-V1/maXTouch Xplained Shield/maXTouch Xplained Shield.brd": "e086169764ee5cae5d93205f82cb4b1fa5629501b06f8036a9ce7e35011f8bc6",
+        "Código de Teste (Atmel Studio)/maxTouch-EXT-V1/maXTouch Xplained Shield/maXTouch Xplained Shield.sch": "c30b3d4d51fe50a1c26cce66c98327d30d097e3951e0894c0a352ed7f94716af"
+      }
+    },
+    "mateodelg/telemetria-iuda": {
+      "commit": "27e9745013b78f592cff8acdec06bb5c48e2d58d",
+      "files": {}
+    },
+    "meganenriquez/edes_301": {
+      "commit": "f80baf7a4c7a8bf9b9509bf8386f0be7ff8f7286",
+      "files": {
+        "project_02/EAGLE/Etch_A_Sketch.brd": "28e7f28e35fad063c5fc66cd0f35ae9114de353b6d69f0d1e7c5af9856cf1eda",
+        "project_02/EAGLE/Etch_A_Sketch.sch": "fe95f171dd1ed8c4c55b085d3b6e3501187d09d071b42f1428c4c90d385debd9"
+      }
+    },
+    "melquelima/arcadecard": {
+      "commit": "856b5d004dd174e78ce99a12e8f0d53ded2ae917",
+      "files": {}
+    },
+    "melygalvez/volting-music": {
+      "commit": "acb0a1f18b9c00c72c31704a313a53e719d0a1bf",
+      "files": {}
+    },
+    "murillolog/manipulador_robotico_de_3gdl": {
+      "commit": "76569f799438dae3fa7b42b04a8adb7dbadfd18e",
+      "files": {
+        "PowerSupply/Diseño PCB Eagle/Linear_PowerSupply.brd": "94cdf99b3a2648c204a5e60ad9f41d877799cc3a3155cf5bf4557f4daa049f8f",
+        "PowerSupply/Diseño PCB Eagle/Linear_PowerSupply.sch": "155298944453bff310f487b704d034670a762913f5b2387945c8b789f68c1e4b"
+      }
+    },
+    "murpheylab/smarticlesnu": {
+      "commit": "837d3fde85ca193411d4d9ed722f367e281f2286",
+      "files": {
+        "Hardware/PCB/Eagle Files/Breakouts/ADXL337_Breakout-master/Production Files/ADXL337 Breakout-Panel-v10.brd": "9508e3eec91f982a3a214c0623df3844d6f4e6e4dd0276fd3ed967135dcc88b9",
+        "Hardware/PCB/Eagle Files/Breakouts/ADXL337_Breakout-master/hardware/ADXL337 Breakout.brd": "258b90cfefc592eaa967e42ac1a873e7dc8173c63f6460e9b2eb5e7de115b34a",
+        "Hardware/PCB/Eagle Files/Breakouts/ADXL337_Breakout-master/hardware/ADXL337 Breakout.sch": "ea0099987c79220abd0f9758f6f115133e3ca1afe476ffbeb73a098decc4a109",
+        "Hardware/PCB/Eagle Files/Breakouts/Adafruit-Feather-328P-PCB/Adafruit Feather 328P.brd": "38ec97e2d925f51864543ae04886768c9151badb435c58b07a796acd0d7dbb6b",
+        "Hardware/PCB/Eagle Files/Breakouts/Adafruit-Feather-328P-PCB/Adafruit Feather 328P.sch": "317155447fcf030abff8941ff480ed82d4a1745d45ae92581121ee9d6327033c",
+        "Hardware/PCB/Eagle Files/NU-Smarticles-v1.0/feather-v1.brd": "4806aaf0ecfd992c316a176e0053245fe90d69c29df5106f3631833b020b6558",
+        "Hardware/PCB/Eagle Files/NU-Smarticles-v1.0/feather-v1.sch": "181eef11c7dc50437d2768074b258862dba23223354679f40e6aa1a778997137",
+        "Hardware/PCB/Eagle Files/NU-Smarticles-v1.0/topboard-v1.brd": "86dbb338bad2be665f993c6806a972dc0209747da3c79dbfdb859daacda9837d",
+        "Hardware/PCB/Eagle Files/NU-Smarticles-v1.0/topboard-v1.sch": "2f00b6a6c2b98d7b1bef43ce37ec0df641938dacb582d366b5f98999112d2120",
+        "Hardware/PCB/Eagle Files/NU-Smarticles-v2.0/feather-v2.0.brd": "aef8dcde1159fb71aa17816354f1a59dce0149168d4375997d476f2eaa1da96e",
+        "Hardware/PCB/Eagle Files/NU-Smarticles-v2.0/feather-v2.0.sch": "89fd87b09578d8a7551a73d44a4ffc59f13a0b5b9899d1ba75b9422551da6ce4",
+        "Hardware/PCB/Eagle Files/NU-Smarticles-v2.0/topboard-v2.0.brd": "cae2aa7e19fe44ed6114603fce94538b5f691cf5394865a0032ea7946346104d",
+        "Hardware/PCB/Eagle Files/NU-Smarticles-v2.0/topboard-v2.0.sch": "0b4fea4c59c856932ed3b0fd779b3421b3c27c979aff1df99ab81e5d992d5207"
+      }
+    },
+    "murpheylab/smarticlesrattling2020": {
+      "commit": "b49894d169b8f05cf4c2a261426d3fe4984d9ed3",
+      "files": {}
+    },
+    "musallgroup/puffypenguin": {
+      "commit": "4e22e15c59b80111d73d1f42ce94d4170d7324ae",
+      "files": {}
+    },
+    "mwwhited/embeddedbakery": {
+      "commit": "87e4f424d38c8159863b5d7eb586689cd9b943e4",
+      "files": {}
+    },
+    "naivetomcat/8-bitcomputer-from-scratch": {
+      "commit": "76e7c1ae553ae30380c687b39db06943d91799aa",
+      "files": {
+        "clock_PC_and_instruction_reg.brd": "23246efc4983423cfed9df26ed3eb929a7d6f431f0f5ede392b13d73054d3977",
+        "clock_PC_and_instruction_reg.sch": "08cffe2adf92f3df5ca47058f5a794b620a79f4a0d619fa0eac189f81c98cec1",
+        "memory_module.brd": "0c49fb42ae9f7c2b4144cfd57af97cd4492e1a6a0b853ac0d9650b821c505798",
+        "memory_module.sch": "ef7c3a98de86e29b574046e5a0297ce84ff5f4efb27316a0fed82185aed66efb",
+        "regA_regB_and_ALU.brd": "d5ab17f48dc4a861a1a75bf7aa2cfc33ce17188cd12d10d0bbe884aa131b1c7a",
+        "regA_regB_and_ALU.sch": "2356a84073c81af70dfc4a3664cbfa799cdda592d63e0391560ad18be7ec3fa7",
+        "regC_to_HL.brd": "3af494c64ccff7199e7e4b9cab9c3654b7426cf436d2f03ef15149c945f03a54",
+        "regC_to_HL.sch": "f334a3f176e4e0f6ca894474bf1258cd600a49b1465e467c6e71ee6f41e474e0",
+        "system.sch": "0de628fb49edbc5974ee28369b59c8797968152ff7a0b903c8d1da57877baa3e"
+      }
+    },
+    "novelda/x4f103_boosterpack": {
+      "commit": "c2a64e99bc73dd591db697c0637017a09f3d8887",
+      "files": {}
+    },
+    "oscaromeu/fmcw-radar": {
+      "commit": "1e96d583ef888cb8a2172d1d68b78193596b1eff",
+      "files": {}
+    },
+    "otaviojr/acontrol": {
+      "commit": "f7188534361ee69379fa8ef7e278da8deb1fa5bc",
+      "files": {
+        "hat/eagle/acontrol.brd": "c2b2521737069b09afd1a035b9bc09297c31308c91b5a15416c7bf4e1d8fb158",
+        "hat/eagle/acontrol.sch": "f1e4175d2cf988713ca90d6dd11b8212f7996ce7692985a4548c24db819ec224"
+      }
+    },
+    "paul-garell/butcher": {
+      "commit": "f7c72b18ac8a0ccbde8471342268cea110d333cf",
+      "files": {
+        "Hardware/Arduino+SD+DAC/main.brd": "0b9cbfe15b28790f0b2f41e893faacc71c5b80fd3649405287adfbd5887a8d84",
+        "Hardware/Arduino+SD+DAC/main.sch": "13aee98c168e2eea485f4d109b99ffc013933fdc39108f234df560a9f10acdf3",
+        "Hardware/Probe pcb v4.0/SparkFun-74HC4051-8-Channel-Mux-Breakout.brd": "cabe106bf45f16b3e31ace7478178747553eeecf559dce0ae0558d98ccb60635",
+        "Hardware/Probe pcb v4.0/SparkFun-74HC4051-8-Channel-Mux-Breakout.sch": "8336d0555596da3b64493722c4ca0a0db6f5136a4cdefb2a4232ad9b75bc88af",
+        "Hardware/pmodia-mux/FNC-connector-PMOD-MUX.brd": "23128dc76c33c05f6116cb26fd5ff961f34503bfc826530326eb1285e579e575",
+        "Hardware/pmodia-mux/FNC-connector-PMOD-MUX.sch": "f9de4bf40d27885e879d38c26e7792990348935fd3dfdbf1cf2b21b017b57707",
+        "Hardware/pmodia-mux/Redesign-8Ch-Mux-Breakout-PMODIA.brd": "44329e215e3544eae25ea3e169d73233869b1900f16a273271d620ce6cd5d426",
+        "Hardware/pmodia-mux/Redesign-8Ch-Mux-Breakout-PMODIA.sch": "379f91e01a0b7a7709d6b435ba82860702f3bb13d148602ef03d2ebffbdf855c",
+        "Hardware/pmodia-mux/mux.brd": "dfd3bf9a4bb3ef89c490f0ea1bb5676d4e2a179bbfbb5dbcc9e102422f93ec98",
+        "Hardware/pmodia-mux/mux.sch": "d7d4f6cf95afeddd34b4c566de63ff7616184eeaad047f9e5bb1e3c7aa3692c7"
+      }
+    },
+    "pauldfoster/azurespherecookbook": {
+      "commit": "7eecbd341a5bf0bac68e43f701c4710b7460458b",
+      "files": {
+        "CICDTestboard/FeatherAzureSphere.brd": "0b768d30d591dd845f8a280acd9c594816fe65432a30f6fb65f34581aa4577d6",
+        "CICDTestboard/FeatherAzureSphere.sch": "2968291efb3c2feb5165867ec6eece348f2ba2356b86aeca995264169dac4b1b",
+        "CICDTestboard/FeatherAzureSphereLongTall.brd": "8cbcfa34183151c3fa781e588f461af31dd96aa9188c0dae19a0b3b520494dc1",
+        "CICDTestboard/FeatherAzureSphereLongTall.sch": "d64890f02da5c4dd19a71cb4a298f754f7f1fa4fe423c8a562f26cad0f2cc75f"
+      }
+    },
+    "pez-globo/pufferfish-electronics": {
+      "commit": "e1415f0c08cf0fea12f8551f0a6c029de65b08ec",
+      "files": {
+        "designs/legacy/BrunO2 Controller/BrunO2_ControlBoard_v1.brd": "ab343e2987b3fdfa0bc1dd3c3dd99d92f0f113687b323ee59679fdfbb0c15bf6",
+        "designs/legacy/BrunO2 Controller/BrunO2_ControlBoard_v1.sch": "ac6eb48b0f60f2d543593c4067d81e93c571c05800b9bbabc68103cea72d9f1b"
+      }
+    },
+    "premchandgat/evcharger": {
+      "commit": "a1253d582f2e2bf3a84fad50fd408f3e9ec32318",
+      "files": {
+        "hardware/metering/ADE9153_With_Connector/Ade9153A_Module.brd": "b95d0c1d19569ee935010f58097fafc562b6079292049bc914aa823527e44adf",
+        "hardware/metering/ADE9153_With_Connector/Ade9153A_Module.sch": "04704da78879c6bdbbb31ca63bb5b3797ed67c56c6bf064e03020d766abf85d8",
+        "hardware/metering/ADE9153_With_Connector/meetring ic.brd": "3764866cb5fa4a819b9d1858e7a1307be0390713b563cce36d619d5c9975fe0e",
+        "hardware/metering/ADE9153_With_Connector/meetring ic.sch": "ce99de3f90e2cf674a7fa8834c938dded019be468a8cf7eddcf2661d6e7416e9",
+        "hardware/microcontroller/esp32 with ADE9153a ic.brd": "9a997772d4cb7c635fd10f1d9927ff3e4bbc22b2a68ee359855bcc2128757b6a",
+        "hardware/microcontroller/esp32 with ADE9153a ic.sch": "fa85bb12df69bf5233b65326d0b6c612f95fc8eb3dad2c7d9b0bdd9734078d5c",
+        "hardware/microcontroller/esp32.brd": "ec6eece5f31da2eab19801cc2a92f051b17c395f0cf79915696a108cd8a52901",
+        "hardware/microcontroller/esp32.sch": "a1809673771d49362b429ba0b3341fc850db93eb3ae1d6af538ac77207c05ccf"
+      }
+    },
+    "rbcuenca/old_insperbot": {
+      "commit": "e08dbe10bdb64c928414093ca3ae0c33b87d6ed5",
+      "files": {
+        "ConectorRaspberry/shieldrasp.brd": "1ff151f7ae7eab3368f625eb4551c5260d6f3c0807969bdea322a735ff9aaa95",
+        "ConectorRaspberry/shieldrasp.sch": "cff8ce4f1c27194e81312977af34a7f8fe9985de866bbbc8630f68344c478210",
+        "ConectorRaspberry/shieldrasp2.brd": "bd5ae076d25f429167684270452d4bde2caf51db2bc117f9566e294037d55a85",
+        "ConectorRaspberry/shieldrasp2.sch": "d21bfb636badd9bcb7c62ebf4b62c9e5835b12ccfcce57e80cbb3f808f558644",
+        "ConectorRaspberry/shieldrasp3.brd": "86f94ea3c28347a6d0b4067fd14ff7a84edbdf30477a1d81fde7739ed4e38d5b",
+        "ConectorRaspberry/shieldrasp3.sch": "6f0e13efcb1db8ba4a013e61abc8991c0dceb0a82c7c268c710c9cde3a8e0ad5"
+      }
+    },
+    "rjibanezalcala/record": {
+      "commit": "68eb25f0671a529fbf2643a6cb1e2bb7e70ac744",
+      "files": {}
+    },
+    "rossamck/dst_liquiddispenser": {
+      "commit": "0b152f1148369066a381c4b8f907cd41fea8ef2e",
+      "files": {
+        "Hardware/ControlBoard-1/Driver Board v2.brd": "e6cc366edb2d8c5871f06119dc53be4d04ddcda5465bc05b9a34059b756da6ec",
+        "Hardware/ControlBoard-1/Driver Board v2.sch": "7cee4896af452e4663d599bd6576fc286af66f81b22b50b5d2aed1960e34eda7",
+        "Hardware/ControlBoard-1/Driver Board.brd": "9a153961dc20b2ac0f6c924ea0fbaef8abda6197087b86f5e32e24638d5439be",
+        "Hardware/ControlBoard-1/Driver Board.sch": "ba7d7b00cb9c0d52ee28867a2f44fe6eb1e019f7cbe01a49ad64fb43ca9fb96c",
+        "Hardware/Power Board/power board1.brd": "00cf0da8fb435250c8c5e2ae536875fc17c63ad9ff0cd20f91e1289f7960d2e5",
+        "Hardware/Power Board/power board1.sch": "2850be921d18e68ef0ffde905f50fb1c1f99b217f2b758991f1df2c9816874b8",
+        "Hardware/Power Board/power_board_v2.brd": "d969bffcfe1c565d81d0ca4f6f85bfc6a3b6347817800866d300fa4a6f5c88de",
+        "Hardware/Power Board/power_board_v2.sch": "33b6d68215d8944a7476a574f0e1d41fc6b7407140da4c5b04ded6354734e3db"
+      }
+    },
+    "sahana-p10/engi301": {
+      "commit": "08c6baff44835710ae900f0afec77b96a03ebc69",
+      "files": {
+        "project_02/EAGLE/alarm_clock.brd": "397142a21edba3a36293ebe30d761dce38f4e7f0186293dd44f03677490888bf",
+        "project_02/EAGLE/alarm_clock.sch": "dd3d6fd3d8124f2aa5edff76595ef659e0d65780d3b701eb0393b651c43ee7fa"
+      }
+    },
+    "samimnif/portfolio-personal-projects": {
+      "commit": "71b9f067d725a48ecb6e58a3bc24da5157053c49",
+      "files": {}
+    },
+    "sampie777/eagle2gcode": {
+      "commit": "8e7c1cc6fadecf096198a099eae397f8a17c546f",
+      "files": {
+        "data/EAGLE to GCODE/untitled.brd": "0c6972f660b6cfd2becb3bb4f820fe07b506efa85fb2ab429dc0fc4f43c209b2",
+        "data/EAGLE to GCODE/untitled.sch": "eadee0ef32c9000dbd7bf3d2425b20fc675f42082ad14d612e0e9fd5f5bfba18",
+        "data/cruisecontrol/multi-pcb-cruisecontrol.brd": "ebef9feee9fa40673b614afed8ae165f063507b48b44ff03578a9327df71a5e6",
+        "data/cruisecontrol/multi-pcb-cruisecontrol.sch": "ac02c20e589405b99f30b0152f311d7c82e9b261e23a675f8b30aca42df449b2"
+      }
+    },
+    "sarthak8926/project-s-": {
+      "commit": "daba5f0d5a993a5728676098fd89db40a4ab8168",
+      "files": {}
+    },
+    "spiricom/electrosteel_embedded": {
+      "commit": "a7ea0cd6ae62d5c8d663c7c9a87fb2bb790c8f31",
+      "files": {}
+    },
+    "steveprojectslab/flatcam_cnc_gcode": {
+      "commit": "7d2c8b50cd56dba9996f2ed530363ae80a9b91c9",
+      "files": {}
+    },
+    "suptree/pheromone_navigation": {
+      "commit": "d3348bbe9497dda9fe8cc1c312aff71c8de635e1",
+      "files": {}
+    },
+    "teamonestone/universal-i2c-sensor-master-unit": {
+      "commit": "5fc5f63dcfcc66570d5d3b9b23e768be88de9565",
+      "files": {
+        "hardware/eagle/universal-i2c-sensor-master-unit.brd": "255215fab49114f5612a6365925acd7092cfa74a0b033a29fb396e7b9c7d301b",
+        "hardware/eagle/universal-i2c-sensor-master-unit.sch": "139f1d644eb4f8627325370b1b5360c4812075d235437a7c6d5ba6cb09461488"
+      }
+    },
+    "tobias-huth/binclock": {
+      "commit": "b1aa7fb4456227db728a5d4d8d24fb14b68fec09",
+      "files": {}
+    },
+    "tsedlmeier/synthesizer": {
+      "commit": "92d356390abfe8a1077d68a0ad67de1b78afa56a",
+      "files": {}
+    },
+    "unlegitgurke/rc-car": {
+      "commit": "49855a364ea71478e1e42599098c8beaeda42a89",
+      "files": {}
+    },
+    "utat-ss/heron-pcbs": {
+      "commit": "7ce0d62ee6159ad9d74eb4ae941792dc0e2e4820",
+      "files": {}
+    },
+    "vidundergunder/sildr": {
+      "commit": "516af56b2ddd5fd8b9b2c85a2efd61ab633277fa",
+      "files": {
+        "legacy/EAGLE-project/Sildr/Sildr 1/Sildr 1.0b.brd": "3b4fa4ab4d64cbd7bf5c706bb01f79289e7d46402ab938a1323ffaac7cc72ff9",
+        "legacy/EAGLE-project/Sildr/Sildr 1/Sildr 1.0b.sch": "68cc6f6dc420fa7100b3b8850888cea627c2f81263a1797609b685348d3cf715",
+        "legacy/EAGLE-project/Sildr/Sildr 1/Sildr 1.1 & 1.2 Extender.brd": "9f66ee9dcbaa65665b635b8b77eaa0c4f99d3133b1f506b5f038e53347bd0071",
+        "legacy/EAGLE-project/Sildr/Sildr 1/Sildr 1.1 & 1.2 Extender.sch": "60a17e050164fb430e8f95d42197e9a82c461b77e26a1c4ca9cc4cb0cfc8871b",
+        "legacy/EAGLE-project/Sildr/Sildr 1/Sildr 1.1.brd": "aaf02047f5bc1e536a1ca405268f8deefcf49d64313ce652a537e0f30db3762b",
+        "legacy/EAGLE-project/Sildr/Sildr 1/Sildr 1.1.sch": "c6ce1d5ddce41991d847fe45a249feff16b1fa7848c117d18813600e8e63c37f",
+        "legacy/EAGLE-project/Sildr/Sildr 1/Sildr 1.2.brd": "c76aed71938aa9e0c862f07b33ad3ffe85f2a9ebd908cbe819deb926b5b1d073",
+        "legacy/EAGLE-project/Sildr/Sildr 1/Sildr 1.2.sch": "12c0775f33bf4adb269d00f9c10818a6acba95167823c35a0dc8989e2f5178d7"
+      }
+    },
+    "vives-project-xp/reuzecontroller": {
+      "commit": "10342e28cc2da1e16e6e176891ce51b3b30ce4d3",
+      "files": {
+        "Pcb/Giantcontroller/GiantController.brd": "5f2130e4af356f7dfff6de17f1a2a1d770e6fa6997c08f744fbd0ec3b3e08ca6",
+        "Pcb/Giantcontroller/GiantController.sch": "606fbd970837a6c10024fae04f89c70e86ae7d2fe80b46b6cea80d6206a05dbf"
+      }
+    },
+    "wmichael7/edes301": {
+      "commit": "345661e5fdf51a283d07881dbf0e88ab34b71b77",
+      "files": {
+        "project_02/EAGLE/etchasketch.brd": "988b14dabcca8fb868c0f69d0b7f070861c53d7802cfdf837f7f8e4b920543fa",
+        "project_02/EAGLE/etchasketch.sch": "3d2fe87ffcd11fe2fe8ad20d0d9d1a5f40ad957757258a1e9bbd7781e867d523"
+      }
+    },
+    "yingk8/urapsauna2024": {
+      "commit": "2eef269eec0ef681c39b4e4166b54c931a2c4036",
+      "files": {}
+    },
+    "zander-m/nyush_durf_2019_swarm_robots": {
+      "commit": "1a8fbaa698f0d3191a130cf5490326690d38333d",
+      "files": {}
+    }
+  }
+}

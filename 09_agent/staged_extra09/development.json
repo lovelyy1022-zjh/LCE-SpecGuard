@@ -1,0 +1,515 @@
+{
+  "contracts": {
+    "d01": {
+      "assembly": "3ea28684f66bef7f37728eb905b23ba777e66ec97de8239d32faa473d385d53f",
+      "originals": {
+        "brd": "332d09d772ef446a8a843cc1d30ae5230d67dbe10c5eaada4c823d962eeb8f66",
+        "sch": "5ffd910f0f6f4a96fbcca00f43150b1c5b569eaebc700b17866c0d798b66f729"
+      },
+      "placements": {
+        "back": "0f786361505e36668f2f184a9400a9e4c29c0a4a74a397ae1b984b70c186e463",
+        "front": "6edfb94eeac9ef8b8ffa82447e241f21ab0f73b03fdf8fdd930bb53cdd07948e"
+      },
+      "revision": "fb5a64dee8f14bc0ec7085b228c8f39e9d3623f4"
+    },
+    "d02": {
+      "assembly": "f1063b16ffee426c9968a9952b2835a3357d5b09e13f5edbc7b669d84abfa515",
+      "originals": {
+        "brd": "5b92b6cd272eb8ae610a35effd9465801f3c91b9519a2ce501b37d1a5982aff0",
+        "sch": "f450cfa9fdf07b56caa7436aa15bad0fa6b5de98e13d2784698356b2884ea135"
+      },
+      "placements": {
+        "front": "71549f7cfc384f820294a87b0076d0e9ef74f3881391e758e35238cdde8b641b"
+      },
+      "revision": "002810f83dfe532e64448271d8d3fae469b85355"
+    }
+  },
+  "group": "development",
+  "lock": "728d4826527ac5320c2810992a10ea8d29bc82b1db34329a65084e694ce99229",
+  "modelCalls": 0,
+  "rows": [
+    {
+      "B": {
+        "commonPreview": 0,
+        "commonWritten": 0,
+        "correct": false,
+        "coverage": {
+          "fitted": 3,
+          "matched": 3,
+          "numeric": 3,
+          "passives": 3,
+          "pins": 40,
+          "positions": 13,
+          "states": {
+            "matched": 3,
+            "other": 10
+          }
+        },
+        "covered": false,
+        "edits": [],
+        "gap": {},
+        "geometryReason": null,
+        "hits": [],
+        "missingProcurement": 0,
+        "offered": false,
+        "ok": false,
+        "preview": false,
+        "previewOK": false,
+        "reasons": [
+          "pin disagreement"
+        ],
+        "rebuilt": false,
+        "sites": [],
+        "strict": false,
+        "unusedModel": false,
+        "usedPlacement": false,
+        "written": false
+      },
+      "C": {
+        "commonPreview": 0,
+        "commonWritten": 0,
+        "correct": false,
+        "coverage": {
+          "fitted": 3,
+          "matched": 3,
+          "numeric": 3,
+          "passives": 3,
+          "pins": 40,
+          "positions": 13,
+          "states": {
+            "matched": 3,
+            "other": 10
+          }
+        },
+        "covered": false,
+        "edits": [],
+        "gap": {},
+        "geometryReason": null,
+        "hits": [],
+        "missingProcurement": 0,
+        "offered": false,
+        "ok": false,
+        "preview": false,
+        "previewOK": false,
+        "reasons": [
+          "pin disagreement"
+        ],
+        "rebuilt": false,
+        "sites": [],
+        "strict": false,
+        "unusedModel": false,
+        "usedPlacement": false,
+        "written": false
+      },
+      "board": "d02",
+      "id": "16c2382f6169598b3f3ffad9",
+      "kind": "clean",
+      "truth": []
+    },
+    {
+      "B": {
+        "commonPreview": 0,
+        "commonWritten": 0,
+        "correct": false,
+        "coverage": {
+          "fitted": 1,
+          "matched": 0,
+          "numeric": 1,
+          "passives": 6,
+          "pins": 79,
+          "positions": 55,
+          "states": {
+            "conflict": 5,
+            "missing": 1,
+            "other": 49
+          }
+        },
+        "covered": false,
+        "edits": [
+          "open:R2.1"
+        ],
+        "gap": {
+          "both": false,
+          "geometry": false,
+          "inserted": false,
+          "network": false,
+          "nominal": false,
+          "readable": false
+        },
+        "geometryReason": "no joint geometry",
+        "hits": [
+          "open:R2.1"
+        ],
+        "missingProcurement": 0,
+        "offered": true,
+        "ok": false,
+        "preview": true,
+        "previewOK": false,
+        "reasons": [
+          "conflict",
+          "failed transaction",
+          "missing",
+          "outstanding alarms",
+          "pin disagreement",
+          "weak geometry"
+        ],
+        "rebuilt": false,
+        "sites": [
+          "lost:C1",
+          "open:R2.1"
+        ],
+        "strict": false,
+        "unusedModel": false,
+        "usedPlacement": false,
+        "written": false
+      },
+      "C": {
+        "commonPreview": 0,
+        "commonWritten": 0,
+        "correct": false,
+        "coverage": {
+          "fitted": 1,
+          "matched": 0,
+          "numeric": 1,
+          "passives": 6,
+          "pins": 79,
+          "positions": 55,
+          "states": {
+            "conflict": 5,
+            "missing": 1,
+            "other": 49
+          }
+        },
+        "covered": false,
+        "edits": [
+          "open:R2.1"
+        ],
+        "gap": {
+          "both": false,
+          "geometry": false,
+          "inserted": false,
+          "network": false,
+          "nominal": false,
+          "readable": false
+        },
+        "geometryReason": "unsupported or conflicting assembly row",
+        "hits": [
+          "open:R2.1"
+        ],
+        "missingProcurement": 0,
+        "offered": true,
+        "ok": false,
+        "preview": true,
+        "previewOK": false,
+        "reasons": [
+          "conflict",
+          "failed transaction",
+          "missing",
+          "outstanding alarms",
+          "pin disagreement",
+          "weak geometry"
+        ],
+        "rebuilt": false,
+        "sites": [
+          "lost:C1",
+          "open:R2.1"
+        ],
+        "strict": false,
+        "unusedModel": false,
+        "usedPlacement": false,
+        "written": false
+      },
+      "board": "d01",
+      "id": "286f3644a44851769aa044ce",
+      "kind": "lost-common-open",
+      "truth": [
+        "lost:C1",
+        "common:R3",
+        "open:R2.1"
+      ]
+    },
+    {
+      "B": {
+        "commonPreview": 0,
+        "commonWritten": 0,
+        "correct": false,
+        "coverage": {
+          "fitted": 1,
+          "matched": 0,
+          "numeric": 1,
+          "passives": 6,
+          "pins": 79,
+          "positions": 55,
+          "states": {
+            "conflict": 5,
+            "missing": 1,
+            "other": 49
+          }
+        },
+        "covered": false,
+        "edits": [],
+        "gap": {},
+        "geometryReason": "no joint geometry",
+        "hits": [],
+        "missingProcurement": 0,
+        "offered": false,
+        "ok": false,
+        "preview": false,
+        "previewOK": false,
+        "reasons": [
+          "conflict",
+          "failed transaction",
+          "missing",
+          "outstanding alarms",
+          "pin disagreement",
+          "weak geometry"
+        ],
+        "rebuilt": false,
+        "sites": [
+          "lost:C1"
+        ],
+        "strict": false,
+        "unusedModel": false,
+        "usedPlacement": false,
+        "written": false
+      },
+      "C": {
+        "commonPreview": 0,
+        "commonWritten": 0,
+        "correct": false,
+        "coverage": {
+          "fitted": 1,
+          "matched": 0,
+          "numeric": 1,
+          "passives": 6,
+          "pins": 79,
+          "positions": 55,
+          "states": {
+            "conflict": 5,
+            "missing": 1,
+            "other": 49
+          }
+        },
+        "covered": false,
+        "edits": [],
+        "gap": {},
+        "geometryReason": "unsupported or conflicting assembly row",
+        "hits": [],
+        "missingProcurement": 0,
+        "offered": false,
+        "ok": false,
+        "preview": false,
+        "previewOK": false,
+        "reasons": [
+          "conflict",
+          "failed transaction",
+          "missing",
+          "outstanding alarms",
+          "pin disagreement",
+          "weak geometry"
+        ],
+        "rebuilt": false,
+        "sites": [
+          "lost:C1"
+        ],
+        "strict": false,
+        "unusedModel": false,
+        "usedPlacement": false,
+        "written": false
+      },
+      "board": "d01",
+      "id": "5834afd217d69a892dd32f97",
+      "kind": "lost",
+      "truth": [
+        "lost:C1"
+      ]
+    },
+    {
+      "B": {
+        "commonPreview": 0,
+        "commonWritten": 0,
+        "correct": false,
+        "coverage": {
+          "fitted": 3,
+          "matched": 3,
+          "numeric": 3,
+          "passives": 3,
+          "pins": 40,
+          "positions": 13,
+          "states": {
+            "matched": 3,
+            "other": 10
+          }
+        },
+        "covered": false,
+        "edits": [
+          "lost:R1"
+        ],
+        "gap": {
+          "both": true,
+          "geometry": true,
+          "inserted": true,
+          "network": true,
+          "nominal": true,
+          "readable": true
+        },
+        "geometryReason": "assembly and joint geometry",
+        "hits": [
+          "lost:R1"
+        ],
+        "missingProcurement": 0,
+        "offered": true,
+        "ok": false,
+        "preview": true,
+        "previewOK": false,
+        "reasons": [
+          "pin disagreement"
+        ],
+        "rebuilt": true,
+        "sites": [
+          "lost:R1"
+        ],
+        "strict": false,
+        "unusedModel": true,
+        "usedPlacement": false,
+        "written": false
+      },
+      "C": {
+        "commonPreview": 0,
+        "commonWritten": 0,
+        "correct": false,
+        "coverage": {
+          "fitted": 3,
+          "matched": 2,
+          "numeric": 3,
+          "passives": 3,
+          "pins": 38,
+          "positions": 13,
+          "states": {
+            "matched": 2,
+            "missing": 1,
+            "other": 10
+          }
+        },
+        "covered": false,
+        "edits": [],
+        "gap": {},
+        "geometryReason": "unsupported or conflicting assembly row",
+        "hits": [],
+        "missingProcurement": 0,
+        "offered": false,
+        "ok": false,
+        "preview": false,
+        "previewOK": false,
+        "reasons": [
+          "failed transaction",
+          "missing",
+          "outstanding alarms",
+          "pin disagreement",
+          "weak geometry"
+        ],
+        "rebuilt": false,
+        "sites": [
+          "lost:R1"
+        ],
+        "strict": false,
+        "unusedModel": false,
+        "usedPlacement": false,
+        "written": false
+      },
+      "board": "d02",
+      "id": "b69d7c720a3db41e2f329878",
+      "kind": "lost",
+      "truth": [
+        "lost:R1"
+      ]
+    },
+    {
+      "B": {
+        "commonPreview": 0,
+        "commonWritten": 0,
+        "correct": false,
+        "coverage": {
+          "fitted": 1,
+          "matched": 1,
+          "numeric": 1,
+          "passives": 6,
+          "pins": 81,
+          "positions": 55,
+          "states": {
+            "conflict": 5,
+            "matched": 1,
+            "other": 49
+          }
+        },
+        "covered": false,
+        "edits": [],
+        "gap": {},
+        "geometryReason": null,
+        "hits": [],
+        "missingProcurement": 0,
+        "offered": false,
+        "ok": false,
+        "preview": false,
+        "previewOK": false,
+        "reasons": [
+          "conflict",
+          "pin disagreement"
+        ],
+        "rebuilt": false,
+        "sites": [],
+        "strict": false,
+        "unusedModel": false,
+        "usedPlacement": false,
+        "written": false
+      },
+      "C": {
+        "commonPreview": 0,
+        "commonWritten": 0,
+        "correct": false,
+        "coverage": {
+          "fitted": 1,
+          "matched": 1,
+          "numeric": 1,
+          "passives": 6,
+          "pins": 81,
+          "positions": 55,
+          "states": {
+            "conflict": 5,
+            "matched": 1,
+            "other": 49
+          }
+        },
+        "covered": false,
+        "edits": [],
+        "gap": {},
+        "geometryReason": null,
+        "hits": [],
+        "missingProcurement": 0,
+        "offered": false,
+        "ok": false,
+        "preview": false,
+        "previewOK": false,
+        "reasons": [
+          "conflict",
+          "pin disagreement"
+        ],
+        "rebuilt": false,
+        "sites": [],
+        "strict": false,
+        "unusedModel": false,
+        "usedPlacement": false,
+        "written": false
+      },
+      "board": "d01",
+      "id": "ce028b701bbaef58c59e045b",
+      "kind": "clean",
+      "truth": []
+    }
+  ],
+  "rules": {
+    "base": "0802694af74c4f8d734abfe9bc2663c266dba265aba61a2fa8c201b5721c0ae3",
+    "driver": "1d721a501969a7f6565bafc5be0a56994f14633e948eaa6a989d99955639f412",
+    "sources": "147c19acb45592b67026aa37e0c901ca5624ca2a88780b17c782c8684c3fda19"
+  }
+}

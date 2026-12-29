@@ -45,7 +45,15 @@ def test_require_strong_topology():
     assert not trial.reset_bus([chip, header], "+3V3", "N$1")
 
 
-def test_sealed(tmp_path):
+@pytest.fixture
+def grader_import(monkeypatch):
+    """Mirror the CLI's reblind09 import when equiv09 ran first in the same process."""
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parents[1]))
+    from reblind09 import equivalence
+    monkeypatch.setitem(sys.modules, "equivalence", equivalence)
+
+
+def test_sealed(tmp_path, grader_import):
     output = tmp_path / "preview"
     inbox = tmp_path / "inbox"
     inbox.mkdir()
@@ -71,7 +79,7 @@ def test_anonymous_ref():
     assert list(doc["sch"])[0].get("name") == "R90001"
 
 
-def test_refuse_invalid_scope(tmp_path):
+def test_refuse_invalid_scope(tmp_path, grader_import):
     seal = trial.emit(tmp_path / "proposals.json", {"../bad": {}})
     (tmp_path / "seal.txt").write_text(seal)
     with pytest.raises(ValueError, match="invalid case key"):

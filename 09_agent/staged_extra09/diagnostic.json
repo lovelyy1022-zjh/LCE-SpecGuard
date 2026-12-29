@@ -1,0 +1,190 @@
+{
+  "arm": "C",
+  "blocked": [
+    {
+      "group": "main",
+      "id": "070fd4af08dd9ef1fa3f86bb",
+      "priorOK": false
+    },
+    {
+      "group": "main",
+      "id": "0d6c16b5fff4036cddbd1443",
+      "priorOK": false
+    },
+    {
+      "group": "main",
+      "id": "488b804f38b9493e52e94d8a",
+      "priorOK": false
+    },
+    {
+      "group": "main",
+      "id": "61200f753390067804873222",
+      "priorOK": false
+    },
+    {
+      "group": "main",
+      "id": "94871e3bf52227b3c449ad8b",
+      "priorOK": false
+    },
+    {
+      "group": "main",
+      "id": "a4084837635edb1fa71f3469",
+      "priorOK": false
+    },
+    {
+      "group": "main",
+      "id": "d4d090ee46612e234fd44191",
+      "priorOK": false
+    },
+    {
+      "group": "main",
+      "id": "fde452d3700effe00ff75039",
+      "priorOK": false
+    }
+  ],
+  "decisions": "6d43923d46c55d492dac8ddef220a49b34d2ce31aeb809c892e5db68e8fccf05",
+  "groups": {
+    "main": {
+      "accurate": 240,
+      "cases": 240,
+      "changes": 260,
+      "common": 72,
+      "completeLocation": 204,
+      "correct": 87,
+      "covered": 72,
+      "detected": 204,
+      "falseReject": 33,
+      "faults": 204,
+      "fp": 0,
+      "located": 360,
+      "locations": 360,
+      "misrepair": 0,
+      "missing": 120,
+      "normal": 36,
+      "normalWrites": 0,
+      "offered": 164,
+      "placement": 23,
+      "rebuilt": 26,
+      "repaired": 54,
+      "reported": 360,
+      "restored": 70,
+      "restoredCovered": 70,
+      "restoredInRelease": 29,
+      "rightChanges": 260,
+      "strict": 49,
+      "types": {
+        "common": [
+          72,
+          72
+        ],
+        "lost": [
+          120,
+          120
+        ],
+        "open": [
+          108,
+          108
+        ],
+        "value": [
+          60,
+          60
+        ]
+      },
+      "written": 54
+    },
+    "residual": {
+      "accurate": 48,
+      "cases": 48,
+      "changes": 27,
+      "common": 12,
+      "completeLocation": 36,
+      "correct": 26,
+      "covered": 12,
+      "detected": 36,
+      "falseReject": 10,
+      "faults": 36,
+      "fp": 0,
+      "located": 36,
+      "locations": 36,
+      "misrepair": 0,
+      "missing": 12,
+      "normal": 12,
+      "normalWrites": 0,
+      "offered": 27,
+      "placement": 3,
+      "rebuilt": 3,
+      "repaired": 16,
+      "reported": 36,
+      "restored": 12,
+      "restoredCovered": 12,
+      "restoredInRelease": 7,
+      "rightChanges": 27,
+      "strict": 14,
+      "types": {
+        "common": [
+          12,
+          12
+        ],
+        "lost": [
+          12,
+          12
+        ],
+        "open": [
+          12,
+          12
+        ]
+      },
+      "written": 16
+    },
+    "triple": {
+      "accurate": 48,
+      "cases": 48,
+      "changes": 103,
+      "common": 24,
+      "completeLocation": 48,
+      "correct": 2,
+      "covered": 24,
+      "detected": 48,
+      "falseReject": 0,
+      "faults": 48,
+      "fp": 0,
+      "located": 144,
+      "locations": 144,
+      "misrepair": 0,
+      "missing": 48,
+      "normal": 0,
+      "normalWrites": 0,
+      "offered": 48,
+      "placement": 9,
+      "rebuilt": 10,
+      "repaired": 2,
+      "reported": 144,
+      "restored": 23,
+      "restoredCovered": 23,
+      "restoredInRelease": 1,
+      "rightChanges": 103,
+      "strict": 0,
+      "types": {
+        "common": [
+          24,
+          24
+        ],
+        "lost": [
+          48,
+          48
+        ],
+        "open": [
+          48,
+          48
+        ],
+        "value": [
+          24,
+          24
+        ]
+      },
+      "written": 2
+    }
+  },
+  "lock": "c44ded24ca58726945f0c71cf31bcf4d99f6cdbaa7ee5bfdce68a857949e06e6",
+  "phase": "post-unseal diagnostic"
+}
